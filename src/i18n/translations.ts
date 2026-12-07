@@ -200,8 +200,8 @@ export const translations = {
     },
     serviceArea: {
       title: 'Toiminta-alue',
-      subtitle: 'Tampere ja Pirkanmaa',
-      areas: ['Tampere', 'Nokia', 'Ylöjärvi', 'Pirkkala', 'Lempäälä', 'Kangasala', 'Pirkanmaa'],
+      subtitle: 'Tampere, Pirkanmaa ja pääkaupunkiseutu',
+      areas: ['Tampere', 'Nokia', 'Ylöjärvi', 'Pirkkala', 'Lempäälä', 'Kangasala', 'Pirkanmaa', 'Helsinki', 'Espoo', 'Vantaa'],
       nationwide: 'Kuljetus ympäri Suomea tarjouksella.',
     },
     faq: {
@@ -501,8 +501,8 @@ export const translations = {
     },
     serviceArea: {
       title: 'Service Area',
-      subtitle: 'Tampere & Pirkanmaa',
-      areas: ['Tampere', 'Nokia', 'Ylöjärvi', 'Pirkkala', 'Lempäälä', 'Kangasala', 'Pirkanmaa'],
+      subtitle: 'Tampere, Pirkanmaa & Helsinki region',
+      areas: ['Tampere', 'Nokia', 'Ylöjärvi', 'Pirkkala', 'Lempäälä', 'Kangasala', 'Pirkanmaa', 'Helsinki', 'Espoo', 'Vantaa'],
       nationwide: 'Transport across Finland available by quotation.',
     },
     faq: {

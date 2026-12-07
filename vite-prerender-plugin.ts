@@ -37,6 +37,8 @@ const languagePairs = [
   ["/muuttopalvelu-helsinki", "/en/moving-service-helsinki"],
   ["/muutto-espoo", "/en/moving-espoo"],
   ["/muutto-vantaa", "/en/moving-vantaa"],
+  ["/muuttofirma-helsinki", "/en/moving-company-helsinki"],
+  ["/huonekalukuljetus-helsinki", "/en/furniture-transport-helsinki"],
   ['/blog', '/en/blog'],
   ...blogArticles.filter((article) => article.published).map((article) => [`/blog/${article.slug}`, `/en/blog/${article.slug}`] as const),
 ] as const;
@@ -547,6 +549,30 @@ const routes = [
     title: "Moving Service Vantaa – Movers & Van with Driver | MoveX Logistics",
     description: "Moves, furniture transport, IKEA and Tori.fi pickups in Vantaa. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.",
     canonical: `${origin}/en/moving-vantaa/`,
+  },
+  {
+    path: "/muuttofirma-helsinki",
+    title: "Muuttofirma Helsinki – edullinen muutto Helsinki, Espoo, Vantaa | MoveX Logistics",
+    description: "Edullinen muuttofirma pääkaupunkiseudulla: muuttomiehet ja pakettiauto Helsingissä, Espoossa ja Vantaalla. Alk. 50 €/h sis. alv, myös kiinteä hinta. Pyydä tarjous.",
+    canonical: `${origin}/muuttofirma-helsinki/`,
+  },
+  {
+    path: "/en/moving-company-helsinki",
+    title: "Moving Company Helsinki – Affordable Movers in Helsinki, Espoo & Vantaa | MoveX Logistics",
+    description: "Affordable moving company in the Helsinki region: movers and a van in Helsinki, Espoo and Vantaa. From €50/h incl. VAT, fixed prices available. Request a quote.",
+    canonical: `${origin}/en/moving-company-helsinki/`,
+  },
+  {
+    path: "/huonekalukuljetus-helsinki",
+    title: "Huonekalukuljetus Helsinki, Espoo, Vantaa – IKEA- ja Tori-noudot | MoveX Logistics",
+    description: "Sohvan, sängyn, kaapin tai kodinkoneen kuljetus pääkaupunkiseudulla. IKEA-, Tori.fi- ja Marketplace-noudot. Pakettiauto + kuljettaja 50 €/h sis. alv.",
+    canonical: `${origin}/huonekalukuljetus-helsinki/`,
+  },
+  {
+    path: "/en/furniture-transport-helsinki",
+    title: "Furniture Transport Helsinki, Espoo & Vantaa – IKEA & Tori Pickups | MoveX Logistics",
+    description: "Sofa, bed, wardrobe or appliance transport in the Helsinki region. IKEA, Tori.fi and Marketplace pickups. Van + driver €50/h incl. VAT.",
+    canonical: `${origin}/en/furniture-transport-helsinki/`,
   },
   ...blogArticles.filter((article) => article.published).map((article) => ({
     path: `/en/blog/${article.slug}`,

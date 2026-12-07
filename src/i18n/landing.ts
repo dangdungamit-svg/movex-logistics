@@ -1537,6 +1537,92 @@ export const landingPages: LandingPage[] = [
       ],
     },
   },
+  {
+    path: '/muuttofirma-helsinki',
+    area: true,
+    navLabel: { fi: 'Muuttofirma Helsinki', en: 'Moving company Helsinki' },
+    title: { fi: 'Muuttofirma Helsinki – edullinen muutto Helsinki, Espoo, Vantaa | MoveX Logistics', en: 'Moving Company Helsinki – Affordable Movers in Helsinki, Espoo & Vantaa | MoveX Logistics' },
+    description: { fi: 'Edullinen muuttofirma pääkaupunkiseudulla: muuttomiehet ja pakettiauto Helsingissä, Espoossa ja Vantaalla. Alk. 50 €/h sis. alv, myös kiinteä hinta. Pyydä tarjous.', en: 'Affordable moving company in the Helsinki region: movers and a van in Helsinki, Espoo and Vantaa. From €50/h incl. VAT, fixed prices available. Request a quote.' },
+    h1: { fi: 'Muuttofirma Helsinki ja pääkaupunkiseutu', en: 'Moving company in Helsinki and the capital region' },
+    intro: { fi: 'Etsitkö edullista ja luotettavaa muuttofirmaa Helsingistä, Espoosta tai Vantaalta? MoveX Logistics hoitaa yksiöiden, kaksioiden ja perheasuntojen muutot sekä pienyritysten muutot koko pääkaupunkiseudulla. Hinnat ovat selkeät: pakettiauto + kuljettaja 50 €/h ja muuttomies + auto 75 €/h (sis. alv 25,5 %). Halutessasi saat kiinteän hinnan etukäteen.', en: 'Looking for an affordable and reliable moving company in Helsinki, Espoo or Vantaa? MoveX Logistics handles studio, one-bedroom and family moves as well as small business moves across the capital region. Prices are clear: van + driver €50/h and mover + van €75/h (Finnish VAT 25.5% included). If you prefer, you get a fixed price in advance.' },
+    sections: {
+      fi: [
+        { heading: 'Miksi MoveX?', paragraphs: [
+          'Selkeät tuntihinnat ilman aloitusmaksua tai ajomaksua asiakkaalle – laskutus alkaa, kun työ alkaa.',
+          'Useita autoja ja kuljettajia pääkaupunkiseudulla, joten nopeatkin muutot onnistuvat usein samana tai seuraavana päivänä.',
+          'Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
+          'Palvelemme suomeksi ja englanniksi joka päivä klo 7–21.',
+        ] },
+        { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
+        { heading: 'Toiminta-alue', paragraphs: [areaHki.fi] },
+      ],
+      en: [
+        { heading: 'Why MoveX?', paragraphs: [
+          'Clear hourly prices with no start fee or travel fee – billing starts when the work starts.',
+          'Several vans and drivers in the capital region, so even urgent moves are often possible the same or next day.',
+          'Goods are protected with moving blankets and the load is strapped carefully.',
+          'We serve in Finnish and English every day from 7:00 to 21:00.',
+        ] },
+        { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
+        { heading: 'Service area', paragraphs: [areaHki.en] },
+      ],
+    },
+    faq: {
+      fi: [
+        { q: 'Mikä on halvin tapa muuttaa Helsingissä?', a: 'Jos kannat itse, pakettiauto + kuljettaja maksaa 50 €/h. Jos haluat kantoapua, 1 muuttomies + auto on 75 €/h ja 2 muuttomiestä + auto 100 €/h (sis. alv).' },
+        { q: 'Saako kiinteän hinnan?', a: 'Kyllä. Kerro osoitteet, kerrokset ja hissit sekä tavaramäärä, niin lähetämme kiinteän hinnan ennen muuttoa.' },
+        { q: 'Onko aloitusmaksua?', a: 'Ei. Tuntityössä laskutus alkaa, kun työ alkaa asiakkaan osoitteessa.' },
+      ],
+      en: [
+        { q: 'What is the cheapest way to move in Helsinki?', a: 'If you carry yourself, van + driver is €50/h. If you want carrying help, 1 mover + van is €75/h and 2 movers + van €100/h (incl. VAT).' },
+        { q: 'Can I get a fixed price?', a: 'Yes. Send the addresses, floors and lifts and the amount of items, and we send a fixed price before the move.' },
+        { q: 'Is there a start fee?', a: 'No. For hourly jobs, billing starts when the work starts at your address.' },
+      ],
+    },
+  },
+  {
+    path: '/huonekalukuljetus-helsinki',
+    area: true,
+    navLabel: { fi: 'Huonekalukuljetus Helsinki', en: 'Furniture transport Helsinki' },
+    title: { fi: 'Huonekalukuljetus Helsinki, Espoo, Vantaa – IKEA- ja Tori-noudot | MoveX Logistics', en: 'Furniture Transport Helsinki, Espoo & Vantaa – IKEA & Tori Pickups | MoveX Logistics' },
+    description: { fi: 'Sohvan, sängyn, kaapin tai kodinkoneen kuljetus pääkaupunkiseudulla. IKEA-, Tori.fi- ja Marketplace-noudot. Pakettiauto + kuljettaja 50 €/h sis. alv.', en: 'Sofa, bed, wardrobe or appliance transport in the Helsinki region. IKEA, Tori.fi and Marketplace pickups. Van + driver €50/h incl. VAT.' },
+    h1: { fi: 'Huonekalukuljetus Helsinki, Espoo ja Vantaa', en: 'Furniture transport in Helsinki, Espoo and Vantaa' },
+    intro: { fi: 'Tarvitsetko sohvan, sängyn, kaapin, pöydän tai kodinkoneen kuljetuksen pääkaupunkiseudulla? Haemme tavarat kaupasta, IKEAsta (Espoo ja Vantaa) tai Tori.fi- ja Marketplace-myyjältä ja tuomme ne kotiisi. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h (sis. alv 25,5 %).', en: 'Need a sofa, bed, wardrobe, table or appliance moved in the capital region? We pick items up from a store, IKEA (Espoo and Vantaa) or a Tori.fi or Marketplace seller and bring them to your home. Van + driver €50/h, mover + van €75/h (Finnish VAT 25.5% included).' },
+    sections: {
+      fi: [
+        { heading: 'Mitä kuljetamme?', paragraphs: [
+          'Sohvat, sängyt, kaapit, pöydät ja muut huonekalut.',
+          'Pesukoneet, jääkaapit, pakastimet ja liedet.',
+          'IKEA-ostokset sekä Tori.fi- ja Marketplace-kaupat.',
+          'Vanhojen huonekalujen vienti jäteasemalle.',
+        ] },
+        { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
+        { heading: 'Toiminta-alue', paragraphs: [areaHki.fi] },
+      ],
+      en: [
+        { heading: 'What do we transport?', paragraphs: [
+          'Sofas, beds, wardrobes, tables and other furniture.',
+          'Washing machines, fridges, freezers and stoves.',
+          'IKEA purchases and Tori.fi and Marketplace deals.',
+          'Old furniture taken to the waste station.',
+        ] },
+        { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
+        { heading: 'Service area', paragraphs: [areaHki.en] },
+      ],
+    },
+    faq: {
+      fi: [
+        { q: 'Paljonko sohvan kuljetus Helsingissä maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h tai muuttomies + auto 75 €/h (sis. alv). Lyhyt kuljetus kestää usein noin tunnin.' },
+        { q: 'Haetteko IKEAsta?', a: 'Kyllä, haemme IKEA Espoosta ja IKEA Vantaalta sekä muista kaupoista.' },
+        { q: 'Kannatteko tavarat sisälle?', a: 'Kyllä, kun valitset muuttomies + auto -vaihtoehdon. Kerro kerros ja onko hissi.' },
+      ],
+      en: [
+        { q: 'How much does sofa transport in Helsinki cost?', a: 'Van + driver €50/h or mover + van €75/h (incl. VAT). A short delivery often takes about an hour.' },
+        { q: 'Do you pick up from IKEA?', a: 'Yes, we pick up from IKEA Espoo and IKEA Vantaa as well as other stores.' },
+        { q: 'Do you carry items inside?', a: 'Yes, when you choose the mover + van option. Tell us the floor and whether there is a lift.' },
+      ],
+    },
+  },
 ];
 
 const englishSlugs: Record<string, string> = {
@@ -1569,6 +1655,8 @@ const englishSlugs: Record<string, string> = {
   "/muuttopalvelu-helsinki": "/en/moving-service-helsinki",
   "/muutto-espoo": "/en/moving-espoo",
   "/muutto-vantaa": "/en/moving-vantaa",
+  "/muuttofirma-helsinki": "/en/moving-company-helsinki",
+  "/huonekalukuljetus-helsinki": "/en/furniture-transport-helsinki",
 };
 
 export function getLandingPage(path: string) {
