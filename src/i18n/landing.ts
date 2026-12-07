@@ -38,6 +38,11 @@ const area = {
   en: 'Hourly rates apply in Tampere and the nearby municipalities: Nokia, Ylöjärvi, Pirkkala, Lempäälä and Kangasala. Longer distances – elsewhere in Pirkanmaa or elsewhere in Finland, for example Helsinki, Jyväskylä or Oulu – are priced as a fixed quote.',
 };
 
+const areaHki = {
+  fi: 'Pääkaupunkiseudulla palvelemme tuntihinnalla Helsingissä, Espoossa, Vantaalla ja Kauniaisissa. Meillä on pääkaupunkiseudulla useita pakettiautoja ja kuljettajia valmiina, joten nopeatkin keikat onnistuvat usein samana tai seuraavana päivänä. Kaukomuutot muualle Suomeen, esimerkiksi Tampereelle, hinnoitellaan kiinteällä tarjouksella.',
+  en: 'In the Helsinki capital region we work at hourly rates in Helsinki, Espoo, Vantaa and Kauniainen. We have several vans and drivers ready in the capital region, so even urgent jobs are often possible the same or next day. Long-distance moves elsewhere in Finland, for example to Tampere, are priced as a fixed quote.',
+};
+
 export const landingPages: LandingPage[] = [
   {
     path: '/muuttopalvelu-tampere',
@@ -1385,6 +1390,153 @@ export const landingPages: LandingPage[] = [
       en: [{"q": "How much does a move from Tampere to Oulu cost?", "a": "The price depends on the amount of items, floors and the carrying help needed. We give a fixed price based on your quote request – asking for a quote is free."}, {"q": "Do you also move from Oulu to Tampere?", "a": "Yes, we drive both directions."}, {"q": "Will my whole home fit in one load?", "a": "The van typically fits the contents of a studio or small one-bedroom apartment. For larger moves we tell you in the quote if two loads are needed."}],
     },
   },
+  {
+    path: '/muuttopalvelu-helsinki',
+    area: true,
+    navLabel: { fi: 'Muutto Helsinki', en: 'Moving Helsinki' },
+    title: { fi: 'Muuttopalvelu Helsinki – muuttofirma ja kuljetukset Helsingissä | MoveX Logistics', en: 'Moving Service Helsinki – Movers & Van with Driver | MoveX Logistics' },
+    description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Helsingissä. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups in Helsinki. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.' },
+    h1: { fi: 'Muuttopalvelu Helsinki', en: 'Moving service in Helsinki' },
+    intro: { fi: 'Muutto ja kuljetus Helsingissä: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, pienyritysmuutot, huonekalu- ja kodinkonekuljetukset sekä IKEA- ja Tori.fi-noudot. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Helsinki: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home, student and small business moves, furniture and appliance transport, and IKEA and Tori.fi pickups. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    sections: {
+      fi: [
+        { heading: 'Palvelut Helsingissä', paragraphs: [
+          'Asunto-, opiskelija- ja pienmuutot sekä pienyritysten muutot.',
+          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
+          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
+          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen. Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
+        ] },
+        { heading: 'Alueet', paragraphs: [
+          'Palvelemme koko Helsingin alueella, esimerkiksi: Kallio, Kamppi, Töölö, Pasila, Herttoniemi, Itäkeskus, Vuosaari, Kontula, Malmi, Oulunkylä, Munkkiniemi ja Lauttasaari.',
+        ] },
+        { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
+        { heading: 'Toiminta-alue', paragraphs: [areaHki.fi] },
+      ],
+      en: [
+        { heading: 'Services in Helsinki', paragraphs: [
+          'Apartment, student and small moves, plus small business moves.',
+          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
+          'Old furniture taken to the waste station, by the hour or for a fixed price.',
+          'Van and driver, or 1–3 movers for carrying. Goods are protected with moving blankets and the load is strapped carefully.',
+        ] },
+        { heading: 'Areas', paragraphs: [
+          'We cover all of Helsinki, for example: Kallio, Kamppi, Töölö, Pasila, Herttoniemi, Itäkeskus, Vuosaari, Kontula, Malmi, Oulunkylä, Munkkiniemi and Lauttasaari.',
+        ] },
+        { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
+        { heading: 'Service area', paragraphs: [areaHki.en] },
+      ],
+    },
+    faq: {
+      fi: [
+        { q: 'Paljonko muutto Helsingissä maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
+        { q: 'Kuinka nopeasti pääsette paikalle?', a: 'Meillä on pääkaupunkiseudulla useita autoja ja kuljettajia, joten kiireellinenkin kuljetus onnistuu usein samana tai seuraavana päivänä. Kysy vapaat ajat WhatsAppilla tai puhelimella.' },
+        { q: 'Teettekö muuttoja Helsingistä muualle Suomeen?', a: 'Kyllä. Kaukomuutot, esimerkiksi Tampereelle, Turkuun tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
+      ],
+      en: [
+        { q: 'How much does a move in Helsinki cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
+        { q: 'How quickly can you come?', a: 'We have several vans and drivers in the capital region, so even an urgent job is often possible the same or next day. Ask for free times on WhatsApp or by phone.' },
+        { q: 'Do you move people from Helsinki to other parts of Finland?', a: 'Yes. Long-distance moves, for example to Tampere, Turku or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
+      ],
+    },
+  },
+  {
+    path: '/muutto-espoo',
+    area: true,
+    navLabel: { fi: 'Muutto Espoo', en: 'Moving Espoo' },
+    title: { fi: 'Muuttopalvelu Espoo – muuttofirma ja kuljetukset Espoossa | MoveX Logistics', en: 'Moving Service Espoo – Movers & Van with Driver | MoveX Logistics' },
+    description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Espoossa. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups in Espoo. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.' },
+    h1: { fi: 'Muuttopalvelu Espoo', en: 'Moving service in Espoo' },
+    intro: { fi: 'Muutto ja kuljetus Espoossa: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, pienyritysmuutot, huonekalu- ja kodinkonekuljetukset sekä IKEA- ja Tori.fi-noudot. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Espoo: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home, student and small business moves, furniture and appliance transport, and IKEA and Tori.fi pickups. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    sections: {
+      fi: [
+        { heading: 'Palvelut Espoossa', paragraphs: [
+          'Asunto-, opiskelija- ja pienmuutot sekä pienyritysten muutot.',
+          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
+          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
+          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen. Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
+        ] },
+        { heading: 'Alueet', paragraphs: [
+          'Palvelemme koko Espoon alueella, esimerkiksi: Leppävaara, Tapiola, Otaniemi, Matinkylä, Olari, Espoonlahti, Kivenlahti, Espoon keskus, Kauklahti ja Niittykumpu.',
+        ] },
+        { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
+        { heading: 'Toiminta-alue', paragraphs: [areaHki.fi] },
+      ],
+      en: [
+        { heading: 'Services in Espoo', paragraphs: [
+          'Apartment, student and small moves, plus small business moves.',
+          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
+          'Old furniture taken to the waste station, by the hour or for a fixed price.',
+          'Van and driver, or 1–3 movers for carrying. Goods are protected with moving blankets and the load is strapped carefully.',
+        ] },
+        { heading: 'Areas', paragraphs: [
+          'We cover all of Espoo, for example: Leppävaara, Tapiola, Otaniemi, Matinkylä, Olari, Espoonlahti, Kivenlahti, Espoon keskus, Kauklahti and Niittykumpu.',
+        ] },
+        { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
+        { heading: 'Service area', paragraphs: [areaHki.en] },
+      ],
+    },
+    faq: {
+      fi: [
+        { q: 'Paljonko muutto Espoossa maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
+        { q: 'Kuinka nopeasti pääsette paikalle?', a: 'Meillä on pääkaupunkiseudulla useita autoja ja kuljettajia, joten kiireellinenkin kuljetus onnistuu usein samana tai seuraavana päivänä. Kysy vapaat ajat WhatsAppilla tai puhelimella.' },
+        { q: 'Teettekö muuttoja Espoosta muualle Suomeen?', a: 'Kyllä. Kaukomuutot, esimerkiksi Tampereelle, Turkuun tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
+      ],
+      en: [
+        { q: 'How much does a move in Espoo cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
+        { q: 'How quickly can you come?', a: 'We have several vans and drivers in the capital region, so even an urgent job is often possible the same or next day. Ask for free times on WhatsApp or by phone.' },
+        { q: 'Do you move people from Espoo to other parts of Finland?', a: 'Yes. Long-distance moves, for example to Tampere, Turku or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
+      ],
+    },
+  },
+  {
+    path: '/muutto-vantaa',
+    area: true,
+    navLabel: { fi: 'Muutto Vantaa', en: 'Moving Vantaa' },
+    title: { fi: 'Muuttopalvelu Vantaa – muuttofirma ja kuljetukset Vantaalla | MoveX Logistics', en: 'Moving Service Vantaa – Movers & Van with Driver | MoveX Logistics' },
+    description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Vantaalla. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups in Vantaa. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.' },
+    h1: { fi: 'Muuttopalvelu Vantaa', en: 'Moving service in Vantaa' },
+    intro: { fi: 'Muutto ja kuljetus Vantaalla: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, pienyritysmuutot, huonekalu- ja kodinkonekuljetukset sekä IKEA- ja Tori.fi-noudot. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Vantaa: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home, student and small business moves, furniture and appliance transport, and IKEA and Tori.fi pickups. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    sections: {
+      fi: [
+        { heading: 'Palvelut Vantaalla', paragraphs: [
+          'Asunto-, opiskelija- ja pienmuutot sekä pienyritysten muutot.',
+          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
+          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
+          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen. Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
+        ] },
+        { heading: 'Alueet', paragraphs: [
+          'Palvelemme koko Vantaan alueella, esimerkiksi: Tikkurila, Myyrmäki, Martinlaakso, Koivukylä, Hakunila, Korso, Aviapolis, Kivistö ja Länsimäki.',
+        ] },
+        { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
+        { heading: 'Toiminta-alue', paragraphs: [areaHki.fi] },
+      ],
+      en: [
+        { heading: 'Services in Vantaa', paragraphs: [
+          'Apartment, student and small moves, plus small business moves.',
+          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
+          'Old furniture taken to the waste station, by the hour or for a fixed price.',
+          'Van and driver, or 1–3 movers for carrying. Goods are protected with moving blankets and the load is strapped carefully.',
+        ] },
+        { heading: 'Areas', paragraphs: [
+          'We cover all of Vantaa, for example: Tikkurila, Myyrmäki, Martinlaakso, Koivukylä, Hakunila, Korso, Aviapolis, Kivistö and Länsimäki.',
+        ] },
+        { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
+        { heading: 'Service area', paragraphs: [areaHki.en] },
+      ],
+    },
+    faq: {
+      fi: [
+        { q: 'Paljonko muutto Vantaalla maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
+        { q: 'Kuinka nopeasti pääsette paikalle?', a: 'Meillä on pääkaupunkiseudulla useita autoja ja kuljettajia, joten kiireellinenkin kuljetus onnistuu usein samana tai seuraavana päivänä. Kysy vapaat ajat WhatsAppilla tai puhelimella.' },
+        { q: 'Teettekö muuttoja Vantaalta muualle Suomeen?', a: 'Kyllä. Kaukomuutot, esimerkiksi Tampereelle, Turkuun tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
+      ],
+      en: [
+        { q: 'How much does a move in Vantaa cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
+        { q: 'How quickly can you come?', a: 'We have several vans and drivers in the capital region, so even an urgent job is often possible the same or next day. Ask for free times on WhatsApp or by phone.' },
+        { q: 'Do you move people from Vantaa to other parts of Finland?', a: 'Yes. Long-distance moves, for example to Tampere, Turku or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
+      ],
+    },
+  },
 ];
 
 const englishSlugs: Record<string, string> = {
@@ -1414,6 +1566,9 @@ const englishSlugs: Record<string, string> = {
   "/muutto-tampere-helsinki": "/en/moving-tampere-helsinki",
   "/muutto-tampere-turku": "/en/moving-tampere-turku",
   "/muutto-tampere-oulu": "/en/moving-tampere-oulu",
+  "/muuttopalvelu-helsinki": "/en/moving-service-helsinki",
+  "/muutto-espoo": "/en/moving-espoo",
+  "/muutto-vantaa": "/en/moving-vantaa",
 };
 
 export function getLandingPage(path: string) {

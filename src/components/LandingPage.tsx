@@ -61,7 +61,7 @@ export default function LandingPage({ page }: { page: LandingPageData }) {
       description: page.description[lang],
       url: window.location.pathname.startsWith('/en') ? `https://movexlogistics.fi${window.location.pathname.replace(/\/+$/, '')}/` : canonicalUrl(page.path),
       provider: { '@id': `${origin}/#business` },
-      areaServed: ['Tampere', 'Pirkanmaa', 'Nokia', 'Ylöjärvi', 'Pirkkala', 'Lempäälä', 'Kangasala'],
+      areaServed: ['Tampere', 'Pirkanmaa', 'Nokia', 'Ylöjärvi', 'Pirkkala', 'Lempäälä', 'Kangasala', 'Helsinki', 'Espoo', 'Vantaa'],
     },
     {
       '@context': 'https://schema.org',

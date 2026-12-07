@@ -34,6 +34,9 @@ const languagePairs = [
   ["/muutto-tampere-helsinki", "/en/moving-tampere-helsinki"],
   ["/muutto-tampere-turku", "/en/moving-tampere-turku"],
   ["/muutto-tampere-oulu", "/en/moving-tampere-oulu"],
+  ["/muuttopalvelu-helsinki", "/en/moving-service-helsinki"],
+  ["/muutto-espoo", "/en/moving-espoo"],
+  ["/muutto-vantaa", "/en/moving-vantaa"],
   ['/blog', '/en/blog'],
   ...blogArticles.filter((article) => article.published).map((article) => [`/blog/${article.slug}`, `/en/blog/${article.slug}`] as const),
 ] as const;
@@ -508,6 +511,42 @@ const routes = [
     title: "Moving Tampere–Oulu – Fixed-Price Moving Service | MoveX Logistics",
     description: "Moving from Tampere to Oulu or from Oulu to Tampere at a fixed price. Van, driver and movers if needed. Request a quote – we usually reply the same day.",
     canonical: `${origin}/en/moving-tampere-oulu/`,
+  },
+  {
+    path: "/muuttopalvelu-helsinki",
+    title: "Muuttopalvelu Helsinki – muuttofirma ja kuljetukset Helsingissä | MoveX Logistics",
+    description: "Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Helsingissä. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.",
+    canonical: `${origin}/muuttopalvelu-helsinki/`,
+  },
+  {
+    path: "/en/moving-service-helsinki",
+    title: "Moving Service Helsinki – Movers & Van with Driver | MoveX Logistics",
+    description: "Moves, furniture transport, IKEA and Tori.fi pickups in Helsinki. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.",
+    canonical: `${origin}/en/moving-service-helsinki/`,
+  },
+  {
+    path: "/muutto-espoo",
+    title: "Muuttopalvelu Espoo – muuttofirma ja kuljetukset Espoossa | MoveX Logistics",
+    description: "Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Espoossa. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.",
+    canonical: `${origin}/muutto-espoo/`,
+  },
+  {
+    path: "/en/moving-espoo",
+    title: "Moving Service Espoo – Movers & Van with Driver | MoveX Logistics",
+    description: "Moves, furniture transport, IKEA and Tori.fi pickups in Espoo. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.",
+    canonical: `${origin}/en/moving-espoo/`,
+  },
+  {
+    path: "/muutto-vantaa",
+    title: "Muuttopalvelu Vantaa – muuttofirma ja kuljetukset Vantaalla | MoveX Logistics",
+    description: "Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Vantaalla. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.",
+    canonical: `${origin}/muutto-vantaa/`,
+  },
+  {
+    path: "/en/moving-vantaa",
+    title: "Moving Service Vantaa – Movers & Van with Driver | MoveX Logistics",
+    description: "Moves, furniture transport, IKEA and Tori.fi pickups in Vantaa. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.",
+    canonical: `${origin}/en/moving-vantaa/`,
   },
   ...blogArticles.filter((article) => article.published).map((article) => ({
     path: `/en/blog/${article.slug}`,
