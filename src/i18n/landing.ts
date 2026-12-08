@@ -39,8 +39,8 @@ const area = {
 };
 
 const areaHki = {
-  fi: 'Pääkaupunkiseudulla palvelemme tuntihinnalla Helsingissä, Espoossa, Vantaalla ja Kauniaisissa. Meillä on pääkaupunkiseudulla useita pakettiautoja ja kuljettajia valmiina, joten nopeatkin keikat onnistuvat usein samana tai seuraavana päivänä. Kaukomuutot muualle Suomeen, esimerkiksi Tampereelle, hinnoitellaan kiinteällä tarjouksella.',
-  en: 'In the Helsinki capital region we work at hourly rates in Helsinki, Espoo, Vantaa and Kauniainen. We have several vans and drivers ready in the capital region, so even urgent jobs are often possible the same or next day. Long-distance moves elsewhere in Finland, for example to Tampere, are priced as a fixed quote.',
+  fi: 'Pääkaupunkiseudulla palvelemme tuntihinnalla Helsingissä, Espoossa, Vantaalla ja Kauniaisissa. Nopeatkin keikat onnistuvat usein samana tai seuraavana päivänä. Kaukomuutot muualle Suomeen, esimerkiksi Tampereelle, hinnoitellaan kiinteällä tarjouksella.',
+  en: 'In the Helsinki capital region we work at hourly rates in Helsinki, Espoo, Vantaa and Kauniainen. Even urgent jobs are often possible the same or next day. Long-distance moves elsewhere in Finland, for example to Tampere, are priced as a fixed quote.',
 };
 
 export const landingPages: LandingPage[] = [
@@ -1429,12 +1429,12 @@ export const landingPages: LandingPage[] = [
     faq: {
       fi: [
         { q: 'Paljonko muutto Helsingissä maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
-        { q: 'Kuinka nopeasti pääsette paikalle?', a: 'Meillä on pääkaupunkiseudulla useita autoja ja kuljettajia, joten kiireellinenkin kuljetus onnistuu usein samana tai seuraavana päivänä. Kysy vapaat ajat WhatsAppilla tai puhelimella.' },
+        { q: 'Kuinka nopeasti pääsette paikalle?', a: 'Kiireellinenkin kuljetus onnistuu usein samana tai seuraavana päivänä. Kysy vapaat ajat WhatsAppilla tai puhelimella.' },
         { q: 'Teettekö muuttoja Helsingistä muualle Suomeen?', a: 'Kyllä. Kaukomuutot, esimerkiksi Tampereelle, Turkuun tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
       ],
       en: [
         { q: 'How much does a move in Helsinki cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
-        { q: 'How quickly can you come?', a: 'We have several vans and drivers in the capital region, so even an urgent job is often possible the same or next day. Ask for free times on WhatsApp or by phone.' },
+        { q: 'How quickly can you come?', a: 'Even an urgent job is often possible the same or next day. Ask for free times on WhatsApp or by phone.' },
         { q: 'Do you move people from Helsinki to other parts of Finland?', a: 'Yes. Long-distance moves, for example to Tampere, Turku or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
       ],
     },
@@ -1478,12 +1478,12 @@ export const landingPages: LandingPage[] = [
     faq: {
       fi: [
         { q: 'Paljonko muutto Espoossa maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
-        { q: 'Kuinka nopeasti pääsette paikalle?', a: 'Meillä on pääkaupunkiseudulla useita autoja ja kuljettajia, joten kiireellinenkin kuljetus onnistuu usein samana tai seuraavana päivänä. Kysy vapaat ajat WhatsAppilla tai puhelimella.' },
+        { q: 'Kuinka nopeasti pääsette paikalle?', a: 'Kiireellinenkin kuljetus onnistuu usein samana tai seuraavana päivänä. Kysy vapaat ajat WhatsAppilla tai puhelimella.' },
         { q: 'Teettekö muuttoja Espoosta muualle Suomeen?', a: 'Kyllä. Kaukomuutot, esimerkiksi Tampereelle, Turkuun tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
       ],
       en: [
         { q: 'How much does a move in Espoo cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
-        { q: 'How quickly can you come?', a: 'We have several vans and drivers in the capital region, so even an urgent job is often possible the same or next day. Ask for free times on WhatsApp or by phone.' },
+        { q: 'How quickly can you come?', a: 'Even an urgent job is often possible the same or next day. Ask for free times on WhatsApp or by phone.' },
         { q: 'Do you move people from Espoo to other parts of Finland?', a: 'Yes. Long-distance moves, for example to Tampere, Turku or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
       ],
     },
@@ -1527,12 +1527,12 @@ export const landingPages: LandingPage[] = [
     faq: {
       fi: [
         { q: 'Paljonko muutto Vantaalla maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
-        { q: 'Kuinka nopeasti pääsette paikalle?', a: 'Meillä on pääkaupunkiseudulla useita autoja ja kuljettajia, joten kiireellinenkin kuljetus onnistuu usein samana tai seuraavana päivänä. Kysy vapaat ajat WhatsAppilla tai puhelimella.' },
+        { q: 'Kuinka nopeasti pääsette paikalle?', a: 'Kiireellinenkin kuljetus onnistuu usein samana tai seuraavana päivänä. Kysy vapaat ajat WhatsAppilla tai puhelimella.' },
         { q: 'Teettekö muuttoja Vantaalta muualle Suomeen?', a: 'Kyllä. Kaukomuutot, esimerkiksi Tampereelle, Turkuun tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
       ],
       en: [
         { q: 'How much does a move in Vantaa cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
-        { q: 'How quickly can you come?', a: 'We have several vans and drivers in the capital region, so even an urgent job is often possible the same or next day. Ask for free times on WhatsApp or by phone.' },
+        { q: 'How quickly can you come?', a: 'Even an urgent job is often possible the same or next day. Ask for free times on WhatsApp or by phone.' },
         { q: 'Do you move people from Vantaa to other parts of Finland?', a: 'Yes. Long-distance moves, for example to Tampere, Turku or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
       ],
     },
@@ -1549,7 +1549,7 @@ export const landingPages: LandingPage[] = [
       fi: [
         { heading: 'Miksi MoveX?', paragraphs: [
           'Selkeät tuntihinnat ilman aloitusmaksua tai ajomaksua asiakkaalle – laskutus alkaa, kun työ alkaa.',
-          'Useita autoja ja kuljettajia pääkaupunkiseudulla, joten nopeatkin muutot onnistuvat usein samana tai seuraavana päivänä.',
+          'Nopeatkin muutot onnistuvat usein samana tai seuraavana päivänä.',
           'Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
           'Palvelemme suomeksi ja englanniksi joka päivä klo 7–21.',
         ] },
@@ -1559,7 +1559,7 @@ export const landingPages: LandingPage[] = [
       en: [
         { heading: 'Why MoveX?', paragraphs: [
           'Clear hourly prices with no start fee or travel fee – billing starts when the work starts.',
-          'Several vans and drivers in the capital region, so even urgent moves are often possible the same or next day.',
+          'Even urgent moves are often possible the same or next day.',
           'Goods are protected with moving blankets and the load is strapped carefully.',
           'We serve in Finnish and English every day from 7:00 to 21:00.',
         ] },
