@@ -136,8 +136,6 @@ export const translations = {
         { title: 'Muuttokalusto', desc: 'Ammattimaiset muuttopeitteet, hihnat sekä käsittely- ja kiinnityskalusto.' },
         { title: 'Huolellinen käsittely', desc: 'Huolellinen lastaus, kantaminen, kuljetus ja purku.' },
         { title: 'Sopiva kuljetus', desc: 'Ajoneuvo ja kalusto valitaan työn mukaan.' },
-        { title: 'Vakuutusturva', desc: 'MoveXilla on yritysvastuuvakuutus, joka on voimassa vakuutusehtojen mukaisesti.' },
-        { title: 'Oikeusturvavakuutus', desc: 'Yrityksen oikeusturvavakuutus on voimassa vakuutusehtojen mukaisesti.' },
       ],
     },
     whatsIncluded: {
@@ -151,7 +149,6 @@ export const translations = {
         'Suora yhteydenotto',
         'ALV sisältyy',
         'Selkeät hinnat',
-        'Yritysvastuuvakuutus',
       ],
     },
     longDistance: {
@@ -213,7 +210,6 @@ export const translations = {
         { q: 'Voitteko kuljettaa huonekaluja?', a: 'Kyllä. Kuljetamme sohvia, sänkyjä, pöytiä, kodinkoneita, Tori.fi-ostoksia, kauppanoutoja ja muita sopivia esineitä. Lopullinen hinta riippuu etäisyydestä, esineen koosta, kantovaatimuksista ja pääsyolosuhteista.' },
         { q: 'Tarjoatteko kaukokuljetusta?', a: 'Kyllä. Kaukokuljetukset ympäri Suomea hinnoitellaan erikseen kokonaisreitin, työmäärän ja kuljetusvaatimusten mukaan.' },
         { q: 'Suojaatteko huonekalut?', a: 'Kyllä. Käytämme sopivia muuttopeitteitä, suojamateriaaleja ja kuorman kiinnityskalustoa työn mukaan.' },
-        { q: 'Oletteko vakuutettuja?', a: 'Kyllä. MoveXilla on yritysvastuuvakuutus, joka on voimassa vakuutusehtojen mukaisesti.' },
         { q: 'Voinko olla yhteydessä ennen varausta?', a: 'Kyllä. Soita, laita WhatsAppia tai sähköpostia. Voimme käydä läpi työsi ja antaa tarjouksen.' },
         { q: 'Miten pyydän tarjouksen?', a: 'Täytä tarjouspyyntölomake, soita tai lähetä meille viesti WhatsAppilla.' },
       ],
@@ -437,8 +433,6 @@ export const translations = {
         { title: 'Moving Equipment', desc: 'Professional moving blankets, straps, handling and load-securing equipment.' },
         { title: 'Careful Handling', desc: 'Careful loading, carrying, transport and unloading.' },
         { title: 'Suitable Transport', desc: 'The vehicle and equipment are selected according to the job.' },
-        { title: 'Insurance Coverage', desc: 'MoveX operates with professional business liability insurance, subject to the insurance policy terms and conditions.' },
-        { title: 'Legal Protection', desc: 'Business legal protection insurance is in place, subject to policy terms and conditions.' },
       ],
     },
     whatsIncluded: {
@@ -452,7 +446,6 @@ export const translations = {
         'Direct communication',
         'VAT included',
         'Clear pricing',
-        'Professional liability insurance coverage',
       ],
     },
     longDistance: {
@@ -514,7 +507,6 @@ export const translations = {
         { q: 'Can you transport furniture?', a: 'Yes. We transport sofas, beds, tables, appliances, Marketplace purchases, store pickups and other suitable items. The final price depends on distance, item size, carrying requirements and access conditions.' },
         { q: 'Do you offer long-distance transport?', a: 'Yes. Long-distance jobs across Finland are quoted individually based on the complete route, workload and transport requirements.' },
         { q: 'Do you protect furniture?', a: 'Yes. We use suitable moving blankets, protective materials and load-securing equipment according to the job.' },
-        { q: 'Are you insured?', a: 'Yes. MoveX operates with professional business liability insurance, subject to the insurance policy terms and conditions.' },
         { q: 'Can I contact you before booking?', a: 'Yes. Call, WhatsApp or email us. We can review your job and provide a quotation.' },
         { q: 'How do I request a quote?', a: 'Fill in the quote request form, call us or message us on WhatsApp.' },
       ],

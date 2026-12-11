@@ -85,7 +85,7 @@ export const blogArticles: BlogArticle[] = [
           heading: 'Mitä MoveX Logisticsin tarjous voi ottaa huomioon',
           paragraphs: [
             'MoveX Logisticsin tarjous perustuu antamiisi tietoihin. Se voi ottaa huomioon koko reitin, etäisyyden, tavaran määrän ja koon, lastauksen ja purun, kantamisen tarpeen, kerroksen, hissin ja pääsyolosuhteet sekä arviodun työajan. Kaukokuljetukset hinnoitellaan erikseen kokonaisuuden perusteella.',
-            'Tarjouksessa käytetään työn mukaan sopivaa kalustoa ja suojamateriaaleja. MoveX Logisticsilla on yritysvastuuvakuutus, joka on voimassa vakuutusehtojen mukaisesti. Vakuutuksen kattavuus on aina voimassa sovellettavien vakuutusehtojen mukaisesti, eikä tässä artikkelissa esitetä tarkempaa vakuutusturvaa.',
+            'Tarjouksessa käytetään työn mukaan sopivaa kalustoa ja suojamateriaaleja.',
           ],
         },
         {

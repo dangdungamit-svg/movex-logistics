@@ -101,7 +101,7 @@ export default function Hero() {
           </a>
           <span className="inline-flex items-center gap-1.5">
             <ShieldCheck className="h-4 w-4 text-brand-400" />
-            {fi ? 'Vakuutettu yritys' : 'Insured company'}
+            {fi ? 'Suojattu muuttopeitteillä' : 'Wrapped in moving blankets'}
           </span>
           <span className="inline-flex items-center gap-1.5">
             <Clock className="h-4 w-4 text-brand-400" />
