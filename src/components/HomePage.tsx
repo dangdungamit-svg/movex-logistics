@@ -53,8 +53,8 @@ const T = {
   area: ['Tampere ja koko Suomi', 'Tampere & all of Finland'],
   qqh: ['Pikatarjous', 'Quick quote'], qqn: ['Kolme kenttää — vastaamme hinnalla.', 'Three fields — we reply with a price.'],
   lfrom: ['Mistä', 'From address'], lto: ['Minne', 'To address'], ldate: ['Päivä', 'Date'], cont: ['Jatka', 'Continue'],
-  ph: ['Valitse miehistö. Hinta per tunti.', 'Pick your crew. Price per hour.'],
-  pl: ['Hinnat sis. alv 25,5 %. Vähintään 1 tunti, sitten 30 min jaksot. Napauta korttia varataksesi.', 'All prices include VAT 25.5 %. Minimum 1 hour, then 30-minute steps. Tap a card to book it.'],
+  ph: ['Tuntihinnat', 'Hourly prices'],
+  pl: ['Kaikki hinnat sis. alv 25,5 %. Vähintään 1 tunti, sen jälkeen 30 minuutin jaksot.', 'All prices include VAT 25.5 %. Minimum 1 hour, then billed in 30-minute steps.'],
   pn: ['Kaukokuljetukset ja yrityskuljetukset: kiinteä tarjous.', 'Long-distance across Finland and business transport: fixed quote.'],
   go: ['Varaa →', 'Book this →'],
   hh: ['Näin se toimii', 'How it works'], hl: ['Kolme vaihetta, yleensä yhdellä viestillä.', 'Three steps, usually done in one message.'],
@@ -65,7 +65,7 @@ const T = {
   fh: ['Kysymyksiä', 'Questions'], fl: ['Napauta kysymystä nähdäksesi vastauksen.', 'Tap a question to see the answer.'],
   more: ['Palvelut tarkemmin', 'Services in detail'],
   nprices: ['Hinnat', 'Prices'], nhow: ['Näin toimii', 'How it works'], nfaq: ['UKK', 'FAQ'], nblog: ['Blogi', 'Blog'],
-  step: ['Vaihe', 'Step'], lsv: ['Mitä tarvitset?', 'What do you need?'], lpk: ['Miehistö', 'Crew'],
+  step: ['Vaihe', 'Step'], lsv: ['Mitä tarvitset?', 'What do you need?'], lpk: ['Paketti', 'Package'],
   fixed: ['Kiinteä hinta', 'Fixed price quote'],
   lfl: ['Kerros', 'Floor'], llift: ['Hissi', 'Lift'], ltime: ['Toivottu aika', 'Preferred time'],
   err1: ['Täytä molemmat osoitteet ja päivä.', 'Please fill in both addresses and the date.'],
@@ -116,7 +116,7 @@ function QuoteSheet({ lang, init, onClose }: { lang: L; init: Init; onClose: () 
     const tm = TIMES[+f.time];
     return [
       `${fi ? 'Palvelu' : 'Service'}: ${SVC[svc][fi ? 1 : 0]}`,
-      `${fi ? 'Miehistö' : 'Crew'}: ${pk ? `${pk[lang]} — €${pk.price}/h` : t('fixed')}`,
+      `${fi ? 'Paketti' : 'Package'}: ${pk ? `${pk[lang]} — €${pk.price}/h` : t('fixed')}`,
       `${fi ? 'Mistä' : 'From'}: ${f.from} (${floorTxt(f.ff, f.fl)})`,
       `${fi ? 'Minne' : 'To'}: ${f.to} (${floorTxt(f.tf, f.tl)})`,
       `${fi ? 'Päivä' : 'Date'}: ${f.date} (${tm[lang]})`,
