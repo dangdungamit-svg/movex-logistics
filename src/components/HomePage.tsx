@@ -4,6 +4,7 @@ import { COMPANY, WHATSAPP_NUMBER } from '@/i18n/translations';
 import { supabase } from '@/lib/supabase';
 import { trackContactConversion } from '@/lib/analytics';
 import { landingPages, getLocalizedPath } from '@/i18n/landing';
+import IntroSplash from '@/components/IntroSplash';
 
 type L = 'fi' | 'en';
 
@@ -39,6 +40,12 @@ const FAQ: [string, string, string, string][] = [
   ['Teettekö kaukokuljetuksia?', 'Do you do long-distance moves?', 'Kyllä, koko Suomeen. Hinnoittelemme reitin ja työmäärän mukaan kiinteällä tarjouksella.', 'Yes, across Finland. Priced as a fixed quote based on the route and workload.'],
 ];
 
+const PHOTOS = [
+  { f: 'work-van', fi: 'Pakettiauto ja muuttomies', en: 'Van and mover on the way' },
+  { f: 'work-blankets', fi: 'Muuttopeitteet, hihnat ja kärryt', en: 'Moving blankets, straps and hand truck' },
+  { f: 'work-arrival', fi: 'Sovittuun aikaan ovellasi', en: 'At your door at the agreed time' },
+];
+
 const AREAS = ['Tampere', 'Hervanta', 'Pirkkala', 'Nokia', 'Ylöjärvi', 'Lempäälä', 'Kangasala', 'Helsinki', 'Espoo', 'Vantaa'];
 
 const T = {
@@ -57,6 +64,7 @@ const T = {
   pl: ['Kaikki hinnat sis. alv 25,5 %. Vähintään 1 tunti, sen jälkeen 30 minuutin jaksot.', 'All prices include VAT 25.5 %. Minimum 1 hour, then billed in 30-minute steps.'],
   pn: ['Kaukokuljetukset ja yrityskuljetukset: kiinteä tarjous.', 'Long-distance across Finland and business transport: fixed quote.'],
   go: ['Varaa →', 'Book this →'],
+  gh: ['Näin hoidamme muuttosi', 'How we handle your move'],
   hh: ['Näin se toimii', 'How it works'], hl: ['Kolme vaihetta, yleensä yhdellä viestillä.', 'Three steps, usually done in one message.'],
   s1: ['Kerro työstä', 'Tell us the job'], s1p: ['Mistä, minne, milloin ja mitä — lomakkeella tai WhatsAppilla.', 'From, to, date and what to move — by form or WhatsApp.'],
   s2: ['Saat hinnan', 'Get your price'], s2p: ['Tunti- tai kiinteä hinta, vahvistetaan ennen aloitusta.', 'Hourly or fixed, confirmed before we start.'],
@@ -273,6 +281,7 @@ export default function HomePage() {
 
   return (
     <div className="mx" id="home">
+      <IntroSplash />
       <header className="mx-head"><div className="mx-wrap">
         <a className="mx-logo" href={home}><span>Move<b>X</b> Logistics</span></a>
         <nav className="mx-headlinks" aria-label={fi ? 'Päävalikko' : 'Main menu'}>
@@ -336,6 +345,18 @@ export default function HomePage() {
           ))}
         </div>
         <p className="mx-note" style={{ marginTop: 14 }}>{t('pn')}</p>
+      </div></section>
+
+      <section className="mx-band mx-photos" id="gallery" style={{ paddingTop: 0 }}><div className="mx-wrap">
+        <h2>{t('gh')}</h2>
+        <div className="mx-ph">
+          {PHOTOS.map((p) => (
+            <figure key={p.f}>
+              <img src={`/images/${p.f}-800w.webp`} srcSet={`/images/${p.f}-480w.webp 480w, /images/${p.f}-800w.webp 800w`} sizes="(min-width: 900px) 380px, 80vw" alt={fi ? p.fi : p.en} width={800} height={600} loading="lazy" decoding="async" />
+              <figcaption>{fi ? p.fi : p.en}</figcaption>
+            </figure>
+          ))}
+        </div>
       </div></section>
 
       <section className="mx-band" id="how-it-works" style={{ background: '#fff' }}><div className="mx-wrap mx-two" id="why-movex">
