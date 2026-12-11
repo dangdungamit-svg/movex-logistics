@@ -151,7 +151,7 @@ export default function Footer() {
 
         {/* Legal note */}
         <div className="mt-10 border-t border-white/10 pt-6">
-          <p className="text-xs text-slate-500">{t.footer.legalNote}</p>
+          {t.footer.legalNote && <p className="text-xs text-slate-500">{t.footer.legalNote}</p>}
         </div>
 
         {/* Bottom bar */}

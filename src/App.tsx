@@ -1,23 +1,7 @@
 import { useEffect } from 'react';
 import { LanguageProvider, useLanguage } from '@/i18n/LanguageContext';
 import Header from '@/components/Header';
-import Hero from '@/components/Hero';
-import IntroSplash from '@/components/IntroSplash';
-import GoogleReviews from '@/components/GoogleReviews';
-import Pricing from '@/components/Pricing';
-import FixedPriceQuote from '@/components/FixedPriceQuote';
-import Services from '@/components/Services';
-import Gallery from '@/components/Gallery';
-import QualitySafety from '@/components/QualitySafety';
-import LongDistance from '@/components/LongDistance';
-import HowItWorks from '@/components/HowItWorks';
-import FactsBand from '@/components/FactsBand';
-import AskBeforeYouBook from '@/components/AskBeforeYouBook';
-import WhatsAppDemo from '@/components/WhatsAppDemo';
-import FinalCta from '@/components/FinalCta';
-import ServiceArea from '@/components/ServiceArea';
-import FAQ from '@/components/FAQ';
-import Contact from '@/components/Contact';
+import HomePage from '@/components/HomePage';
 import Footer from '@/components/Footer';
 import MobileContactBar from '@/components/MobileContactBar';
 import BlogPage from '@/components/Blog';
@@ -77,31 +61,15 @@ function AppContent() {
 
   return (
     <div className="min-h-screen bg-white">
-      <Header overlay={!landing && !isBlog} />
-      {landing ? (
-        <LandingPage page={landing} />
-      ) : isBlog ? (
-        <BlogPage />
-      ) : (
+      {!landing && !isBlog ? (
         <main>
-          <IntroSplash />
-          <Hero />
-          <FactsBand />
-          <GoogleReviews />
-          <Pricing />
-          <FixedPriceQuote />
-          <Services />
-          <Gallery />
-          <AskBeforeYouBook />
-          <WhatsAppDemo />
-          <QualitySafety />
-          <LongDistance />
-          <HowItWorks />
-          <ServiceArea />
-          <FAQ />
-          <FinalCta />
-          <Contact />
+          <HomePage />
         </main>
+      ) : (
+        <>
+          <Header />
+          {landing ? <LandingPage page={landing} /> : <BlogPage />}
+        </>
       )}
       <Footer />
       <MobileContactBar />

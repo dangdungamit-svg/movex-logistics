@@ -334,7 +334,7 @@ export const translations = {
       quickLinks: 'Pikalinkit',
       followUs: 'Seuraa meitä',
       rights: 'Kaikki oikeudet pidätetään.',
-      legalNote: 'Vakuutuksen kattavuus on voimassa sovellettavien vakuutusehtojen mukaisesti.',
+      legalNote: '',
     },
     mobileBar: {
       call: 'Soita',
@@ -635,7 +635,7 @@ export const translations = {
       quickLinks: 'Quick Links',
       followUs: 'Follow Us',
       rights: 'All rights reserved.',
-      legalNote: 'Insurance coverage is subject to the applicable insurance policy terms and conditions.',
+      legalNote: '',
     },
     mobileBar: {
       call: 'Call',
