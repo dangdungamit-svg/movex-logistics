@@ -12,11 +12,11 @@ import { setHreflangLinks } from '@/lib/seo';
 
 function setHomepageMetadata(lang: 'fi' | 'en') {
   const title = lang === 'fi'
-    ? 'Kuljetuspalvelu Tampere | Tavarakuljetus ja toimitus – MoveX Logistics'
-    : 'Transport & Delivery in Tampere | MoveX Logistics';
+    ? 'Muutto ja kuljetus Tampereella | MoveX Logistics'
+    : 'Moving & Transport in Tampere, Finland | MoveX Logistics';
   const description = lang === 'fi'
-    ? 'Kuljetus- ja toimituspalvelut Tampereella ja Pirkanmaalla: tavarat, paketit, huonekalut, myymälänoudot, yrityskuljetukset ja sopivat lavakuljetukset. Pakettiauto + kuljettaja 50 €/h, sis. alv.'
-    : 'Transport and delivery in Tampere and Pirkanmaa for goods, parcels, furniture, store pickups, business cargo and suitable pallet loads. Van + driver from €50/hour incl. VAT.';
+    ? 'Muutto- ja kuljetuspalvelut Tampereella ja Pirkanmaalla. Selkeät hinnat alkaen 50 €/h (sis. alv 25,5 %). Pyydä tarjous MoveX Logisticsilta.'
+    : 'Moving and transport services in Tampere and Pirkanmaa, Finland. Clear hourly prices from €50 including Finnish VAT. Request a quote.';
   document.title = title;
   const descTag = document.querySelector('meta[name="description"]');
   descTag?.setAttribute('content', description);
