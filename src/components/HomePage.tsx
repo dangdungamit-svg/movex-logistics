@@ -55,7 +55,7 @@ const T = {
   b2: ['Huonekalut suojataan muuttopeitteillä', 'Furniture wrapped in moving blankets'],
   b3: ['Selkeä tuntihinta — tai kiinteä hinta', 'Clear hourly price — or one fixed price'],
   from: ['Alkaen', 'From'], vat: ['sis. alv', 'VAT incl.'],
-  r: ['Google-arvostelut', 'Google reviews'],
+  r: ['5,0 · 6 Google-arvostelua', '5.0 · 6 Google reviews'],
   open: ['Avoinna päivittäin 07–21', 'Open daily 07–21'],
   area: ['Tampere ja koko Suomi', 'Tampere & all of Finland'],
   qqh: ['Pikatarjous', 'Quick quote'], qqn: ['Kolme kenttää — vastaamme hinnalla.', 'Three fields — we reply with a price.'],
@@ -69,7 +69,7 @@ const T = {
   s1: ['Kerro työstä', 'Tell us the job'], s1p: ['Mistä, minne, milloin ja mitä — lomakkeella tai WhatsAppilla.', 'From, to, date and what to move — by form or WhatsApp.'],
   s2: ['Saat hinnan', 'Get your price'], s2p: ['Tunti- tai kiinteä hinta, vahvistetaan ennen aloitusta.', 'Hourly or fixed, confirmed before we start.'],
   s3: ['Hoidamme muuton', 'We do the move'], s3p: ['Ajallaan, tavarat suojattuina, ovelta ovelle.', 'On time, goods wrapped and secured, door to door.'],
-  rall: ['Lue kaikki arvostelut →', 'Read all reviews →'],
+  rn: ['6 arvostelua Googlessa', '6 reviews on Google'], rall: ['Lue kaikki arvostelut →', 'Read all reviews →'],
   fh: ['Kysymyksiä', 'Questions'], fl: ['Napauta kysymystä nähdäksesi vastauksen.', 'Tap a question to see the answer.'],
   more: ['Palvelut tarkemmin', 'Services in detail'],
   nprices: ['Hinnat', 'Prices'], nhow: ['Näin toimii', 'How it works'], nfaq: ['UKK', 'FAQ'], nblog: ['Blogi', 'Blog'],
@@ -318,7 +318,7 @@ export default function HomePage() {
               <button type="button" className="mx-btn mx-or" onClick={() => open()}>{t('cta')}</button>
               <a className="mx-btn mx-wa" href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer">WhatsApp</a>
             </div>
-            <div className="mx-trust"><span>{t('r')}</span><span>{t('open')}</span><span>{t('area')}</span></div>
+            <div className="mx-trust"><span>★ {t('r')}</span><span>{t('open')}</span><span>{t('area')}</span></div>
           </div>
           <form className="mx-qq" onSubmit={(e) => { e.preventDefault(); open({ ...qq, pack: PACKS[2].value }); }}>
             <h2>{t('qqh')}</h2>
@@ -370,7 +370,7 @@ export default function HomePage() {
           </div>
         </div>
         <div className="mx-rev" id="reviews">
-          <h2 className="mx-score">{t('r')}</h2>
+          <div className="mx-score"><b>{fi ? '5,0' : '5.0'}</b><div><div className="mx-stars" aria-hidden="true">★★★★★</div><div className="mx-note">{t('rn')}</div></div></div>
           <blockquote>“Very friendly and affordable service”<cite>Kapil B. · Google</cite></blockquote>
           <blockquote>“Recommended 👌🏻”<cite>DilliRaj G. · Google</cite></blockquote>
           <a href="https://www.google.com/maps/search/?api=1&query=MoveX+Logistics+Tampere" target="_blank" rel="noopener noreferrer">{t('rall')}</a>
