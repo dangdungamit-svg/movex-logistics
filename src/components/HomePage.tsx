@@ -50,7 +50,8 @@ const AREAS = ['Tampere', 'Hervanta', 'Pirkkala', 'Nokia', 'Ylöjärvi', 'Lempä
 
 const T = {
   cta: ['Pyydä tarjous', 'Get a quote'],
-  h1: ['Muutot ja kuljetukset Tampereella', 'Moving & transport in Tampere'],
+  h1: ['Muutot ja kuljetukset', 'Moving & transport'],
+  h1loc: ['Tampere · Helsinki · Espoo · Vantaa · koko Suomi', 'Tampere · Helsinki · Espoo · Vantaa · all of Finland'],
   b1: ['Auto ja muuttomiehet sovittuun aikaan', 'Van and movers at the agreed time'],
   b2: ['Huonekalut suojataan muuttopeitteillä', 'Furniture wrapped in moving blankets'],
   b3: ['Selkeä tuntihinta — tai kiinteä hinta', 'Clear hourly price — or one fixed price'],
@@ -311,7 +312,7 @@ export default function HomePage() {
         </video>
         <div className="mx-wrap">
           <div>
-            <h1>{t('h1')}</h1>
+            <h1>{t('h1')} <span className="mx-h1loc">{t('h1loc').split(' · ').map((x, i, arr) => <span key={x}>{x}{i < arr.length - 1 ? ' ·' : ''} </span>)}</span></h1>
             <ul className="mx-ben"><li>{t('b1')}</li><li>{t('b2')}</li><li>{t('b3')}</li></ul>
             <div className="mx-chip"><span>{t('from')}</span><strong>€50</strong><span>/ h · {t('vat')}</span></div>
             <div className="mx-row">

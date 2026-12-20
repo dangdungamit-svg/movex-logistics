@@ -231,3 +231,5 @@
 .mx-ph img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .mx-ph figcaption{padding:10px 14px;font-size:14px;font-weight:600}
 @media(max-width:760px){.mx-ph{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.mx-ph figure{flex:0 0 80%;scroll-snap-align:start}}
+.mx-hero h1 .mx-h1loc{display:block;font-size:clamp(17px,2vw,22px);font-weight:600;color:#ffb27d;margin-top:10px;line-height:1.3}
+.mx-hero h1 .mx-h1loc>span{white-space:nowrap}

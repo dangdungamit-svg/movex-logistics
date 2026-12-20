@@ -122,9 +122,9 @@ function setMetaContent(
 const routes = [
   {
     path: '/',
-    title: 'Muutto ja kuljetus Tampereella | MoveX Logistics',
+    title: 'Muutto ja kuljetus Tampere, Helsinki, Espoo, Vantaa | MoveX Logistics',
     description:
-      'Muutto- ja kuljetuspalvelut Tampereella ja Pirkanmaalla. Selkeät hinnat alkaen 50 €/h (sis. alv 25,5 %). Pyydä tarjous MoveX Logisticsilta.',
+      'Muutto- ja kuljetuspalvelut Tampereella, Pirkanmaalla ja pääkaupunkiseudulla. Selkeät hinnat alkaen 50 €/h (sis. alv 25,5 %). Pyydä tarjous MoveX Logisticsilta.',
     canonical: `${origin}/`,
   },
   {
@@ -228,8 +228,8 @@ const routes = [
 
   {
     path: '/en',
-    title: 'Moving & Transport in Tampere, Finland | MoveX Logistics',
-    description: 'Moving and transport services in Tampere and Pirkanmaa, Finland. Clear hourly prices from €50 including Finnish VAT. Request a quote.',
+    title: 'Moving & Transport in Tampere, Helsinki, Espoo, Vantaa | MoveX Logistics',
+    description: 'Moving and transport services in Tampere, Pirkanmaa and the Helsinki area, Finland. Clear hourly prices from €50 including Finnish VAT. Request a quote.',
     canonical: `${origin}/en/`,
   },
   {
