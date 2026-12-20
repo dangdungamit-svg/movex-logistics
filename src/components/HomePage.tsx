@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { Fragment, useEffect, useRef, useState, type FormEvent } from 'react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { COMPANY, WHATSAPP_NUMBER } from '@/i18n/translations';
 import { supabase } from '@/lib/supabase';
@@ -312,7 +312,7 @@ export default function HomePage() {
         </video>
         <div className="mx-wrap">
           <div>
-            <h1>{t('h1')} <span className="mx-h1loc">{t('h1loc').split(' · ').map((x, i, arr) => <span key={x}>{x}{i < arr.length - 1 ? ' ·' : ''} </span>)}</span></h1>
+            <h1>{t('h1')} <span className="mx-h1loc">{t('h1loc').split(' · ').map((x, i, arr) => <Fragment key={x}><span>{x}{i < arr.length - 1 ? ' ·' : ''}</span>{i < arr.length - 1 ? ' ' : ''}</Fragment>)}</span></h1>
             <ul className="mx-ben"><li>{t('b1')}</li><li>{t('b2')}</li><li>{t('b3')}</li></ul>
             <div className="mx-chip"><span>{t('from')}</span><strong>€50</strong><span>/ h · {t('vat')}</span></div>
             <div className="mx-row">
