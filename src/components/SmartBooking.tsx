@@ -45,16 +45,22 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
   const [step, setStep] = useState(1);
   const [f, setF] = useState(empty);
   const [pack, setPack] = useState<string>(PACKS[2].value);
+  // How the customer wants to go on in the last step: pay later, pay the first hour now, or get a price first.
+  const [pay, setPay] = useState<'after' | 'now' | 'quote'>('after');
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
-  const [done, setDone] = useState<null | 'booking' | 'quote' | 'pay'>(null);
+  const [done, setDone] = useState<null | 'booking' | 'quote' | 'pay' | 'paid'>(null);
   const [places, setPlaces] = useState<{ from: Place | null; to: Place | null }>({ from: null, to: null });
   const [bad, setBad] = useState<'from' | 'to' | null>(null);
   const [minDay, setMinDay] = useState<string>();
   const card = useRef<HTMLDivElement>(null);
 
   // Set after mount, because the page HTML is built ahead of time.
-  useEffect(() => setMinDay(today()), []);
+  useEffect(() => {
+    setMinDay(today());
+    // Stripe sends the customer back here after a successful payment.
+    if (new URLSearchParams(window.location.search).get('payment') === 'success') setDone('paid');
+  }, []);
 
   useEffect(() => { if (preset.n) { if (preset.pack) setPack(preset.pack); setDone(null); setStep(1); setErr(''); } }, [preset]);
 
@@ -65,7 +71,8 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
   const local = isLocal(places.from, places.to);
   const at = TIMES[f.time].n[i].toLowerCase();
   const chosen = local ? pack : FIXED;
-  const pk = PACKS.find((p) => p.value === chosen);
+  const hourly = PACKS.find((p) => p.value === chosen);
+  const pk = pay === 'quote' ? undefined : hourly;
   const isQuote = !pk;
 
   const go = (n: number) => {
@@ -102,7 +109,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
       if (!f.items.trim()) return setErr(t('Kerro lyhyesti, mitä muutetaan.', 'Please tell us briefly what we are moving.'));
       return go(4);
     }
-    void send(isQuote ? 'quote' : 'booking');
+    void send(isQuote ? 'quote' : pay === 'now' ? 'pay' : 'booking');
   }
 
   async function send(kind: 'booking' | 'quote' | 'pay') {
@@ -116,7 +123,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
     try {
       await onSubmit({
         request_type: kind === 'quote' ? 'quote' : 'booking',
-        name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), service: chosen,
+        name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), service: pk ? chosen : FIXED,
         pickup_location: pickup.slice(0, 300), destination: dest.slice(0, 300),
         preferred_date: f.date, preferred_time: TIMES[f.time].v, number_of_movers: pk ? pk.movers : null,
         number_of_rooms: f.rooms ? Number(f.rooms) || null : null,
@@ -135,7 +142,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
     ['Mistä ja minne?', 'Where from and to?'],
     local ? ['Valitse hinta', 'Choose your price'] : ['Saat kiinteän hinnan', 'You get a fixed price'],
     ['Osoitteet ja tavarat', 'Addresses and items'],
-    isQuote ? ['Kenelle lähetämme hinnan?', 'Who do we send the price to?'] : ['Yhteystiedot', 'Your details'],
+    !hourly ? ['Kenelle lähetämme hinnan?', 'Who do we send the price to?'] : ['Yhteystiedot', 'Your details'],
   ];
   const wa = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`${t('Hei MoveX! Muutto', 'Hi MoveX! Move')}: ${cFrom} → ${cTo}, ${f.date ? showDate(f.date) : ''}`)}`;
 
@@ -156,6 +163,17 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
     </div>
   );
 
+  if (done === 'paid') {
+    return (
+      <div className="sb" ref={card} id="varaus"><div className="sb-done" role="status">
+        <div className="c" aria-hidden="true">✓</div>
+        <h2 tabIndex={-1}>{t('Kiitos, maksu on vastaanotettu', 'Thank you, we received your payment')}</h2>
+        <p>{t('Otamme sinuun yhteyttä ja sovimme tarkan ajan. Maksu vähennetään loppulaskusta.', 'We will contact you and agree the exact time. The payment is deducted from the final bill.')}</p>
+        <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); go(1); }}>{t('Tee uusi varaus', 'Make another booking')}</button>
+      </div></div>
+    );
+  }
+
   if (done) {
     return (
       <div className="sb" ref={card} id="varaus"><div className="sb-done" role="status">
@@ -167,7 +185,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
             ? t('Maksat ensimmäisen tunnin ennakkoon. Se vähennetään loppulaskusta.', 'You pay the first hour in advance. It is deducted from the final bill.')
             : t('Otamme sinuun yhteyttä ja sovimme tarkan ajan.', 'We will contact you and agree the exact time.')}</p>
         <dl className="sb-sum"><dt>{t('Reitti', 'Route')}</dt><dd>{cFrom} → {cTo}</dd><dt>{t('Päivä', 'Date')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? `${pk.price} €/h, ${pk.n[i]}` : t('Kiinteä tarjous', 'Fixed quote')}</dd></dl>
-        <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); onMode?.(null); setF(empty); setPlaces({ from: null, to: null }); go(1); }}>{t('Tee uusi pyyntö', 'Make another request')}</button>
+        <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); setPay('after'); onMode?.(null); setF(empty); setPlaces({ from: null, to: null }); go(1); }}>{t('Tee uusi pyyntö', 'Make another request')}</button>
       </div></div>
     );
   }
@@ -217,15 +235,22 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
           </div>
           <label className="sb-hp" aria-hidden="true">Website<input tabIndex={-1} autoComplete="off" value={f.website} onChange={(e) => set('website', e.target.value)} /></label>
           <dl className="sb-sum"><dt>{t('Aika', 'Time')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Mistä', 'From')}</dt><dd>{f.a1}, {cFrom}</dd><dt>{t('Minne', 'To')}</dt><dd>{f.a2}, {cTo}</dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? <><b>{pk.price} €/h</b> {pk.n[i]}<br /><small>{t('Sis. alv. Laskutus alkaa noutopaikalla ja päättyy, kun purku on valmis. Vähintään 1 h, sitten 30 min jaksot.', 'Incl. VAT. Billing starts at the pickup and ends when unloading is done. Minimum 1 h, then 30 min steps.')}</small></> : <><b>{t('Kiinteä tarjous', 'Fixed quote')}</b><br /><small>{t('Tämä ei ole vielä varaus.', 'This is not a booking yet.')}</small></>}</dd></dl>
+          {hourly && <div className="sb-opts" role="radiogroup" aria-label={t('Maksutapa', 'Payment')}>
+            <div className="sb-tl">{t('Miten haluat jatkaa?', 'How would you like to continue?')}</div>
+            {([
+              ['after', t('Varaan ja maksan muuton jälkeen', 'Book now, pay after the move'), t('Kortti, MobilePay, tilisiirto tai käteinen', 'Card, MobilePay, bank transfer or cash'), ''],
+              ['now', t('Varaan ja maksan 1. tunnin nyt', 'Book and pay the first hour now'), t('Kortilla. Vähennetään loppulaskusta.', 'By card. Deducted from the final bill.'), `${hourly.price} €`],
+              ['quote', t('Haluan ensin tarjouksen', 'Send me a quote first'), t('Kiinteä hinta koko muutosta, ei sido sinua', 'One price for the whole move, no obligation'), ''],
+            ] as const).map(([k, h, d, e]) => <label key={k} className={pay === k ? 'on' : ''}><input type="radio" name="sb-how" checked={pay === k} onChange={() => { setPay(k); setErr(''); }} /><span><b>{h}</b><small>{d}</small></span><em>{e}</em></label>)}
+          </div>}
           <label className="mx-consent"><input type="checkbox" checked={f.consent} onChange={(e) => set('consent', e.target.checked)} /><span>{t('Hyväksyn tietojeni käsittelyn tähän pyyntöön vastaamiseksi.', 'I accept the processing of my data to answer this request.')}</span></label>
         </>}
 
         {err && <p className="mx-err" role="alert">{err}</p>}
         <div className="sb-act">
           {step > 1 && <button type="button" className="mx-btn mx-gray" onClick={() => go(step - 1)}>{t('Takaisin', 'Back')}</button>}
-          <button type="submit" className="mx-btn mx-or" disabled={busy}>{busy ? t('Lähetetään…', 'Sending…') : step < 4 ? t('Jatka', 'Continue') : isQuote ? t('Pyydä kiinteä hinta', 'Get my fixed price') : t('Varaa muutto', 'Book the move')}</button>
+          <button type="submit" className="mx-btn mx-or" disabled={busy}>{busy ? t('Lähetetään…', 'Sending…') : step < 4 ? t('Jatka', 'Continue') : isQuote ? t('Pyydä kiinteä hinta', 'Get my fixed price') : pay === 'now' && pk ? t(`Varaa ja maksa ${pk.price} €`, `Book and pay €${pk.price}`) : t('Varaa muutto', 'Book the move')}</button>
         </div>
-        {step === 4 && !isQuote && pk && <button type="button" className="sb-pay" disabled={busy} onClick={() => void send('pay')}>{t(`Tai maksa 1. tunti nyt kortilla (${pk.price} €)`, `Or pay the first hour now by card (€${pk.price})`)}</button>}
         {step === 1 && <p className="sb-wa">{t('Mieluummin viestillä?', 'Prefer to message?')} <a href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a></p>}
       </form>
     </div>

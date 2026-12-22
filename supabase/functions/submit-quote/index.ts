@@ -152,7 +152,7 @@ async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: num
     'Large items': request.large_items ?? '-',
     'Online payment': payment
       ? `Customer is paying the booking advance €${(payment.amountCents / 100).toFixed(2)} online (wait for the PAID email)`
-      : 'No',
+      : isQuote ? '-' : 'No – the customer pays after the move',
     Message: request.message ?? '-',
   });
 }
