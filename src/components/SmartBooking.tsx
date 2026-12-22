@@ -165,7 +165,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
           ? t('Tämä ei ole vielä varaus. Lähetämme sinulle kiinteän hinnan, ja sinä päätät.', 'This is not a booking yet. We send you a fixed price and you decide.')
           : done === 'pay'
             ? t('Maksat ensimmäisen tunnin ennakkoon. Se vähennetään loppulaskusta.', 'You pay the first hour in advance. It is deducted from the final bill.')
-            : t('Otamme sinuun yhteyttä ja sovimme tarkan ajan. Maksat vasta muuton jälkeen.', 'We will contact you and agree the exact time. You pay after the move.')}</p>
+            : t('Otamme sinuun yhteyttä ja sovimme tarkan ajan.', 'We will contact you and agree the exact time.')}</p>
         <dl className="sb-sum"><dt>{t('Reitti', 'Route')}</dt><dd>{cFrom} → {cTo}</dd><dt>{t('Päivä', 'Date')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? `${pk.price} €/h, ${pk.n[i]}` : t('Kiinteä tarjous', 'Fixed quote')}</dd></dl>
         <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); onMode?.(null); setF(empty); setPlaces({ from: null, to: null }); go(1); }}>{t('Tee uusi pyyntö', 'Make another request')}</button>
       </div></div>
@@ -223,7 +223,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
         {err && <p className="mx-err" role="alert">{err}</p>}
         <div className="sb-act">
           {step > 1 && <button type="button" className="mx-btn mx-gray" onClick={() => go(step - 1)}>{t('Takaisin', 'Back')}</button>}
-          <button type="submit" className="mx-btn mx-or" disabled={busy}>{busy ? t('Lähetetään…', 'Sending…') : step < 4 ? t('Jatka', 'Continue') : isQuote ? t('Pyydä kiinteä hinta', 'Get my fixed price') : t('Varaa, maksa muuton jälkeen', 'Book, pay after the move')}</button>
+          <button type="submit" className="mx-btn mx-or" disabled={busy}>{busy ? t('Lähetetään…', 'Sending…') : step < 4 ? t('Jatka', 'Continue') : isQuote ? t('Pyydä kiinteä hinta', 'Get my fixed price') : t('Varaa muutto', 'Book the move')}</button>
         </div>
         {step === 4 && !isQuote && pk && <button type="button" className="sb-pay" disabled={busy} onClick={() => void send('pay')}>{t(`Tai maksa 1. tunti nyt kortilla (${pk.price} €)`, `Or pay the first hour now by card (€${pk.price})`)}</button>}
         {step === 1 && <p className="sb-wa">{t('Mieluummin viestillä?', 'Prefer to message?')} <a href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a></p>}

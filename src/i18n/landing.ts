@@ -1548,7 +1548,7 @@ export const landingPages: LandingPage[] = [
     sections: {
       fi: [
         { heading: 'Miksi MoveX?', paragraphs: [
-          'Selkeät tuntihinnat ilman aloitusmaksua tai ajomaksua asiakkaalle – laskutus alkaa, kun työ alkaa.',
+          'Selkeät tuntihinnat kaupungin sisällä – laskutus alkaa, kun työ alkaa osoitteessasi. Kaupungista toiseen saat kiinteän hinnan.',
           'Nopeatkin muutot onnistuvat usein samana tai seuraavana päivänä.',
           'Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
           'Palvelemme suomeksi ja englanniksi joka päivä klo 7–21.',
@@ -1558,7 +1558,7 @@ export const landingPages: LandingPage[] = [
       ],
       en: [
         { heading: 'Why MoveX?', paragraphs: [
-          'Clear hourly prices with no start fee or travel fee – billing starts when the work starts.',
+          'Clear hourly prices inside one city – billing starts when the work starts at your address. Between cities you get a fixed price.',
           'Even urgent moves are often possible the same or next day.',
           'Goods are protected with moving blankets and the load is strapped carefully.',
           'We serve in Finnish and English every day from 7:00 to 21:00.',

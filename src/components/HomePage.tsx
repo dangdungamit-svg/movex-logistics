@@ -11,8 +11,8 @@ import '@/smart.css';
 type Q = [string, string, string, string];
 const FAQ: Q[] = [
   ['Milloin tuntihinta, milloin kiinteä hinta?', 'When hourly, when a fixed price?', 'Tuntihinta koskee muuttoja saman kaupungin sisällä Tampereen seudulla ja pääkaupunkiseudulla. Muille reiteille annamme kiinteän hinnan. Voit pyytää kiinteän hinnan myös kaupungin sisällä.', 'Hourly prices are for moves inside one city in the Tampere and Helsinki areas. For other routes we give a fixed price. You can also ask for a fixed price inside the city.'],
-  ['Milloin laskutus alkaa ja päättyy?', 'When does billing start and end?', 'Laskutus alkaa, kun saavumme noutopaikalle, ja päättyy, kun purku uudessa osoitteessa on valmis. Vähintään 1 tunti, sen jälkeen 30 minuutin jaksot. Ei lähtömaksua eikä erillistä ajomaksua.', 'Billing starts when we arrive at the pickup address and ends when unloading is done at the new address. Minimum 1 hour, then 30-minute steps. No start fee and no separate travel charge.'],
-  ['Miten maksan?', 'How do I pay?', 'Muuton jälkeen kortilla, MobilePaylla, tilisiirrolla tai käteisellä. Halutessasi voit maksaa ensimmäisen tunnin jo varatessasi, ja se vähennetään loppulaskusta.', 'After the move by card, MobilePay, bank transfer or cash. If you like, you can pay the first hour when booking, and it is deducted from the final bill.'],
+  ['Milloin laskutus alkaa ja päättyy?', 'When does billing start and end?', 'Laskutus alkaa, kun saavumme noutopaikalle, ja päättyy, kun purku uudessa osoitteessa on valmis. Vähintään 1 tunti, sen jälkeen 30 minuutin jaksot. Kaupungin sisällä ei tule erillistä ajomaksua. Kaupungista toiseen annamme kiinteän hinnan, joka sisältää ajon.', 'Billing starts when we arrive at the pickup address and ends when unloading is done at the new address. Minimum 1 hour, then 30-minute steps. Inside one city there is no separate travel charge. Between cities we give a fixed price that includes the driving.'],
+  ['Miten maksan?', 'How do I pay?', 'Voit maksaa etukäteen tai muuton jälkeen. Maksutavat ovat kortti, MobilePay, tilisiirto ja käteinen. Jos maksat ensimmäisen tunnin varatessasi, se vähennetään loppulaskusta.', 'You can pay in advance or after the move, by card, MobilePay, bank transfer or cash. If you pay the first hour when booking, it is deducted from the final bill.'],
   ['Miten tavarani suojataan?', 'How are my things protected?', 'Huonekalut suojataan muuttopeitteillä ja kiinnitetään huolellisesti autoon.', 'Furniture is wrapped in moving blankets and secured carefully in the van.'],
   ['Saanko teiltä muuttolaatikot?', 'Can I get moving boxes?', 'Kyllä. Tuomme laatikot ennen muuttoa ja haemme ne muuton jälkeen. Kerro määrä, niin lisäämme ne tarjoukseen.', 'Yes. We bring the boxes before the move and collect them afterwards. Tell us how many and we add them to your quote.'],
   ['Teettekö muuttoja viikonloppuisin ja pyhinä?', 'Do you move on weekends and holidays?', 'Kyllä, olemme avoinna vuoden jokaisena päivänä.', 'Yes, we are open every day of the year.'],
@@ -95,7 +95,7 @@ export default function HomePage() {
           <div className="sb-intro">
             <h1>{t('Muutot ja kuljetukset', 'Moving & transport')} <span className="mx-h1loc">{loc.map((x, n) => <Fragment key={x}><span>{x}{n < loc.length - 1 ? ' ·' : ''}</span>{n < loc.length - 1 ? ' ' : ''}</Fragment>)}</span></h1>
             <p className="sb-from">{t('Alkaen', 'From')} <strong>50 €/h</strong> {t('sis. alv', 'incl. VAT')}</p>
-            <ul className="mx-ben"><li>{t('Ei lähtömaksua, ei ajomaksua', 'No start fee, no travel charge')}</li><li>{t('Maksat vasta muuton jälkeen', 'You pay after the move')}</li><li>{t('Huonekalut suojataan muuttopeitteillä', 'Furniture wrapped in moving blankets')}</li></ul>
+            <ul className="mx-ben"><li>{t('Selkeät hinnat, ei yllätyksiä', 'Clear prices, no surprises')}</li><li>{t('Palvelemme joka päivä, myös viikonloppuisin', 'Open every day, weekends too')}</li><li>{t('Huonekalut suojataan muuttopeitteillä', 'Furniture wrapped in moving blankets')}</li></ul>
             <a className="sb-google" href={REVIEWS_URL} target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★★★★★</span>{t('20 viiden tähden arvostelua Googlessa', '20 five-star reviews on Google')}</a>
           </div>
           <div id="contact" className="sb-anchor"><SmartBooking lang={lang as L} preset={preset} onSubmit={submit} /></div>
@@ -129,7 +129,7 @@ export default function HomePage() {
           {[
             [PHOTOS[1], t('Kerro muutostasi', 'Tell us about the move'), t('Reitti, päivä ja tavarat lomakkeella. Vie pari minuuttia.', 'Route, date and items in the form. Takes a couple of minutes.')],
             [PHOTOS[2], t('Saat vahvistuksen', 'You get a confirmation'), t('Vahvistamme ajan ja hinnan ennen muuttopäivää.', 'We confirm the time and price before the moving day.')],
-            [PHOTOS[0], t('Me kannamme ja ajamme', 'We carry and drive'), t('Tavarat suojataan ja kiinnitetään. Maksat, kun työ on valmis.', 'Your things are wrapped and secured. You pay when the job is done.')],
+            [PHOTOS[0], t('Me kannamme ja ajamme', 'We carry and drive'), t('Tavarat suojataan muuttopeitteillä ja kiinnitetään huolellisesti.', 'Your things are wrapped in moving blankets and secured carefully.')],
           ].map(([ph, h, p]) => { const x = ph as (typeof PHOTOS)[number]; return (
             <article key={h as string}>
               <img src={`/images/${x.f}-800w.webp`} srcSet={`/images/${x.f}-480w.webp 480w, /images/${x.f}-800w.webp 800w`} sizes="(min-width: 760px) 370px, 92vw" alt={fi ? x.fi : x.en} width={800} height={600} loading="lazy" decoding="async" />
