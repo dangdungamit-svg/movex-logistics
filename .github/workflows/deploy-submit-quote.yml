@@ -6,6 +6,8 @@ on:
       - main
     paths:
       - "supabase/functions/submit-quote/**"
+      - "supabase/functions/availability/**"
+      - "supabase/functions/_shared/**"
       - ".github/workflows/deploy-submit-quote.yml"
 
 permissions:
@@ -30,3 +32,6 @@ jobs:
 
       - name: Deploy submit-quote
         run: supabase functions deploy submit-quote --project-ref "$SUPABASE_PROJECT_ID" --yes
+
+      - name: Deploy availability
+        run: supabase functions deploy availability --project-ref "$SUPABASE_PROJECT_ID" --yes

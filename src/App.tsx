@@ -62,18 +62,21 @@ function AppContent() {
   return (
     <div className="min-h-screen bg-white">
       {!landing && !isBlog ? (
-        <main>
-          <HomePage />
-        </main>
+        <>
+          <main>
+            <HomePage />
+          </main>
+          <div className="sb-foot"><Footer /></div>
+        </>
       ) : (
         <>
           <Header />
           {landing ? <LandingPage page={landing} /> : <BlogPage />}
+          <Footer />
+          <MobileContactBar />
+          <div className="h-14 lg:hidden" />
         </>
       )}
-      <Footer />
-      <MobileContactBar />
-      <div className="h-14 lg:hidden" />
     </div>
   );
 }

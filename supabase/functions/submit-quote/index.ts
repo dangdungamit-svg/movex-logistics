@@ -1,3 +1,5 @@
+import { getBusy, JOB, slotFree } from '../_shared/availability.ts';
+
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',
@@ -26,6 +28,7 @@ interface QuoteRequest {
 interface SubmitQuoteBody extends Partial<QuoteRequest> {
   website?: unknown;
   pay_online?: unknown;
+  request_type?: unknown;
   lang?: unknown;
   return_path?: unknown;
 }
@@ -47,6 +50,9 @@ const allowedServices = new Set([
   'Fixed offer — quote requested',
   'Not sure — recommend an option',
 ]);
+
+// Package names as the owner reads them in the email.
+const packageNames = ['Pakettiauto + kuljettaja – 50 €/h', '1 muuttomies + auto – 75 €/h', '2 muuttomiestä + auto – 100 €/h', '3 muuttomiestä + auto – 125 €/h'];
 
 const moversByService = new Map<string, number>([
   ['Van + Driver — €50/h, VAT included', 0],
@@ -129,21 +135,21 @@ async function sendOwnerEmail(subject: string, fields: Record<string, string>) {
   }
 }
 
-async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: number }) {
-  const yesNo = (v: boolean | null) => (v === null ? '-' : v ? 'Yes' : 'No');
-  await sendOwnerEmail(`New MoveX booking request – ${request.name.replace(/[\r\n]+/g, ' ').trim()}`, {
+async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: number }, note?: string) {
+  const isQuote = request.number_of_movers === null;
+  const label = isQuote ? 'TARJOUSPYYNTÖ (ei varaus)' : payment ? 'UUSI VARAUS – odottaa maksua' : 'UUSI VARAUS – vahvista aika';
+  await sendOwnerEmail(`${label}: ${request.name.replace(/[\r\n]+/g, ' ').trim()}`, {
+    Type: isQuote ? 'PRICE REQUEST ONLY – not a booking' : 'BOOKING – please confirm the time',
+    ...(note ? { NOTE: note } : {}),
     Name: request.name,
     Phone: request.phone ?? '-',
     Email: request.email,
-    Service: request.service,
+    Service: request.number_of_movers === null ? request.service : packageNames[request.number_of_movers],
     Pickup: request.pickup_location ?? '-',
     Destination: request.destination ?? '-',
     'Preferred date': request.preferred_date ?? '-',
     'Preferred time': request.preferred_time ?? '-',
     'Large items': request.large_items ?? '-',
-    Elevator: yesNo(request.elevator_available),
-    Stairs: yesNo(request.stairs),
-    Parking: request.parking_info ?? '-',
     'Online payment': payment
       ? `Customer is paying the booking advance €${(payment.amountCents / 100).toFixed(2)} online (wait for the PAID email)`
       : 'No',
@@ -225,6 +231,19 @@ runtime?.serve(async (request) => {
     return jsonResponse({ success: false }, 500);
   }
 
+  // Bookings made with the calendar form: check the chosen time once more, so nobody can take a booked one.
+  let note: string | undefined;
+  if (body.request_type === 'booking' && numberOfMovers !== null && preferredTime) {
+    try {
+      if (!slotFree(await getBusy(true), preferredDate, preferredTime, JOB.local)) {
+        return jsonResponse({ success: false, reason: 'slot_taken' });
+      }
+    } catch (error) {
+      console.error('Calendar check failed.', error instanceof Error ? error.message : 'unknown error');
+      note = 'The calendar could not be checked. Make sure this time is free before you confirm.';
+    }
+  }
+
   const quoteId = crypto.randomUUID();
   const advanceCents = payOnline && numberOfMovers !== null ? advanceCentsByMovers.get(numberOfMovers)! : null;
 
@@ -286,7 +305,7 @@ runtime?.serve(async (request) => {
     return jsonResponse({ success: false }, 500);
   }
 
-  await notifyByEmail(quote, advanceCents !== null ? { amountCents: advanceCents } : undefined);
+  await notifyByEmail(quote, advanceCents !== null ? { amountCents: advanceCents } : undefined, note);
 
   if (advanceCents !== null && numberOfMovers !== null) {
     const checkoutUrl = paymentLinkUrl({ quoteId, movers: numberOfMovers, email: quote.email, lang });
