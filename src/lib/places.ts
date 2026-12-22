@@ -19,7 +19,20 @@ export const loadPlaces = () => (loading ??= import('@/lib/finnishPlaces').then(
   return rows;
 }).catch((e) => { loading = null; throw e; }));
 
+// Someone typed a whole address, "Hallamäentie 12, Akaa" or "Hämeenkatu 5 Tampere": the city is the last part.
+function cityPart(text: string): string | null {
+  const v = text.trim(), comma = v.split(',').map((x) => x.trim()).filter(Boolean);
+  if (comma.length > 1) return comma[comma.length - 1];
+  const words = v.split(/\s+/);
+  return words.length > 1 && words[words.length - 1].length > 2 && !/\d/.test(words[words.length - 1]) ? words[words.length - 1] : null;
+}
+
 export function searchPlaces(text: string): Place[] {
+  const found = find(text), city = found.length ? null : cityPart(text);
+  return city ? find(city) : found;
+}
+
+function find(text: string): Place[] {
   if (!rows) return [];
   // "33720 Tampere" and "Hervanta, Tampere" both work.
   const q = plain(text.replace(/\b\d{5}\b/, (c) => (plain(text) === c ? c : '')));
@@ -43,6 +56,11 @@ export function searchPlaces(text: string): Place[] {
 
 // The place the text names without doubt, or null: the customer must choose if several towns share the name.
 export function exactPlace(text: string): Place | null {
+  const city = cityPart(text);
+  return exact(text) ?? (city ? exact(city) : null);
+}
+
+function exact(text: string): Place | null {
   if (!rows || !text.trim()) return null;
   const q = plain(text.replace(/\b\d{5}\b/, ''));
   const code = text.trim().match(/^\d{5}$/)?.[0];

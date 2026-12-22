@@ -88,7 +88,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
       setBad(miss);
       if (miss) {
         document.getElementById(`sb-${miss}`)?.focus();
-        return setErr(miss === 'from' ? t('Valitse lähtöpaikka listalta.', 'Please choose the pickup town from the list.') : t('Valitse määränpää listalta.', 'Please choose the destination from the list.'));
+        return setErr(miss === 'from' ? t('Valitse lähtökaupunki listalta.', 'Please choose the pickup city from the list.') : t('Valitse kohdekaupunki listalta.', 'Please choose the destination city from the list.'));
       }
       if (!f.date || f.date < today()) return setErr(t('Valitse muuttopäivä.', 'Please choose the moving date.'));
       return go(2);
@@ -143,7 +143,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
     <PlaceInput id={`sb-${id}`} label={label} value={f[id]} place={places[id]} bad={bad === id}
       onText={(v) => { set(id, v); setPlaces((p) => ({ ...p, [id]: null })); setBad(null); }}
       onPick={(p) => { set(id, p.label); setPlaces((o) => ({ ...o, [id]: p })); setBad(null); setErr(''); }}
-      text={{ placeholder: t('Paikkakunta', 'Location'), none: t('Ei löytynyt. Kirjoita lähin kunta.', 'Not found. Type the nearest town.') }} />
+      text={{ placeholder: t('esim. Tampere', 'e.g. Tampere'), none: t('Kirjoita tähän vain kaupunki, esim. Tampere. Katuosoite kysytään myöhemmin.', 'Type only the city here, e.g. Tampere. We ask for the street address later.') }} />
   );
   const place = (h: string, a: 'a1' | 'a2', fl: 'f1' | 'f2', li: 'l1' | 'l2', ph: string) => (
     <div className="sb-place">
@@ -181,12 +181,12 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
 
         {step === 1 && <>
           <div className="mx-seg" role="group" aria-label={t('Mitä muutetaan', 'What are we moving')}>{WHAT.map((w, n) => <button type="button" key={w[1]} aria-pressed={n === f.what} className={n === f.what ? 'on' : ''} onClick={() => set('what', n)}>{w[i]}</button>)}</div>
-          <div className="sb-g2">{cityField('from', t('Mistä', 'From'))}{cityField('to', t('Minne', 'To'))}</div>
+          <div className="sb-g2">{cityField('from', t('Mistä (kaupunki)', 'From (city)'))}{cityField('to', t('Minne (kaupunki)', 'To (city)'))}</div>
           <div className="sb-g2">
             <div className="mx-f"><label htmlFor="sb-date">{t('Päivä', 'Date')}</label><input id="sb-date" type="date" min={minDay} value={f.date} onChange={(e) => set('date', e.target.value)} /></div>
             <div className="mx-f"><label htmlFor="sb-time">{t('Aika', 'Time')}</label><select id="sb-time" value={f.time} onChange={(e) => set('time', Number(e.target.value))}>{TIMES.map((x, n) => <option key={x.n[1]} value={n}>{x.n[i]}</option>)}</select></div>
           </div>
-          <p className="sb-hint">{!cFrom || !cTo ? t('Palvelemme koko Suomessa. Kirjoita ja valitse listalta.', 'We serve all of Finland. Type and choose from the list.') : local ? t('Saman kaupungin sisällä: tuntihinta tai kiinteä hinta.', 'Inside one city: hourly price or a fixed price.') : t('Tälle reitille lähetämme kiinteän hinnan.', 'For this route we send you a fixed price.')}</p>
+          <p className="sb-hint">{!cFrom || !cTo ? t('Valitse kaupunki listalta. Katuosoite kysytään myöhemmin.', 'Choose the city from the list. We ask for the street address later.') : local ? t('Saman kaupungin sisällä: tuntihinta tai kiinteä hinta.', 'Inside one city: hourly price or a fixed price.') : t('Tälle reitille lähetämme kiinteän hinnan.', 'For this route we send you a fixed price.')}</p>
         </>}
 
         {step === 2 && (local ? <div className="sb-opts" role="radiogroup" aria-label={t('Hinta', 'Price')}>

@@ -93,3 +93,4 @@
 .sb .sb-place{grid-template-columns:minmax(0,1fr) 64px 104px;align-items:end}
 @media(max-width:560px){.sb .sb-place{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.sb .sb-place>.mx-f:first-child{grid-column:1/-1}}
 .sb-sum dd{overflow-wrap:anywhere}
+@media(max-width:400px){.mx .sb input[type=date]{padding-left:9px;padding-right:6px}}
