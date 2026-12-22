@@ -1,4 +1,4 @@
-import { getBusy, JOB, slotFree } from '../_shared/availability.ts';
+import { alreadyBooked, getBusy } from '../_shared/availability.ts';
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -28,7 +28,6 @@ interface QuoteRequest {
 interface SubmitQuoteBody extends Partial<QuoteRequest> {
   website?: unknown;
   pay_online?: unknown;
-  request_type?: unknown;
   lang?: unknown;
   return_path?: unknown;
 }
@@ -51,6 +50,7 @@ const allowedServices = new Set([
   'Not sure — recommend an option',
 ]);
 
+const partOfDay: Record<string, string> = { '09:00': 'Morning', '13:00': 'Afternoon', '17:00': 'Evening' };
 // Package names as the owner reads them in the email.
 const packageNames = ['Pakettiauto + kuljettaja – 50 €/h', '1 muuttomies + auto – 75 €/h', '2 muuttomiestä + auto – 100 €/h', '3 muuttomiestä + auto – 125 €/h'];
 
@@ -139,8 +139,8 @@ async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: num
   const isQuote = request.number_of_movers === null;
   const label = isQuote ? 'TARJOUSPYYNTÖ (ei varaus)' : payment ? 'UUSI VARAUS – odottaa maksua' : 'UUSI VARAUS – vahvista aika';
   await sendOwnerEmail(`${label}: ${request.name.replace(/[\r\n]+/g, ' ').trim()}`, {
-    Type: isQuote ? 'PRICE REQUEST ONLY – not a booking' : 'BOOKING – please confirm the time',
-    ...(note ? { NOTE: note } : {}),
+    Type: isQuote ? 'PRICE REQUEST ONLY – not a booking' : 'BOOKING – agree the time with the customer',
+    ...(note ? { Calendar: note } : {}),
     Name: request.name,
     Phone: request.phone ?? '-',
     Email: request.email,
@@ -148,7 +148,7 @@ async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: num
     Pickup: request.pickup_location ?? '-',
     Destination: request.destination ?? '-',
     'Preferred date': request.preferred_date ?? '-',
-    'Preferred time': request.preferred_time ?? '-',
+    'Preferred time': partOfDay[request.preferred_time ?? ''] ?? request.preferred_time ?? 'Flexible',
     'Large items': request.large_items ?? '-',
     'Online payment': payment
       ? `Customer is paying the booking advance €${(payment.amountCents / 100).toFixed(2)} online (wait for the PAID email)`
@@ -231,17 +231,13 @@ runtime?.serve(async (request) => {
     return jsonResponse({ success: false }, 500);
   }
 
-  // Bookings made with the calendar form: check the chosen time once more, so nobody can take a booked one.
+  // A busy calendar never stops a request: the owner only sees it in the email and agrees the time with the customer.
   let note: string | undefined;
-  if (body.request_type === 'booking' && numberOfMovers !== null && preferredTime) {
-    try {
-      if (!slotFree(await getBusy(true), preferredDate, preferredTime, JOB.local)) {
-        return jsonResponse({ success: false, reason: 'slot_taken' });
-      }
-    } catch (error) {
-      console.error('Calendar check failed.', error instanceof Error ? error.message : 'unknown error');
-      note = 'The calendar could not be checked. Make sure this time is free before you confirm.';
-    }
+  try {
+    const taken = alreadyBooked(await getBusy(true), preferredDate, preferredTime ?? null);
+    note = taken ? `Your calendar already has something at ${taken} that day.` : 'Your calendar is free at that time.';
+  } catch (error) {
+    console.error('Calendar check failed.', error instanceof Error ? error.message : 'unknown error');
   }
 
   const quoteId = crypto.randomUUID();

@@ -4,9 +4,7 @@
 import ICAL from 'npm:ical.js@2.1.0';
 
 export type Busy = Record<string, [number, number][]>;
-// Keep these the same as in src/lib/slots.ts.
-export const JOB = { local: 180, far: 360 };
-const OPEN = 7 * 60, CLOSE = 21 * 60, TRAVEL = 60;
+const JOB_MIN = 180;
 const DAYS = 180, SHORTEST_MIN = 31; // shorter entries are reminders, not work
 const DAY = 86_400_000;
 
@@ -81,14 +79,15 @@ export async function getBusy(fresh = false): Promise<Busy> {
   const busy: Busy = structuredClone(cal);
   for (const h of recent) {
     const [hh, mm] = h.time.split(':').map(Number);
-    add(busy, h.day, hh * 60 + mm, hh * 60 + mm + JOB.local);
+    add(busy, h.day, hh * 60 + mm, hh * 60 + mm + JOB_MIN);
   }
   return busy;
 }
 
-export function slotFree(busy: Busy, day: string, time: string, job: number): boolean {
-  const [hh, mm] = time.split(':').map(Number);
-  const m = hh * 60 + mm, now = helsinki(Date.now());
-  if (day < now.day || (day === now.day && m <= now.min) || m < OPEN || m + job > CLOSE) return false;
-  return !(busy[day] ?? []).some(([a, b]) => m - TRAVEL < b && m + job + TRAVEL > a);
+// What the owner already has on that part of the day, e.g. "15:00–23:00". Only for the owner's email.
+const PARTS: Record<string, [number, number]> = { '09:00': [360, 720], '13:00': [720, 1020], '17:00': [1020, 1320] };
+export function alreadyBooked(busy: Busy, day: string, time: string | null): string {
+  const [from, to] = (time && PARTS[time]) || [360, 1320];
+  const hhmm = (m: number) => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+  return (busy[day] ?? []).filter(([a, b]) => a < to && b > from).sort((x, y) => x[0] - y[0]).map(([a, b]) => `${hhmm(a)}–${hhmm(b)}`).join(', ');
 }

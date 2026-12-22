@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import PlaceInput from '@/components/PlaceInput';
 import { exactPlace, loadPlaces, type Place } from '@/lib/places';
-import { JOB, nextFree, slotsFor, today, type Busy } from '@/lib/slots';
 import { WHATSAPP_NUMBER } from '@/i18n/translations';
 
 export type L = 'fi' | 'en';
@@ -20,23 +19,24 @@ const HOURLY = ['Tampere', 'Pirkkala', 'Nokia', 'Ylöjärvi', 'Lempäälä', 'Ka
 
 const WHAT: P[] = [['Koti', 'Home'], ['Yksittäinen tavara', 'Single item'], ['Yritys', 'Business']];
 
-/** Thrown by onSubmit when the chosen time was booked in the meantime. */
-export class SlotTaken extends Error {}
-
 export interface Preset { pack?: string; n: number }
 
+// Every time can always be asked for. The exact time is agreed with the customer afterwards.
+const TIMES: { v: string | null; n: P }[] = [
+  { v: '09:00', n: ['Aamupäivä', 'Morning'] }, { v: '13:00', n: ['Iltapäivä', 'Afternoon'] },
+  { v: '17:00', n: ['Ilta', 'Evening'] }, { v: null, n: ['Joustava', 'Flexible'] },
+];
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 const showDate = (s: string) => s.split('-').reverse().map(Number).join('.');
 
 const empty = {
-  what: 0, from: '', to: '', date: '', time: '',
+  what: 0, from: '', to: '', date: '', time: 0,
   a1: '', f1: '', l1: '', a2: '', f2: '', l2: '', m2: '', rooms: '', boxes: '', items: '', fix: false,
   name: '', phone: '', email: '', website: '', consent: false,
 };
 
-export default function SmartBooking({ lang, preset, busy: cal, onSubmit, onMode }: {
+export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
   lang: L; preset: Preset;
-  /** Booked times from the calendar. undefined = still loading, null = could not be loaded (any time can be asked for). */
-  busy?: Busy | null;
   onSubmit: (body: Record<string, unknown>, kind: 'booking' | 'quote' | 'pay') => Promise<void>;
   onMode?: (kind: 'booking' | 'quote' | 'pay' | null) => void;
 }) {
@@ -63,12 +63,7 @@ export default function SmartBooking({ lang, preset, busy: cal, onSubmit, onMode
   const cTo = places.to?.label ?? '';
   const isLocal = (a: Place | null, b: Place | null) => !!a && !!b && a.city === b.city && HOURLY.includes(a.city);
   const local = isLocal(places.from, places.to);
-  const job = places.from && places.to && !local ? JOB.far : JOB.local;
-  const slots = f.date ? slotsFor(f.date, job, cal ?? {}) : [];
-  const anyFree = slots.some((x) => x.free);
-  const timeOk = slots.some((x) => x.free && x.v === f.time);
-  const free = f.date && !anyFree ? nextFree(f.date > today() ? f.date : today(), job, cal ?? {}) : null;
-  const at = `${t('klo', 'at')} ${f.time}`;
+  const at = TIMES[f.time].n[i].toLowerCase();
   const chosen = local ? pack : FIXED;
   const pk = PACKS.find((p) => p.value === chosen);
   const isQuote = !pk;
@@ -96,8 +91,6 @@ export default function SmartBooking({ lang, preset, busy: cal, onSubmit, onMode
         return setErr(miss === 'from' ? t('Valitse lähtöpaikka listalta.', 'Please choose the pickup town from the list.') : t('Valitse määränpää listalta.', 'Please choose the destination from the list.'));
       }
       if (!f.date || f.date < today()) return setErr(t('Valitse muuttopäivä.', 'Please choose the moving date.'));
-      const j = isLocal(p.from, p.to) ? JOB.local : JOB.far;
-      if (cal === undefined || !slotsFor(f.date, j, cal ?? {}).some((x) => x.free && x.v === f.time)) return setErr(t('Valitse vapaa aloitusaika.', 'Please choose a free start time.'));
       return go(2);
     }
     if (step === 2) return go(3);
@@ -125,7 +118,7 @@ export default function SmartBooking({ lang, preset, busy: cal, onSubmit, onMode
         request_type: kind === 'quote' ? 'quote' : 'booking',
         name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), service: chosen,
         pickup_location: pickup.slice(0, 300), destination: dest.slice(0, 300),
-        preferred_date: f.date, preferred_time: f.time, number_of_movers: pk ? pk.movers : null,
+        preferred_date: f.date, preferred_time: TIMES[f.time].v, number_of_movers: pk ? pk.movers : null,
         number_of_rooms: f.rooms ? Number(f.rooms) || null : null,
         large_items: f.items.trim(), message: [WHAT[f.what][i], extra].filter(Boolean).join(' · '),
         elevator_available: null, stairs: null, parking_info: null,
@@ -133,10 +126,6 @@ export default function SmartBooking({ lang, preset, busy: cal, onSubmit, onMode
       }, kind);
       setDone(kind); onMode?.(kind); go(4);
     } catch (ex) {
-      if (ex instanceof SlotTaken) {
-        go(1); set('time', '');
-        return setErr(t('Joku ehti varata tämän ajan. Valitse toinen aika.', 'Someone just booked this time. Please choose another one.'));
-      }
       console.error(ex);
       setErr(t('Lähetys epäonnistui. Kokeile uudelleen tai lähetä WhatsApp-viesti.', 'Sending failed. Please try again or message us on WhatsApp.'));
     } finally { setBusy(false); }
@@ -176,7 +165,7 @@ export default function SmartBooking({ lang, preset, busy: cal, onSubmit, onMode
           ? t('Tämä ei ole vielä varaus. Lähetämme sinulle kiinteän hinnan, ja sinä päätät.', 'This is not a booking yet. We send you a fixed price and you decide.')
           : done === 'pay'
             ? t('Maksat ensimmäisen tunnin ennakkoon. Se vähennetään loppulaskusta.', 'You pay the first hour in advance. It is deducted from the final bill.')
-            : t('Vahvistamme ajan sinulle pian. Maksat vasta muuton jälkeen.', 'We will confirm the time soon. You pay after the move.')}</p>
+            : t('Otamme sinuun yhteyttä ja sovimme tarkan ajan. Maksat vasta muuton jälkeen.', 'We will contact you and agree the exact time. You pay after the move.')}</p>
         <dl className="sb-sum"><dt>{t('Reitti', 'Route')}</dt><dd>{cFrom} → {cTo}</dd><dt>{t('Päivä', 'Date')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? `${pk.price} €/h, ${pk.n[i]}` : t('Kiinteä tarjous', 'Fixed quote')}</dd></dl>
         <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); onMode?.(null); setF(empty); setPlaces({ from: null, to: null }); go(1); }}>{t('Tee uusi pyyntö', 'Make another request')}</button>
       </div></div>
@@ -193,12 +182,10 @@ export default function SmartBooking({ lang, preset, busy: cal, onSubmit, onMode
         {step === 1 && <>
           <div className="mx-seg" role="group" aria-label={t('Mitä muutetaan', 'What are we moving')}>{WHAT.map((w, n) => <button type="button" key={w[1]} aria-pressed={n === f.what} className={n === f.what ? 'on' : ''} onClick={() => set('what', n)}>{w[i]}</button>)}</div>
           <div className="sb-g2">{cityField('from', t('Mistä', 'From'))}{cityField('to', t('Minne', 'To'))}</div>
-          <div className="mx-f"><label htmlFor="sb-date">{t('Päivä', 'Date')}</label><input id="sb-date" type="date" min={minDay} value={f.date} onChange={(e) => { set('date', e.target.value); set('time', ''); setErr(''); }} /></div>
-          {f.date && (cal === undefined ? <p className="sb-tl" role="status">{t('Haetaan vapaita aikoja…', 'Loading free times…')}</p> : <div className="mx-f" role="group" aria-labelledby="sb-tl">
-            <div className="sb-tl" id="sb-tl">{anyFree ? t('Aloitusaika', 'Start time') : t('Tämä päivä on täynnä', 'This day is fully booked')}</div>
-            {anyFree ? <div className="sb-slots">{slots.map((x) => { const on = timeOk && x.v === f.time; return <button type="button" key={x.v} disabled={!x.free} aria-pressed={on} aria-label={x.free ? x.v : `${x.v}, ${t('varattu', 'not available')}`} className={on ? 'on' : ''} onClick={() => { set('time', x.v); setErr(''); }}>{x.v}</button>; })}</div>
-              : free && <button type="button" className="mx-btn mx-gray" onClick={() => { set('date', free); set('time', ''); }}>{t('Seuraava vapaa päivä', 'Next free day')}: {showDate(free)}</button>}
-          </div>)}
+          <div className="sb-g2">
+            <div className="mx-f"><label htmlFor="sb-date">{t('Päivä', 'Date')}</label><input id="sb-date" type="date" min={minDay} value={f.date} onChange={(e) => set('date', e.target.value)} /></div>
+            <div className="mx-f"><label htmlFor="sb-time">{t('Aika', 'Time')}</label><select id="sb-time" value={f.time} onChange={(e) => set('time', Number(e.target.value))}>{TIMES.map((x, n) => <option key={x.n[1]} value={n}>{x.n[i]}</option>)}</select></div>
+          </div>
           <p className="sb-hint">{!cFrom || !cTo ? t('Palvelemme koko Suomessa. Kirjoita ja valitse listalta.', 'We serve all of Finland. Type and choose from the list.') : local ? t('Saman kaupungin sisällä: tuntihinta tai kiinteä hinta.', 'Inside one city: hourly price or a fixed price.') : t('Tälle reitille lähetämme kiinteän hinnan.', 'For this route we send you a fixed price.')}</p>
         </>}
 

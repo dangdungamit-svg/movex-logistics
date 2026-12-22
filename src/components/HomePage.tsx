@@ -5,8 +5,7 @@ import { landingPages, getLocalizedPath } from '@/i18n/landing';
 import { supabase } from '@/lib/supabase';
 import { trackContactConversion } from '@/lib/analytics';
 import IntroSplash from '@/components/IntroSplash';
-import SmartBooking, { FIXED, PACKS, SlotTaken, type L, type Preset } from '@/components/SmartBooking';
-import type { Busy } from '@/lib/slots';
+import SmartBooking, { FIXED, PACKS, type L, type Preset } from '@/components/SmartBooking';
 import '@/smart.css';
 
 type Q = [string, string, string, string];
@@ -38,16 +37,9 @@ const REVIEWS = [
 
 const LOC = ['Tampere', 'Helsinki', 'Espoo', 'Vantaa'];
 
-async function loadBusy(): Promise<Busy | null> {
-  if (!supabase) return null;
-  const { data, error } = await supabase.functions.invoke('availability', { body: {} });
-  return !error && data?.ok === true ? data.busy as Busy : null;
-}
-
 async function submit(body: Record<string, unknown>) {
   if (!supabase) throw new Error('not configured');
   const { data, error } = await supabase.functions.invoke('submit-quote', { body });
-  if (data?.reason === 'slot_taken') throw new SlotTaken();
   if (error || data?.success !== true) throw new Error('not saved');
   trackContactConversion();
   if (typeof data.checkout_url === 'string' && data.checkout_url.startsWith('https://buy.stripe.com/')) window.location.href = data.checkout_url;
@@ -68,9 +60,6 @@ export default function HomePage() {
     const o = new IntersectionObserver(([e]) => setDock(!e.isIntersecting));
     o.observe(el); return () => o.disconnect();
   }, []);
-  const [busy, setBusy] = useState<Busy | null>();
-  const refresh = () => { loadBusy().catch(() => null).then(setBusy); };
-  useEffect(refresh, []);
   const start = (pack?: string) => {
     setPreset((p) => ({ pack, n: p.n + 1 }));
     document.getElementById('varaus')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -109,7 +98,7 @@ export default function HomePage() {
             <ul className="mx-ben"><li>{t('Ei lähtömaksua, ei ajomaksua', 'No start fee, no travel charge')}</li><li>{t('Maksat vasta muuton jälkeen', 'You pay after the move')}</li><li>{t('Huonekalut suojataan muuttopeitteillä', 'Furniture wrapped in moving blankets')}</li></ul>
             <a className="sb-google" href={REVIEWS_URL} target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★★★★★</span>{t('20 viiden tähden arvostelua Googlessa', '20 five-star reviews on Google')}</a>
           </div>
-          <div id="contact" className="sb-anchor"><SmartBooking lang={lang as L} preset={preset} busy={busy} onSubmit={(body) => submit(body).catch((e) => { if (e instanceof SlotTaken) refresh(); throw e; })} /></div>
+          <div id="contact" className="sb-anchor"><SmartBooking lang={lang as L} preset={preset} onSubmit={submit} /></div>
         </div>
       </section>
 
