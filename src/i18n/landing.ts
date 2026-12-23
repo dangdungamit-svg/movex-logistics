@@ -411,14 +411,9 @@ export const landingPages: LandingPage[] = [
           ],
         },
         {
-          heading: 'Kuinka kauan muutto yleensä kestää?',
+          heading: 'Esimerkki: yksiön muutto tunnissa',
           paragraphs: [
-            'Yksittäinen huonekalu Tampereen sisällä: noin 1 tunti.',
-            'Yksiö: noin 2–3 tuntia.',
-            'Kaksio: noin 3–5 tuntia.',
-            'Kolmio: noin 5–7 tuntia, usein kahdessa kuormassa.',
-            'Ajat ovat suuntaa-antavia arvioita muutolle, jossa on kaksi muuttomiestä ja auto, molemmat osoitteet ovat Tampereen seudulla ja laatikot on pakattu valmiiksi. Portaat, pitkä kantomatka ja suuri tavaramäärä pidentävät aikaa.',
-            'Näin lasket hinnan: tunnit × tuntihinta. Esimerkiksi kaksi muuttomiestä ja auto kolmen tunnin ajan on 3 × 100 € = 300 € (sis. alv 25,5 %). Tämä on laskuesimerkki, ei tarjous. Maksat toteutuneesta ajasta, tai voit pyytää kiinteän hinnan.',
+            'Joulukuussa 2026 siirsimme yksiön tavarat Toijalassa yhdessä tunnissa. Osoitteet olivat lähellä toisiaan. Jokainen muutto on erilainen, ja maksat vain toteutuneesta ajasta.',
           ],
         },
         {
@@ -462,14 +457,9 @@ export const landingPages: LandingPage[] = [
           ],
         },
         {
-          heading: 'How long does a move usually take?',
+          heading: 'Example: a studio moved in one hour',
           paragraphs: [
-            'Single item within Tampere: about 1 hour.',
-            'Studio: about 2–3 hours.',
-            'One-bedroom flat: about 3–5 hours.',
-            'Two-bedroom flat: about 5–7 hours, often in two loads.',
-            'These are rough estimates for a move with two movers and a van, both addresses in the Tampere area and boxes already packed. Stairs, long carrying distances and a large amount of belongings add time.',
-            'To work out the price, multiply the hours by the hourly rate. For example, two movers and a van for three hours is 3 × €100 = €300 (Finnish VAT 25.5% included). This is a calculation example, not a quote. You pay for the actual time, or you can ask for a fixed price.',
+            'In December 2026 we moved the contents of a studio in Toijala in one hour. The addresses were close to each other. Every move is different, and you pay only for the time it takes.',
           ],
         },
         {
