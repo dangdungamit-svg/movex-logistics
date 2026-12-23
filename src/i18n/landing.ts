@@ -411,6 +411,17 @@ export const landingPages: LandingPage[] = [
           ],
         },
         {
+          heading: 'Kuinka kauan muutto yleensä kestää?',
+          paragraphs: [
+            'Yksittäinen huonekalu Tampereen sisällä: noin 1 tunti.',
+            'Yksiö: noin 2–3 tuntia.',
+            'Kaksio: noin 3–5 tuntia.',
+            'Kolmio: noin 5–7 tuntia, usein kahdessa kuormassa.',
+            'Ajat ovat suuntaa-antavia arvioita muutolle, jossa on kaksi muuttomiestä ja auto, molemmat osoitteet ovat Tampereen seudulla ja laatikot on pakattu valmiiksi. Portaat, pitkä kantomatka ja suuri tavaramäärä pidentävät aikaa.',
+            'Näin lasket hinnan: tunnit × tuntihinta. Esimerkiksi kaksi muuttomiestä ja auto kolmen tunnin ajan on 3 × 100 € = 300 € (sis. alv 25,5 %). Tämä on laskuesimerkki, ei tarjous. Maksat toteutuneesta ajasta, tai voit pyytää kiinteän hinnan.',
+          ],
+        },
+        {
           heading: 'Mistä muuton hinta muodostuu?',
           paragraphs: [
             'Muuton hintaan vaikuttavat nouto- ja toimitusosoitteiden välinen matka, tavaroiden määrä ja koko, kerrokset, hissin saatavuus sekä se, kuinka monta henkilöä tarvitaan kantamiseen. Myös pysäköinti, pitkät kantomatkat, huonekalujen purkaminen ja erityisen painavat esineet voivat vaikuttaa työn kestoon.',
@@ -448,6 +459,17 @@ export const landingPages: LandingPage[] = [
             '2 movers + van: €100 / hour',
             '3 movers + van: €125 / hour',
             'All prices include Finnish VAT (25.5%). The minimum booking is one hour, followed by 30-minute billing increments. Van + driver is mainly for transport. Movers help with carrying, loading and unloading.',
+          ],
+        },
+        {
+          heading: 'How long does a move usually take?',
+          paragraphs: [
+            'Single item within Tampere: about 1 hour.',
+            'Studio: about 2–3 hours.',
+            'One-bedroom flat: about 3–5 hours.',
+            'Two-bedroom flat: about 5–7 hours, often in two loads.',
+            'These are rough estimates for a move with two movers and a van, both addresses in the Tampere area and boxes already packed. Stairs, long carrying distances and a large amount of belongings add time.',
+            'To work out the price, multiply the hours by the hourly rate. For example, two movers and a van for three hours is 3 × €100 = €300 (Finnish VAT 25.5% included). This is a calculation example, not a quote. You pay for the actual time, or you can ask for a fixed price.',
           ],
         },
         {
@@ -900,49 +922,45 @@ export const landingPages: LandingPage[] = [
     area: true,
     navLabel: { fi: 'Muutto Nokia', en: 'Moving Nokia' },
     title: { fi: 'Muutto Nokia – muuttofirma ja kuljetukset Nokialla | MoveX Logistics', en: 'Moving in Nokia – Movers & Transport | MoveX Logistics' },
-    description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset Nokialla. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups and junk removal in Nokia, Pirkanmaa. Van + driver €50/h incl. VAT. Request a quote.' },
+    description: { fi: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Nokialla. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport and IKEA and Tori.fi pickups in Nokia, Pirkanmaa. Van + driver €50/h incl. VAT. Request a quote.' },
     h1: { fi: 'Muutto ja kuljetukset Nokialla', en: 'Moving and transport in Nokia' },
-    intro: { fi: 'Muutto ja kuljetus Nokialla: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, huonekalu- ja kodinkonekuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Nokia: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home and student moves, furniture and appliance transport, IKEA and Tori.fi pickups and junk removal. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    intro: { fi: "Muutto Nokialla tai Nokian ja Tampereen välillä: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto 75 €/h (sis. alv 25,5 %). Autamme niin keskustan kerrostaloissa kuin Harjuniityn, Linnavuoren ja Siuron pientaloissa.", en: "Moving in Nokia, or between Nokia and Tampere: van and driver €50/h, mover and van €75/h (Finnish VAT 25.5% included). We help in the apartment blocks of the centre and in the houses of Harjuniitty, Linnavuori and Siuro." },
     sections: {
       fi: [
-        { heading: 'Palvelut Nokialla', paragraphs: [
-          'Asunto- ja pienmuutot, myös opiskelijamuutot.',
-          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
-          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
-          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen.',
+        { heading: "Muutto Nokian ja Tampereen välillä", paragraphs: [
+          "Moni nokialaismuutto kulkee Tampereelle tai Tampereelta Nokialle valtatietä 12 pitkin. Matka on lyhyt, joten suurin osa ajasta kuluu kantamiseen. Siksi muuttomiesten määrä vaikuttaa kestoon enemmän kuin kilometrit.",
+          "Jos sinulla on omia kantajia, pelkkä pakettiauto ja kuljettaja riittää usein. Kerrostalosta toiseen muuttaessa kaksi muuttomiestä on yleensä sujuvin valinta.",
         ] },
-        { heading: 'Lähialueen muutot ja kaukomuutot', paragraphs: [
-          'Tampereella ja lähikunnissa voit valita tuntihinnan tai pyytää kiinteän tarjouksen.',
-          'Pidemmät muutot – muualle Pirkanmaalle tai muualle Suomeen, esimerkiksi Helsinkiin, Jyväskylään tai Ouluun – tehdään kiinteällä tarjouksella. Kerro nouto- ja toimitusosoite, muuttopäivä, asunnon koko (m²) tai tavaramäärä, kerrokset ja hissit sekä tarvittavat palvelut, niin lähetämme tarjouksen.',
+        { heading: "Kerrostalosta tai pientalosta", paragraphs: [
+          "Keskustan kerrostaloissa kysymme kerroksen, hissin ja sen, pääseekö auto ulko-oven lähelle. Pientaloissa mukaan lähtee usein myös varaston, autotallin ja pihan tavaroita. Mainitse ne pyynnössä, jotta varaamme oikean määrän tilaa ja aikaa.",
+        ] },
+        { heading: "Yksittäiset huonekalut ja noudot", paragraphs: [
+          "Haemme myös yhden sohvan, sängyn tai pesukoneen Nokialta tai tuomme sen Nokialle. Tori.fi-noutoon tarvitsemme myyjän osoitteen, sovitun ajan ja kuvan tavarasta.",
         ] },
         { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
-        { heading: 'Toiminta-alue', paragraphs: [area.fi] },
       ],
       en: [
-        { heading: 'Services in Nokia', paragraphs: [
-          'Apartment and small moves, including student moves.',
-          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
-          'Old furniture taken to the waste station, by the hour or for a fixed price.',
-          'Van and driver, or 1–3 movers for carrying.',
+        { heading: "Moving between Nokia and Tampere", paragraphs: [
+          "Many Nokia moves go to or from Tampere along highway 12. The drive is short, so most of the time goes into carrying. That is why the number of movers affects the duration more than the kilometres do.",
+          "If you have your own helpers, a van and driver is often enough. From one apartment block to another, two movers is usually the smoothest choice.",
         ] },
-        { heading: 'Local moves and long-distance moves', paragraphs: [
-          'In Tampere and the nearby municipalities you can choose the hourly rate or ask for a fixed quote.',
-          'Longer moves – elsewhere in Pirkanmaa or elsewhere in Finland, for example to Helsinki, Jyväskylä or Oulu – are priced as a fixed quote. Send the pickup and delivery addresses, the moving date, the size of the home (m²) or the amount of items, floors and lifts, and the services you need, and we send you a quote.',
+        { heading: "From a flat or a house", paragraphs: [
+          "For flats in the centre we ask about the floor, the lift and whether the van can stop near the door. House moves often include things from the storage room, garage and yard. Mention them in your request so we reserve enough space and time.",
+        ] },
+        { heading: "Single items and pickups", paragraphs: [
+          "We also collect a single sofa, bed or washing machine from Nokia or bring one to Nokia. For a Tori.fi pickup we need the seller’s address, the agreed time and a photo of the item.",
         ] },
         { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
-        { heading: 'Service area', paragraphs: [area.en] },
       ],
     },
     faq: {
       fi: [
-        { q: 'Paljonko muutto Nokialla maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
-        { q: 'Teettekö muuttoja Nokialta muualle Suomeen?', a: 'Kyllä. Pidemmät muutot, kuten muualle Pirkanmaalle tai Helsinkiin, Jyväskylään tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
-        { q: 'Milloin palvelette?', a: 'Joka päivä klo 7–21. Varaa aika etukäteen, varsinkin kuun lopussa.' },
+        { q: "Paljonko muutto Nokialta Tampereelle maksaa?", a: "Tuntihinta on 50–125 €/h sen mukaan, montako muuttomiestä tarvitset (sis. alv 25,5 %). Laskutus alkaa noutopaikalta ja päättyy, kun purku on valmis. Halutessasi saat kiinteän hinnan." },
+        { q: "Haetteko tavaroita myös Siurosta ja Linnavuoresta?", a: "Kyllä. Kerro osoite ja tavarat, niin vahvistamme ajan ja hinnan." },
       ],
       en: [
-        { q: 'How much does a move in Nokia cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
-        { q: 'Do you move people from Nokia to other parts of Finland?', a: 'Yes. Longer moves, such as elsewhere in Pirkanmaa or to Helsinki, Jyväskylä or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
-        { q: 'When are you available?', a: 'Every day from 7:00 to 21:00. Book in advance, especially at the end of the month.' },
+        { q: "How much does a move from Nokia to Tampere cost?", a: "The hourly rate is €50–125 depending on how many movers you need (Finnish VAT 25.5% included). Billing starts at the pickup address and ends when unloading is done. You can also ask for a fixed price." },
+        { q: "Do you also collect from Siuro and Linnavuori?", a: "Yes. Send us the address and the items and we confirm the time and price." },
       ],
     },
   },
@@ -951,49 +969,45 @@ export const landingPages: LandingPage[] = [
     area: true,
     navLabel: { fi: 'Muutto Ylöjärvi', en: 'Moving Ylöjärvi' },
     title: { fi: 'Muutto Ylöjärvi – muuttofirma ja kuljetukset Ylöjärvellä | MoveX Logistics', en: 'Moving in Ylöjärvi – Movers & Transport | MoveX Logistics' },
-    description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset Ylöjärvellä. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups and junk removal in Ylöjärvi, Pirkanmaa. Van + driver €50/h incl. VAT. Request a quote.' },
+    description: { fi: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Ylöjärvellä. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport and IKEA and Tori.fi pickups in Ylöjärvi, Pirkanmaa. Van + driver €50/h incl. VAT. Request a quote.' },
     h1: { fi: 'Muutto ja kuljetukset Ylöjärvellä', en: 'Moving and transport in Ylöjärvi' },
-    intro: { fi: 'Muutto ja kuljetus Ylöjärvellä: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, huonekalu- ja kodinkonekuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Ylöjärvi: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home and student moves, furniture and appliance transport, IKEA and Tori.fi pickups and junk removal. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    intro: { fi: "Muutto Ylöjärvellä: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto 75 €/h (sis. alv 25,5 %). Ajamme Soppeenmäkeen, Siivikkalaan, Vuorentaustaan ja Metsäkylään sekä kauemmas Viljakkalaan ja Kuruun.", en: "Moving in Ylöjärvi: van and driver €50/h, mover and van €75/h (Finnish VAT 25.5% included). We drive to Soppeenmäki, Siivikkala, Vuorentausta and Metsäkylä, and further out to Viljakkala and Kuru." },
     sections: {
       fi: [
-        { heading: 'Palvelut Ylöjärvellä', paragraphs: [
-          'Asunto- ja pienmuutot, myös opiskelijamuutot.',
-          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
-          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
-          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen.',
+        { heading: "Omakotitalon muutto Ylöjärvellä", paragraphs: [
+          "Ylöjärvellä muutetaan paljon omakoti- ja rivitaloihin. Talomuutossa tavaraa kertyy myös varastosta, autotallista ja terassilta, joten käy ne läpi ennen pyynnön lähettämistä. Näin tiedämme, riittääkö yksi kuorma vai tarvitaanko kaksi.",
+          "Talvella auraa ja hiekoita kulkureitti autolta ovelle ennen tuloamme. Se nopeuttaa kantamista ja pitää työn turvallisena.",
         ] },
-        { heading: 'Lähialueen muutot ja kaukomuutot', paragraphs: [
-          'Tampereella ja lähikunnissa voit valita tuntihinnan tai pyytää kiinteän tarjouksen.',
-          'Pidemmät muutot – muualle Pirkanmaalle tai muualle Suomeen, esimerkiksi Helsinkiin, Jyväskylään tai Ouluun – tehdään kiinteällä tarjouksella. Kerro nouto- ja toimitusosoite, muuttopäivä, asunnon koko (m²) tai tavaramäärä, kerrokset ja hissit sekä tarvittavat palvelut, niin lähetämme tarjouksen.',
+        { heading: "Viljakkala ja Kuru", paragraphs: [
+          "Ylöjärvi on laaja: Kuruun ja Viljakkalaan ajetaan selvästi pidempään kuin keskustaan. Näihin osoitteisiin kannattaa pyytää kiinteä hinta, jolloin ajo on jo mukana.",
+        ] },
+        { heading: "Pienet kuljetukset", paragraphs: [
+          "Tarvitsetko kyydin yhdelle isolle tavaralle? Pakettiauto ja kuljettaja sopii sohvan, ruokapöydän tai pakastimen kuljetukseen, kun kantamiseen löytyy apua. Muussa tapauksessa valitse muuttomies mukaan.",
         ] },
         { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
-        { heading: 'Toiminta-alue', paragraphs: [area.fi] },
       ],
       en: [
-        { heading: 'Services in Ylöjärvi', paragraphs: [
-          'Apartment and small moves, including student moves.',
-          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
-          'Old furniture taken to the waste station, by the hour or for a fixed price.',
-          'Van and driver, or 1–3 movers for carrying.',
+        { heading: "Moving house in Ylöjärvi", paragraphs: [
+          "Many people in Ylöjärvi move into detached and terraced houses. A house move also includes things from the storage room, garage and terrace, so check those before sending your request. Then we know whether one load is enough or two are needed.",
+          "In winter, clear and grit the path from the van to the door before we arrive. It speeds up the carrying and keeps the work safe.",
         ] },
-        { heading: 'Local moves and long-distance moves', paragraphs: [
-          'In Tampere and the nearby municipalities you can choose the hourly rate or ask for a fixed quote.',
-          'Longer moves – elsewhere in Pirkanmaa or elsewhere in Finland, for example to Helsinki, Jyväskylä or Oulu – are priced as a fixed quote. Send the pickup and delivery addresses, the moving date, the size of the home (m²) or the amount of items, floors and lifts, and the services you need, and we send you a quote.',
+        { heading: "Viljakkala and Kuru", paragraphs: [
+          "Ylöjärvi covers a large area, and the drive to Kuru and Viljakkala is much longer than to the centre. For these addresses we suggest a fixed price that already includes the driving.",
+        ] },
+        { heading: "Small transports", paragraphs: [
+          "Need a ride for one large item? A van and driver suits a sofa, dining table or freezer when you have help with carrying. Otherwise choose a mover as well.",
         ] },
         { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
-        { heading: 'Service area', paragraphs: [area.en] },
       ],
     },
     faq: {
       fi: [
-        { q: 'Paljonko muutto Ylöjärvellä maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
-        { q: 'Teettekö muuttoja Ylöjärveltä muualle Suomeen?', a: 'Kyllä. Pidemmät muutot, kuten muualle Pirkanmaalle tai Helsinkiin, Jyväskylään tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
-        { q: 'Milloin palvelette?', a: 'Joka päivä klo 7–21. Varaa aika etukäteen, varsinkin kuun lopussa.' },
+        { q: "Tuletteko Kuruun tai Viljakkalaan?", a: "Kyllä. Pidemmän ajomatkan vuoksi suosittelemme kiinteää hintaa. Lähetä osoitteet ja tavaraluettelo." },
+        { q: "Montako muuttomiestä omakotitalon muuttoon tarvitaan?", a: "Usein kaksi tai kolme. Kerro talon koko ja suurimmat tavarat, niin suosittelemme sopivaa määrää." },
       ],
       en: [
-        { q: 'How much does a move in Ylöjärvi cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
-        { q: 'Do you move people from Ylöjärvi to other parts of Finland?', a: 'Yes. Longer moves, such as elsewhere in Pirkanmaa or to Helsinki, Jyväskylä or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
-        { q: 'When are you available?', a: 'Every day from 7:00 to 21:00. Book in advance, especially at the end of the month.' },
+        { q: "Do you come to Kuru or Viljakkala?", a: "Yes. Because of the longer drive we recommend a fixed price. Send us the addresses and a list of items." },
+        { q: "How many movers does a house move need?", a: "Often two or three. Tell us the size of the house and the largest items and we suggest a suitable number." },
       ],
     },
   },
@@ -1002,49 +1016,45 @@ export const landingPages: LandingPage[] = [
     area: true,
     navLabel: { fi: 'Muutto Pirkkala', en: 'Moving Pirkkala' },
     title: { fi: 'Muutto Pirkkala – muuttofirma ja kuljetukset Pirkkalassa | MoveX Logistics', en: 'Moving in Pirkkala – Movers & Transport | MoveX Logistics' },
-    description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset Pirkkalassa. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups and junk removal in Pirkkala, Pirkanmaa. Van + driver €50/h incl. VAT. Request a quote.' },
+    description: { fi: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Pirkkalassa. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport and IKEA and Tori.fi pickups in Pirkkala, Pirkanmaa. Van + driver €50/h incl. VAT. Request a quote.' },
     h1: { fi: 'Muutto ja kuljetukset Pirkkalassa', en: 'Moving and transport in Pirkkala' },
-    intro: { fi: 'Muutto ja kuljetus Pirkkalassa: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, huonekalu- ja kodinkonekuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Pirkkala: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home and student moves, furniture and appliance transport, IKEA and Tori.fi pickups and junk removal. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    intro: { fi: "Muutto Pirkkalassa: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto 75 €/h (sis. alv 25,5 %). Palvelemme Naistenmatkalla, Suupalla, Toiviossa, Nuolialassa ja Loukonlahdessa sekä Partolan liikealueella.", en: "Moving in Pirkkala: van and driver €50/h, mover and van €75/h (Finnish VAT 25.5% included). We work in Naistenmatka, Suuppa, Toivio, Nuoliala and Loukonlahti, and in the Partola shopping area." },
     sections: {
       fi: [
-        { heading: 'Palvelut Pirkkalassa', paragraphs: [
-          'Asunto- ja pienmuutot, myös opiskelijamuutot.',
-          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
-          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
-          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen.',
+        { heading: "Kerrostalot ja rivitalot Pirkkalassa", paragraphs: [
+          "Suupan ja Naistenmatkan kerrostaloissa muuton kesto riippuu eniten kerroksesta ja hissistä. Mittaa suurin huonekalu ja hissin ovi etukäteen: jos sohva ei mahdu hissiin, varaamme aikaa portaisiin.",
+          "Rivitalossa tärkeintä on, kuinka lähelle ovea auto pääsee. Kerro pyynnössä, jos pihaan ei saa ajaa.",
         ] },
-        { heading: 'Lähialueen muutot ja kaukomuutot', paragraphs: [
-          'Tampereella ja lähikunnissa voit valita tuntihinnan tai pyytää kiinteän tarjouksen.',
-          'Pidemmät muutot – muualle Pirkanmaalle tai muualle Suomeen, esimerkiksi Helsinkiin, Jyväskylään tai Ouluun – tehdään kiinteällä tarjouksella. Kerro nouto- ja toimitusosoite, muuttopäivä, asunnon koko (m²) tai tavaramäärä, kerrokset ja hissit sekä tarvittavat palvelut, niin lähetämme tarjouksen.',
+        { heading: "Myymälänoudot Partolasta", paragraphs: [
+          "Ostitko huonekalun tai kodinkoneen, joka ei mahdu omaan autoon? Haemme sen myymälästä ja tuomme kotiin. Lähetä tilausnumero, noutoaika ja paketin mitat.",
+        ] },
+        { heading: "Muutto Pirkkalan ja Tampereen välillä", paragraphs: [
+          "Matka Tampereen eteläosiin on lyhyt, joten pieni muutto ehtii usein valmiiksi saman aamupäivän aikana. Kuun vaihteessa kysyntä on suurinta: varaa silloin aika ajoissa tai valitse arkipäivä.",
         ] },
         { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
-        { heading: 'Toiminta-alue', paragraphs: [area.fi] },
       ],
       en: [
-        { heading: 'Services in Pirkkala', paragraphs: [
-          'Apartment and small moves, including student moves.',
-          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
-          'Old furniture taken to the waste station, by the hour or for a fixed price.',
-          'Van and driver, or 1–3 movers for carrying.',
+        { heading: "Flats and terraced houses in Pirkkala", paragraphs: [
+          "In the apartment blocks of Suuppa and Naistenmatka the duration depends mostly on the floor and the lift. Measure your largest piece of furniture and the lift door beforehand: if the sofa does not fit in the lift, we allow time for the stairs.",
+          "For a terraced house, what matters most is how close to the door the van can get. Tell us if driving into the yard is not allowed.",
         ] },
-        { heading: 'Local moves and long-distance moves', paragraphs: [
-          'In Tampere and the nearby municipalities you can choose the hourly rate or ask for a fixed quote.',
-          'Longer moves – elsewhere in Pirkanmaa or elsewhere in Finland, for example to Helsinki, Jyväskylä or Oulu – are priced as a fixed quote. Send the pickup and delivery addresses, the moving date, the size of the home (m²) or the amount of items, floors and lifts, and the services you need, and we send you a quote.',
+        { heading: "Store pickups from Partola", paragraphs: [
+          "Bought furniture or an appliance that does not fit in your car? We collect it from the store and bring it home. Send the order number, pickup time and package measurements.",
+        ] },
+        { heading: "Moving between Pirkkala and Tampere", paragraphs: [
+          "The southern parts of Tampere are close, so a small move is often finished within one morning. Demand is highest around the turn of the month: book early or choose a weekday.",
         ] },
         { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
-        { heading: 'Service area', paragraphs: [area.en] },
       ],
     },
     faq: {
       fi: [
-        { q: 'Paljonko muutto Pirkkalassa maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
-        { q: 'Teettekö muuttoja Pirkkalasta muualle Suomeen?', a: 'Kyllä. Pidemmät muutot, kuten muualle Pirkanmaalle tai Helsinkiin, Jyväskylään tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
-        { q: 'Milloin palvelette?', a: 'Joka päivä klo 7–21. Varaa aika etukäteen, varsinkin kuun lopussa.' },
+        { q: "Haetteko huonekalun myymälästä Partolasta?", a: "Kyllä. Tarvitsemme tilausnumeron, noutoajan ja toimitusosoitteen. Kerro myös, tarvitaanko kantoapua." },
+        { q: "Voiko pienen muuton tilata lyhyellä varoitusajalla?", a: "Usein kyllä, jos auto on vapaana. Kysy WhatsAppilla tai soita." },
       ],
       en: [
-        { q: 'How much does a move in Pirkkala cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
-        { q: 'Do you move people from Pirkkala to other parts of Finland?', a: 'Yes. Longer moves, such as elsewhere in Pirkanmaa or to Helsinki, Jyväskylä or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
-        { q: 'When are you available?', a: 'Every day from 7:00 to 21:00. Book in advance, especially at the end of the month.' },
+        { q: "Do you collect furniture from stores in Partola?", a: "Yes. We need the order number, the pickup time and the delivery address. Tell us too if you need help with carrying." },
+        { q: "Can I book a small move at short notice?", a: "Often yes, if the van is free. Ask on WhatsApp or call us." },
       ],
     },
   },
@@ -1053,49 +1063,45 @@ export const landingPages: LandingPage[] = [
     area: true,
     navLabel: { fi: 'Muutto Lempäälä', en: 'Moving Lempäälä' },
     title: { fi: 'Muutto Lempäälä – muuttofirma ja kuljetukset Lempäälässä | MoveX Logistics', en: 'Moving in Lempäälä – Movers & Transport | MoveX Logistics' },
-    description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset Lempäälässä. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups and junk removal in Lempäälä, Pirkanmaa. Van + driver €50/h incl. VAT. Request a quote.' },
+    description: { fi: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Lempäälässä. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport and IKEA and Tori.fi pickups in Lempäälä, Pirkanmaa. Van + driver €50/h incl. VAT. Request a quote.' },
     h1: { fi: 'Muutto ja kuljetukset Lempäälässä', en: 'Moving and transport in Lempäälä' },
-    intro: { fi: 'Muutto ja kuljetus Lempäälässä: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, huonekalu- ja kodinkonekuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset. Noudamme myös Ideaparkista ostetut huonekalut ja kodinkoneet. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Lempäälä: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home and student moves, furniture and appliance transport, IKEA and Tori.fi pickups and junk removal. We also pick up furniture and appliances bought at Ideapark. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    intro: { fi: "Muutto Lempäälässä: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto 75 €/h (sis. alv 25,5 %). Palvelemme keskustassa, Sääksjärvellä, Kuljussa, Moisiossa ja Hakkarissa.", en: "Moving in Lempäälä: van and driver €50/h, mover and van €75/h (Finnish VAT 25.5% included). We work in the centre, Sääksjärvi, Kulju, Moisio and Hakkari." },
     sections: {
       fi: [
-        { heading: 'Palvelut Lempäälässä', paragraphs: [
-          'Asunto- ja pienmuutot, myös opiskelijamuutot.',
-          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
-          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
-          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen.',
+        { heading: "Lempäälä valtatie 3:n varrella", paragraphs: [
+          "Lempäälä sijaitsee Tampereen ja Helsingin välisen valtatie 3:n varrella. Siksi se sopii hyvin sekä lyhyisiin Tampereen-muuttoihin että pidempiin muuttoihin etelään.",
+          "Jos olet muuttamassa Lempäälästä pääkaupunkiseudulle, kerro myös vaihtoehtoiset päivät. Joustava päivä voi auttaa löytämään edullisemman hinnan.",
         ] },
-        { heading: 'Lähialueen muutot ja kaukomuutot', paragraphs: [
-          'Tampereella ja lähikunnissa voit valita tuntihinnan tai pyytää kiinteän tarjouksen.',
-          'Pidemmät muutot – muualle Pirkanmaalle tai muualle Suomeen, esimerkiksi Helsinkiin, Jyväskylään tai Ouluun – tehdään kiinteällä tarjouksella. Kerro nouto- ja toimitusosoite, muuttopäivä, asunnon koko (m²) tai tavaramäärä, kerrokset ja hissit sekä tarvittavat palvelut, niin lähetämme tarjouksen.',
+        { heading: "Sääksjärvi, Kulju ja Moisio", paragraphs: [
+          "Sääksjärvi on aivan Tampereen rajalla, joten ajoaika jää lyhyeksi. Uusilla pientaloalueilla piha voi olla vielä kesken. Kerro, mihin auton voi pysäköidä ja onko kulkureitti kantava.",
+        ] },
+        { heading: "Huonekalut ja ostokset Ideaparkista", paragraphs: [
+          "Kuljetamme myös Ideaparkista ostetut huonekalut ja muut isot tavarat kotiin. Sovi noutoaika myymälän kanssa ja lähetä meille tilausnumero sekä paketin koko.",
         ] },
         { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
-        { heading: 'Toiminta-alue', paragraphs: [area.fi] },
       ],
       en: [
-        { heading: 'Services in Lempäälä', paragraphs: [
-          'Apartment and small moves, including student moves.',
-          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
-          'Old furniture taken to the waste station, by the hour or for a fixed price.',
-          'Van and driver, or 1–3 movers for carrying.',
+        { heading: "Lempäälä along highway 3", paragraphs: [
+          "Lempäälä lies on highway 3 between Tampere and Helsinki. That makes it convenient both for short moves to Tampere and for longer moves south.",
+          "If you are moving from Lempäälä to the Helsinki region, tell us your alternative dates too. A flexible date can help us find a lower price.",
         ] },
-        { heading: 'Local moves and long-distance moves', paragraphs: [
-          'In Tampere and the nearby municipalities you can choose the hourly rate or ask for a fixed quote.',
-          'Longer moves – elsewhere in Pirkanmaa or elsewhere in Finland, for example to Helsinki, Jyväskylä or Oulu – are priced as a fixed quote. Send the pickup and delivery addresses, the moving date, the size of the home (m²) or the amount of items, floors and lifts, and the services you need, and we send you a quote.',
+        { heading: "Sääksjärvi, Kulju and Moisio", paragraphs: [
+          "Sääksjärvi is right on the Tampere border, so the driving time stays short. In new housing areas the yard may still be unfinished. Tell us where the van can park and whether the path is firm enough.",
+        ] },
+        { heading: "Furniture and purchases from Ideapark", paragraphs: [
+          "We also bring home furniture and other large items bought at Ideapark. Agree the pickup time with the store and send us the order number and package size.",
         ] },
         { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
-        { heading: 'Service area', paragraphs: [area.en] },
       ],
     },
     faq: {
       fi: [
-        { q: 'Paljonko muutto Lempäälässä maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
-        { q: 'Teettekö muuttoja Lempäälästä muualle Suomeen?', a: 'Kyllä. Pidemmät muutot, kuten muualle Pirkanmaalle tai Helsinkiin, Jyväskylään tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
-        { q: 'Milloin palvelette?', a: 'Joka päivä klo 7–21. Varaa aika etukäteen, varsinkin kuun lopussa.' },
+        { q: "Teettekö muuttoja Lempäälästä Helsinkiin?", a: "Kyllä, kiinteällä hinnalla. Lähetä osoitteet, päivä, asunnon koko sekä kerrokset ja hissit." },
+        { q: "Koskeeko tuntihinta myös Sääksjärveä ja Kuljua?", a: "Kyllä. Tuntihinta on voimassa koko Lempäälässä paikallisissa muutoissa." },
       ],
       en: [
-        { q: 'How much does a move in Lempäälä cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
-        { q: 'Do you move people from Lempäälä to other parts of Finland?', a: 'Yes. Longer moves, such as elsewhere in Pirkanmaa or to Helsinki, Jyväskylä or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
-        { q: 'When are you available?', a: 'Every day from 7:00 to 21:00. Book in advance, especially at the end of the month.' },
+        { q: "Do you move people from Lempäälä to Helsinki?", a: "Yes, at a fixed price. Send the addresses, the date, the size of the home, and the floors and lifts." },
+        { q: "Does the hourly rate also apply in Sääksjärvi and Kulju?", a: "Yes. The hourly rate applies to local moves throughout Lempäälä." },
       ],
     },
   },
@@ -1104,49 +1110,43 @@ export const landingPages: LandingPage[] = [
     area: true,
     navLabel: { fi: 'Muutto Kangasala', en: 'Moving Kangasala' },
     title: { fi: 'Muutto Kangasala – muuttofirma ja kuljetukset Kangasalla | MoveX Logistics', en: 'Moving in Kangasala – Movers & Transport | MoveX Logistics' },
-    description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset Kangasalla. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups and junk removal in Kangasala, Pirkanmaa. Van + driver €50/h incl. VAT. Request a quote.' },
+    description: { fi: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Kangasalla. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport and IKEA and Tori.fi pickups in Kangasala, Pirkanmaa. Van + driver €50/h incl. VAT. Request a quote.' },
     h1: { fi: 'Muutto ja kuljetukset Kangasalla', en: 'Moving and transport in Kangasala' },
-    intro: { fi: 'Muutto ja kuljetus Kangasalla: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, huonekalu- ja kodinkonekuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Kangasala: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home and student moves, furniture and appliance transport, IKEA and Tori.fi pickups and junk removal. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    intro: { fi: "Muutto Kangasalla: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto 75 €/h (sis. alv 25,5 %). Palvelemme Suoramalla, Vatialassa, Lentolassa, Pikkolassa ja Ruutanassa sekä Sahalahdella ja Kuhmalahdella.", en: "Moving in Kangasala: van and driver €50/h, mover and van €75/h (Finnish VAT 25.5% included). We work in Suorama, Vatiala, Lentola, Pikkola and Ruutana, and in Sahalahti and Kuhmalahti." },
     sections: {
       fi: [
-        { heading: 'Palvelut Kangasalla', paragraphs: [
-          'Asunto- ja pienmuutot, myös opiskelijamuutot.',
-          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
-          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
-          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen.',
+        { heading: "Vatialasta Kuhmalahdelle – etäisyydet vaihtelevat", paragraphs: [
+          "Vatiala ja Suorama ovat lähellä Tampereen rajaa, kun taas Sahalahdelle ja Kuhmalahdelle ajetaan pidempään. Lähialueella tuntihinta on yleensä selkein. Kauempana sijaitseviin osoitteisiin kannattaa pyytää kiinteä hinta.",
         ] },
-        { heading: 'Lähialueen muutot ja kaukomuutot', paragraphs: [
-          'Tampereella ja lähikunnissa voit valita tuntihinnan tai pyytää kiinteän tarjouksen.',
-          'Pidemmät muutot – muualle Pirkanmaalle tai muualle Suomeen, esimerkiksi Helsinkiin, Jyväskylään tai Ouluun – tehdään kiinteällä tarjouksella. Kerro nouto- ja toimitusosoite, muuttopäivä, asunnon koko (m²) tai tavaramäärä, kerrokset ja hissit sekä tarvittavat palvelut, niin lähetämme tarjouksen.',
+        { heading: "Mökkikuljetukset ja kesäkalusteet", paragraphs: [
+          "Viemme huonekaluja ja kodinkoneita myös mökille. Tarkista etukäteen, että pakettiauto mahtuu mökkitielle ja pääsee kääntymään. Lähetä karttalinkki, jos osoite ei löydy navigaattorista.",
+        ] },
+        { heading: "Muutto pienempään kotiin", paragraphs: [
+          "Kun omakotitalosta muutetaan kerrostaloon, kaikki ei mahdu uuteen kotiin. Merkitse mukaan lähtevät tavarat esimerkiksi teipillä ennen muuttopäivää. Samalla kerralla voimme viedä osan tavaroista sukulaiselle tai varastoon.",
         ] },
         { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
-        { heading: 'Toiminta-alue', paragraphs: [area.fi] },
       ],
       en: [
-        { heading: 'Services in Kangasala', paragraphs: [
-          'Apartment and small moves, including student moves.',
-          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
-          'Old furniture taken to the waste station, by the hour or for a fixed price.',
-          'Van and driver, or 1–3 movers for carrying.',
+        { heading: "From Vatiala to Kuhmalahti – distances vary", paragraphs: [
+          "Vatiala and Suorama are close to the Tampere border, while Sahalahti and Kuhmalahti are a longer drive. Nearby, the hourly rate is usually the clearest choice. For addresses further out, ask for a fixed price.",
         ] },
-        { heading: 'Local moves and long-distance moves', paragraphs: [
-          'In Tampere and the nearby municipalities you can choose the hourly rate or ask for a fixed quote.',
-          'Longer moves – elsewhere in Pirkanmaa or elsewhere in Finland, for example to Helsinki, Jyväskylä or Oulu – are priced as a fixed quote. Send the pickup and delivery addresses, the moving date, the size of the home (m²) or the amount of items, floors and lifts, and the services you need, and we send you a quote.',
+        { heading: "Summer cottage transports", paragraphs: [
+          "We also take furniture and appliances to summer cottages. Check beforehand that a van fits on the cottage road and can turn around. Send a map link if the address does not show up in navigation.",
+        ] },
+        { heading: "Moving to a smaller home", paragraphs: [
+          "When you move from a house to a flat, not everything fits. Mark the things that are coming along, for example with tape, before the moving day. On the same trip we can take some items to a relative or to storage.",
         ] },
         { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
-        { heading: 'Service area', paragraphs: [area.en] },
       ],
     },
     faq: {
       fi: [
-        { q: 'Paljonko muutto Kangasalla maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
-        { q: 'Teettekö muuttoja Kangasalta muualle Suomeen?', a: 'Kyllä. Pidemmät muutot, kuten muualle Pirkanmaalle tai Helsinkiin, Jyväskylään tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
-        { q: 'Milloin palvelette?', a: 'Joka päivä klo 7–21. Varaa aika etukäteen, varsinkin kuun lopussa.' },
+        { q: "Kuljetatteko huonekaluja mökille Kangasalle?", a: "Kyllä. Kerro tien kunto, viimeinen ajettava kohta ja kantomatka rantaan tai ovelle." },
+        { q: "Voiko samassa muutossa olla kaksi purkupaikkaa?", a: "Kyllä. Ilmoita molemmat osoitteet pyynnössä, niin huomioimme ne ajassa ja hinnassa." },
       ],
       en: [
-        { q: 'How much does a move in Kangasala cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
-        { q: 'Do you move people from Kangasala to other parts of Finland?', a: 'Yes. Longer moves, such as elsewhere in Pirkanmaa or to Helsinki, Jyväskylä or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
-        { q: 'When are you available?', a: 'Every day from 7:00 to 21:00. Book in advance, especially at the end of the month.' },
+        { q: "Do you deliver furniture to cottages in Kangasala?", a: "Yes. Tell us the condition of the road, the last point we can drive to and the carrying distance." },
+        { q: "Can one move have two delivery addresses?", a: "Yes. Give both addresses in your request and we include them in the time and price." },
       ],
     },
   },
@@ -1155,49 +1155,45 @@ export const landingPages: LandingPage[] = [
     area: true,
     navLabel: { fi: 'Muutto Hervanta', en: 'Moving Hervanta' },
     title: { fi: 'Muutto Hervanta – muuttofirma ja kuljetukset Hervannassa | MoveX Logistics', en: 'Moving in Hervanta – Movers & Transport | MoveX Logistics' },
-    description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset Hervannassa. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups and junk removal in Hervanta, Tampere. Van + driver €50/h incl. VAT. Request a quote.' },
+    description: { fi: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Hervannassa. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.', en: 'Moves, furniture transport and IKEA and Tori.fi pickups in Hervanta, Tampere. Van + driver €50/h incl. VAT. Request a quote.' },
     h1: { fi: 'Muutto ja kuljetukset Hervannassa', en: 'Moving and transport in Hervanta' },
-    intro: { fi: 'Muutto ja kuljetus Hervannassa: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, huonekalu- ja kodinkonekuljetukset, IKEA- ja Tori.fi-noudot sekä kaatopaikkakuljetukset. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Hervanta: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home and student moves, furniture and appliance transport, IKEA and Tori.fi pickups and junk removal. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    intro: { fi: "Muutto Hervannassa: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto 75 €/h (sis. alv 25,5 %). Hoidamme yksiöt, soluhuoneet ja perheasunnot Hervannassa sekä muutot Vuorekseen, Hallilaan ja Lukonmäkeen.", en: "Moving in Hervanta: van and driver €50/h, mover and van €75/h (Finnish VAT 25.5% included). We move studios, shared-flat rooms and family homes in Hervanta, and to and from Vuores, Hallila and Lukonmäki." },
     sections: {
       fi: [
-        { heading: 'Palvelut Hervannassa', paragraphs: [
-          'Asunto- ja pienmuutot, myös opiskelijamuutot.',
-          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
-          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
-          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen.',
+        { heading: "Opiskelijan muutto Hervannassa", paragraphs: [
+          "Hervannassa on yliopiston kampus ja paljon opiskelija-asuntoja. Soluhuoneen tai yksiön tavarat mahtuvat yleensä yhteen kuormaan. Jos kaverit auttavat kantamisessa, edullisin valinta on pakettiauto ja kuljettaja.",
+          "Tarkista vuokranantajalta, milloin saat uuden asunnon avaimet. Jos avaimet saa vasta puoliltapäivin, sovitaan nouto niin, ettei autoa tarvitse odotuttaa.",
         ] },
-        { heading: 'Lähialueen muutot ja kaukomuutot', paragraphs: [
-          'Tampereella ja lähikunnissa voit valita tuntihinnan tai pyytää kiinteän tarjouksen.',
-          'Pidemmät muutot – muualle Pirkanmaalle tai muualle Suomeen, esimerkiksi Helsinkiin, Jyväskylään tai Ouluun – tehdään kiinteällä tarjouksella. Kerro nouto- ja toimitusosoite, muuttopäivä, asunnon koko (m²) tai tavaramäärä, kerrokset ja hissit sekä tarvittavat palvelut, niin lähetämme tarjouksen.',
+        { heading: "Kerrostalot, hissit ja pysäköinti", paragraphs: [
+          "Hervanta on kerrostaloaluetta, joten hissi ratkaisee paljon. Kysy huoltoyhtiöltä, saako auton ajaa ulko-ovelle ja voiko hissin varata muuton ajaksi. Pidä käytävä vapaana, niin kantaminen sujuu nopeammin.",
+        ] },
+        { heading: "Tori-noudot ja yksittäiset tavarat", paragraphs: [
+          "Ostitko käytetyn sohvan, sängyn tai pesukoneen? Haemme sen myyjältä ja tuomme Hervantaan. Kerro, onko myyjä apuna kantamassa vai otammeko muuttomiehen mukaan.",
         ] },
         { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
-        { heading: 'Toiminta-alue', paragraphs: [area.fi] },
       ],
       en: [
-        { heading: 'Services in Hervanta', paragraphs: [
-          'Apartment and small moves, including student moves.',
-          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
-          'Old furniture taken to the waste station, by the hour or for a fixed price.',
-          'Van and driver, or 1–3 movers for carrying.',
+        { heading: "Student moves in Hervanta", paragraphs: [
+          "Hervanta has a university campus and a lot of student housing. The contents of a shared-flat room or a studio usually fit in one load. If your friends help with carrying, a van and driver is the cheapest choice.",
+          "Check with your landlord when you get the keys to the new flat. If the keys are only available at noon, we plan the pickup so the van does not have to wait.",
         ] },
-        { heading: 'Local moves and long-distance moves', paragraphs: [
-          'In Tampere and the nearby municipalities you can choose the hourly rate or ask for a fixed quote.',
-          'Longer moves – elsewhere in Pirkanmaa or elsewhere in Finland, for example to Helsinki, Jyväskylä or Oulu – are priced as a fixed quote. Send the pickup and delivery addresses, the moving date, the size of the home (m²) or the amount of items, floors and lifts, and the services you need, and we send you a quote.',
+        { heading: "Apartment blocks, lifts and parking", paragraphs: [
+          "Hervanta is mostly apartment blocks, so the lift makes a big difference. Ask the maintenance company whether the van may drive up to the door and whether the lift can be reserved. Keep the hallway clear and the carrying goes faster.",
+        ] },
+        { heading: "Tori pickups and single items", paragraphs: [
+          "Bought a used sofa, bed or washing machine? We collect it from the seller and bring it to Hervanta. Tell us whether the seller helps with carrying or whether we should bring a mover.",
         ] },
         { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
-        { heading: 'Service area', paragraphs: [area.en] },
       ],
     },
     faq: {
       fi: [
-        { q: 'Paljonko muutto Hervannassa maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h, 2 muuttomiestä + auto 100 €/h ja 3 muuttomiestä + auto 125 €/h (sis. alv 25,5 %). Voit myös pyytää kiinteän hinnan.' },
-        { q: 'Teettekö muuttoja Hervannasta muualle Suomeen?', a: 'Kyllä. Pidemmät muutot, kuten muualle Pirkanmaalle tai Helsinkiin, Jyväskylään tai Ouluun, tehdään kiinteällä tarjouksella. Kerro osoitteet, muuttopäivä, asunnon koko tai tavaramäärä ja tarvittavat palvelut.' },
-        { q: 'Milloin palvelette?', a: 'Joka päivä klo 7–21. Varaa aika etukäteen, varsinkin kuun lopussa.' },
+        { q: "Paljonko opiskelijan muutto Hervannassa maksaa?", a: "Pakettiauto ja kuljettaja maksaa 50 €/h ja muuttomies autolla 75 €/h (sis. alv 25,5 %). Vähimmäisaika on yksi tunti, minkä jälkeen laskutamme puolen tunnin jaksoissa." },
+        { q: "Palveletteko englanniksi?", a: "Kyllä. Voit tehdä varauksen ja viestitellä kanssamme suomeksi tai englanniksi." },
       ],
       en: [
-        { q: 'How much does a move in Hervanta cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour, 2 movers + van €100/hour and 3 movers + van €125/hour (Finnish VAT 25.5% included). You can also ask for a fixed price.' },
-        { q: 'Do you move people from Hervanta to other parts of Finland?', a: 'Yes. Longer moves, such as elsewhere in Pirkanmaa or to Helsinki, Jyväskylä or Oulu, are priced as a fixed quote. Send the addresses, the moving date, the size of the home or the amount of items and the services you need.' },
-        { q: 'When are you available?', a: 'Every day from 7:00 to 21:00. Book in advance, especially at the end of the month.' },
+        { q: "How much does a student move in Hervanta cost?", a: "A van and driver costs €50/h and a mover with a van €75/h (Finnish VAT 25.5% included). The minimum is one hour, after which we bill in half-hour steps." },
+        { q: "Do you serve customers in English?", a: "Yes. You can book and message us in English or Finnish." },
       ],
     },
   },
@@ -1316,17 +1312,19 @@ export const landingPages: LandingPage[] = [
     title: {"fi": "Muutto Tampere–Helsinki – muuttopalvelu kiinteällä hinnalla | MoveX Logistics", "en": "Moving Tampere–Helsinki – Fixed-Price Moving Service | MoveX Logistics"},
     description: {"fi": "Muutto Tampereelta Helsinkiin tai Helsingistä Tampereelle kiinteällä hinnalla. Pakettiauto, kuljettaja ja tarvittaessa muuttomiehet. Pyydä tarjous – vastaamme yleensä samana päivänä.", "en": "Moving from Tampere to Helsinki or from Helsinki to Tampere at a fixed price. Van, driver and movers if needed. Request a quote – we usually reply the same day."},
     h1: {"fi": "Muutto Tampere–Helsinki", "en": "Moving between Tampere and Helsinki"},
-    intro: {"fi": "Muutatko Tampereelta Helsinkiin tai Helsingistä Tampereelle? Matkaa on noin 180 km suuntaansa, ja ajoon kuluu noin noin 2 tuntia. Teemme kaukomuutot aina kiinteällä hinnalla, joten tiedät kokonaishinnan etukäteen – ei yllätyksiä tuntien tai kilometrien kanssa.", "en": "Moving from Tampere to Helsinki or from Helsinki to Tampere? The distance is about 180 km one way and the drive takes about 2 hours. Long-distance moves are always priced as a fixed price, so you know the total in advance – no surprises with hours or kilometres."},
+    intro: {"fi": "Muutatko Tampereelta Helsinkiin tai Helsingistä Tampereelle? Matkaa on noin 180 km suuntaansa, ja ajoon kuluu noin 2 tuntia. Teemme kaukomuutot aina kiinteällä hinnalla, joten tiedät kokonaishinnan etukäteen – ei yllätyksiä tuntien tai kilometrien kanssa.", "en": "Moving from Tampere to Helsinki or from Helsinki to Tampere? The distance is about 180 km one way and the drive takes about 2 hours. Long-distance moves are always priced as a fixed price, so you know the total in advance – no surprises with hours or kilometres."},
     sections: {
       fi: [
         { heading: "Mitä hintaan sisältyy?", paragraphs: ["Pakettiauto ja kuljettaja koko matkalle sekä ajo- ja polttoainekulut.", "Kantoapu valintasi mukaan: pelkkä kuljettaja tai 1–3 muuttomiestä.", "Kuorman suojaus ja sidonta. Hinta sisältää alv 25,5 %."] },
         { heading: "Mistä hinta muodostuu?", paragraphs: ["Tavaramäärä (asunnon koko tai lista isoista tavaroista) ja se, mahtuuko kaikki yhteen kuormaan.", "Kerrokset, hissit ja kantomatkat molemmissa päissä.", "Tarvittavien muuttomiesten määrä ja muuttopäivä."] },
+        { heading: "Paluukuorma voi laskea hintaa", paragraphs: ["Jos automme ajaa jo samaa reittiä, voimme ottaa tavarasi paluukuormaan edullisemmin kuin erikseen ajettavalla matkalla. Tämä sopii hyvin yksittäisille huonekaluille ja pienille muutoille.", "Kerro tarjouspyynnössä kaikki sinulle sopivat päivät. Mitä joustavampi aikataulu, sitä helpommin löydämme sopivan kuorman. Paluukuorma riippuu ajoistamme, joten vahvistamme sen aina erikseen."] },
         { heading: "Pyydä tarjous", paragraphs: ["Lähetä lähtö- ja määräosoite, muuttopäivä, asunnon koko tai tavaralista sekä tieto kerroksista ja hisseistä. Lähetämme kiinteän hinnan yleensä samana päivänä."] },
         { heading: 'Toiminta-alue', paragraphs: [area.fi] },
       ],
       en: [
         { heading: "What does the price include?", paragraphs: ["Van and driver for the whole trip, plus driving and fuel costs.", "Carrying help as you choose: just the driver or 1–3 movers.", "Load protection and strapping. The price includes Finnish VAT 25.5%."] },
         { heading: "What affects the price?", paragraphs: ["Amount of items (size of the home or list of large items) and whether everything fits in one load.", "Floors, lifts and carrying distances at both ends.", "Number of movers needed and the moving date."] },
+        { heading: "A return load can lower the price", paragraphs: ["If our van is already driving the same route, we can take your things as a return load for less than a separate trip. This works well for single pieces of furniture and small moves.", "Tell us every date that suits you. The more flexible you are, the easier it is to find a matching load. Return loads depend on our schedule, so we always confirm them separately."] },
         { heading: "Request a quote", paragraphs: ["Send the pickup and delivery addresses, moving date, home size or item list, and floors and lifts. We usually send a fixed price the same day."] },
         { heading: 'Service area', paragraphs: [area.en] },
       ],
@@ -1343,7 +1341,7 @@ export const landingPages: LandingPage[] = [
     title: {"fi": "Muutto Tampere–Turku – muuttopalvelu kiinteällä hinnalla | MoveX Logistics", "en": "Moving Tampere–Turku – Fixed-Price Moving Service | MoveX Logistics"},
     description: {"fi": "Muutto Tampereelta Turkuun tai Turusta Tampereelle kiinteällä hinnalla. Pakettiauto, kuljettaja ja tarvittaessa muuttomiehet. Pyydä tarjous – vastaamme yleensä samana päivänä.", "en": "Moving from Tampere to Turku or from Turku to Tampere at a fixed price. Van, driver and movers if needed. Request a quote – we usually reply the same day."},
     h1: {"fi": "Muutto Tampere–Turku", "en": "Moving between Tampere and Turku"},
-    intro: {"fi": "Muutatko Tampereelta Turkuun tai Turusta Tampereelle? Matkaa on noin 160 km suuntaansa, ja ajoon kuluu noin noin 2 tuntia. Teemme kaukomuutot aina kiinteällä hinnalla, joten tiedät kokonaishinnan etukäteen – ei yllätyksiä tuntien tai kilometrien kanssa.", "en": "Moving from Tampere to Turku or from Turku to Tampere? The distance is about 160 km one way and the drive takes about 2 hours. Long-distance moves are always priced as a fixed price, so you know the total in advance – no surprises with hours or kilometres."},
+    intro: {"fi": "Muutatko Tampereelta Turkuun tai Turusta Tampereelle? Matkaa on noin 160 km suuntaansa, ja ajoon kuluu noin 2 tuntia. Teemme kaukomuutot aina kiinteällä hinnalla, joten tiedät kokonaishinnan etukäteen – ei yllätyksiä tuntien tai kilometrien kanssa.", "en": "Moving from Tampere to Turku or from Turku to Tampere? The distance is about 160 km one way and the drive takes about 2 hours. Long-distance moves are always priced as a fixed price, so you know the total in advance – no surprises with hours or kilometres."},
     sections: {
       fi: [
         { heading: "Mitä hintaan sisältyy?", paragraphs: ["Pakettiauto ja kuljettaja koko matkalle sekä ajo- ja polttoainekulut.", "Kantoapu valintasi mukaan: pelkkä kuljettaja tai 1–3 muuttomiestä.", "Kuorman suojaus ja sidonta. Hinta sisältää alv 25,5 %."] },

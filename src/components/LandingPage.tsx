@@ -3,6 +3,7 @@ import { ArrowRight, MessageCircle, Phone } from 'lucide-react';
 import { getWhatsAppLink, useLanguage } from '@/i18n/LanguageContext';
 import { COMPANY } from '@/i18n/translations';
 import { landingPages, getLocalizedPath, type LandingPage as LandingPageData } from '@/i18n/landing';
+import { REVIEWS, REVIEWS_URL } from '@/lib/reviews';
 import { setHreflangLinks } from '@/lib/seo';
 
 const origin = 'https://movexlogistics.fi';
@@ -90,6 +91,18 @@ export default function LandingPage({ page }: { page: LandingPageData }) {
             <Phone className="h-4 w-4" /> {COMPANY.phone}
           </a>
         </div>
+        <section aria-labelledby="customer-reviews" className="mt-10 rounded-2xl bg-white p-5 ring-1 ring-slate-200 sm:p-6">
+          <h2 id="customer-reviews" className="text-lg font-bold text-slate-900">{lang === 'fi' ? 'Asiakkaiden sanoin' : 'What customers say'}</h2>
+          <div className="mt-3 grid gap-4 sm:grid-cols-3">
+            {REVIEWS.slice(0, 3).map(([quote, who]) => (
+              <blockquote key={who} className="text-base leading-relaxed text-slate-700">“{quote}”<cite className="mt-1 block text-sm not-italic text-slate-600">{who}</cite></blockquote>
+            ))}
+          </div>
+          <p className="mt-4 text-sm text-slate-600">
+            {lang === 'fi' ? 'Poimintoja Google-arvosteluistamme. Emme ole erikseen varmistaneet arvostelijoita. ' : 'Excerpts from our Google reviews. We have not separately verified the reviewers. '}
+            <a href={REVIEWS_URL} target="_blank" rel="noopener noreferrer" className={textLinkClass}>{lang === 'fi' ? 'Lue kaikki arvostelut' : 'Read all reviews'}</a>
+          </p>
+        </section>
         <div className="mt-10 space-y-9">
           {page.sections[lang].map((s) => (
             <section key={s.heading}>

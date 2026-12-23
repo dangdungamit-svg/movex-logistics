@@ -6,6 +6,7 @@ import { supabase } from '@/lib/supabase';
 import { trackContactConversion } from '@/lib/analytics';
 import IntroSplash from '@/components/IntroSplash';
 import SmartBooking, { FIXED, PACKS, type L, type Preset } from '@/components/SmartBooking';
+import { REVIEWS, REVIEWS_URL } from '@/lib/reviews';
 import '@/smart.css';
 
 type Q = [string, string, string, string];
@@ -25,15 +26,6 @@ const PHOTOS = [
 ];
 
 const AREAS = ['Tampere', 'Hervanta', 'Pirkkala', 'Nokia', 'Ylöjärvi', 'Lempäälä', 'Kangasala', 'Helsinki', 'Espoo', 'Vantaa'];
-
-const REVIEWS_URL = 'https://www.google.com/maps/search/?api=1&query=MoveX+Logistics+Tampere';
-// Short excerpts in the customers' own words, read on Google 22.12.2026.
-const REVIEWS = [
-  ['Todella nopea ja ystävällinen palvelu.', 'Seppo T.'],
-  ['Muutto sujui nopeasti, helposti ja luotettavasti.', 'Monika D.'],
-  ['Loistava ja edullinen muuttofirma Tampereella.', 'Noor A.'],
-  ['Very friendly and affordable service', 'Kapil B.'],
-];
 
 const LOC = ['Tampere', 'Helsinki', 'Espoo', 'Vantaa'];
 
