@@ -65,7 +65,7 @@ export default function HomePage() {
     <div className="mx" id="home">
       <IntroSplash />
       <header className="mx-head"><div className="mx-wrap">
-        <a className="mx-logo" href="#home"><span>Move<b>X</b> Logistics</span></a>
+        <a className="mx-logo" translate="no" href="#home"><span>Move<b>X</b> Logistics</span></a>
         <nav className="mx-headlinks" aria-label={t('Päävalikko', 'Main menu')}>
           <a href="#pricing">{t('Hinnat', 'Prices')}</a>
           <a href="#how-it-works">{t('Näin toimii', 'How it works')}</a>
@@ -73,8 +73,8 @@ export default function HomePage() {
           <a href={fi ? '/blog' : '/en/blog/'}>{t('Blogi', 'Blog')}</a>
         </nav>
         <div className="mx-lang" role="group" aria-label={t('Kieli', 'Language')}>
-          <button type="button" className={fi ? 'on' : ''} aria-pressed={fi} onClick={() => setLang('fi')}>FI</button>
-          <button type="button" className={!fi ? 'on' : ''} aria-pressed={!fi} onClick={() => setLang('en')}>EN</button>
+          <button type="button" translate="no" className={fi ? 'on' : ''} aria-pressed={fi} onClick={() => setLang('fi')}>FI</button>
+          <button type="button" translate="no" className={!fi ? 'on' : ''} aria-pressed={!fi} onClick={() => setLang('en')}>EN</button>
         </div>
         <button type="button" className="mx-btn mx-or mx-hq" onClick={() => start()}>{t('Varaa muutto', 'Book a move')}</button>
       </div></header>

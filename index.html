@@ -32,6 +32,28 @@
         document.querySelector('link[rel="canonical"]')?.remove();
       }
     </script>
+    <script>
+      // Browser auto-translation (Google Translate) turns the Finnish page into poor English.
+      // When it targets English, open our own English page instead. Search bots never trigger this.
+      (function () {
+        var root = document.documentElement, done = false, typed = false;
+        if (/^\/(en|admin)(\/|$)/.test(location.pathname) || /translate\.goog$/.test(location.hostname)) return;
+        function check() {
+          if (done || typed || !/\btranslated-(ltr|rtl)\b/.test(root.className)) return;
+          var target = (root.lang || '').toLowerCase();
+          if (target === 'fi') target = (navigator.language || '').toLowerCase();
+          if (!/^en\b/.test(target)) return;
+          var link = document.querySelector('link[rel="alternate"][hreflang="en-FI"]');
+          if (!link) return;
+          done = true;
+          location.replace(new URL(link.href).pathname + location.search + location.hash);
+        }
+        // Never throw away something the customer has already typed.
+        document.addEventListener('input', function () { typed = true; }, true);
+        new MutationObserver(function () { setTimeout(check, 150); })
+          .observe(root, { attributes: true, attributeFilter: ['class', 'lang'] });
+      })();
+    </script>
     <meta name="google-site-verification" content="_OucirybdLMr57Jb52wkQC5Nnnl58NAlcwNUkJTN3nQ" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

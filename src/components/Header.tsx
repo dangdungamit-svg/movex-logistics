@@ -88,8 +88,8 @@ export default function Header({ overlay = false }: { overlay?: boolean }) {
 
           <div className="flex items-center gap-2 sm:gap-3">
             <div className="flex items-center rounded-lg bg-white/10 p-0.5">
-              <button onClick={() => setLang('fi')} className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${lang === 'fi' ? 'bg-brand-600 text-white' : 'text-slate-300 hover:text-white'}`}>FI</button>
-              <button onClick={() => setLang('en')} className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${lang === 'en' ? 'bg-brand-600 text-white' : 'text-slate-300 hover:text-white'}`}>EN</button>
+              <button translate="no" onClick={() => setLang('fi')} className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${lang === 'fi' ? 'bg-brand-600 text-white' : 'text-slate-300 hover:text-white'}`}>FI</button>
+              <button translate="no" onClick={() => setLang('en')} className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${lang === 'en' ? 'bg-brand-600 text-white' : 'text-slate-300 hover:text-white'}`}>EN</button>
             </div>
 
             <a href={COMPANY.phoneHref} className="hidden items-center gap-1.5 text-sm font-medium text-slate-300 transition-colors hover:text-white xl:flex">
