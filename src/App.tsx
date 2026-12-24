@@ -12,8 +12,8 @@ import { setHreflangLinks } from '@/lib/seo';
 
 function setHomepageMetadata(lang: 'fi' | 'en') {
   const title = lang === 'fi'
-    ? 'Muutto ja kuljetus Tampere, Helsinki, Espoo, Vantaa | MoveX Logistics'
-    : 'Moving & Transport in Tampere, Helsinki, Espoo, Vantaa | MoveX Logistics';
+    ? 'Muutto ja kuljetus Tampere, Helsinki, Espoo, Vantaa | MoveX'
+    : 'Moving & Transport in Tampere, Helsinki, Espoo, Vantaa | MoveX';
   const description = lang === 'fi'
     ? 'Muutto- ja kuljetuspalvelut Tampereella, Pirkanmaalla ja pääkaupunkiseudulla. Selkeät hinnat alkaen 50 €/h (sis. alv 25,5 %). Pyydä tarjous MoveX Logisticsilta.'
     : 'Moving and transport services in Tampere, Pirkanmaa and the Helsinki area, Finland. Clear hourly prices from €50 including Finnish VAT. Request a quote.';

@@ -70,7 +70,7 @@ export default function HomePage() {
           <a href="#pricing">{t('Hinnat', 'Prices')}</a>
           <a href="#how-it-works">{t('Näin toimii', 'How it works')}</a>
           <a href="#faq">{t('UKK', 'FAQ')}</a>
-          <a href={fi ? '/blog' : '/en/blog/'}>{t('Blogi', 'Blog')}</a>
+          <a href={fi ? '/blog/' : '/en/blog/'}>{t('Blogi', 'Blog')}</a>
         </nav>
         <div className="mx-lang" role="group" aria-label={t('Kieli', 'Language')}>
           <button type="button" translate="no" className={fi ? 'on' : ''} aria-pressed={fi} onClick={() => setLang('fi')}>FI</button>

@@ -26,7 +26,7 @@ const navLinks = [
   { key: 'services', href: '/#services' },
   { key: 'pricing', href: '/#pricing' },
   { key: 'faq', href: '/#faq' },
-  { key: 'blog', href: '/blog' },
+  { key: 'blog', href: '/blog/' },
   { key: 'contact', href: '/#contact' },
 ];
 
@@ -91,7 +91,7 @@ export default function Footer() {
               {navLinks.map((link) => (
                 <li key={link.href}>
                   <a
-                    href={link.href}
+                    href={lang === 'en' ? `/en${link.href}` : link.href}
                     className="transition-colors hover:text-white"
                   >
                     {t.nav[link.key as keyof typeof t.nav]}

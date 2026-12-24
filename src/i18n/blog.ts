@@ -8,6 +8,8 @@ export type BlogArticle = {
   published: boolean;
   category: { fi: string; en: string };
   title: { fi: string; en: string };
+  /** Browser/Google title, max 65 characters. The page heading uses `title`. */
+  seoTitle: { fi: string; en: string };
   excerpt: { fi: string; en: string };
   readTime: { fi: string; en: string };
   sections: {
@@ -20,6 +22,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: 'muutto-tampereella-tarkistuslista',
     published: true,
+    seoTitle: {
+      fi: 'Muutto Tampereella: käytännöllinen tarkistuslista | MoveX',
+      en: 'Moving in Tampere: a practical checklist | MoveX Logistics',
+    },
     category: { fi: 'Muutto-opas', en: 'Moving guide' },
     title: {
       fi: 'Muutto Tampereella: käytännöllinen tarkistuslista',
@@ -98,21 +104,52 @@ export const blogArticles: BlogArticle[] = [
       ],
       en: [
         {
-          heading: 'Start with the schedule',
+          heading: 'Plan the schedule before moving day',
           paragraphs: [
-            'Put the moving date, key handover and any lift reservations in one plan. Once the schedule is clear, it is easier to estimate the transport and carrying help you need.',
+            'The schedule is a good place to start. Put the moving date, the key handover and any lift or yard reservations in one plan. In many Tampere apartment buildings the lift needs to be reserved for a move, and housing companies can have their own rules about moving hours.',
+            'Once the schedule is clear, it is easier to estimate the transport and carrying help you need. Update the plan if something changes at the pickup or delivery address.',
           ],
         },
         {
-          heading: 'Estimate your goods and carrying needs',
+          heading: 'Estimate your goods and furniture',
           paragraphs: [
-            'List large furniture, appliances and items that need special handling. Also mention the floor, lift and access conditions so the transport can be planned around the job.',
+            'List large furniture, appliances and items that need special handling. Write down the sofa, bed, tables, fridge and washing machine separately, because they affect both the transport and the carrying work.',
+            'Estimate the total amount as well: is it one room, a whole apartment or just a few large items? You will also see what you could recycle, sell or give away before the move.',
+          ],
+        },
+        {
+          heading: 'Pack and protect your belongings',
+          paragraphs: [
+            'Pack your things in sturdy boxes or bags and label them by room. Protect fragile items with bubble wrap or soft material. Keep valuables and important papers with you during the move.',
+            'If you would like the movers to pack or unpack for you, mention it in your quote request.',
+          ],
+        },
+        {
+          heading: 'Check the floor, lift, parking and entrance',
+          paragraphs: [
+            'Tell us about both addresses: the floor, whether there is a lift, the number of stairs and any tight corners. Parking can be limited in the centre of Tampere, so also mention whether there is a loading spot close to the entrance.',
+            'These details affect the carrying route and how long the work takes. The more precisely you describe the access, the more accurate the estimate will be.',
           ],
         },
         {
           heading: 'Choose the right moving service',
           paragraphs: [
-            'If you mainly need transport, a van and driver may be enough. For carrying and loading, you can choose one, two or three movers. Review MoveX Logistics services and clear prices before contacting us.',
+            'If you mainly need transport, a van and driver may be enough. For carrying, loading and unloading, you can choose one, two or three movers. The right choice depends on the amount of goods, the floor and how much you want to do yourself.',
+            'Review MoveX Logistics services and clear prices before contacting us.',
+          ],
+        },
+        {
+          heading: 'What to include in your quote request',
+          paragraphs: [
+            'A good request includes the pickup and delivery addresses, the preferred moving date, an estimate of the amount of goods and details of any large or heavy items. Add the floor, lift, parking and access conditions at both ends.',
+            'You can contact us by phone, WhatsApp or email. Long-distance moves are priced separately, based on the whole job.',
+          ],
+        },
+        {
+          heading: 'Short checklist for moving day',
+          paragraphs: [
+            'Before moving day, confirm the lift reservation, agree on the key handover, label the boxes by room, protect fragile items, secure a parking space for loading and keep valuables separate.',
+            'On the day, stay reachable by phone, show the movers the route and check that everything is on board before the van leaves.',
           ],
         },
       ],
@@ -121,6 +158,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: 'huonekalukuljetus-tampere',
     published: true,
+    seoTitle: {
+      fi: 'Huonekalukuljetus Tampereella: mitä kannattaa ilmoittaa? | MoveX',
+      en: 'Furniture transport in Tampere: what should you tell us? | MoveX',
+    },
     category: { fi: 'Kuljetusopas', en: 'Transport guide' },
     title: {
       fi: 'Huonekalukuljetus Tampereella: mitä kannattaa ilmoittaa?',
@@ -183,6 +224,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: 'muutto-tampereelta-muualle-suomeen',
     published: true,
+    seoTitle: {
+      fi: 'Muutto Tampereelta muualle Suomeen: tarjouksen hinta | MoveX',
+      en: 'Moving from Tampere across Finland: how quotes work | MoveX',
+    },
     category: { fi: 'Kaukokuljetus', en: 'Long-distance transport' },
     title: {
       fi: 'Muutto Tampereelta muualle Suomeen: miten tarjous muodostuu?',
@@ -245,6 +290,10 @@ export const blogArticles: BlogArticle[] = [
 {
     slug: 'muuttoapu-hinta-tampere',
     published: true,
+    seoTitle: {
+      fi: 'Muuttoapu hinta Tampere – hinnat alkaen 50 €/h | MoveX | MoveX',
+      en: 'Moving help in Tampere: prices and what affects the cost | MoveX',
+    },
     category: { fi: 'Hintaopas', en: 'Price guide' },
     title: {
       fi: 'Muuttoapu hinta Tampere – hinnat alkaen 50 €/h | MoveX',
@@ -333,6 +382,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: 'opiskelijamuutto-tampere',
     published: true,
+    seoTitle: {
+      fi: 'Opiskelijamuutto Tampereella: hinta, pakkaus, muuttoapu | MoveX',
+      en: 'Student moving in Tampere: cost, packing and moving help | MoveX',
+    },
     category: { fi: 'Pieni muutto', en: 'Small move' },
     title: {
       fi: 'Opiskelijamuutto Tampereella: hinta, pakkaaminen ja muuttoapu',
@@ -381,6 +434,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: 'tori-ikea-kuljetus-tampere',
     published: true,
+    seoTitle: {
+      fi: 'Tori.fi- ja IKEA-kuljetus Tampereella: näin tilaat | MoveX',
+      en: 'Tori.fi and IKEA delivery in Tampere: how to arrange it | MoveX',
+    },
     category: { fi: 'Huonekalukuljetus', en: 'Furniture transport' },
     title: {
       fi: 'Tori.fi- ja IKEA-kuljetus Tampereella: näin tilaat huonekalukuljetuksen',
@@ -425,6 +482,10 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: 'pakettiauto-kuljettajalla-tampere',
     published: true,
+    seoTitle: {
+      fi: 'Muuttoauto Tampereella kuljettajalla | MoveX Logistics | MoveX',
+      en: 'Van with driver in Tampere | MoveX Logistics | MoveX Logistics',
+    },
     category: { fi: 'Kuljetuspalvelu', en: 'Transport service' },
     title: {
       fi: 'Muuttoauto Tampereella kuljettajalla | MoveX Logistics',

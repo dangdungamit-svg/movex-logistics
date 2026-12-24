@@ -22,7 +22,7 @@ export default function Header({ overlay = false }: { overlay?: boolean }) {
     { label: t.nav.howItWorks, href: lang === 'en' ? '/en/#how-it-works' : '/#how-it-works' },
     { label: t.nav.whyMoveX, href: lang === 'en' ? '/en/#why-movex' : '/#why-movex' },
     { label: t.nav.faq, href: lang === 'en' ? '/en/#faq' : '/#faq' },
-    { label: t.nav.blog, href: lang === 'en' ? '/en/blog/' : '/blog' },
+    { label: t.nav.blog, href: lang === 'en' ? '/en/blog/' : '/blog/' },
     { label: t.nav.contact, href: lang === 'en' ? '/en/#contact' : '/#contact' },
   ];
 

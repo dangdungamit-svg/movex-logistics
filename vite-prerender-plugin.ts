@@ -122,7 +122,7 @@ function setMetaContent(
 const routes = [
   {
     path: '/',
-    title: 'Muutto ja kuljetus Tampere, Helsinki, Espoo, Vantaa | MoveX Logistics',
+    title: 'Muutto ja kuljetus Tampere, Helsinki, Espoo, Vantaa | MoveX',
     description:
       'Muutto- ja kuljetuspalvelut Tampereella, Pirkanmaalla ja pääkaupunkiseudulla. Selkeät hinnat alkaen 50 €/h (sis. alv 25,5 %). Pyydä tarjous MoveX Logisticsilta.',
     canonical: `${origin}/`,
@@ -142,28 +142,28 @@ const routes = [
   },
   {
     path: '/blog/muutto-tampereella-tarkistuslista',
-    title: 'Muutto Tampereella: käytännöllinen tarkistuslista | MoveX Logistics',
+    title: 'Muutto Tampereella: käytännöllinen tarkistuslista | MoveX',
     description:
       'Käytännöllinen suomenkielinen opas muuttoon Tampereella: aikataulu, tavarat, pakkaaminen, kantaminen, palvelun valinta ja tarjouspyyntö – kaikki samasta tarkistuslistasta.',
     canonical: `${origin}/blog/muutto-tampereella-tarkistuslista/`,
   },
   {
     path: '/blog/muuttoapu-hinta-tampere',
-    title: 'Muuttoapu Tampereella: hinnat ja mistä muuton hinta muodostuu? | MoveX Logistics',
+    title: 'Muuttoapu Tampereella: hinnat ja hinnan muodostuminen | MoveX',
     description:
       'Muuttoavun hinta Tampereella riippuu kuljetusreitistä, tavaroiden määrästä ja kantoavusta. Vertaa MoveX Logisticsin tuntihintoja ja katso, mitä tarjouspyyntöön kannattaa kertoa.',
     canonical: `${origin}/blog/muuttoapu-hinta-tampere/`,
   },
   {
     path: '/blog/huonekalukuljetus-tampere',
-    title: 'Huonekalukuljetus Tampereella: mitä kannattaa ilmoittaa? | MoveX Logistics',
+    title: 'Huonekalukuljetus Tampereella: mitä kannattaa ilmoittaa? | MoveX',
     description:
       'Näin saat huonekalu- ja esinekuljetuksesta mahdollisimman tarkan arvion.',
     canonical: `${origin}/blog/huonekalukuljetus-tampere/`,
   },
   {
     path: '/blog/muutto-tampereelta-muualle-suomeen',
-    title: 'Muutto Tampereelta muualle Suomeen: miten tarjous muodostuu? | MoveX Logistics',
+    title: 'Muutto Tampereelta muualle Suomeen: tarjouksen hinta | MoveX',
     description:
       'Yleiskatsaus asioihin, jotka vaikuttavat kaukomuuton kiinteään tarjoukseen.',
     canonical: `${origin}/blog/muutto-tampereelta-muualle-suomeen/`,
@@ -184,7 +184,7 @@ const routes = [
   },
   {
     path: '/muuttopalvelu-tampere',
-    title: 'Muuttopalvelu ja muuttoauto kuljettajalla Tampere | MoveX Logistics',
+    title: 'Muuttopalvelu ja muuttoauto kuljettajalla Tampere | MoveX',
     description:
       'Muuttopalvelu Tampereella ja Pirkanmaalla: asunto- ja pienmuutot, pakettiauto ja kuljettaja tai 1–3 muuttomiestä. Alk. 50 €/h sis. alv. Pyydä tarjous.',
     canonical: `${origin}/muuttopalvelu-tampere/`,
@@ -206,14 +206,14 @@ const routes = [
 
   {
     path: '/blog/opiskelijamuutto-tampere',
-    title: 'Opiskelijamuutto Tampereella: hinta, pakkaaminen ja muuttoapu | MoveX Logistics',
+    title: 'Opiskelijamuutto Tampereella: hinta, pakkaus, muuttoapu | MoveX',
     description:
       'Suunnitteletko yksiön tai opiskelija-asunnon muuttoa Tampereella? Katso hinnat, pakkausvinkit ja milloin kannattaa ottaa kantoapua.',
     canonical: `${origin}/blog/opiskelijamuutto-tampere/`,
   },
   {
     path: '/blog/tori-ikea-kuljetus-tampere',
-    title: 'Tori.fi- ja IKEA-kuljetus Tampereella: näin tilaat huonekalukuljetuksen | MoveX Logistics',
+    title: 'Tori.fi- ja IKEA-kuljetus Tampereella: näin tilaat | MoveX',
     description:
       'Ostitko sohvan, sängyn tai pöydän Tori.fi:stä tai kaupasta? Näin suunnittelet huonekalun noudon ja kuljetuksen Tampereella.',
     canonical: `${origin}/blog/tori-ikea-kuljetus-tampere/`,
@@ -228,7 +228,7 @@ const routes = [
 
   {
     path: '/en',
-    title: 'Moving & Transport in Tampere, Helsinki, Espoo, Vantaa | MoveX Logistics',
+    title: 'Moving & Transport in Tampere, Helsinki, Espoo, Vantaa | MoveX',
     description: 'Moving and transport services in Tampere, Pirkanmaa and the Helsinki area, Finland. Clear hourly prices from €50 including Finnish VAT. Request a quote.',
     canonical: `${origin}/en/`,
   },
@@ -258,7 +258,7 @@ const routes = [
   },
   {
     path: '/muuttopalvelu-hinta-tampere',
-    title: 'Muuttoapu ja muuttopalvelun hinta Tampere – hinnasto | MoveX Logistics',
+    title: 'Muuttoapu ja muuttopalvelun hinta Tampere – hinnasto | MoveX',
     description: 'Muuttopalvelun hinta Tampereella alkaen 50 €/h. Vertaa selkeitä tuntihintoja, katso mistä muuton hinta muodostuu ja pyydä tarjous.',
     canonical: `${origin}/muuttopalvelu-hinta-tampere/`,
   },
@@ -282,7 +282,7 @@ const routes = [
   },
   {
     path: '/en/ikea-delivery-tampere',
-    title: 'IKEA Delivery in Tampere – Pickup & Home Delivery | MoveX Logistics',
+    title: 'IKEA Delivery in Tampere – Pickup & Home Delivery | MoveX',
     description: 'IKEA delivery in Tampere and Pirkanmaa: we collect your furniture and boxes from the store or pickup point and bring them home. Van and driver €50/h incl. VAT.',
     canonical: `${origin}/en/ikea-delivery-tampere/`,
   },
@@ -294,19 +294,19 @@ const routes = [
   },
   {
     path: '/en/marketplace-pickup-tampere',
-    title: 'Tori.fi & Facebook Marketplace Pickup in Tampere | MoveX Logistics',
+    title: 'Tori.fi & Facebook Marketplace Pickup in Tampere | MoveX',
     description: 'Bought a sofa or washing machine on Tori.fi or Facebook Marketplace? We collect it from the seller and deliver it to your home in Tampere and Pirkanmaa. €50/h incl. VAT.',
     canonical: `${origin}/en/marketplace-pickup-tampere/`,
   },
   {
     path: '/kodinkonekuljetus-tampere',
-    title: 'Kodinkonekuljetus Tampere – pesukone, jääkaappi, liesi | MoveX Logistics',
+    title: 'Kodinkonekuljetus Tampere – pesukone, jääkaappi, liesi | MoveX',
     description: 'Kodinkoneiden kuljetus Tampereella ja Pirkanmaalla: pesukoneet, jääkaapit, pakastimet ja liedet. Kantoapu saatavilla. 1 muuttomies + auto 75 €/h sis. alv.',
     canonical: `${origin}/kodinkonekuljetus-tampere/`,
   },
   {
     path: '/en/appliance-transport-tampere',
-    title: 'Appliance Transport in Tampere – Washing Machines & Fridges | MoveX Logistics',
+    title: 'Appliance Transport Tampere – Washing Machines & Fridges | MoveX',
     description: 'Appliance transport in Tampere and Pirkanmaa: washing machines, fridges, freezers and cookers. Carrying help available. 1 mover + van €75/h incl. VAT.',
     canonical: `${origin}/en/appliance-transport-tampere/`,
   },
@@ -318,49 +318,49 @@ const routes = [
   },
   {
     path: '/en/student-move-tampere',
-    title: 'Student Move in Tampere – Affordable Moving Help | MoveX Logistics',
+    title: 'Student Move in Tampere – Affordable Moving Help | MoveX',
     description: 'Student moves in Tampere: studio, shared flat room or a few pieces of furniture. Van + driver €50/h incl. VAT, carrying help available. Request a quote.',
     canonical: `${origin}/en/student-move-tampere/`,
   },
   {
     path: '/kaatopaikkakuljetus-tampere',
-    title: 'Kaatopaikkakuljetus Tampere – vanhojen huonekalujen poisvienti | MoveX Logistics',
+    title: 'Kaatopaikkakuljetus Tampere – huonekalujen poisvienti | MoveX',
     description: 'Viemme vanhat sohvat, tuolit, patjat ja muut tavarat jäteasemalle Tampereella ja Pirkanmaalla. Tuntihinta alkaen 50 €/h tai kiinteä hinta tarjouksella.',
     canonical: `${origin}/kaatopaikkakuljetus-tampere/`,
   },
   {
     path: '/en/junk-removal-tampere',
-    title: 'Junk Removal in Tampere – Old Furniture Taken Away | MoveX Logistics',
+    title: 'Junk Removal in Tampere – Old Furniture Taken Away | MoveX',
     description: 'We take old sofas, chairs, mattresses and other items to the waste station in Tampere and Pirkanmaa. Hourly from €50/h or a fixed price by quote.',
     canonical: `${origin}/en/junk-removal-tampere/`,
   },
   {
     path: '/edullinen-muuttopalvelu-tampere',
-    title: 'Edullinen muuttopalvelu Tampere – halpa muutto alk. 50 €/h | MoveX Logistics',
+    title: 'Edullinen muuttopalvelu Tampere – halpa muutto 50 €/h | MoveX',
     description: 'Etsitkö edullista tai halpaa muuttofirmaa Tampereelta? MoveX: pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h (sis. alv). Selkeät hinnat, kiinteä tarjous pyynnöstä.',
     canonical: `${origin}/edullinen-muuttopalvelu-tampere/`,
   },
   {
     path: '/en/cheap-movers-tampere',
-    title: 'Cheap Movers in Tampere – Affordable Moving from €50/h | MoveX Logistics',
+    title: 'Cheap Movers in Tampere – Affordable Moving from €50/h | MoveX',
     description: 'Looking for cheap, affordable movers in Tampere? MoveX: van + driver €50/h, mover + van €75/h incl. VAT. Clear prices online and fixed quotes on request.',
     canonical: `${origin}/en/cheap-movers-tampere/`,
   },
   {
     path: '/edullinen-kuljetus-tampere',
-    title: 'Edullinen kuljetus Tampere – halpa kuljetuspalvelu alk. 50 €/h | MoveX Logistics',
+    title: 'Edullinen kuljetus Tampere – halpa kuljetus alk. 50 €/h | MoveX',
     description: 'Halpa ja nopea kuljetus Tampereella: huonekalut, kodinkoneet, IKEA-, Tori.fi- ja Marketplace-noudot. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous WhatsAppilla.',
     canonical: `${origin}/edullinen-kuljetus-tampere/`,
   },
   {
     path: '/en/cheap-transport-tampere',
-    title: 'Cheap Transport & Delivery in Tampere from €50/h | MoveX Logistics',
+    title: 'Cheap Transport & Delivery in Tampere from €50/h | MoveX',
     description: 'Cheap and quick transport in Tampere: furniture, appliances, IKEA, Tori.fi and Marketplace pickups. Van + driver €50/h incl. VAT. Ask for a quote on WhatsApp.',
     canonical: `${origin}/en/cheap-transport-tampere/`,
   },
   {
     path: '/muutto-nokia',
-    title: 'Muutto Nokia – muuttofirma ja kuljetukset Nokialla | MoveX Logistics',
+    title: 'Muutto Nokia – muuttofirma ja kuljetukset Nokialla | MoveX',
     description: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Nokialla. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.',
     canonical: `${origin}/muutto-nokia/`,
   },
@@ -372,7 +372,7 @@ const routes = [
   },
   {
     path: '/muutto-ylojarvi',
-    title: 'Muutto Ylöjärvi – muuttofirma ja kuljetukset Ylöjärvellä | MoveX Logistics',
+    title: 'Muutto Ylöjärvi – muuttofirma ja kuljetukset Ylöjärvellä | MoveX',
     description: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Ylöjärvellä. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.',
     canonical: `${origin}/muutto-ylojarvi/`,
   },
@@ -384,7 +384,7 @@ const routes = [
   },
   {
     path: '/muutto-pirkkala',
-    title: 'Muutto Pirkkala – muuttofirma ja kuljetukset Pirkkalassa | MoveX Logistics',
+    title: 'Muutto Pirkkala – muuttofirma ja kuljetukset Pirkkalassa | MoveX',
     description: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Pirkkalassa. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.',
     canonical: `${origin}/muutto-pirkkala/`,
   },
@@ -396,7 +396,7 @@ const routes = [
   },
   {
     path: '/muutto-lempaala',
-    title: 'Muutto Lempäälä – muuttofirma ja kuljetukset Lempäälässä | MoveX Logistics',
+    title: 'Muutto Lempäälä – muuttofirma ja kuljetukset Lempäälässä | MoveX',
     description: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Lempäälässä. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.',
     canonical: `${origin}/muutto-lempaala/`,
   },
@@ -408,7 +408,7 @@ const routes = [
   },
   {
     path: '/muutto-kangasala',
-    title: 'Muutto Kangasala – muuttofirma ja kuljetukset Kangasalla | MoveX Logistics',
+    title: 'Muutto Kangasala – muuttofirma ja kuljetukset Kangasalla | MoveX',
     description: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Kangasalla. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.',
     canonical: `${origin}/muutto-kangasala/`,
   },
@@ -420,7 +420,7 @@ const routes = [
   },
   {
     path: '/muutto-hervanta',
-    title: 'Muutto Hervanta – muuttofirma ja kuljetukset Hervannassa | MoveX Logistics',
+    title: 'Muutto Hervanta – muuttofirma ja kuljetukset Hervannassa | MoveX',
     description: 'Muutot, huonekalukuljetukset sekä IKEA- ja Tori.fi-noudot Hervannassa. Pakettiauto + kuljettaja 50 €/h sis. alv. Pyydä tarjous.',
     canonical: `${origin}/muutto-hervanta/`,
   },
@@ -432,7 +432,7 @@ const routes = [
   },
   {
     path: "/muuttopalvelu-pirkanmaa",
-    title: "Muuttopalvelu Pirkanmaa – muutot koko Pirkanmaalla | MoveX Logistics",
+    title: "Muuttopalvelu Pirkanmaa – muutot koko Pirkanmaalla | MoveX",
     description: "Muuttopalvelu Pirkanmaalla: Tampere, Nokia, Ylöjärvi, Pirkkala, Lempäälä, Kangasala, Valkeakoski, Sastamala ja muut kunnat. Alkaen 50 €/h sis. alv. Pyydä tarjous.",
     canonical: `${origin}/muuttopalvelu-pirkanmaa/`,
   },
@@ -444,7 +444,7 @@ const routes = [
   },
   {
     path: "/muuttofirma-pirkanmaa",
-    title: "Muuttofirma Pirkanmaa – edullinen muuttofirma Tampereelta | MoveX Logistics",
+    title: "Muuttofirma Pirkanmaa – edullinen muuttofirma Tampereelta | MoveX",
     description: "Etsitkö muuttofirmaa Pirkanmaalta? MoveX Logistics: selkeät tuntihinnat 50–125 €/h sis. alv, kiinteät tarjoukset, palvelu joka päivä klo 7–21. Pyydä tarjous.",
     canonical: `${origin}/muuttofirma-pirkanmaa/`,
   },
@@ -456,7 +456,7 @@ const routes = [
   },
   {
     path: "/muuttoapu-tampere",
-    title: "Muuttoapu Tampere – kantoapu ja muuttoauto kuljettajalla | MoveX Logistics",
+    title: "Muuttoapu Tampere – kantoapu ja muuttoauto kuljettajalla | MoveX",
     description: "Muuttoapu Tampereella: muuttoauto kuljettajalla 50 €/h tai kantoapu 1–3 muuttomiehellä 75–125 €/h (sis. alv). Myös pienet muutot ja yksittäiset huonekalut.",
     canonical: `${origin}/muuttoapu-tampere/`,
   },
@@ -468,7 +468,7 @@ const routes = [
   },
   {
     path: "/muuttomiehet-tampere",
-    title: "Muuttomiehet Tampere – 1–3 muuttomiestä ja pakettiauto | MoveX Logistics",
+    title: "Muuttomiehet Tampere – 1–3 muuttomiestä ja pakettiauto | MoveX",
     description: "Muuttomiehet Tampereella: 1 muuttomies + auto 75 €/h, 2 muuttomiestä 100 €/h, 3 muuttomiestä 125 €/h (sis. alv). Kokeneet kantajat, huolellinen sidonta.",
     canonical: `${origin}/muuttomiehet-tampere/`,
   },
@@ -480,55 +480,55 @@ const routes = [
   },
   {
     path: "/muutto-tampere-helsinki",
-    title: "Muutto Tampere–Helsinki – muuttopalvelu kiinteällä hinnalla | MoveX Logistics",
+    title: "Muutto Tampere–Helsinki – muuttopalvelu, kiinteä hinta | MoveX",
     description: "Muutto Tampereelta Helsinkiin tai Helsingistä Tampereelle kiinteällä hinnalla. Pakettiauto, kuljettaja ja tarvittaessa muuttomiehet. Pyydä tarjous – vastaamme yleensä samana päivänä.",
     canonical: `${origin}/muutto-tampere-helsinki/`,
   },
   {
     path: "/en/moving-tampere-helsinki",
-    title: "Moving Tampere–Helsinki – Fixed-Price Moving Service | MoveX Logistics",
+    title: "Moving Tampere–Helsinki – Fixed-Price Moving Service | MoveX",
     description: "Moving from Tampere to Helsinki or from Helsinki to Tampere at a fixed price. Van, driver and movers if needed. Request a quote – we usually reply the same day.",
     canonical: `${origin}/en/moving-tampere-helsinki/`,
   },
   {
     path: "/muutto-tampere-turku",
-    title: "Muutto Tampere–Turku – muuttopalvelu kiinteällä hinnalla | MoveX Logistics",
+    title: "Muutto Tampere–Turku – muuttopalvelu kiinteällä hinnalla | MoveX",
     description: "Muutto Tampereelta Turkuun tai Turusta Tampereelle kiinteällä hinnalla. Pakettiauto, kuljettaja ja tarvittaessa muuttomiehet. Pyydä tarjous – vastaamme yleensä samana päivänä.",
     canonical: `${origin}/muutto-tampere-turku/`,
   },
   {
     path: "/en/moving-tampere-turku",
-    title: "Moving Tampere–Turku – Fixed-Price Moving Service | MoveX Logistics",
+    title: "Moving Tampere–Turku – Fixed-Price Moving Service | MoveX",
     description: "Moving from Tampere to Turku or from Turku to Tampere at a fixed price. Van, driver and movers if needed. Request a quote – we usually reply the same day.",
     canonical: `${origin}/en/moving-tampere-turku/`,
   },
   {
     path: "/muutto-tampere-oulu",
-    title: "Muutto Tampere–Oulu – muuttopalvelu kiinteällä hinnalla | MoveX Logistics",
+    title: "Muutto Tampere–Oulu – muuttopalvelu kiinteällä hinnalla | MoveX",
     description: "Muutto Tampereelta Ouluun tai Oulusta Tampereelle kiinteällä hinnalla. Pakettiauto, kuljettaja ja tarvittaessa muuttomiehet. Pyydä tarjous – vastaamme yleensä samana päivänä.",
     canonical: `${origin}/muutto-tampere-oulu/`,
   },
   {
     path: "/en/moving-tampere-oulu",
-    title: "Moving Tampere–Oulu – Fixed-Price Moving Service | MoveX Logistics",
+    title: "Moving Tampere–Oulu – Fixed-Price Moving Service | MoveX",
     description: "Moving from Tampere to Oulu or from Oulu to Tampere at a fixed price. Van, driver and movers if needed. Request a quote – we usually reply the same day.",
     canonical: `${origin}/en/moving-tampere-oulu/`,
   },
   {
     path: "/muuttopalvelu-helsinki",
-    title: "Muuttopalvelu Helsinki – muuttofirma ja kuljetukset Helsingissä | MoveX Logistics",
+    title: "Muuttopalvelu Helsinki – muuttofirma ja kuljetukset | MoveX",
     description: "Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Helsingissä. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.",
     canonical: `${origin}/muuttopalvelu-helsinki/`,
   },
   {
     path: "/en/moving-service-helsinki",
-    title: "Moving Service Helsinki – Movers & Van with Driver | MoveX Logistics",
+    title: "Moving Service Helsinki – Movers & Van with Driver | MoveX",
     description: "Moves, furniture transport, IKEA and Tori.fi pickups in Helsinki. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.",
     canonical: `${origin}/en/moving-service-helsinki/`,
   },
   {
     path: "/muutto-espoo",
-    title: "Muuttopalvelu Espoo – muuttofirma ja kuljetukset Espoossa | MoveX Logistics",
+    title: "Muuttopalvelu Espoo – muuttofirma ja kuljetukset Espoossa | MoveX",
     description: "Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Espoossa. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.",
     canonical: `${origin}/muutto-espoo/`,
   },
@@ -540,43 +540,43 @@ const routes = [
   },
   {
     path: "/muutto-vantaa",
-    title: "Muuttopalvelu Vantaa – muuttofirma ja kuljetukset Vantaalla | MoveX Logistics",
+    title: "Muuttopalvelu Vantaa – muuttofirma ja kuljetukset | MoveX",
     description: "Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Vantaalla. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.",
     canonical: `${origin}/muutto-vantaa/`,
   },
   {
     path: "/en/moving-vantaa",
-    title: "Moving Service Vantaa – Movers & Van with Driver | MoveX Logistics",
+    title: "Moving Service Vantaa – Movers & Van with Driver | MoveX",
     description: "Moves, furniture transport, IKEA and Tori.fi pickups in Vantaa. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.",
     canonical: `${origin}/en/moving-vantaa/`,
   },
   {
     path: "/muuttofirma-helsinki",
-    title: "Muuttofirma Helsinki – edullinen muutto Helsinki, Espoo, Vantaa | MoveX Logistics",
+    title: "Muuttofirma Helsinki, Espoo, Vantaa – edullinen muutto | MoveX",
     description: "Edullinen muuttofirma pääkaupunkiseudulla: muuttomiehet ja pakettiauto Helsingissä, Espoossa ja Vantaalla. Alk. 50 €/h sis. alv, myös kiinteä hinta. Pyydä tarjous.",
     canonical: `${origin}/muuttofirma-helsinki/`,
   },
   {
     path: "/en/moving-company-helsinki",
-    title: "Moving Company Helsinki – Affordable Movers in Helsinki, Espoo & Vantaa | MoveX Logistics",
+    title: "Moving Company Helsinki, Espoo & Vantaa – Movers & Van | MoveX",
     description: "Affordable moving company in the Helsinki region: movers and a van in Helsinki, Espoo and Vantaa. From €50/h incl. VAT, fixed prices available. Request a quote.",
     canonical: `${origin}/en/moving-company-helsinki/`,
   },
   {
     path: "/huonekalukuljetus-helsinki",
-    title: "Huonekalukuljetus Helsinki, Espoo, Vantaa – IKEA- ja Tori-noudot | MoveX Logistics",
+    title: "Huonekalukuljetus Helsinki, Espoo, Vantaa – IKEA ja Tori | MoveX",
     description: "Sohvan, sängyn, kaapin tai kodinkoneen kuljetus pääkaupunkiseudulla. IKEA-, Tori.fi- ja Marketplace-noudot. Pakettiauto + kuljettaja 50 €/h sis. alv.",
     canonical: `${origin}/huonekalukuljetus-helsinki/`,
   },
   {
     path: "/en/furniture-transport-helsinki",
-    title: "Furniture Transport Helsinki, Espoo & Vantaa – IKEA & Tori Pickups | MoveX Logistics",
+    title: "Furniture Transport Helsinki, Espoo & Vantaa – IKEA, Tori | MoveX",
     description: "Sofa, bed, wardrobe or appliance transport in the Helsinki region. IKEA, Tori.fi and Marketplace pickups. Van + driver €50/h incl. VAT.",
     canonical: `${origin}/en/furniture-transport-helsinki/`,
   },
   ...blogArticles.filter((article) => article.published).map((article) => ({
     path: `/en/blog/${article.slug}`,
-    title: `${article.title.en} | MoveX Logistics`,
+    title: article.seoTitle.en,
     description: article.excerpt.en,
     canonical: `${origin}/en/blog/${article.slug}/`,
   })),
@@ -676,6 +676,13 @@ export function prerenderPlugin() {
             : path.resolve(__dirname, `dist${route.path}/index.html`);
 
         html = addHreflang(html, route.path);
+
+        // Cloudflare rewrites mailto links to /cdn-cgi/l/email-protection, which
+        // crawlers see as a broken (404) link on every page. These comments opt out.
+        html = html.replace(
+          /<a\b[^>]*\bhref="mailto:[^>]*>[\s\S]*?<\/a>/g,
+          (link) => `<!--email_off-->${link}<!--/email_off-->`
+        );
 
         fs.mkdirSync(path.dirname(outPath), { recursive: true });
         fs.writeFileSync(outPath, html);

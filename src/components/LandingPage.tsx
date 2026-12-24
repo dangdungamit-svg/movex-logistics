@@ -141,7 +141,7 @@ export default function LandingPage({ page }: { page: LandingPageData }) {
         <p className="mt-10 text-sm font-semibold">
           <a href={lang === "en" ? "/en/#pricing" : "/#pricing"} className={`mr-5 ${textLinkClass}`}>{t.nav.pricing}</a>
           <a href={lang === "en" ? "/en/#services" : "/#services"} className={`mr-5 ${textLinkClass}`}>{t.nav.services}</a>
-          <a href={lang === "en" ? "/en/blog/" : "/blog"} className={textLinkClass}>{t.nav.blog}</a>
+          <a href={lang === "en" ? "/en/blog/" : "/blog/"} className={textLinkClass}>{t.nav.blog}</a>
         </p>
       </article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />

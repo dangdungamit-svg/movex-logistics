@@ -75,7 +75,7 @@ function ArticleCard({ article }: { article: BlogArticle }) {
       </div>
       <h2 className="mt-5 font-display text-xl font-bold leading-tight text-slate-900">{article.title[lang]}</h2>
       <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-600">{article.excerpt[lang]}</p>
-      <a href={lang === "en" ? `/en/blog/${article.slug}` : `/blog/${article.slug}`} className="mt-6 inline-flex items-center gap-2 text-sm font-bold transition-colors" style={{ color: blogAccent }}>
+      <a href={lang === "en" ? `/en/blog/${article.slug}/` : `/blog/${article.slug}/`} className="mt-6 inline-flex items-center gap-2 text-sm font-bold transition-colors" style={{ color: blogAccent }}>
         {lang === 'fi' ? 'Lue artikkeli' : 'Read article'} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
       </a>
     </article>
@@ -121,7 +121,7 @@ export function BlogArticle({ slug }: { slug: string }) {
 
   useEffect(() => {
     if (!article) return;
-    setPageMetadata(`${article.title[lang]} | MoveX Logistics`, article.excerpt[lang], currentPath, !article.published, `/blog/${slug}`, `/en/blog/${slug}`);
+    setPageMetadata(article.seoTitle[lang], article.excerpt[lang], currentPath, !article.published, `/blog/${slug}`, `/en/blog/${slug}`);
   }, [article, lang, currentPath]);
 
   const articleUrl = `${blogOrigin}${currentPath}/`;
@@ -138,13 +138,13 @@ export function BlogArticle({ slug }: { slug: string }) {
   } : null;
 
   if (!article) {
-    return <main className="min-h-screen bg-[#f4f2f0] px-4 pb-20 pt-36 text-center"><h1 className="font-display text-3xl font-bold text-slate-900">{lang === 'fi' ? 'Artikkelia ei löytynyt' : 'Article not found'}</h1><a href={lang === "en" ? "/en/blog" : "/blog"} className="mt-5 inline-flex font-semibold" style={{ color: blogAccent }}>{lang === 'fi' ? 'Palaa blogiin' : 'Back to blog'}</a></main>;
+    return <main className="min-h-screen bg-[#f4f2f0] px-4 pb-20 pt-36 text-center"><h1 className="font-display text-3xl font-bold text-slate-900">{lang === 'fi' ? 'Artikkelia ei löytynyt' : 'Article not found'}</h1><a href={lang === "en" ? "/en/blog/" : "/blog/"} className="mt-5 inline-flex font-semibold" style={{ color: blogAccent }}>{lang === 'fi' ? 'Palaa blogiin' : 'Back to blog'}</a></main>;
   }
 
   return (
     <main className="min-h-screen bg-[#f4f2f0] pb-20 pt-28 lg:pt-36">
       <article className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <a href={lang === "en" ? "/en/blog" : "/blog"} className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 transition-colors hover:text-slate-900"><ArrowRight className="h-4 w-4 rotate-180" /> {lang === 'fi' ? 'Kaikki oppaat' : 'All guides'}</a>
+        <a href={lang === "en" ? "/en/blog/" : "/blog/"} className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 transition-colors hover:text-slate-900"><ArrowRight className="h-4 w-4 rotate-180" /> {lang === 'fi' ? 'Kaikki oppaat' : 'All guides'}</a>
         <div className="mt-8 rounded-3xl bg-white p-7 shadow-sm ring-1 ring-slate-200/70 sm:p-10 lg:p-14">
           <div className="flex flex-wrap items-center gap-3"><span className="rounded-full px-3 py-1 text-xs font-bold" style={{ backgroundColor: '#f5e8ea', color: blogAccent }}>{article.category[lang]}</span><span className="text-xs text-slate-500">{article.readTime[lang]}</span></div>
           <h1 className="mt-6 font-display text-3xl font-bold leading-tight text-slate-900 sm:text-5xl">{article.title[lang]}</h1>
