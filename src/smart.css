@@ -94,3 +94,16 @@
 @media(max-width:560px){.sb .sb-place{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.sb .sb-place>.mx-f:first-child{grid-column:1/-1}}
 .sb-sum dd{overflow-wrap:anywhere}
 @media(max-width:400px){.mx .sb input[type=date]{padding-left:9px;padding-right:6px}}
+
+/* Clearer starting-price context and service navigation. */
+.sb-from-note{color:#e2e8f0;font-size:14px;line-height:1.5;margin:6px 0 0}
+#service-list{scroll-margin-top:80px}
+.sb-service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.sb-service{display:block;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;background:#fff;transition:border-color .2s,box-shadow .2s}
+.sb-service:hover,.sb-service:focus-visible{border-color:var(--or);box-shadow:0 6px 18px rgba(8,16,32,.08)}
+.sb-service:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.sb-service h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:18px;margin:0 0 7px}
+.sb-service h3 span{color:#ab4207}
+.sb-service p{font-size:14px;color:var(--mut);margin:0;line-height:1.55}
+@media(max-width:860px){.sb-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.sb-service-grid{grid-template-columns:minmax(0,1fr);gap:10px}.sb-service{padding:15px}}
