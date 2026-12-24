@@ -103,9 +103,9 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
     if (step === 2) return go(3);
     if (step === 3) {
       if (!f.a1.trim() || !f.a2.trim()) return setErr(t('Lisää molemmat osoitteet.', 'Please add both addresses.'));
-      if (!/\d/.test(f.f1) || !/\d/.test(f.f2)) return setErr(t('Lisää kerros molempiin osoitteisiin.', 'Please add the floor for both addresses.'));
+      if (!/^-?\d{1,2}$/.test(f.f1.trim()) || !/^-?\d{1,2}$/.test(f.f2.trim())) return setErr(t('Lisää kerros molempiin osoitteisiin.', 'Please add the floor for both addresses.'));
       if ((Number(f.f1) > 1 && !f.l1) || (Number(f.f2) > 1 && !f.l2)) return setErr(t('Kerro, onko talossa hissi.', 'Please tell us if there is a lift.'));
-      if (f.what !== 1 && (!f.m2.trim() || !f.boxes.trim())) return setErr(t('Lisää koko ja laatikoiden määrä. Arvio riittää.', 'Please add the size and number of boxes. A guess is fine.'));
+      if (f.what !== 1 && (!/^\d{1,4}$/.test(f.m2.trim()) || Number(f.m2) <= 0 || !/^\d{1,3}$/.test(f.boxes.trim()))) return setErr(t('Lisää koko ja laatikoiden määrä. Arvio riittää.', 'Please add the size and number of boxes. A guess is fine.'));
       if (!f.items.trim()) return setErr(t('Kerro lyhyesti, mitä muutetaan.', 'Please tell us briefly what we are moving.'));
       return go(4);
     }
@@ -167,8 +167,8 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
     return (
       <div className="sb" ref={card} id="varaus"><div className="sb-done" role="status">
         <div className="c" aria-hidden="true">✓</div>
-        <h2 tabIndex={-1}>{t('Kiitos, maksu on vastaanotettu', 'Thank you, we received your payment')}</h2>
-        <p>{t('Otamme sinuun yhteyttä ja sovimme tarkan ajan. Maksu vähennetään loppulaskusta.', 'We will contact you and agree the exact time. The payment is deducted from the final bill.')}</p>
+        <h2 tabIndex={-1}>{t('Kiitos – tarkistamme maksun', 'Thank you – we will verify the payment')}</h2>
+        <p>{t('Vahvistamme maksun ja varauksen erikseen. Vahvistettu ennakkomaksu vähennetään loppulaskusta.', 'We will confirm the payment and booking separately. Any confirmed advance payment is deducted from the final bill.')}</p>
         <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); go(1); }}>{t('Tee uusi varaus', 'Make another booking')}</button>
       </div></div>
     );
@@ -251,7 +251,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
           {step > 1 && <button type="button" className="mx-btn mx-gray" onClick={() => go(step - 1)}>{t('Takaisin', 'Back')}</button>}
           <button type="submit" className="mx-btn mx-or" disabled={busy}>{busy ? t('Lähetetään…', 'Sending…') : step < 4 ? t('Jatka', 'Continue') : isQuote ? t('Pyydä kiinteä hinta', 'Get my fixed price') : pay === 'now' && pk ? t(`Varaa ja maksa ${pk.price} €`, `Book and pay €${pk.price}`) : t('Varaa muutto', 'Book the move')}</button>
         </div>
-        {step === 1 && <p className="sb-wa">{t('Mieluummin viestillä?', 'Prefer to message?')} <a href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a></p>}
+        <p className="sb-wa">{t('Mieluummin viestillä?', 'Prefer to message?')} <a href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
       </form>
     </div>
   );
