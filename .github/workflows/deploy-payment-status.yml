@@ -1,0 +1,32 @@
+name: Deploy payment-status Edge Function
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "supabase/functions/payment-status/**"
+      - ".github/workflows/deploy-payment-status.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-payment-status
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_PROJECT_ID: engxpijppqnlzlxxztjc
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Deploy payment-status
+        run: supabase functions deploy payment-status --project-ref "$SUPABASE_PROJECT_ID" --yes

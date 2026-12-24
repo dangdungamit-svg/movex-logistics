@@ -1,3 +1,4 @@
+import { goToCheckout } from '@/lib/payment';
 import { useEffect, useState, type FormEvent } from 'react';
 import { CreditCard, MessageCircle, Mail } from 'lucide-react';
 import { trackContactConversion } from '@/lib/analytics';
@@ -133,7 +134,7 @@ export default function QuoteRequestForm() {
       if (payOnline) {
         if (typeof data?.checkout_url === 'string' && data.checkout_url.startsWith('https://buy.stripe.com/')) {
           setRedirecting(true);
-          window.location.href = data.checkout_url;
+          goToCheckout(data.checkout_url);
           return;
         }
         formElement.reset();

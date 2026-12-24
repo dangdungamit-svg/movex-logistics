@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { isPaymentConfirmed } from '@/lib/payment';
 import PlaceInput from '@/components/PlaceInput';
 import { exactPlace, loadPlaces, type Place } from '@/lib/places';
 import { WHATSAPP_NUMBER } from '@/i18n/translations';
@@ -8,7 +9,7 @@ type P = [string, string];
 
 // Service values must match the allowed list in supabase/functions/submit-quote.
 export const PACKS: { value: string; movers: number; price: number; n: P; u: P; pop?: boolean }[] = [
-  { value: 'Van + Driver — €50/h, VAT included', movers: 0, price: 50, n: ['Pakettiauto + kuljettaja', 'Van + driver'], u: ['Te kannatte, me ajamme ja kiinnitämme kuorman', 'You carry, we drive and secure the load'] },
+  { value: 'Van + Driver — €50/h, VAT included', movers: 0, price: 50, n: ['Pakettiauto + kuljettaja', 'Van + driver'], u: ['Te kannatte, me ajamme. Kuljettaja voi kantaa 1–2 pientä tavaraa, jotka yksi ihminen jaksaa nostaa.', 'You carry, we drive. The driver can carry 1–2 small items that one person can lift.'] },
   { value: 'Van + Driver + 1 mover — €75/h, VAT included', movers: 1, price: 75, n: ['1 muuttomies + auto', '1 mover + van'], u: ['Pienet muutot ja yksittäiset huonekalut', 'Small moves and single items'] },
   { value: 'Van + Driver + 2 movers — €100/h, VAT included', movers: 2, price: 100, n: ['2 muuttomiestä + auto', '2 movers + van'], u: ['Yksiöt, kaksiot ja kolmiot', 'Studios and flats'], pop: true },
   { value: 'Van + Driver + 3 movers — €125/h, VAT included', movers: 3, price: 125, n: ['3 muuttomiestä + auto', '3 movers + van'], u: ['Talot ja raskaat tavarat', 'Houses and heavy items'] },
@@ -49,6 +50,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
   const [pay, setPay] = useState<'after' | 'now' | 'quote'>('after');
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
+  const [confirmed, setConfirmed] = useState(false);
   const [done, setDone] = useState<null | 'booking' | 'quote' | 'pay' | 'paid'>(null);
   const [places, setPlaces] = useState<{ from: Place | null; to: Place | null }>({ from: null, to: null });
   const [bad, setBad] = useState<'from' | 'to' | null>(null);
@@ -59,7 +61,11 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
   useEffect(() => {
     setMinDay(today());
     // Stripe sends the customer back here. The address alone proves nothing, so never say the money has arrived.
-    if (new URLSearchParams(window.location.search).get('payment') === 'success') setDone('paid');
+    if (new URLSearchParams(window.location.search).get('payment') !== 'success') return;
+    setDone('paid');
+    let gone = false;
+    void isPaymentConfirmed(() => gone).then((ok) => { if (!gone) setConfirmed(ok); });
+    return () => { gone = true; };
   }, []);
 
   useEffect(() => { if (preset.n) { if (preset.pack) setPack(preset.pack); setDone(null); setStep(1); setErr(''); } }, [preset]);
@@ -166,9 +172,9 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
   if (done === 'paid') {
     return (
       <div className="sb" ref={card} id="varaus"><div className="sb-done" role="status">
-        <div className="c" aria-hidden="true">…</div>
-        <h2 tabIndex={-1}>{t('Kiitos – tarkistamme maksun', 'Thank you – we will verify the payment')}</h2>
-        <p>{t('Vahvistamme maksun ja varauksen sinulle erikseen. Vahvistettu ennakkomaksu vähennetään loppulaskusta.', 'We will confirm the payment and booking separately. A confirmed advance payment is deducted from the final bill.')}</p>
+        <div className="c" aria-hidden="true">{confirmed ? '✓' : '…'}</div>
+        <h2 tabIndex={-1}>{confirmed ? t('Kiitos, maksu on vastaanotettu', 'Thank you, we received your payment') : t('Kiitos – tarkistamme maksun', 'Thank you – we will verify the payment')}</h2>
+        <p>{confirmed ? t('Otamme sinuun yhteyttä ja sovimme tarkan ajan. Maksu vähennetään loppulaskusta.', 'We will contact you and agree the exact time. The payment is deducted from the final bill.') : t('Vahvistamme maksun ja varauksen sinulle erikseen. Vahvistettu ennakkomaksu vähennetään loppulaskusta.', 'We will confirm the payment and booking separately. A confirmed advance payment is deducted from the final bill.')}</p>
         <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); go(1); }}>{t('Tee uusi varaus', 'Make another booking')}</button>
       </div></div>
     );
@@ -251,7 +257,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
           {step > 1 && <button type="button" className="mx-btn mx-gray" onClick={() => go(step - 1)}>{t('Takaisin', 'Back')}</button>}
           <button type="submit" className="mx-btn mx-or" disabled={busy}>{busy ? t('Lähetetään…', 'Sending…') : step < 4 ? t('Jatka', 'Continue') : isQuote ? t('Pyydä kiinteä hinta', 'Get my fixed price') : pay === 'now' && pk ? t(`Varaa ja maksa ${pk.price} €`, `Book and pay €${pk.price}`) : t('Varaa muutto', 'Book the move')}</button>
         </div>
-        {step === 1 && <p className="sb-wa">{t('Mieluummin viestillä?', 'Prefer to message?')} <a href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a></p>}
+        <p className="sb-wa">{t('Mieluummin viestillä?', 'Prefer to message?')} <a href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
       </form>
     </div>
   );
