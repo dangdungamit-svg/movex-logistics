@@ -4,7 +4,6 @@ import { COMPANY } from '@/i18n/translations';
 import { landingPages, getLocalizedPath } from '@/i18n/landing';
 import { supabase } from '@/lib/supabase';
 import { trackContactConversion } from '@/lib/analytics';
-import IntroSplash from '@/components/IntroSplash';
 import SmartBooking, { FIXED, PACKS, type L, type Preset } from '@/components/SmartBooking';
 import { REVIEWS, REVIEWS_URL } from '@/lib/reviews';
 import '@/smart.css';
@@ -25,7 +24,19 @@ const PHOTOS = [
   { f: 'work-arrival', fi: 'Sovittuun aikaan ovellasi', en: 'At your door at the agreed time' },
 ];
 
-const AREAS = ['Tampere', 'Hervanta', 'Pirkkala', 'Nokia', 'Ylöjärvi', 'Lempäälä', 'Kangasala', 'Helsinki', 'Espoo', 'Vantaa'];
+// Match the exact local service page; a substring could pick an intercity route instead.
+const AREAS = [
+  ['Tampere', '/muuttopalvelu-tampere'],
+  ['Hervanta', '/muutto-hervanta'],
+  ['Pirkkala', '/muutto-pirkkala'],
+  ['Nokia', '/muutto-nokia'],
+  ['Ylöjärvi', '/muutto-ylojarvi'],
+  ['Lempäälä', '/muutto-lempaala'],
+  ['Kangasala', '/muutto-kangasala'],
+  ['Helsinki', '/muuttopalvelu-helsinki'],
+  ['Espoo', '/muutto-espoo'],
+  ['Vantaa', '/muutto-vantaa'],
+] as const;
 
 const LOC = ['Tampere', 'Helsinki', 'Espoo', 'Vantaa'];
 
@@ -57,16 +68,15 @@ export default function HomePage() {
     document.getElementById('varaus')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
   const services = landingPages.filter((p) => !p.area);
-  const areaPages = landingPages.filter((p) => p.area);
   const loc = [...LOC, t('koko Suomi', 'all of Finland')];
   const wa = getWhatsAppLink(lang as L);
 
   return (
     <div className="mx" id="home">
-      <IntroSplash />
       <header className="mx-head"><div className="mx-wrap">
         <a className="mx-logo" translate="no" href="#home"><span>Move<b>X</b> Logistics</span></a>
         <nav className="mx-headlinks" aria-label={t('Päävalikko', 'Main menu')}>
+          <a href="#service-list">{t('Palvelut', 'Services')}</a>
           <a href="#pricing">{t('Hinnat', 'Prices')}</a>
           <a href="#how-it-works">{t('Näin toimii', 'How it works')}</a>
           <a href="#faq">{t('UKK', 'FAQ')}</a>
@@ -80,15 +90,14 @@ export default function HomePage() {
       </div></header>
 
       <section className="mx-hero sb-hero">
-        <video autoPlay muted loop playsInline preload="none" poster="/images/hero-road.jpg" aria-hidden="true">
-          <source src="/images/hero-road.mp4" type="video/mp4" media="(min-width: 861px)" />
-        </video>
+        {/* The existing poster is the hero background in CSS. No autoplay download or opening overlay. */}
         <div className="mx-wrap">
           <div className="sb-intro">
             <h1>{t('Muutot ja kuljetukset', 'Moving & transport')} <span className="mx-h1loc">{loc.map((x, n) => <Fragment key={x}><span>{x}{n < loc.length - 1 ? ' ·' : ''}</span>{n < loc.length - 1 ? ' ' : ''}</Fragment>)}</span></h1>
             <p className="sb-from">{t('Alkaen', 'From')} <strong>50 €/h</strong> {t('sis. alv', 'incl. VAT')}</p>
+            <p className="sb-from-note">{t('Pakettiauto + kuljettaja – asiakas hoitaa kantamisen.', 'Van + driver – you carry the items.')}</p>
             <ul className="mx-ben"><li>{t('Selkeät hinnat, ei yllätyksiä', 'Clear prices, no surprises')}</li><li>{t('Palvelemme joka päivä, myös viikonloppuisin', 'Open every day, weekends too')}</li><li>{t('Huonekalut suojataan muuttopeitteillä', 'Furniture wrapped in moving blankets')}</li></ul>
-            <a className="sb-google" href={REVIEWS_URL} target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★★★★★</span>{t('20 viiden tähden arvostelua Googlessa', '20 five-star reviews on Google')}</a>
+            <a className="sb-google" href={REVIEWS_URL} target="_blank" rel="noopener noreferrer">{t('Lue asiakasarvostelut Googlessa', 'Read our customer reviews on Google')} <span aria-hidden="true">↗</span></a>
           </div>
           <div id="contact" className="sb-anchor"><SmartBooking lang={lang as L} preset={preset} onSubmit={submit} /></div>
         </div>
@@ -100,7 +109,7 @@ export default function HomePage() {
         <div className="mx-prices">
           {PACKS.map((p) => (
             <button type="button" key={p.value} className={`mx-pc${p.pop ? ' pop' : ''}`} onClick={() => start(p.value)}>
-              {p.pop && <span className="sb-tag">{t('Suosituin', 'Most booked')}</span>}
+              {p.pop && <span className="sb-tag">{t('Suosittelemme', 'Recommended')}</span>}
               <h3>{p.n[i]}</h3>
               <div className="p">{p.price} € <small>/ h</small></div>
               <div className="u">{p.u[i]}</div>
@@ -115,13 +124,32 @@ export default function HomePage() {
         </div>
       </div></section>
 
+      <section className="mx-band sb-white" id="service-list">
+        <div className="mx-wrap">
+          <h2>{t('Palvelut', 'Our services')}</h2>
+          <div className="sb-service-grid">
+            {[
+              ['/muuttopalvelu-tampere', t('Kotimuutot', 'Home moves'), t('Asunto- ja pienyritysmuutot Tampereella ja Pirkanmaalla.', 'Apartment and small business moves in Tampere and Pirkanmaa.')],
+              ['/pieni-muutto-tampere', t('Pienet muutot', 'Small moves'), t('Yksiöt, opiskelijamuutot ja pienet tavaramäärät.', 'Studios, student moves and small loads.')],
+              ['/huonekalukuljetus-tampere', t('Huonekalujen kuljetus', 'Furniture transport'), t('IKEA-, Tori.fi- ja muut yksittäisten tavaroiden noudot.', 'IKEA, Tori.fi and other single-item pickups.')],
+              ['/muutto-tampere-helsinki', t('Kaukomuutot', 'Long-distance moves'), t('Tampere–Helsinki ja muut reitit kiinteällä tarjouksella.', 'Tampere–Helsinki and other routes with a fixed quote.')],
+            ].map(([path, name, desc]) => (
+              <a className="sb-service" key={path} href={getLocalizedPath(path, lang)}>
+                <h3>{name} <span aria-hidden="true">↗</span></h3>
+                <p>{desc}</p>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="mx-band sb-white" id="how-it-works"><div className="mx-wrap" id="why-movex">
         <h2>{t('Näin muutto sujuu', 'How your move goes')}</h2>
         <div className="sb-flow">
           {[
             [PHOTOS[1], t('Kerro muutostasi', 'Tell us about the move'), t('Reitti, päivä ja tavarat lomakkeella. Vie pari minuuttia.', 'Route, date and items in the form. Takes a couple of minutes.')],
             [PHOTOS[2], t('Saat vahvistuksen', 'You get a confirmation'), t('Vahvistamme ajan ja hinnan ennen muuttopäivää.', 'We confirm the time and price before the moving day.')],
-            [PHOTOS[0], t('Me kannamme ja ajamme', 'We carry and drive'), t('Tavarat suojataan muuttopeitteillä ja kiinnitetään huolellisesti.', 'Your things are wrapped in moving blankets and secured carefully.')],
+            [PHOTOS[0], t('Kuljetamme ja tarvittaessa kannamme', 'We drive and carry when requested'), t('Tavarat suojataan muuttopeitteillä ja kiinnitetään huolellisesti.', 'Your things are wrapped in moving blankets and secured carefully.')],
           ].map(([ph, h, p]) => { const x = ph as (typeof PHOTOS)[number]; return (
             <article key={h as string}>
               <img src={`/images/${x.f}-800w.webp`} srcSet={`/images/${x.f}-480w.webp 480w, /images/${x.f}-800w.webp 800w`} sizes="(min-width: 760px) 370px, 92vw" alt={fi ? x.fi : x.en} width={800} height={600} loading="lazy" decoding="async" />
@@ -131,7 +159,7 @@ export default function HomePage() {
       </div></section>
 
       <section className="mx-band sb-navy" id="reviews"><div className="mx-wrap">
-        <div className="sb-revh"><div><div className="mx-stars" aria-hidden="true">★★★★★</div><h2>{t('20 viiden tähden arvostelua Googlessa', '20 five-star reviews on Google')}</h2></div>
+        <div className="sb-revh"><div><h2>{t('Asiakkaiden kokemuksia', 'What our customers say')}</h2></div>
           <a className="mx-btn" href={REVIEWS_URL} target="_blank" rel="noopener noreferrer">{t('Lue kaikki arvostelut', 'Read all reviews')}</a></div>
         <div className="sb-revs">{REVIEWS.map(([q, who]) => <blockquote key={who}>“{q}”<cite>{who}</cite></blockquote>)}</div>
         <p className="sb-revn">{t('Poimintoja Google-arvosteluistamme. Emme ole erikseen varmistaneet arvostelijoita.', 'Excerpts from our Google reviews. We have not separately verified the reviewers.')}</p>
@@ -148,7 +176,7 @@ export default function HomePage() {
       </div>
       <div className="mx-wrap sb-links">
         <h3>{t('Palvelemme', 'Where we work')}</h3>
-        <div className="mx-areas">{AREAS.map((a) => { const page = areaPages.find((p) => p.navLabel.fi.toLowerCase().includes(a.toLowerCase())); return page ? <a key={a} href={getLocalizedPath(page.path, lang)}>{a}</a> : <span key={a}>{a}</span>; })}</div>
+        <div className="mx-areas">{AREAS.map(([name, path]) => <a key={path} href={getLocalizedPath(path, lang)}>{name}</a>)}</div>
         <details><summary>{t('Kaikki palvelut', 'All services')}</summary><div className="mx-areas">{services.map((p) => <a key={p.path} href={getLocalizedPath(p.path, lang)}>{p.navLabel[lang]}</a>)}</div></details>
       </div></section>
 
