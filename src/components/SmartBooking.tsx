@@ -58,7 +58,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
   // Set after mount, because the page HTML is built ahead of time.
   useEffect(() => {
     setMinDay(today());
-    // Stripe sends the customer back here after a successful payment.
+    // Stripe sends the customer back here. The address alone proves nothing, so never say the money has arrived.
     if (new URLSearchParams(window.location.search).get('payment') === 'success') setDone('paid');
   }, []);
 
@@ -166,9 +166,9 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
   if (done === 'paid') {
     return (
       <div className="sb" ref={card} id="varaus"><div className="sb-done" role="status">
-        <div className="c" aria-hidden="true">✓</div>
-        <h2 tabIndex={-1}>{t('Kiitos, maksu on vastaanotettu', 'Thank you, we received your payment')}</h2>
-        <p>{t('Otamme sinuun yhteyttä ja sovimme tarkan ajan. Maksu vähennetään loppulaskusta.', 'We will contact you and agree the exact time. The payment is deducted from the final bill.')}</p>
+        <div className="c" aria-hidden="true">…</div>
+        <h2 tabIndex={-1}>{t('Kiitos – tarkistamme maksun', 'Thank you – we will verify the payment')}</h2>
+        <p>{t('Vahvistamme maksun ja varauksen sinulle erikseen. Vahvistettu ennakkomaksu vähennetään loppulaskusta.', 'We will confirm the payment and booking separately. A confirmed advance payment is deducted from the final bill.')}</p>
         <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); go(1); }}>{t('Tee uusi varaus', 'Make another booking')}</button>
       </div></div>
     );
