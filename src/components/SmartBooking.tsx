@@ -9,7 +9,7 @@ type P = [string, string];
 
 // Service values must match the allowed list in supabase/functions/submit-quote.
 export const PACKS: { value: string; movers: number; price: number; n: P; u: P; pop?: boolean }[] = [
-  { value: 'Van + Driver — €50/h, VAT included', movers: 0, price: 50, n: ['Pakettiauto + kuljettaja', 'Van + driver'], u: ['Te kannatte, me ajamme. Kuljettaja voi kantaa 1–2 pientä tavaraa, jotka yksi ihminen jaksaa nostaa.', 'You carry, we drive. The driver can carry 1–2 small items that one person can lift.'] },
+  { value: 'Van + Driver — €50/h, VAT included', movers: 0, price: 50, n: ['Pakettiauto + kuljettaja', 'Van + driver'], u: ['1–2 pientä tavaraa, jotka yksi henkilö jaksaa kantaa, tai lastaat itse', '1–2 small items one person can carry, or load the van yourself'] },
   { value: 'Van + Driver + 1 mover — €75/h, VAT included', movers: 1, price: 75, n: ['1 muuttomies + auto', '1 mover + van'], u: ['Pienet muutot ja yksittäiset huonekalut', 'Small moves and single items'] },
   { value: 'Van + Driver + 2 movers — €100/h, VAT included', movers: 2, price: 100, n: ['2 muuttomiestä + auto', '2 movers + van'], u: ['Yksiöt, kaksiot ja kolmiot', 'Studios and flats'], pop: true },
   { value: 'Van + Driver + 3 movers — €125/h, VAT included', movers: 3, price: 125, n: ['3 muuttomiestä + auto', '3 movers + van'], u: ['Talot ja raskaat tavarat', 'Houses and heavy items'] },

@@ -96,7 +96,7 @@ export default function HomePage() {
           <div className="sb-intro">
             <h1>{t('Muutot ja kuljetukset', 'Moving & transport')} <span className="mx-h1loc">{loc.map((x, n) => <Fragment key={x}><span>{x}{n < loc.length - 1 ? ' ·' : ''}</span>{n < loc.length - 1 ? ' ' : ''}</Fragment>)}</span></h1>
             <p className="sb-from">{t('Alkaen', 'From')} <strong>50 €/h</strong> {t('sis. alv', 'incl. VAT')}</p>
-            <p className="sb-from-note">{t('Pakettiauto + kuljettaja. Te kannatte, kuljettaja voi kantaa 1–2 pientä tavaraa.', 'Van + driver. You carry; the driver can carry 1–2 small items.')}</p>
+            <p className="sb-from-note">{t('Pakettiauto + kuljettaja 1–2 pienelle tavaralle', 'Van + driver for 1–2 small items')}</p>
             <ul className="mx-ben"><li>{t('Selkeät hinnat, ei yllätyksiä', 'Clear prices, no surprises')}</li><li>{t('Palvelemme joka päivä, myös viikonloppuisin', 'Open every day, weekends too')}</li><li>{t('Huonekalut suojataan muuttopeitteillä', 'Furniture wrapped in moving blankets')}</li></ul>
             <a className="sb-google" href={REVIEWS_URL} target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★★★★★</span>{t('20 viiden tähden arvostelua Googlessa', '20 five-star reviews on Google')}</a>
           </div>
