@@ -10,7 +10,7 @@ export const COMPANY = {
   phoneFiHref: 'tel:+358413286939',
   phoneEn: '+358 41 328 6939',
   phoneEnHref: 'tel:+358413286939',
-  email: 'dangdung.amit@gmail.com',
+  email: 'info@movexlogistics.fi',
   hours: {
     fi: 'Päivittäin 07:00–21:00',
     en: 'Daily 07:00–21:00',
