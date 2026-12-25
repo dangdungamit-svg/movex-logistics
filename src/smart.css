@@ -122,7 +122,8 @@
 @media(min-width:901px){.mx-menu{display:none}}
 @media(max-width:700px){.mx-tel span{display:none}}
 @media(max-width:520px){header.mx-head .mx-wrap{gap:4px}}
-@media(max-width:430px){.mx-logo i{display:none}}
+@media(max-width:430px){.mx-head .mx-logo{font-size:18px;letter-spacing:-.02em;white-space:nowrap}.mx-head .mx-lang button{min-width:38px;padding-inline:8px}.mx-head .mx-tel{min-width:40px}}
+@media(max-width:350px){.mx-head .mx-logo{font-size:15px}}
 @media(max-width:860px){.sb-dock{grid-template-columns:.8fr 1fr 1.3fr}}
 
 .mx .sb-ph{font-size:20px;margin:14px 0 4px}
