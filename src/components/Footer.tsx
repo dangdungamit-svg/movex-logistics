@@ -1,5 +1,5 @@
 import { Truck, Phone, Mail, Clock, Facebook, Instagram } from 'lucide-react';
-import { landingPages, getLocalizedPath } from '@/i18n/landing';
+import { SERVICES, servicesPath } from '@/i18n/servicesPage';
 import { PRIVACY, TERMS, legalPath } from '@/i18n/legal';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { COMPANY, SOCIAL_LINKS } from '@/i18n/translations';
@@ -24,11 +24,9 @@ const socials = [
 ];
 
 const navLinks = [
-  { key: 'services', href: '/#services' },
   { key: 'pricing', href: '/#pricing' },
   { key: 'faq', href: '/#faq' },
   { key: 'blog', href: '/blog/' },
-  { key: 'contact', href: '/#contact' },
 ];
 
 export default function Footer() {
@@ -99,13 +97,7 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
-              {landingPages.map((page) => (
-                <li key={page.path}>
-                  <a href={getLocalizedPath(page.path, lang)} className="transition-colors hover:text-white">
-                    {page.navLabel[lang]}
-                  </a>
-                </li>
-              ))}
+              <li><a href={servicesPath(lang)} className="transition-colors hover:text-white">{SERVICES.h1[lang]}</a></li>
               <li>
                 <a
                   href="https://g.page/r/CTGqc8Xz2oTHEAE/review"
@@ -163,7 +155,6 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} MoveX Logistics. {t.footer.rights}
           </p>
-          <p>{t.footer.businessId}</p>
         </div>
       </div>
     </footer>

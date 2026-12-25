@@ -55,16 +55,14 @@
   .sb-dock{display:grid;grid-template-columns:1.2fr 1fr .8fr;gap:8px;position:fixed;inset:auto 0 0;z-index:50;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}.sb-dock .mx-btn{padding:0 8px}
   .sb-foot{padding-bottom:66px;background:var(--navy,#0f1f3a)}
 }
-@media(max-width:760px){.sb-flow{grid-template-columns:minmax(0,1fr)}.sb-flow img{aspect-ratio:16/9}}
+/* Phones: the three steps slide sideways, and the next one peeks in so it is clear there is more. */
+@media(max-width:760px){.sb-flow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(4vw,16px));padding-inline:max(4vw,16px);scroll-padding-inline:max(4vw,16px);padding-bottom:10px;-webkit-overflow-scrolling:touch}.mx .sb-flow>article{flex:0 0 78%;scroll-snap-align:start}.sb-flow img{aspect-ratio:16/10}}
 @media(max-width:520px){.mx-head .mx-wrap{gap:8px}}
 .mx .sb input,.mx .sb select{height:50px}.mx .sb input[type=checkbox]{height:22px}.mx .sb .mx-consent input{height:20px}.mx .sb .sb-opts input{height:20px}
 .mx-stars,.sb-google span{color:transparent;background:linear-gradient(90deg,#ffb52e 95%,#8390a8 95%);-webkit-background-clip:text;background-clip:text}
 .sb-revs .mx-stars{width:max-content}
 .mx-pc{position:relative}.sb-tag{position:absolute;top:-13px;left:18px}
 .sb-faq .mx-gray{background:#fff;border:1px solid var(--line)}
-@media(min-width:768px){.sb-foot li,.sb-foot .grid>div{break-inside:avoid}.sb-foot .grid>div:nth-child(3){grid-column:1/-1;order:9}.sb-foot .grid>div:nth-child(3) ul{columns:4}}
-@media(min-width:1024px){.sb-foot .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:767px){.sb-foot .grid>div:nth-child(3) ul{columns:2;column-gap:16px}}
 @media(max-width:860px){.sb-dock{transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}.sb-dock.on{transform:none;visibility:visible}}
 @media(max-width:520px){
   .sb-place{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sb-place>:first-child{grid-column:1/-1}
@@ -128,10 +126,9 @@
 @media(max-width:860px){.sb-dock{grid-template-columns:.8fr 1fr 1.3fr}}
 
 .mx .sb-ph{font-size:20px;margin:14px 0 4px}
-.sb-inc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
-.sb-inc>div{background:var(--bg);border-radius:14px;padding:18px}.mx .sb-inc h3{font-size:18px;margin-bottom:8px}
-.sb-inc ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px}.sb-inc li::before{content:"✓";color:#13793f;font-weight:800;margin-right:8px}
-@media(max-width:620px){.sb-inc{grid-template-columns:minmax(0,1fr)}}
 .sb-long .mx-btn{flex:none}
 .sb-long ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;font-size:15px}.sb-long li b{color:#fff}
-.sb-more-info{margin-top:14px}.sb-more-info .sb-inc{margin:0;padding:0 14px 14px}
+.sb-extra{margin:18px 0 0;font-size:15px;color:var(--mut)}.sb-extra b{color:var(--ink)}.sb-extra a{display:inline-block;padding:6px 0;color:#ab4207;font-weight:600}
+.sb-all{padding:40px 0 64px}.mx.sb-all h1{font-size:clamp(28px,5vw,42px);margin-bottom:8px}.mx.sb-all h2{font-size:21px;margin-top:28px}.sb-all .mx-areas{margin-top:12px}.sb-all .mx-areas a{min-height:44px;display:inline-flex;align-items:center;font-size:15px}.sb-all .mx-btn{margin-top:32px}
+.sb-flow:focus-visible{outline:3px solid #ffb27d;outline-offset:2px}
+.mx .sb-flow h3{margin:12px 0 4px}

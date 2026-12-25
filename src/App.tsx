@@ -8,8 +8,10 @@ import BlogPage from '@/components/Blog';
 import Admin from '@/components/Admin';
 import LandingPage from '@/components/LandingPage';
 import LegalPage from '@/components/LegalPage';
+import ServicesPage from '@/components/ServicesPage';
 import { getLandingPage } from '@/i18n/landing';
 import { getLegalPage } from '@/i18n/legal';
+import { SERVICES } from '@/i18n/servicesPage';
 import { setHreflangLinks } from '@/lib/seo';
 import '@/smart.css';
 
@@ -47,9 +49,10 @@ function AppContent() {
   const isBlog = pathname.startsWith('/blog');
   const landing = getLandingPage(rawPathname) ?? getLandingPage(pathname);
   const legal = getLegalPage(rawPathname);
+  const allServices = rawPathname === SERVICES.path || rawPathname === SERVICES.enPath;
   useEffect(() => {
-    if (!isBlog && !isAdmin && !landing && !legal) setHomepageMetadata(isEnglishRoute ? 'en' : lang);
-  }, [isAdmin, isBlog, landing, legal, lang]);
+    if (!isBlog && !isAdmin && !landing && !legal && !allServices) setHomepageMetadata(isEnglishRoute ? 'en' : lang);
+  }, [isAdmin, isBlog, landing, legal, allServices, lang]);
   useEffect(() => {
     if (!isAdmin) return;
     document.querySelector('meta[name="robots"]')?.setAttribute('content', 'noindex, nofollow');
@@ -66,7 +69,7 @@ function AppContent() {
   return (
     <div className="min-h-screen bg-white">
       <Header />
-      {legal ? <LegalPage page={legal} /> : landing ? <LandingPage page={landing} /> : isBlog ? <BlogPage /> : <main><HomePage /></main>}
+      {legal ? <LegalPage page={legal} /> : allServices ? <ServicesPage /> : landing ? <LandingPage page={landing} /> : isBlog ? <BlogPage /> : <main><HomePage /></main>}
       <div className="sb-foot"><Footer /></div>
       <MobileContactBar />
     </div>
