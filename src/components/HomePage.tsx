@@ -106,7 +106,7 @@ export default function HomePage() {
 
       <section className="mx-band" id="pricing"><div className="mx-wrap" id="services">
         <h2>{t('Muuttopalvelun hinnat', 'Moving prices')}</h2>
-        <p className="mx-lead">{t('Tuntihinnat saman kaupungin sisäisiin muuttoihin Tampereen seudulla ja pääkaupunkiseudulla. Hinta sisältää alv 25,5 %, auton ja polttoaineen. Vähimmäisveloitus on 1 tunti, sen jälkeen laskutus 30 minuutin jaksoissa.', 'Hourly rates for moves within the same city in the Tampere and Helsinki areas. VAT 25.5%, van and fuel included. Minimum 1 hour, then billed in 30-minute steps.')}</p>
+        <p className="mx-lead">{t('Tuntihinnat saman kaupungin sisäisiin muuttoihin, esimerkiksi Tampereella ja Helsingissä. Muille paikkakunnille ja reiteille saat kiinteän hinnan. Hinta sisältää alv 25,5 %, auton ja polttoaineen. Vähimmäisveloitus on 1 tunti, sen jälkeen laskutus 30 minuutin jaksoissa.', 'Hourly rates for moves within the same city, for example Tampere or Helsinki. For other cities and routes, you get a fixed price. VAT 25.5%, van and fuel included. Minimum 1 hour, then billed in 30-minute steps.')}</p>
         <div className="mx-prices">
           {PACKS.map((p) => (
             <button type="button" key={p.value} className={`mx-pc${p.pop ? ' pop' : ''}`} onClick={() => start(p.value)}>
