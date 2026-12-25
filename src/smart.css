@@ -132,3 +132,16 @@
 .sb-all{padding:40px 0 64px}.mx.sb-all h1{font-size:clamp(28px,5vw,42px);margin-bottom:8px}.mx.sb-all h2{font-size:21px;margin-top:28px}.sb-all .mx-areas{margin-top:12px}.sb-all .mx-areas a{min-height:44px;display:inline-flex;align-items:center;font-size:15px}.sb-all .mx-btn{margin-top:32px}
 .sb-flow:focus-visible{outline:3px solid #ffb27d;outline-offset:2px}
 .mx .sb-flow h3{margin:12px 0 4px}
+
+/* Hero background: the still picture, the video over it, and only as much shade as the text needs. */
+.sb-hero .sb-bg,.sb-hero .sb-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sb-hero::after{background:linear-gradient(90deg,rgba(9,20,42,.8) 0%,rgba(9,20,42,.58) 42%,rgba(9,20,42,.12) 75%)}
+.sb-intro{text-shadow:0 1px 10px rgba(9,20,42,.55)}
+/* Phones: the picture sits in its own band above the form, so the form does not cover it. */
+@media(max-width:860px){
+  .mx .sb-hero .mx-wrap{padding-top:0}
+  .sb-intro{min-height:330px;display:flex;flex-direction:column;justify-content:flex-end}
+  .sb-hero .sb-bg,.sb-hero::after{height:348px;bottom:auto}
+  .mx-hero.sb-hero::after{background:linear-gradient(180deg,rgba(15,31,58,.02) 0%,rgba(15,31,58,.1) 26%,rgba(15,31,58,.6) 46%,rgba(15,31,58,.82) 68%,#0f1f3a 100%)}
+}
+.sb-credit{margin:28px 0 0;font-size:13px;color:var(--mut)}

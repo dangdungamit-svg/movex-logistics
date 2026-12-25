@@ -25,6 +25,7 @@ export default function ServicesPage() {
         </section>
       ))}
       <a className="mx-btn mx-or" href={fi ? '/#contact' : '/en/#contact'}>{t.nav.getQuote}</a>
+      <p className="sb-credit">{fi ? 'Taustavideot: Pexels. Säätiedot: Ilmatieteen laitos, avoin data (CC BY 4.0).' : 'Background videos: Pexels. Weather data: Finnish Meteorological Institute open data (CC BY 4.0).'}</p>
     </div></main>
   );
 }

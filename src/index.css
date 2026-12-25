@@ -147,7 +147,7 @@
 @media(max-width:900px){.mx-headlinks{display:none}}
 @media(max-width:520px){.mx-head .mx-hq{display:none}}
 
-.mx-hero{position:relative;color:#fff;background:#0b1730 url(/images/hero-road.jpg) center/cover;overflow:hidden}
+.mx-hero{position:relative;color:#fff;background:#0f1f3a;overflow:hidden}
 .mx-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .mx-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,20,42,.92) 0%,rgba(9,20,42,.7) 55%,rgba(9,20,42,.35))}
 .mx-hero .mx-wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding-block:clamp(36px,6vw,72px)}

@@ -7,6 +7,7 @@ import { trackContactConversion } from '@/lib/analytics';
 import { goToCheckout } from '@/lib/payment';
 import IntroSplash from '@/components/IntroSplash';
 import SmartBooking, { FIXED, PACKS, type L, type Preset } from '@/components/SmartBooking';
+import { pickClip, snowExpected } from '@/lib/heroClips';
 import { REVIEWS, REVIEWS_URL } from '@/lib/reviews';
 
 type Q = [string, string, string, string];
@@ -40,13 +41,21 @@ export default function HomePage() {
   const i = fi ? 0 : 1;
   const [preset, setPreset] = useState<Preset>({ n: 0 });
   const video = useRef<HTMLVideoElement>(null);
+  const [clip, setClip] = useState('');
+  useEffect(() => {
+    let on = true;
+    const now = new Date();
+    snowExpected(now).then((snow) => { if (on) setClip(pickClip(now, snow)); });
+    return () => { on = false; };
+  }, []);
   // Phones only autoplay a video that is already muted when it starts.
   useEffect(() => {
     const v = video.current;
-    if (!v || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!v || !clip || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     v.muted = true;
+    v.load();
     v.play().catch(() => { /* the still picture stays */ });
-  }, []);
+  }, [clip]);
   const start = (pack?: string) => {
     setPreset((p) => ({ pack, n: p.n + 1 }));
     document.getElementById('varaus')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -58,9 +67,9 @@ export default function HomePage() {
     <div className="mx" id="home">
       <IntroSplash />
       <section className="mx-hero sb-hero">
-        <video ref={video} className="movex-hero-video" muted loop playsInline preload="none" poster="/images/hero-road.jpg" aria-hidden="true">
-          <source src="/images/hero-road.mp4" type="video/mp4" media="(min-width: 861px)" />
-          <source src="/images/hero-road-720.mp4" type="video/mp4" />
+        {clip && <picture className="sb-bg"><source media="(max-width: 860px)" srcSet={`/hero/${clip}-m.webp`} /><img src={`/hero/${clip}.webp`} alt="" /></picture>}
+        <video ref={video} className="movex-hero-video sb-bg" muted loop playsInline preload="none" aria-hidden="true">
+          {clip && <><source src={`/hero/${clip}-m.mp4`} type="video/mp4" media="(max-width: 860px)" /><source src={`/hero/${clip}.mp4`} type="video/mp4" /></>}
         </video>
         <div className="mx-wrap">
           <div className="sb-intro">
