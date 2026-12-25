@@ -106,7 +106,7 @@ export default function HomePage() {
 
       <section className="mx-band" id="pricing"><div className="mx-wrap" id="services">
         <h2>{t('Muuttopalvelun hinnat', 'Moving prices')}</h2>
-        <p className="mx-lead">{t('Tuntihinnat saman kaupungin sisäisiin muuttoihin, esimerkiksi Tampereella ja Helsingissä. Muille paikkakunnille ja reiteille saat kiinteän hinnan. Hinta sisältää alv 25,5 %, auton ja polttoaineen. Vähimmäisveloitus on 1 tunti, sen jälkeen laskutus 30 minuutin jaksoissa.', 'Hourly rates for moves within the same city, for example Tampere or Helsinki. For other cities and routes, you get a fixed price. VAT 25.5%, van and fuel included. Minimum 1 hour, then billed in 30-minute steps.')}</p>
+        <p className="mx-lead">{t('Tuntihinnat saman kaupungin sisäisiin muuttoihin, esimerkiksi Tampereella tai Helsingissä.', 'Hourly rates for moves within the same city, for example Tampere or Helsinki.')}<br />{t('Hinta sisältää alv:n, auton ja polttoaineen. Vähintään 1 tunti, sen jälkeen puolen tunnin tarkkuudella.', 'The price includes VAT, the van and fuel. Minimum 1 hour, then charged per half hour.')}</p>
         <div className="mx-prices">
           {PACKS.map((p) => (
             <button type="button" key={p.value} className={`mx-pc${p.pop ? ' pop' : ''}`} onClick={() => start(p.value)}>
@@ -119,8 +119,8 @@ export default function HomePage() {
           ))}
         </div>
         <div className="sb-long">
-          <div><h3>{t('Muutto toiselle paikkakunnalle tai koko muutto yhdellä hinnalla', 'Moving to another town, or one price for the whole move')}</h3>
-            <p>{t('Kerro reitti ja tavarat, niin lähetämme kiinteän hinnan. Pyyntö on maksuton eikä sido sinua.', 'Tell us the route and items and we send a fixed price. Asking is free and without obligation.')}</p></div>
+          <div><h3>{t('Muutatko toiseen kaupunkiin?', 'Moving to another city?')}</h3>
+            <p>{t('Kerro reitti ja tavarat, niin saat yhden kiinteän hinnan koko muutolle. Pyyntö on maksuton eikä sido sinua.', 'Tell us the route and items, and you get one fixed price for the whole move. Asking is free and without obligation.')}</p></div>
           <button type="button" className="mx-btn" onClick={() => start(FIXED)}>{t('Pyydä kiinteä hinta', 'Get a fixed price')}</button>
         </div>
       </div></section>
