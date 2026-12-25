@@ -19,6 +19,16 @@ const LanguageContext = createContext<LanguageContextValue | undefined>(
   undefined
 );
 
+// Put the address of the same page in the other language in the address bar, so the page can be
+// shared and bookmarked. No reload: anything already typed in the form stays.
+function showLanguageUrl(lang: Language) {
+  if (typeof document === 'undefined' || window.location.pathname.startsWith('/admin')) return;
+  const href = document.querySelector<HTMLLinkElement>(`link[rel="alternate"][hreflang="${lang}-FI"]`)?.href;
+  if (!href) return;
+  const path = new URL(href).pathname;
+  if (path !== window.location.pathname) window.history.replaceState(window.history.state, '', path + window.location.search + window.location.hash);
+}
+
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Language>(() => typeof window !== 'undefined' && (window.location.pathname === '/en' || window.location.pathname.startsWith('/en/')) ? 'en' : 'fi');
 
@@ -27,6 +37,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   }, [lang]);
 
   const setLang = useCallback((l: Language) => {
+    showLanguageUrl(l);
     setLangState(l);
     if (typeof document !== 'undefined') {
       document.documentElement.lang = l;

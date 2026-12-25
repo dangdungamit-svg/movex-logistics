@@ -1,137 +1,54 @@
-import { useState, useEffect } from 'react';
-import { Menu, X, Phone, ChevronDown } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Menu, Phone, X } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { COMPANY } from '@/i18n/translations';
-import { landingPages, getLocalizedPath } from '@/i18n/landing';
 
-export default function Header({ overlay = false }: { overlay?: boolean }) {
+// The one header for every page: home, service and town pages, blog and legal pages.
+export default function Header() {
   const { lang, t, setLang } = useLanguage();
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
+  const fi = lang === 'fi';
+  const home = fi ? '/' : '/en/';
+  const close = () => setOpen(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20);
-    window.addEventListener('scroll', onScroll);
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open]);
 
-  const navItems = [
-    { label: t.nav.home, href: lang === 'en' ? '/en/#home' : '/#home' },
-    { label: t.nav.services, href: lang === 'en' ? '/en/#services' : '/#services' },
-    { label: t.nav.pricing, href: lang === 'en' ? '/en/#pricing' : '/#pricing' },
-    { label: t.nav.howItWorks, href: lang === 'en' ? '/en/#how-it-works' : '/#how-it-works' },
-    { label: t.nav.whyMoveX, href: lang === 'en' ? '/en/#why-movex' : '/#why-movex' },
-    { label: t.nav.faq, href: lang === 'en' ? '/en/#faq' : '/#faq' },
-    { label: t.nav.blog, href: lang === 'en' ? '/en/blog/' : '/blog/' },
-    { label: t.nav.contact, href: lang === 'en' ? '/en/#contact' : '/#contact' },
+  const links = [
+    [t.nav.services, `${home}#service-list`],
+    [t.nav.pricing, `${home}#pricing`],
+    [t.nav.howItWorks, `${home}#how-it-works`],
+    [t.nav.faq, `${home}#faq`],
+    [t.nav.blog, `${home}blog/`],
   ];
 
-  const closeMenu = () => setOpen(false);
-
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled || open || !overlay
-          ? 'bg-slate-950/90 backdrop-blur-md shadow-lg shadow-slate-950/20'
-          : 'bg-gradient-to-b from-slate-950/70 to-transparent'
-      }`}
-    >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-16 items-center justify-between lg:h-20">
-          <a
-            href={lang === "en" ? "/en/#home" : "/#home"}
-            onClick={closeMenu}
-            className="flex items-center gap-2.5 text-white"
-          >
-            <img
-              src="/images/movex-logo-light.webp"
-              alt="MoveX Logistics — Safe, Fast, Reliable"
-              className="h-11 w-auto object-contain sm:h-14"
-              width="80"
-              height="56"
-            />
-            <span className="font-display text-lg font-bold tracking-tight sm:text-xl lg:hidden 2xl:inline">
-              MoveX<span className="text-brand-400"> Logistics</span>
-            </span>
-          </a>
-
-          <nav className="hidden items-center gap-0.5 rounded-lg border border-white/10 bg-white/5 p-1 backdrop-blur-md lg:flex">
-            {navItems.map((item) =>
-              item.href === '/#services' ? (
-                <details key={item.href} className="group relative">
-                  <summary className="flex cursor-pointer list-none items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-white/5 hover:text-white">
-                    {item.label}
-                    <ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" />
-                  </summary>
-                  <ul className="absolute left-0 top-full z-50 mt-2 w-64 rounded-xl border border-slate-700 bg-slate-900 p-2 shadow-xl">
-                    <li>
-                      <a href={item.href} className="block rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-white/5 hover:text-white">
-                        {lang === 'fi' ? 'Kaikki palvelut' : 'All services'}
-                      </a>
-                    </li>
-                    {landingPages.filter((page) => !page.area).map((page) => (
-                      <li key={page.path}>
-                        <a href={getLocalizedPath(page.path, lang)} className="block rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-white/5 hover:text-white">
-                          {page.navLabel[lang]}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </details>
-              ) : (
-                <a key={item.href} href={item.href} className="rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-white/5 hover:text-white">
-                  {item.label}
-                </a>
-              )
-            )}
-          </nav>
-
-          <div className="flex items-center gap-2 sm:gap-3">
-            <div className="flex items-center rounded-lg bg-white/10 p-0.5">
-              <button translate="no" onClick={() => setLang('fi')} className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${lang === 'fi' ? 'bg-brand-600 text-white' : 'text-slate-300 hover:text-white'}`}>FI</button>
-              <button translate="no" onClick={() => setLang('en')} className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-colors ${lang === 'en' ? 'bg-brand-600 text-white' : 'text-slate-300 hover:text-white'}`}>EN</button>
-            </div>
-
-            <a href={COMPANY.phoneHref} className="hidden items-center gap-1.5 text-sm font-medium text-slate-300 transition-colors hover:text-white xl:flex">
-              <Phone className="h-4 w-4" />
-              {COMPANY.phone}
-            </a>
-
-            <a href={lang === "en" ? "/en/#contact" : "/#contact"} className="hidden rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-slate-950 transition-colors hover:bg-slate-200 lg:inline-flex">
-              {t.nav.getQuote}
-            </a>
-
-            <button onClick={() => setOpen(!open)} className="flex h-10 w-10 items-center justify-center rounded-lg text-white transition-colors hover:bg-white/10 lg:hidden" aria-label={lang === 'fi' ? 'Valikko' : 'Menu'} aria-expanded={open}>
-              {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-            </button>
-          </div>
+    <header className="mx mx-head">
+      <div className="mx-wrap">
+        <a className="mx-logo" translate="no" href={home} aria-label="MoveX Logistics"><span>Move<b>X</b><i> Logistics</i></span></a>
+        <nav className="mx-headlinks" aria-label={fi ? 'Päävalikko' : 'Main menu'}>
+          {links.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
+        </nav>
+        <a className="mx-tel" href={COMPANY.phoneHref} aria-label={`${fi ? 'Soita' : 'Call'} ${COMPANY.phone}`}><Phone aria-hidden="true" /><span>{COMPANY.phone}</span></a>
+        <div className="mx-lang" role="group" aria-label={fi ? 'Kieli' : 'Language'}>
+          <button type="button" translate="no" className={fi ? 'on' : ''} aria-pressed={fi} onClick={() => setLang('fi')}>FI</button>
+          <button type="button" translate="no" className={!fi ? 'on' : ''} aria-pressed={!fi} onClick={() => setLang('en')}>EN</button>
         </div>
+        <a className="mx-btn mx-or mx-hq" href={`${home}#contact`}>{t.nav.getQuote}</a>
+        <button type="button" className="mx-burger" aria-label={fi ? 'Valikko' : 'Menu'} aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen(!open)}>
+          {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+        </button>
       </div>
-
-      {open && (
-        <div className="animate-slide-down border-t border-white/10 bg-slate-900 lg:hidden">
-          <nav className="mx-auto max-w-7xl space-y-1 px-4 py-4">
-            {navItems.map((item) => (
-              <a key={item.href} href={item.href} onClick={closeMenu} className="block rounded-lg px-4 py-3 text-base font-medium text-slate-200 transition-colors hover:bg-white/5 hover:text-white">
-                {item.label}
-              </a>
-            ))}
-            <div className="border-t border-white/10 pt-3">
-              <p className="px-4 pb-1 text-xs font-semibold uppercase tracking-wide text-slate-400">
-                {lang === 'fi' ? 'Muuttopalvelut' : 'Moving services'}
-              </p>
-              {landingPages.filter((page) => !page.area).map((page) => (
-                <a key={page.path} href={getLocalizedPath(page.path, lang)} onClick={closeMenu} className="block rounded-lg px-4 py-3 text-base font-medium text-slate-200 transition-colors hover:bg-white/5 hover:text-white">
-                  {page.navLabel[lang]}
-                </a>
-              ))}
-            </div>
-            <a href={lang === "en" ? "/en/#contact" : "/#contact"} onClick={closeMenu} className="mt-2 block rounded-xl bg-brand-600 px-4 py-3 text-center text-base font-semibold text-white shadow-lg shadow-brand-500/20">
-              {t.nav.getQuote}
-            </a>
-          </nav>
+      <nav id="site-menu" className="mx-menu" hidden={!open} aria-label={fi ? 'Mobiilivalikko' : 'Mobile menu'}>
+        <div className="mx-wrap">
+          {links.map(([label, href]) => <a key={href} href={href} onClick={close}>{label}</a>)}
+          <a className="mx-btn mx-or" href={`${home}#contact`} onClick={close}>{t.nav.getQuote}</a>
         </div>
-      )}
+      </nav>
     </header>
   );
 }

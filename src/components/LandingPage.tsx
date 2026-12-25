@@ -76,7 +76,7 @@ export default function LandingPage({ page }: { page: LandingPageData }) {
   ];
 
   return (
-    <main className="min-h-screen bg-slate-50 pb-20 pt-28 lg:pt-36">
+    <main className="min-h-screen bg-slate-50 pb-20 pt-10 lg:pt-14">
       <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <h1 className="font-display text-3xl font-bold leading-tight text-slate-900 sm:text-5xl">{page.h1[lang]}</h1>
         <p className="mt-5 text-lg leading-relaxed text-slate-600">{page.intro[lang]}</p>

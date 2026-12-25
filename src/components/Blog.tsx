@@ -96,7 +96,7 @@ export function BlogHome() {
   }, [lang]);
 
   return (
-    <main className="min-h-screen bg-[#f4f2f0] pb-20 pt-28 lg:pt-36">
+    <main className="min-h-screen bg-[#f4f2f0] pb-20 pt-10 lg:pt-14">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <section className="mx-auto max-w-3xl text-center">
           <div className="mx-auto w-fit"><BlogMark /></div>
@@ -138,11 +138,11 @@ export function BlogArticle({ slug }: { slug: string }) {
   } : null;
 
   if (!article) {
-    return <main className="min-h-screen bg-[#f4f2f0] px-4 pb-20 pt-36 text-center"><h1 className="font-display text-3xl font-bold text-slate-900">{lang === 'fi' ? 'Artikkelia ei löytynyt' : 'Article not found'}</h1><a href={lang === "en" ? "/en/blog/" : "/blog/"} className="mt-5 inline-flex font-semibold" style={{ color: blogAccent }}>{lang === 'fi' ? 'Palaa blogiin' : 'Back to blog'}</a></main>;
+    return <main className="min-h-screen bg-[#f4f2f0] px-4 pb-20 pt-16 text-center"><h1 className="font-display text-3xl font-bold text-slate-900">{lang === 'fi' ? 'Artikkelia ei löytynyt' : 'Article not found'}</h1><a href={lang === "en" ? "/en/blog/" : "/blog/"} className="mt-5 inline-flex font-semibold" style={{ color: blogAccent }}>{lang === 'fi' ? 'Palaa blogiin' : 'Back to blog'}</a></main>;
   }
 
   return (
-    <main className="min-h-screen bg-[#f4f2f0] pb-20 pt-28 lg:pt-36">
+    <main className="min-h-screen bg-[#f4f2f0] pb-20 pt-10 lg:pt-14">
       <article className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <a href={lang === "en" ? "/en/blog/" : "/blog/"} className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 transition-colors hover:text-slate-900"><ArrowRight className="h-4 w-4 rotate-180" /> {lang === 'fi' ? 'Kaikki oppaat' : 'All guides'}</a>
         <div className="mt-8 rounded-3xl bg-white p-7 shadow-sm ring-1 ring-slate-200/70 sm:p-10 lg:p-14">

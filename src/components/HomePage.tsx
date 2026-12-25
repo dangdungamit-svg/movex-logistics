@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useState } from 'react';
+import { Fragment, useState } from 'react';
 import { useLanguage, getWhatsAppLink } from '@/i18n/LanguageContext';
 import { COMPANY } from '@/i18n/translations';
 import { landingPages, getLocalizedPath } from '@/i18n/landing';
@@ -7,7 +7,6 @@ import { trackContactConversion } from '@/lib/analytics';
 import { goToCheckout } from '@/lib/payment';
 import SmartBooking, { FIXED, PACKS, type L, type Preset } from '@/components/SmartBooking';
 import { REVIEWS, REVIEWS_URL } from '@/lib/reviews';
-import '@/smart.css';
 
 type Q = [string, string, string, string];
 const FAQ: Q[] = [
@@ -50,20 +49,12 @@ async function submit(body: Record<string, unknown>) {
 }
 
 export default function HomePage() {
-  const { lang, setLang } = useLanguage();
+  const { lang } = useLanguage();
   const fi = lang === 'fi';
   const t = (a: string, b: string) => (fi ? a : b);
   const i = fi ? 0 : 1;
   const [preset, setPreset] = useState<Preset>({ n: 0 });
   const [allFaq, setAllFaq] = useState(false);
-  const [dock, setDock] = useState(false);
-  // The bottom bar stays away while the form is on screen, so it never covers the form's buttons.
-  useEffect(() => {
-    const el = document.getElementById('varaus')?.parentElement;
-    if (!el) return;
-    const o = new IntersectionObserver(([e]) => setDock(!e.isIntersecting));
-    o.observe(el); return () => o.disconnect();
-  }, []);
   const start = (pack?: string) => {
     setPreset((p) => ({ pack, n: p.n + 1 }));
     document.getElementById('varaus')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -74,22 +65,6 @@ export default function HomePage() {
 
   return (
     <div className="mx" id="home">
-      <header className="mx-head"><div className="mx-wrap">
-        <a className="mx-logo" translate="no" href="#home"><span>Move<b>X</b> Logistics</span></a>
-        <nav className="mx-headlinks" aria-label={t('Päävalikko', 'Main menu')}>
-          <a href="#service-list">{t('Palvelut', 'Services')}</a>
-          <a href="#pricing">{t('Hinnat', 'Prices')}</a>
-          <a href="#how-it-works">{t('Näin toimii', 'How it works')}</a>
-          <a href="#faq">{t('UKK', 'FAQ')}</a>
-          <a href={fi ? '/blog/' : '/en/blog/'}>{t('Blogi', 'Blog')}</a>
-        </nav>
-        <div className="mx-lang" role="group" aria-label={t('Kieli', 'Language')}>
-          <button type="button" translate="no" className={fi ? 'on' : ''} aria-pressed={fi} onClick={() => setLang('fi')}>FI</button>
-          <button type="button" translate="no" className={!fi ? 'on' : ''} aria-pressed={!fi} onClick={() => setLang('en')}>EN</button>
-        </div>
-        <button type="button" className="mx-btn mx-or mx-hq" onClick={() => start()}>{t('Varaa muutto', 'Book a move')}</button>
-      </div></header>
-
       <section className="mx-hero sb-hero">
         {/* The existing poster is the hero background in CSS. No autoplay download or opening overlay. */}
         <div className="mx-wrap">
@@ -182,11 +157,6 @@ export default function HomePage() {
         <details><summary>{t('Kaikki palvelut', 'All services')}</summary><div className="mx-areas">{services.map((p) => <a key={p.path} href={getLocalizedPath(p.path, lang)}>{p.navLabel[lang]}</a>)}</div></details>
       </div></section>
 
-      <nav className={`sb-dock${dock ? ' on' : ''}`} aria-label={t('Pikavalinnat', 'Quick actions')}>
-        <button type="button" className="mx-btn mx-or" onClick={() => start()}>{t('Varaa', 'Book')}</button>
-        <a className="mx-btn mx-wa" href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <a className="mx-btn mx-gray" href={COMPANY.phoneHref}>{t('Soita', 'Call')}</a>
-      </nav>
     </div>
   );
 }

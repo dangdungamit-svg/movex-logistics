@@ -13,7 +13,7 @@ export default function LegalPage({ page }: { page: Page }) {
   }, [page, lang]);
 
   return (
-    <main className="mx-auto max-w-3xl px-4 pb-20 pt-32 text-slate-700 sm:px-6">
+    <main className="mx-auto max-w-3xl px-4 pb-20 pt-12 text-slate-700 sm:px-6">
       <h1 className="font-display text-3xl font-bold text-slate-900 sm:text-4xl">{page.h1[lang]}</h1>
       <p className="mt-2 text-sm text-slate-500">{lang === 'fi' ? 'Päivitetty' : 'Updated'} {LEGAL_UPDATED}</p>
       {page.sections[lang].map((s) => (

@@ -11,6 +11,7 @@ import LegalPage from '@/components/LegalPage';
 import { getLandingPage } from '@/i18n/landing';
 import { getLegalPage } from '@/i18n/legal';
 import { setHreflangLinks } from '@/lib/seo';
+import '@/smart.css';
 
 function setHomepageMetadata(lang: 'fi' | 'en') {
   const title = lang === 'fi'
@@ -64,22 +65,10 @@ function AppContent() {
 
   return (
     <div className="min-h-screen bg-white">
-      {!landing && !isBlog && !legal ? (
-        <>
-          <main>
-            <HomePage />
-          </main>
-          <div className="sb-foot"><Footer /></div>
-        </>
-      ) : (
-        <>
-          <Header />
-          {legal ? <LegalPage page={legal} /> : landing ? <LandingPage page={landing} /> : <BlogPage />}
-          <Footer />
-          <MobileContactBar />
-          <div className="h-14 lg:hidden" />
-        </>
-      )}
+      <Header />
+      {legal ? <LegalPage page={legal} /> : landing ? <LandingPage page={landing} /> : isBlog ? <BlogPage /> : <main><HomePage /></main>}
+      <div className="sb-foot"><Footer /></div>
+      <MobileContactBar />
     </div>
   );
 }
