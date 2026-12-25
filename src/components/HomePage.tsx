@@ -1,10 +1,11 @@
-import { Fragment, useState } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
 import { useLanguage, getWhatsAppLink } from '@/i18n/LanguageContext';
 import { COMPANY } from '@/i18n/translations';
 import { landingPages, getLocalizedPath } from '@/i18n/landing';
 import { supabase } from '@/lib/supabase';
 import { trackContactConversion } from '@/lib/analytics';
 import { goToCheckout } from '@/lib/payment';
+import IntroSplash from '@/components/IntroSplash';
 import SmartBooking, { FIXED, PACKS, type L, type Preset } from '@/components/SmartBooking';
 import { REVIEWS, REVIEWS_URL } from '@/lib/reviews';
 
@@ -55,6 +56,14 @@ export default function HomePage() {
   const i = fi ? 0 : 1;
   const [preset, setPreset] = useState<Preset>({ n: 0 });
   const [allFaq, setAllFaq] = useState(false);
+  const video = useRef<HTMLVideoElement>(null);
+  // Phones only autoplay a video that is already muted when it starts.
+  useEffect(() => {
+    const v = video.current;
+    if (!v || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.muted = true;
+    v.play().catch(() => { /* the still picture stays */ });
+  }, []);
   const start = (pack?: string) => {
     setPreset((p) => ({ pack, n: p.n + 1 }));
     document.getElementById('varaus')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -65,13 +74,17 @@ export default function HomePage() {
 
   return (
     <div className="mx" id="home">
+      <IntroSplash />
       <section className="mx-hero sb-hero">
-        {/* The existing poster is the hero background in CSS. No autoplay download or opening overlay. */}
+        <video ref={video} className="movex-hero-video" muted loop playsInline preload="none" poster="/images/hero-road.jpg" aria-hidden="true">
+          <source src="/images/hero-road.mp4" type="video/mp4" media="(min-width: 861px)" />
+          <source src="/images/hero-road-720.mp4" type="video/mp4" />
+        </video>
         <div className="mx-wrap">
           <div className="sb-intro">
             <h1>{t('Muutot ja kuljetukset', 'Moving & transport')} <span className="mx-h1loc">{loc.map((x, n) => <Fragment key={x}><span>{x}{n < loc.length - 1 ? ' ·' : ''}</span>{n < loc.length - 1 ? ' ' : ''}</Fragment>)}</span></h1>
             <p className="sb-from">{t('Alkaen', 'From')} <strong>50 €/h</strong> {t('sis. alv', 'incl. VAT')}</p>
-            <p className="sb-from-note">{t('Pakettiauto + kuljettaja 1–2 pienelle tavaralle', 'Van + driver for 1–2 small items')}</p>
+            <p className="sb-from-note">{t('Pakettiauto + kuljettaja', 'Van + driver')}</p>
             <ul className="mx-ben"><li>{t('Selkeät hinnat, ei yllätyksiä', 'Clear prices, no surprises')}</li><li>{t('Palvelemme joka päivä, myös viikonloppuisin', 'Open every day, weekends too')}</li><li>{t('Huonekalut suojataan muuttopeitteillä', 'Furniture wrapped in moving blankets')}</li></ul>
             <a className="sb-google" href={REVIEWS_URL} target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★★★★★</span>{t('20 viiden tähden arvostelua Googlessa', '20 five-star reviews on Google')}</a>
           </div>
@@ -81,21 +94,21 @@ export default function HomePage() {
 
       <section className="mx-band" id="pricing"><div className="mx-wrap" id="services">
         <h2>{t('Muuttopalvelun hinnat', 'Moving prices')}</h2>
-        <p className="mx-lead">{t('Tuntihinnat paikallisiin muuttoihin, esimerkiksi Tampereen sisällä tai Helsingin, Espoon ja Vantaan välillä.', 'Hourly rates for local moves, for example within Tampere or between Helsinki, Espoo and Vantaa.')}<br />{t('Hinta sisältää alv:n, auton ja polttoaineen. Vähintään 1 tunti, sen jälkeen puolen tunnin tarkkuudella.', 'The price includes VAT, the van and fuel. Minimum 1 hour, then charged per half hour.')}</p>
+        <p className="mx-lead">{t('Tuntihinnat koskevat paikallisia muuttoja.', 'Hourly rates are for local moves.')}<br />{t('Hinta sisältää alv:n, auton ja polttoaineen. Vähintään 1 tunti, sen jälkeen puolen tunnin tarkkuudella.', 'The price includes VAT, the van and fuel. Minimum 1 hour, then charged per half hour.')}</p>
         <div className="mx-prices">
           {PACKS.map((p) => (
             <button type="button" key={p.value} className={`mx-pc${p.pop ? ' pop' : ''}`} onClick={() => start(p.value)}>
               {p.pop && <span className="sb-tag">{t('Suosittelemme', 'Recommended')}</span>}
               <h3>{p.n[i]}</h3>
               <div className="p">{p.price} € <small>/ h</small></div>
-              <div className="u">{p.u[i]}</div>
+              {p.u[i] && <div className="u">{p.u[i]}</div>}
               <span className="go">{t('Varaa tämä', 'Book this')}</span>
             </button>
           ))}
         </div>
         <div className="sb-long">
-          <div><h3>{t('Muutatko kauemmas?', 'Moving further away?')}</h3>
-            <p>{t('Kerro reitti ja tavarat, niin saat yhden kiinteän hinnan koko muutolle. Pyyntö on maksuton eikä sido sinua.', 'Tell us the route and items, and you get one fixed price for the whole move. Asking is free and without obligation.')}</p></div>
+          <div><h3>{t('Muutto toiselle paikkakunnalle tai koko muutto yhdellä hinnalla', 'Moving to another town, or one price for the whole move')}</h3>
+            <p>{t('Kerro reitti ja tavarat, niin lähetämme kiinteän hinnan. Pyyntö on maksuton eikä sido sinua.', 'Tell us the route and items and we send a fixed price. Asking is free and without obligation.')}</p></div>
           <button type="button" className="mx-btn" onClick={() => start(FIXED)}>{t('Pyydä kiinteä hinta', 'Get a fixed price')}</button>
         </div>
       </div></section>
@@ -104,17 +117,13 @@ export default function HomePage() {
         <div className="mx-wrap">
           <h2>{t('Palvelut', 'Our services')}</h2>
           <div className="sb-service-grid">
-            {([
-              [t('Kotimuutot', 'Home moves'), t('Yksiöistä omakotitaloihin.', 'From studios to houses.'), [['Tampere', '/muuttopalvelu-tampere'], ['Helsinki', '/muuttopalvelu-helsinki'], ['Espoo', '/muutto-espoo'], ['Vantaa', '/muutto-vantaa']]],
-              [t('Pienet muutot', 'Small moves'), t('Opiskelijamuutot ja pienet tavaramäärät.', 'Student moves and small loads.'), [['Tampere', '/pieni-muutto-tampere'], ['Helsinki', '/muuttopalvelu-helsinki']]],
-              [t('Huonekalujen kuljetus', 'Furniture transport'), t('IKEA-, Tori.fi- ja myymälänoudot.', 'IKEA, Tori.fi and store pickups.'), [['Tampere', '/huonekalukuljetus-tampere'], ['Helsinki', '/huonekalukuljetus-helsinki']]],
-              [t('Kaukomuutot', 'Long-distance moves'), t('Kiinteä hinta koko reitille.', 'One fixed price for the whole route.'), [['Tampere–Helsinki', '/muutto-tampere-helsinki']]],
-            ] as [string, string, [string, string][]][]).map(([name, desc, links]) => (
-              <div className="sb-service" key={name}>
-                <h3>{name}</h3>
-                <p>{desc}</p>
-                <div className="sb-service-links">{links.map(([city, path]) => <a key={city} href={getLocalizedPath(path, lang)} aria-label={`${name}, ${city}`}>{city}</a>)}</div>
-              </div>
+            {[
+              [t('Kotimuutot', 'Home moves'), t('Yksiöistä omakotitaloihin.', 'From studios to houses.')],
+              [t('Pienet muutot', 'Small moves'), t('Opiskelijamuutot ja pienet tavaramäärät.', 'Student moves and small loads.')],
+              [t('Huonekalujen kuljetus', 'Furniture transport'), t('IKEA-, Tori.fi- ja myymälänoudot.', 'IKEA, Tori.fi and store pickups.')],
+              [t('Kaukomuutot', 'Long-distance moves'), t('Kiinteä hinta koko reitille.', 'One fixed price for the whole route.')],
+            ].map(([name, desc]) => (
+              <div className="sb-service" key={name}><h3>{name}</h3><p>{desc}</p></div>
             ))}
           </div>
         </div>
@@ -152,8 +161,9 @@ export default function HomePage() {
         </div>
       </div>
       <div className="mx-wrap sb-links">
-        <h3>{t('Palvelemme', 'Where we work')}</h3>
+        <h3>{t('Palvelemme esimerkiksi täällä', 'Some of the towns we serve')}</h3>
         <div className="mx-areas">{AREAS.map(([name, path]) => <a key={path} href={getLocalizedPath(path, lang)}>{name}</a>)}</div>
+        <p className="mx-lead">{t('Eikö paikkakuntasi ole listalla? Kysy meiltä.', 'Is your town not on the list? Ask us.')}</p>
         <details><summary>{t('Kaikki palvelut', 'All services')}</summary><div className="mx-areas">{services.map((p) => <a key={p.path} href={getLocalizedPath(p.path, lang)}>{p.navLabel[lang]}</a>)}</div></details>
       </div></section>
 

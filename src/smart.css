@@ -48,7 +48,7 @@
 .sb-links{margin-top:36px}.sb-links h3{font-size:19px}.sb-links .mx-areas{margin:12px 0 16px}.sb-links details .mx-areas{padding:0 18px 4px}.sb-links .mx-areas a{min-height:40px;display:inline-flex;align-items:center}
 .sb-dock{display:none}
 @media(max-width:860px){
-  .sb-hero .mx-wrap{grid-template-columns:minmax(0,1fr);gap:18px;padding-block:22px 28px}.sb-hero video{display:none}
+  .sb-hero .mx-wrap{grid-template-columns:minmax(0,1fr);gap:18px;padding-block:22px 28px}
   .sb-intro{padding:0}.sb-from{margin-top:12px;font-size:16px}.sb-from strong{font-size:24px}.sb-intro .mx-ben{display:none}
   .sb{padding:18px}.sb-long{flex-direction:column;align-items:stretch}
   .sb-revs{grid-template-columns:minmax(0,1fr);gap:20px}.sb-faq{grid-template-columns:minmax(0,1fr);gap:16px}
@@ -70,7 +70,7 @@
   .sb-place{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sb-place>:first-child{grid-column:1/-1}
   .sb .mx-seg{gap:6px}.sb .mx-seg button{padding:8px 11px;font-size:14px}
   .mx .mx-prices{grid-template-columns:minmax(0,1fr);gap:12px}
-  .mx-pc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:16px}.mx-pc .p{font-size:24px;grid-row:1/3;grid-column:2;align-self:center}.mx-pc h3{grid-column:1}.mx-pc .u{grid-column:1}.mx-pc .go{display:none}
+  .mx .mx-pc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:16px}.mx .mx-pc .p{font-size:24px;grid-row:1/span 2;grid-column:2;align-self:center}.mx .mx-pc h3{grid-column:1}.mx .mx-pc .u{grid-column:1}.mx .mx-pc .go{display:none}
 }
 
 .pl{position:relative}.pl-list{position:absolute;z-index:20;top:100%;left:0;width:max(100%,250px);margin:4px 0 0;padding:4px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 34px rgba(8,16,32,.22);max-height:264px;overflow:auto}
@@ -105,9 +105,6 @@
 @media(max-width:860px){.sb-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.sb-service-grid{grid-template-columns:minmax(0,1fr);gap:10px}.sb-service{padding:15px}}
 
-.sb-service-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.sb-service-links a{font-size:14px;font-weight:600;color:#ab4207;border:1px solid var(--line);border-radius:999px;padding:8px 13px;text-decoration:none}
-.sb-service-links a:hover,.sb-service-links a:focus-visible{border-color:var(--or)}
 .mx .mx-consent a{color:#ab4207;text-decoration:underline}
 
 /* One header and bottom bar on every page */
