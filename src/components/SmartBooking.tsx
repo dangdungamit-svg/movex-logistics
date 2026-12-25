@@ -12,7 +12,7 @@ type P = [string, string];
 export const PACKS: { value: string; movers: number; price: number; n: P; u: P; pop?: boolean }[] = [
   { value: 'Van + Driver — €50/h, VAT included', movers: 0, price: 50, n: ['Pakettiauto + kuljettaja', 'Van + driver'], u: ['Hoidat lastauksen ja purun itse', 'You take care of loading and unloading'] },
   { value: 'Van + Driver + 1 mover — €75/h, VAT included', movers: 1, price: 75, n: ['1 muuttomies + auto', '1 mover + van'], u: ['Pienet muutot ja yksittäiset huonekalut', 'Small moves and single items'] },
-  { value: 'Van + Driver + 2 movers — €100/h, VAT included', movers: 2, price: 100, n: ['2 muuttomiestä + auto', '2 movers + van'], u: ['Yksiöt, kaksiot ja kolmiot', 'Studios and flats'], pop: true },
+  { value: 'Van + Driver + 2 movers — €100/h, VAT included', movers: 2, price: 100, n: ['2 muuttomiestä + auto', '2 movers + van'], u: ['Yksiöt, kaksiot ja kolmiot', 'Studios and apartments'], pop: true },
   { value: 'Van + Driver + 3 movers — €125/h, VAT included', movers: 3, price: 125, n: ['3 muuttomiestä + auto', '3 movers + van'], u: ['Talot ja raskaat tavarat', 'Houses and heavy items'] },
 ];
 export const FIXED = 'Fixed offer — quote requested';
