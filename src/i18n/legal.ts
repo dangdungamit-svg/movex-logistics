@@ -56,7 +56,7 @@ export const TERMS: LegalPage = {
       { heading: 'Maksaminen', paragraphs: ['Voit maksaa etukäteen tai muuton jälkeen kortilla, MobilePaylla, tilisiirrolla tai käteisellä. Verkossa etukäteen maksettu ensimmäinen tunti vähennetään loppulaskusta.'] },
       { heading: 'Peruutus ja muutokset', paragraphs: ['Voit perua varauksen maksutta viimeistään 48 tuntia ennen sovittua alkamisaikaa. Verkossa maksamasi ennakko palautetaan silloin kokonaan.', 'Jos päivä, osoite tai tavaramäärä muuttuu, ilmoita siitä meille mahdollisimman pian.'] },
       { heading: 'Arvoesineet', paragraphs: ['Emme kuljeta käteistä rahaa, koruja, kultaa, hopeaa tai muita vastaavia arvoesineitä. Pidä ne mukanasi muuton ajan.', 'Kerro meille ennen muuttopäivää, jos mukana on muita erityisen arvokkaita tai helposti särkyviä tavaroita, kuten taidetta tai antiikkia.'] },
-      { heading: 'Ongelmatilanteet', paragraphs: ['Jos jokin ei mennyt niin kuin piti, ota meihin yhteyttä heti, kun huomaat asian. Lähetä kuvaus ja tarvittaessa kuvia sähköpostilla info@movexlogistics.fi tai WhatsAppilla.', 'Jos emme pääse sopuun, kuluttaja voi ottaa yhteyttä kuluttajaneuvontaan (kuluttajaneuvonta.fi) ja viedä asian kuluttajariitalautakuntaan (kuluttajariita.fi).'] },
+      { heading: 'Ongelmatilanteet', paragraphs: ['Jos jokin ei mennyt niin kuin piti, ota meihin yhteyttä heti, kun huomaat asian. Lähetä kuvaus ja tarvittaessa kuvia sähköpostilla info@movexlogistics.fi tai WhatsAppilla.'] },
       { heading: 'Palveluntarjoaja', paragraphs: ['MoveX Logistics, Y-tunnus 3615629-3, Tampere. Puhelin +358 41 328 6939.'] },
     ],
     en: [
@@ -66,7 +66,7 @@ export const TERMS: LegalPage = {
       { heading: 'Payment', paragraphs: ['You can pay in advance or after the move, by card, MobilePay, bank transfer or cash. If you pay the first hour online in advance, it is deducted from the final bill.'] },
       { heading: 'Cancellation and changes', paragraphs: ['You can cancel free of charge up to 48 hours before the agreed start time. Any advance paid online is then refunded in full.', 'If the date, address or amount of items changes, tell us as soon as possible.'] },
       { heading: 'Valuables', paragraphs: ['We do not transport cash, jewellery, gold, silver or similar valuables. Please keep them with you during the move.', 'Tell us before the moving day if you have other especially valuable or fragile items, such as art or antiques.'] },
-      { heading: 'If something goes wrong', paragraphs: ['Contact us as soon as you notice a problem. Send a description, and photos if needed, by email to info@movexlogistics.fi or on WhatsApp.', 'If we cannot agree, consumers can contact Consumer Advisory Services (kuluttajaneuvonta.fi) and take the matter to the Consumer Disputes Board (kuluttajariita.fi).'] },
+      { heading: 'If something goes wrong', paragraphs: ['Contact us as soon as you notice a problem. Send a description, and photos if needed, by email to info@movexlogistics.fi or on WhatsApp.'] },
       { heading: 'Service provider', paragraphs: ['MoveX Logistics, Business ID 3615629-3, Tampere, Finland. Phone +358 41 328 6939.'] },
     ],
   },
