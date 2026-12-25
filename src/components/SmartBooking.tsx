@@ -10,7 +10,7 @@ type P = [string, string];
 
 // Service values must match the allowed list in supabase/functions/submit-quote.
 export const PACKS: { value: string; movers: number; price: number; n: P; u: P; pop?: boolean }[] = [
-  { value: 'Van + Driver — €50/h, VAT included', movers: 0, price: 50, n: ['Pakettiauto + kuljettaja', 'Van + driver'], u: ['', ''] },
+  { value: 'Van + Driver — €50/h, VAT included', movers: 0, price: 50, n: ['Pakettiauto + kuljettaja', 'Van + driver'], u: ['Hoidat lastauksen ja purun itse', 'You take care of loading and unloading'] },
   { value: 'Van + Driver + 1 mover — €75/h, VAT included', movers: 1, price: 75, n: ['1 muuttomies + auto', '1 mover + van'], u: ['Pienet muutot ja yksittäiset huonekalut', 'Small moves and single items'] },
   { value: 'Van + Driver + 2 movers — €100/h, VAT included', movers: 2, price: 100, n: ['2 muuttomiestä + auto', '2 movers + van'], u: ['Yksiöt, kaksiot ja kolmiot', 'Studios and flats'], pop: true },
   { value: 'Van + Driver + 3 movers — €125/h, VAT included', movers: 3, price: 125, n: ['3 muuttomiestä + auto', '3 movers + van'], u: ['Talot ja raskaat tavarat', 'Houses and heavy items'] },
@@ -229,7 +229,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
 
         {step === 2 && (local ? <div className="sb-opts" role="radiogroup" aria-label={t('Hinta', 'Price')}>
           {PACKS.map((p) => <label key={p.value} className={pack === p.value ? 'on' : ''}><input type="radio" name="sb-pack" checked={pack === p.value} onChange={() => setPack(p.value)} /><span><b>{p.n[i]}</b>{p.u[i] && <small>{p.u[i]}</small>}</span><em>{p.price} €/h</em></label>)}
-          <label className={pack === FIXED ? 'on' : ''}><input type="radio" name="sb-pack" checked={pack === FIXED} onChange={() => setPack(FIXED)} /><span><b>{t('Haluan kiinteän hinnan', 'I want a fixed price')}</b><small>{t('Lähetämme tarjouksen, ei sido mihinkään', 'We send a quote, no obligation')}</small></span><em>{t('Tarjous', 'Quote')}</em></label>
+          <label className={pack === FIXED ? 'on' : ''}><input type="radio" name="sb-pack" checked={pack === FIXED} onChange={() => setPack(FIXED)} /><span><b>{t('Haluan kiinteän hinnan', 'I want a fixed price')}</b><small>{t('Yksi hinta koko muutolle tavaroiden, kerrosten ja hissin mukaan', 'One price for the whole move, based on your items, floors and lift')}</small></span><em>{t('Tarjous', 'Quote')}</em></label>
         </div> : <div className="sb-fixed">
           <p><b>{t('Yksi hinta koko muutosta.', 'One price for the whole move.')}</b> {t('Laskemme reitin ja tavaramäärän mukaan hinnan, joka sisältää lastauksen, kuljetuksen, purun ja alv:n.', 'Based on your route and items we calculate a price that includes loading, transport, unloading and VAT.')}</p>
           <ul><li>{t('Ei lisämaksuja', 'No extra charges')}</li><li>{t('Pyyntö on maksuton eikä sido sinua', 'Asking is free and without obligation')}</li></ul>

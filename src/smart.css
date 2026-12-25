@@ -133,3 +133,5 @@
 .sb-inc ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px}.sb-inc li::before{content:"✓";color:#13793f;font-weight:800;margin-right:8px}
 @media(max-width:620px){.sb-inc{grid-template-columns:minmax(0,1fr)}}
 .sb-long .mx-btn{flex:none}
+.sb-long ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;font-size:15px}.sb-long li b{color:#fff}
+.sb-more-info{margin-top:14px}.sb-more-info .sb-inc{margin:0;padding:0 14px 14px}

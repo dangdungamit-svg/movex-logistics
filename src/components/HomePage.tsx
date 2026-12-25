@@ -11,7 +11,7 @@ import { REVIEWS, REVIEWS_URL } from '@/lib/reviews';
 
 type Q = [string, string, string, string];
 const FAQ: Q[] = [
-  ['Maksanko tuntihinnan vai kiinteän hinnan?', 'Do I pay an hourly rate or a fixed price?', 'Tuntihinta koskee muuttoja saman kaupungin sisällä ja sen lähialueilla. Helsinki, Espoo ja Vantaa ovat samaa aluetta. Kun muutat kaupungista toiseen, esimerkiksi Tampereelta Ouluun, annamme yhden kiinteän hinnan. Voit pyytää kiinteän hinnan myös kaupungin sisäiseen muuttoon.', 'The hourly rate is for moves within the same city and its nearby areas. Helsinki, Espoo and Vantaa count as one area. When you move from one city to another, for example from Tampere to Oulu, we give you one fixed price. You can also ask for a fixed price for a move within a city.'],
+  ['Maksanko tuntihinnan vai kiinteän hinnan?', 'Do I pay an hourly rate or a fixed price?', 'Tuntihinta koskee muuttoja saman kaupungin sisällä ja sen lähialueilla. Helsinki, Espoo ja Vantaa ovat samaa aluetta. Kun muutat kaupungista toiseen, esimerkiksi Tampereelta Helsinkiin, hinta on aina kiinteä. Myös kaupungin sisällä voit valita kiinteän hinnan: kerro osoitteet, kerrokset, hissi ja tavarat, niin lähetämme yhden hinnan koko muutolle.', 'The hourly rate is for moves within the same city and its nearby areas. Helsinki, Espoo and Vantaa count as one area. When you move from one city to another, for example from Tampere to Helsinki, the price is always fixed. You can choose a fixed price within a city too: tell us the addresses, floors, lift and items, and we send you one price for the whole move.'],
   ['Milloin laskutus alkaa ja päättyy?', 'When does billing start and end?', 'Laskutus alkaa, kun saavumme noutopaikalle, ja päättyy, kun purku uudessa osoitteessa on valmis. Vähintään 1 tunti, sen jälkeen 30 minuutin jaksot. Saman kaupungin sisällä ei tule erillistä ajomaksua. Kaupungista toiseen annamme kiinteän hinnan, joka sisältää ajon.', 'Billing starts when we arrive at the pickup address and ends when unloading is done at the new address. Minimum 1 hour, then 30-minute steps. Within the same city there is no separate travel charge. Between cities we give a fixed price that includes the driving.'],
   ['Miten maksan?', 'How do I pay?', 'Voit maksaa etukäteen tai muuton jälkeen. Maksutavat ovat kortti, MobilePay, tilisiirto ja käteinen. Jos maksat ensimmäisen tunnin varatessasi, se vähennetään loppulaskusta.', 'You can pay in advance or after the move, by card, MobilePay, bank transfer or cash. If you pay the first hour when booking, it is deducted from the final bill.'],
   ['Miten tavarani suojataan?', 'How are my things protected?', 'Huonekalut suojataan muuttopeitteillä ja kiinnitetään huolellisesti autoon.', 'Furniture is wrapped in moving blankets and secured carefully in the van.'],
@@ -94,7 +94,7 @@ export default function HomePage() {
 
       <section className="mx-band" id="pricing"><div className="mx-wrap" id="services">
         <h2>{t('Muuttopalvelun hinnat', 'Moving prices')}</h2>
-        <h3 className="sb-ph">{t('Muutto samassa kaupungissa: tuntihinta', 'Moving within the same city: hourly rate')}</h3>
+        <h3 className="sb-ph">{t('Tuntihinta saman kaupungin sisällä', 'Hourly rate within the same city')}</h3>
         <p className="mx-lead">{t('Myös kaupungin lähialueilla. Hinta sisältää alv:n, auton ja polttoaineen. Vähintään 1 tunti, sen jälkeen laskutus 30 minuutin jaksoissa.', 'Nearby areas included. The price covers VAT, the van and fuel. Minimum 1 hour, then billed in 30-minute steps.')}</p>
         <div className="mx-prices">
           {PACKS.map((p) => (
@@ -108,8 +108,9 @@ export default function HomePage() {
           ))}
         </div>
         <div className="sb-long">
-          <div><h3>{t('Muutto toiseen kaupunkiin: kiinteä hinta', 'Moving to another city: fixed price')}</h3>
-            <p>{t('Esimerkiksi Tampere–Helsinki tai Tampere–Oulu. Kerro osoitteet ja tavarat, niin saat yhden hinnan koko muutolle. Pyyntö on maksuton eikä sido sinua.', 'For example Tampere–Helsinki or Tampere–Oulu. Tell us the addresses and your items, and you get one price for the whole move. Asking is free and without obligation.')}</p></div>
+          <div><h3>{t('Haluatko mieluummin kiinteän hinnan?', 'Prefer a fixed price?')}</h3>
+            <p>{t('Kerro osoitteet, kerrokset, hissi ja tavarat, niin lähetämme yhden hinnan koko muutolle. Pyyntö on maksuton eikä sido sinua.', 'Tell us the addresses, floors, lift and items, and we send you one price for the whole move. The quote is free and without obligation.')}</p>
+            <ul><li><b>{t('Saman kaupungin sisällä:', 'Within the same city:')}</b> {t('valitse tuntihinta tai kiinteä hinta.', 'choose the hourly rate or a fixed price.')}</li><li><b>{t('Kaupungista toiseen, esim. Tampere–Helsinki:', 'Between cities, e.g. Tampere–Helsinki:')}</b> {t('aina kiinteä hinta.', 'always a fixed price.')}</li></ul></div>
           <button type="button" className="mx-btn" onClick={() => start(FIXED)}>{t('Pyydä kiinteä hinta', 'Get a fixed price')}</button>
         </div>
       </div></section>
@@ -127,7 +128,7 @@ export default function HomePage() {
               <div className="sb-service" key={name}><h3>{name}</h3><p>{desc}</p></div>
             ))}
           </div>
-          <div className="sb-inc">
+          <details className="sb-more-info"><summary>{t('Mitä hintaan sisältyy ja mitä voit pyytää lisäksi', 'What is included and what you can add')}</summary><div className="sb-inc">
             <div><h3>{t('Muuttopalvelun hintaan sisältyy', 'What the moving price includes')}</h3>
               <ul>{[
                 t('Pakettiauto, kuljettaja ja polttoaine', 'Van, driver and fuel'),
@@ -142,7 +143,7 @@ export default function HomePage() {
                 t('Huonekalujen purku ja kokoaminen', 'Taking furniture apart and assembling it'),
                 t('Muuttosiivous', 'Move-out cleaning'),
               ].map((x) => <li key={x}>{x}</li>)}</ul></div>
-          </div>
+          </div></details>
         </div>
       </section>
 
