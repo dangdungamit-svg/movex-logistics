@@ -124,7 +124,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
     if (step === 3) {
       if (!f.a1.trim() || !f.a2.trim()) return setErr(t('Lisää molemmat osoitteet.', 'Please add both addresses.'));
       if (!/\d/.test(f.f1) || !/\d/.test(f.f2)) return setErr(t('Lisää kerros molempiin osoitteisiin.', 'Please add the floor for both addresses.'));
-      if ((Number(f.f1) > 1 && !f.l1) || (Number(f.f2) > 1 && !f.l2)) return setErr(t('Kerro, onko talossa hissi.', 'Please tell us if there is a lift.'));
+      if ((parseInt(f.f1.replace(/^\D+/, ''), 10) > 1 && !f.l1) || (parseInt(f.f2.replace(/^\D+/, ''), 10) > 1 && !f.l2)) return setErr(t('Kerro, onko talossa hissi.', 'Please tell us if there is a lift.'));
       if (f.what !== 1 && (!f.m2.trim() || !f.boxes.trim())) return setErr(t('Lisää koko ja laatikoiden määrä. Arvio riittää.', 'Please add the size and number of boxes. A guess is fine.'));
       if (!f.items.trim()) return setErr(t('Kerro lyhyesti, mitä muutetaan.', 'Please tell us briefly what we are moving.'));
       return go(4);
@@ -237,12 +237,12 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
 
         {step === 3 && <>
           {place(`${t('Lähtöosoite', 'Pickup address')}, ${cFrom}`, 'a1', 'f1', 'l1', 'Esimerkkikatu 1 A 2')}
-          {place(`${t('Uusi osoite', 'New address')}, ${cTo}`, 'a2', 'f2', 'l2', 'Mallitie 3 B 4')}
           {f.what !== 1 && <div className="sb-g3">
             <div className="mx-f"><label htmlFor="sb-m2">{t('Koko, m²', 'Size, m²')}</label><input id="sb-m2" inputMode="numeric" value={f.m2} onChange={(e) => set('m2', e.target.value)} placeholder="45" maxLength={4} /></div>
             <div className="mx-f"><label htmlFor="sb-rooms">{t('Huoneita', 'Rooms')}</label><input id="sb-rooms" inputMode="numeric" value={f.rooms} onChange={(e) => set('rooms', e.target.value)} placeholder="2" maxLength={2} /></div>
             <div className="mx-f"><label htmlFor="sb-boxes">{t('Laatikoita', 'Boxes')}</label><input id="sb-boxes" inputMode="numeric" value={f.boxes} onChange={(e) => set('boxes', e.target.value)} placeholder="15" maxLength={3} /></div>
           </div>}
+          {place(`${t('Uusi osoite', 'New address')}, ${cTo}`, 'a2', 'f2', 'l2', 'Mallitie 3 B 4')}
           <div className="mx-f"><label htmlFor="sb-items">{t('Isot tavarat', 'Large items')}</label><textarea id="sb-items" rows={2} value={f.items} onChange={(e) => set('items', e.target.value)} placeholder={t('esim. kulmasohva 250 cm, sänky 160x200, pesukone', 'e.g. corner sofa 250 cm, bed 160x200, washing machine')} maxLength={1500} /></div>
           <label className="mx-consent"><input type="checkbox" id="sb-fix" checked={f.fix} onChange={(e) => set('fix', e.target.checked)} /><span>{t('Huonekaluja pitää purkaa tai koota', 'Some furniture needs taking apart or assembling')}</span></label>
         </>}

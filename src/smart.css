@@ -82,6 +82,7 @@
 @media(max-width:860px){.sb-revh{flex-direction:column;align-items:stretch}.sb-revs{grid-template-columns:repeat(2,minmax(0,1fr))}.sb-revs blockquote{padding:14px;font-size:16px}.sb-google{font-size:14px;letter-spacing:-.01em}.sb-google span{letter-spacing:0;flex:none}}
 .sb-anchor{scroll-margin-top:80px}
 .sb-tl{font-size:14px;font-weight:600;margin-bottom:6px}
+.sb-place>.mx-f>label,.sb-place .sb-tl{line-height:20px;margin-bottom:5px}.mx .sb-place input,.sb-place .sb-yn button{height:50px;min-height:50px}
 
 
 
