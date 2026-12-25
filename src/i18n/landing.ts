@@ -844,13 +844,13 @@ export const landingPages: LandingPage[] = [
     faq: {
       fi: [
         { q: 'Mikä on halvin tapa muuttaa Tampereella?', a: 'Usein pakettiauto ja kuljettaja 50 €/h, kun kantoapu on omasta takaa. Jos tarvitset kantoapua, muuttomies + auto maksaa 75 €/h (sis. alv 25,5 %).' },
-        { q: 'Paljonko yksiön muutto maksaa?', a: 'Lyhyt yksiön muutto Tampereella vie usein 1–3 tuntia. Hinta riippuu matkasta, kerroksista ja tavaroiden määrästä. Pyydä kiinteä tarjous, niin tiedät hinnan etukäteen.' },
+        { q: 'Paljonko yksiön muutto maksaa?', a: 'Hinta riippuu matkasta, kerroksista ja tavaroiden määrästä. Pyydä kiinteä tarjous, niin tiedät hinnan etukäteen.' },
         { q: 'Onko hinnoissa piilokuluja?', a: 'Tuntihinnat sisältävät alv:n. Kerromme mahdolliset lisäkulut, kuten jäteaseman maksut tai pidemmät ajomatkat, ennen työn aloittamista.' },
         { q: 'Saako edullisen muuton myös viikonloppuna?', a: 'Kyllä. Palvelemme joka päivä klo 7–21 samoilla tuntihinnoilla.' },
       ],
       en: [
         { q: 'What is the cheapest way to move in Tampere?', a: 'Often a van and driver for €50/h when you have your own helpers to carry. If you need carrying help, a mover + van costs €75/h (Finnish VAT 25.5% included).' },
-        { q: 'How much does a studio move cost?', a: 'A short studio move in Tampere often takes 1–3 hours. The price depends on distance, floors and the amount of belongings. Ask for a fixed quote to know the price in advance.' },
+        { q: 'How much does a studio move cost?', a: 'The price depends on distance, floors and the amount of belongings. Ask for a fixed quote to know the price in advance.' },
         { q: 'Are there hidden costs?', a: 'Hourly prices include VAT. We tell you about any extra costs, such as waste station fees or longer drives, before the job starts.' },
         { q: 'Can I get an affordable move at the weekend?', a: 'Yes. We work every day from 7:00 to 21:00 at the same hourly prices.' },
       ],
