@@ -170,7 +170,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
     <PlaceInput id={`sb-${id}`} label={label} value={f[id]} place={places[id]} bad={bad === id}
       onText={(v) => { set(id, v); setPlaces((p) => ({ ...p, [id]: null })); setBad(null); }}
       onPick={(p) => { set(id, p.label); setPlaces((o) => ({ ...o, [id]: p })); if (id === 'from' && !canPrepay(p)) setPay((x) => (x === 'now' ? 'after' : x)); setBad(null); setErr(''); }}
-      text={{ placeholder: t('esim. Tampere', 'e.g. Tampere'), none: t('Kirjoita tähän vain kaupunki, esim. Tampere. Katuosoite kysytään myöhemmin.', 'Type only the city here, e.g. Tampere. We ask for the street address later.') }} />
+      text={{ placeholder: t('Kaupunki tai alue', 'City or area'), none: t('Kirjoita tähän vain kaupunki, esim. Tampere. Katuosoite kysytään myöhemmin.', 'Type only the city here, e.g. Tampere. We ask for the street address later.') }} />
   );
   const place = (h: string, a: 'a1' | 'a2', fl: 'f1' | 'f2', li: 'l1' | 'l2', ph: string) => (
     <div className="sb-place">
