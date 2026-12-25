@@ -108,3 +108,4 @@
 .sb-service-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .sb-service-links a{font-size:14px;font-weight:600;color:#ab4207;border:1px solid var(--line);border-radius:999px;padding:8px 13px;text-decoration:none}
 .sb-service-links a:hover,.sb-service-links a:focus-visible{border-color:var(--or)}
+.mx .mx-consent a{color:#ab4207;text-decoration:underline}

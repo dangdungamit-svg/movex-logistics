@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { PRIVACY, TERMS, legalPath } from '@/i18n/legal';
 import { isPaymentConfirmed } from '@/lib/payment';
 import PlaceInput from '@/components/PlaceInput';
 import { exactPlace, loadPlaces, type Place } from '@/lib/places';
@@ -123,7 +124,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
 
   async function send(kind: 'booking' | 'quote' | 'pay') {
     if (f.name.trim().length < 2 || !f.phone.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.trim())) return setErr(t('Lisää nimi, puhelin ja toimiva sähköposti.', 'Please add your name, phone and a valid email.'));
-    if (!f.consent) return setErr(t('Hyväksy tietojen käsittely, niin voimme vastata.', 'Please accept the data processing so we can reply.'));
+    if (!f.consent) return setErr(t('Rastita ruutu, niin voit lähettää pyynnön.', 'Please tick the box to send your request.'));
     setErr(''); setBusy(true);
     const fl = (n: string, lift: string) => `${t('kerros', 'floor')} ${n || '0'}${lift === 'y' ? t(', hissi', ', lift') : lift === 'n' ? t(', ei hissiä', ', no lift') : ''}`;
     const pickup = `${f.a1.trim()}, ${cFrom} (${fl(f.f1, f.l1)})`;
@@ -192,7 +193,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
           ? t('Tämä ei ole vielä varaus. Lähetämme sinulle kiinteän hinnan, ja sinä päätät.', 'This is not a booking yet. We send you a fixed price and you decide.')
           : done === 'pay'
             ? t('Maksat ensimmäisen tunnin ennakkoon. Se vähennetään loppulaskusta.', 'You pay the first hour in advance. It is deducted from the final bill.')
-            : t('Otamme sinuun yhteyttä ja sovimme tarkan ajan.', 'We will contact you and agree the exact time.')}</p>
+            : t('Varaus ei ole vielä vahvistettu. Otamme sinuun yhteyttä, sovimme tarkan ajan ja vahvistamme varauksen.', 'Your booking is not confirmed yet. We will contact you, agree the exact time and confirm the booking.')}</p>
         <dl className="sb-sum"><dt>{t('Reitti', 'Route')}</dt><dd>{cFrom} → {cTo}</dd><dt>{t('Päivä', 'Date')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? `${pk.price} €/h, ${pk.n[i]}` : t('Kiinteä tarjous', 'Fixed quote')}</dd></dl>
         <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); setPay('after'); onMode?.(null); setF(empty); setPlaces({ from: null, to: null }); go(1); }}>{t('Tee uusi pyyntö', 'Make another request')}</button>
       </div></div>
@@ -252,7 +253,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
               ['quote', t('Haluan ensin tarjouksen', 'Send me a quote first'), t('Kiinteä hinta koko muutosta, ei sido sinua', 'One price for the whole move, no obligation'), ''],
             ] as const).map(([k, h, d, e]) => <label key={k} className={pay === k ? 'on' : ''}><input type="radio" name="sb-how" checked={pay === k} onChange={() => { setPay(k); setErr(''); }} /><span><b>{h}</b><small>{d}</small></span><em>{e}</em></label>)}
           </div>}
-          <label className="mx-consent"><input type="checkbox" checked={f.consent} onChange={(e) => set('consent', e.target.checked)} /><span>{t('Hyväksyn tietojeni käsittelyn tähän pyyntöön vastaamiseksi.', 'I accept the processing of my data to answer this request.')}</span></label>
+          <label className="mx-consent"><input type="checkbox" checked={f.consent} onChange={(e) => set('consent', e.target.checked)} /><span>{t('Olen lukenut ', 'I have read the ')}<a href={legalPath(PRIVACY, lang)} target="_blank" rel="noopener">{t('tietosuojaselosteen', 'privacy notice')}</a>{t(' ja hyväksyn ', ' and accept the ')}<a href={legalPath(TERMS, lang)} target="_blank" rel="noopener">{t('palveluehdot', 'terms of service')}</a>.</span></label>
         </>}
 
         {err && <p className="mx-err" role="alert">{err}</p>}

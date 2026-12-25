@@ -3,6 +3,7 @@ import path from 'node:path';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { blogArticles } from './src/i18n/blog';
+import { PRIVACY, TERMS } from './src/i18n/legal';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -39,6 +40,7 @@ const languagePairs = [
   ["/muutto-vantaa", "/en/moving-vantaa"],
   ["/muuttofirma-helsinki", "/en/moving-company-helsinki"],
   ["/huonekalukuljetus-helsinki", "/en/furniture-transport-helsinki"],
+  ...[PRIVACY, TERMS].map((page) => [page.path, page.enPath] as const),
   ['/blog', '/en/blog'],
   ...blogArticles.filter((article) => article.published).map((article) => [`/blog/${article.slug}`, `/en/blog/${article.slug}`] as const),
 ] as const;
@@ -574,6 +576,10 @@ const routes = [
     description: "Sofa, bed, wardrobe or appliance transport in the Helsinki region. IKEA, Tori.fi and Marketplace pickups. Van + driver €50/h incl. VAT.",
     canonical: `${origin}/en/furniture-transport-helsinki/`,
   },
+  ...[PRIVACY, TERMS].flatMap((page) => (['fi', 'en'] as const).map((lang) => {
+    const path = lang === 'en' ? page.enPath : page.path;
+    return { path, title: page.title[lang], description: page.description[lang], canonical: `${origin}${path}/` };
+  })),
   ...blogArticles.filter((article) => article.published).map((article) => ({
     path: `/en/blog/${article.slug}`,
     title: article.seoTitle.en,

@@ -39,8 +39,8 @@ const area = {
 };
 
 const areaHki = {
-  fi: 'Pääkaupunkiseudulla palvelemme tuntihinnalla Helsingissä, Espoossa, Vantaalla ja Kauniaisissa. Nopeatkin keikat onnistuvat usein samana tai seuraavana päivänä. Kaukomuutot muualle Suomeen, esimerkiksi Tampereelle, hinnoitellaan kiinteällä tarjouksella.',
-  en: 'In the Helsinki capital region we work at hourly rates in Helsinki, Espoo, Vantaa and Kauniainen. Even urgent jobs are often possible the same or next day. Long-distance moves elsewhere in Finland, for example to Tampere, are priced as a fixed quote.',
+  fi: 'Pääkaupunkiseudulla palvelemme tuntihinnalla Helsingissä, Espoossa, Vantaalla ja lähikunnissa, kuten Kauniaisissa ja Keravalla. Nopeatkin keikat onnistuvat usein samana tai seuraavana päivänä. Kaukomuutot muualle Suomeen, esimerkiksi Tampereelle, hinnoitellaan kiinteällä tarjouksella.',
+  en: 'In the Helsinki capital region we work at hourly rates in Helsinki, Espoo, Vantaa and nearby towns such as Kauniainen and Kerava. Even urgent jobs are often possible the same or next day. Long-distance moves elsewhere in Finland, for example to Tampere, are priced as a fixed quote.',
 };
 
 export const landingPages: LandingPage[] = [

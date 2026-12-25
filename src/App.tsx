@@ -7,7 +7,9 @@ import MobileContactBar from '@/components/MobileContactBar';
 import BlogPage from '@/components/Blog';
 import Admin from '@/components/Admin';
 import LandingPage from '@/components/LandingPage';
+import LegalPage from '@/components/LegalPage';
 import { getLandingPage } from '@/i18n/landing';
+import { getLegalPage } from '@/i18n/legal';
 import { setHreflangLinks } from '@/lib/seo';
 
 function setHomepageMetadata(lang: 'fi' | 'en') {
@@ -43,9 +45,10 @@ function AppContent() {
   const isAdmin = pathname === '/admin' || pathname === '/admin/login';
   const isBlog = pathname.startsWith('/blog');
   const landing = getLandingPage(rawPathname) ?? getLandingPage(pathname);
+  const legal = getLegalPage(rawPathname);
   useEffect(() => {
-    if (!isBlog && !isAdmin && !landing) setHomepageMetadata(isEnglishRoute ? 'en' : lang);
-  }, [isAdmin, isBlog, landing, lang]);
+    if (!isBlog && !isAdmin && !landing && !legal) setHomepageMetadata(isEnglishRoute ? 'en' : lang);
+  }, [isAdmin, isBlog, landing, legal, lang]);
   useEffect(() => {
     if (!isAdmin) return;
     document.querySelector('meta[name="robots"]')?.setAttribute('content', 'noindex, nofollow');
@@ -53,15 +56,15 @@ function AppContent() {
   }, [isAdmin]);
 
   useEffect(() => {
-    if (isBlog || isAdmin || landing || !window.location.hash) return;
+    if (isBlog || isAdmin || landing || legal || !window.location.hash) return;
     const id = decodeURIComponent(window.location.hash.slice(1));
     document.getElementById(id)?.scrollIntoView();
-  }, [isAdmin, isBlog, landing]);
+  }, [isAdmin, isBlog, landing, legal]);
   if (isAdmin) return <Admin loginOnly={pathname === '/admin/login'} />;
 
   return (
     <div className="min-h-screen bg-white">
-      {!landing && !isBlog ? (
+      {!landing && !isBlog && !legal ? (
         <>
           <main>
             <HomePage />
@@ -71,7 +74,7 @@ function AppContent() {
       ) : (
         <>
           <Header />
-          {landing ? <LandingPage page={landing} /> : <BlogPage />}
+          {legal ? <LegalPage page={legal} /> : landing ? <LandingPage page={landing} /> : <BlogPage />}
           <Footer />
           <MobileContactBar />
           <div className="h-14 lg:hidden" />
