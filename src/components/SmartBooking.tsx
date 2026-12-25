@@ -16,7 +16,10 @@ export const PACKS: { value: string; movers: number; price: number; n: P; u: P; 
 ];
 export const FIXED = 'Fixed offer — quote requested';
 // Hourly prices only where the drive there is short. Everywhere else the customer gets a fixed quote.
-const HOURLY = ['Tampere', 'Pirkkala', 'Nokia', 'Ylöjärvi', 'Lempäälä', 'Kangasala', 'Helsinki', 'Espoo', 'Vantaa'];
+// Within one of these Pirkanmaa towns.
+const HOURLY = ['Tampere', 'Pirkkala', 'Nokia', 'Ylöjärvi', 'Lempäälä', 'Kangasala'];
+// Within and between any of these: the capital region and the towns about 20–30 km around it.
+const CAPITAL = ['Helsinki', 'Espoo', 'Vantaa', 'Kauniainen', 'Kerava', 'Tuusula', 'Järvenpää', 'Sipoo', 'Kirkkonummi', 'Nurmijärvi'];
 
 const WHAT: P[] = [['Koti', 'Home'], ['Yksittäinen tavara', 'Single item'], ['Yritys', 'Business']];
 
@@ -73,7 +76,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
   const set = <K extends keyof typeof empty>(k: K, v: (typeof empty)[K]) => setF((p) => ({ ...p, [k]: v }));
   const cFrom = places.from?.label ?? '';
   const cTo = places.to?.label ?? '';
-  const isLocal = (a: Place | null, b: Place | null) => !!a && !!b && a.city === b.city && HOURLY.includes(a.city);
+  const isLocal = (a: Place | null, b: Place | null) => !!a && !!b && ((a.city === b.city && HOURLY.includes(a.city)) || (CAPITAL.includes(a.city) && CAPITAL.includes(b.city)));
   const local = isLocal(places.from, places.to);
   const at = TIMES[f.time].n[i].toLowerCase();
   const chosen = local ? pack : FIXED;
@@ -210,7 +213,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
             <div className="mx-f"><label htmlFor="sb-date">{t('Päivä', 'Date')}</label><input id="sb-date" type="date" min={minDay} value={f.date} onChange={(e) => set('date', e.target.value)} /></div>
             <div className="mx-f"><label htmlFor="sb-time">{t('Aika', 'Time')}</label><select id="sb-time" value={f.time} onChange={(e) => set('time', Number(e.target.value))}>{TIMES.map((x, n) => <option key={x.n[1]} value={n}>{x.n[i]}</option>)}</select></div>
           </div>
-          <p className="sb-hint">{!cFrom || !cTo ? t('Valitse kaupunki listalta. Katuosoite kysytään myöhemmin.', 'Choose the city from the list. We ask for the street address later.') : local ? t('Saman kaupungin sisällä: tuntihinta tai kiinteä hinta.', 'Inside one city: hourly price or a fixed price.') : t('Tälle reitille lähetämme kiinteän hinnan.', 'For this route we send you a fixed price.')}</p>
+          <p className="sb-hint">{!cFrom || !cTo ? t('Valitse kaupunki listalta. Katuosoite kysytään myöhemmin.', 'Choose the city from the list. We ask for the street address later.') : local ? t('Tällä reitillä voit valita tuntihinnan tai kiinteän hinnan.', 'On this route you can choose an hourly rate or a fixed price.') : t('Tälle reitille lähetämme kiinteän hinnan.', 'For this route we send you a fixed price.')}</p>
         </>}
 
         {step === 2 && (local ? <div className="sb-opts" role="radiogroup" aria-label={t('Hinta', 'Price')}>
