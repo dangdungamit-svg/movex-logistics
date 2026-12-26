@@ -119,7 +119,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   };
   const chooseCarry = (k: Carry) => {
     setCarry(k); setErr('');
-    setPack((p) => (k === 'self' ? PACKS[0].value : k === 'unsure' ? FIXED : p === PACKS[0].value || carry === 'unsure' ? '' : p));
+    setPack((p) => (p === FIXED && !carry ? FIXED : k === 'self' ? PACKS[0].value : k === 'unsure' ? FIXED : p === PACKS[0].value || carry === 'unsure' ? '' : p));
   };
 
   const go = (n: number) => {
@@ -154,7 +154,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
       return go(2);
     }
     if (step === 2) {
-      if (local && !carry && pack !== FIXED) return setErr(t('Kerro, kuka kantaa tavarat.', 'Please tell us who will carry.'));
+      if (!carry) return setErr(t('Kerro, kuka kantaa tavarat.', 'Please tell us who will carry.'));
       if (local && !pack) return setErr(t('Valitse hinta tai pyydä kiinteä hinta.', 'Please choose a price or ask for a fixed price.'));
       if (!/\d/.test(f.f1) || !/\d/.test(f.f2)) return setErr(t('Lisää kerros molempiin osoitteisiin.', 'Please add the floor for both addresses.'));
       if ((parseInt(f.f1.replace(/^\D+/, ''), 10) > 1 && !f.l1) || (parseInt(f.f2.replace(/^\D+/, ''), 10) > 1 && !f.l2)) return setErr(t('Kerro, onko talossa hissi.', 'Please tell us if there is a lift.'));
@@ -178,7 +178,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
         pickup_location: pickup.slice(0, 300), destination: dest.slice(0, 300),
         preferred_date: f.date, preferred_time: TIMES[f.time].v, number_of_movers: pk ? pk.movers : null,
         number_of_rooms: null,
-        large_items: f.items.trim(), message: [WHAT[f.what][i], local && carry && CARRY.find((c) => c.k === carry)?.note[i], extraText].filter(Boolean).join(' · '),
+        large_items: f.items.trim(), message: [WHAT[f.what][i], carry && CARRY.find((c) => c.k === carry)?.note[i], extraText].filter(Boolean).join(' · '),
         elevator_available: null, stairs: null, parking_info: null,
         consent: true, website: f.website, pay_online: kind === 'pay', lang, return_path: window.location.pathname,
       }, kind);
@@ -258,18 +258,20 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
           <p className="sb-hint">{!cFrom || !cTo ? t('Ala kirjoittaa katua ja valitse osoite listalta.', 'Start typing the street and choose the address from the list.') : local ? t('Paikallinen muutto: valitse tuntihinta tai kiinteä hinta.', 'Local move: choose an hourly rate or a fixed price.') : t('Muutto toiseen kaupunkiin: lähetämme sinulle kiinteän hinnan.', 'Moving to another city: we send you a fixed price.')}</p>
         </>}
 
-        {step === 2 && <>{local ? <>
+        {step === 2 && <>
           <div className="sb-carry" role="group" aria-label={t('Kuka kantaa tavarat lähtö- ja määränpäässä?', 'Who will carry at pickup and delivery?')}>
+            <div className="sb-tl">{t('Kuka kantaa tavarat?', 'Who will carry?')}</div>
             {CARRY.map((c) => <button type="button" key={c.k} aria-pressed={carry === c.k} className={carry === c.k ? 'on' : ''} onClick={() => chooseCarry(c.k)}>{c.n[i]}</button>)}
           </div>
           {carry === 'unsure' && <p className="sb-hint">{t('Ei haittaa. Kerro tavarat ja kerrokset, niin ehdotamme sopivaa vaihtoehtoa ja hintaa.', 'No problem. Tell us the items and floors, and we suggest a suitable option and price.')}</p>}
+          {local ? <>
           {(carry === 'self' || carry === 'help' || (!carry && pack === FIXED)) && <><div className="sb-opts" role="radiogroup" aria-label={t('Hinta', 'Price')}>
             {PACKS.filter((p) => carry && (carry === 'self') === (p.movers === 0)).map((p) => <label key={p.value} className={pack === p.value ? 'on' : ''}><input type="radio" name="sb-pack" checked={pack === p.value} onChange={() => { setPack(p.value); setErr(''); }} /><span><b>{p.n[i]}</b>{p.u[i] && <small>{p.u[i]}</small>}</span><em>{p.price} €/h</em></label>)}
             <label className={pack === FIXED ? 'on' : ''}><input type="radio" name="sb-pack" checked={pack === FIXED} onChange={() => { setPack(FIXED); setErr(''); }} /><span><b>{t('Haluan kiinteän hinnan', 'I want a fixed price')}</b><small>{t('Yksi hinta koko muutolle tavaroiden, kerrosten ja hissin mukaan', 'One price for the whole move, based on your items, floors and lift')}</small></span><em>{t('Tarjous', 'Quote')}</em></label>
           </div>
           {carry && <p className="sb-min">{t('Tuntihinnat sis. alv. Vähintään 1 tunti, sen jälkeen 30 minuutin jaksoissa.', 'Hourly prices incl. VAT. Minimum 1 hour, then in 30-minute steps.')}</p>}</>}
         </> : <div className="sb-fixed">
-          <p><b>{t('Yksi hinta koko muutosta.', 'One price for the whole move.')}</b> {t('Laskemme reitin ja tavaramäärän mukaan hinnan, joka sisältää lastauksen, kuljetuksen, purun ja alv:n.', 'Based on your route and items we calculate a price that includes loading, transport, unloading and VAT.')}</p>
+          <p><b>{t('Yksi hinta koko muutosta.', 'One price for the whole move.')}</b> {carry === 'self' ? t('Laskemme hinnan reitin ja tavaramäärän mukaan. Se sisältää kuljetuksen ja alv:n. Te hoidatte lastauksen ja purun.', 'We calculate the price from your route and items. It includes transport and VAT. You take care of loading and unloading.') : carry === 'help' ? t('Laskemme hinnan reitin ja tavaramäärän mukaan. Se sisältää lastauksen, kuljetuksen, purun ja alv:n.', 'We calculate the price from your route and items. It includes loading, transport, unloading and VAT.') : t('Laskemme hinnan reitin, tavaramäärän ja kantoavun mukaan. Hinta sisältää alv:n.', 'We calculate the price from your route, items and carrying help. VAT is included.')}</p>
           <ul><li>{t('Ei lisämaksuja', 'No extra charges')}</li><li>{t('Pyyntö on maksuton eikä sido sinua', 'Asking is free and without obligation')}</li></ul>
         </div>}
           {floorRow(t('Lähtö', 'Pickup'), f.from, 'f1', 'l1')}
