@@ -16,7 +16,7 @@ export function finnishDay(now: Date) {
 
 export function pickClip(now: Date, snow = false): string {
   const { m, d, n } = finnishDay(now);
-  if (m === 12 && d >= 20 && d <= 26) return 'christmas';
+  if (m === 12 && d >= 20 && d <= 25) return 'christmas';
   if ((m === 12 && d >= 30) || (m === 1 && d === 1)) return 'newyear';
   const turn = Math.floor(n / 2);
   if (snow) return SNOW[turn % SNOW.length];
