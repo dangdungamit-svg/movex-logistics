@@ -2,8 +2,8 @@
 export interface Place { name: string; city: string; label: string }
 interface Row extends Place { key: string; codes: string }
 
-const plain = (x: string) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\s,]+/g, ' ').trim();
-const TOP = ['Helsinki', 'Tampere', 'Espoo', 'Vantaa', 'Turku', 'Oulu', 'Jyväskylä', 'Lahti', 'Kuopio', 'Pori'];
+export const plain = (x: string) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\s,]+/g, ' ').trim();
+export const TOP = ['Helsinki', 'Tampere', 'Espoo', 'Vantaa', 'Turku', 'Oulu', 'Jyväskylä', 'Lahti', 'Kuopio', 'Pori'];
 let rows: Row[] | null = null;
 let loading: Promise<Row[]> | null = null;
 export const placesReady = () => !!rows;

@@ -154,3 +154,10 @@
 
 /* The booking form inside service and town pages */
 .mx.sb-inpage{background:none;margin-top:12px}.sb-inpage .sb{box-shadow:0 10px 30px rgba(8,16,32,.12);border:1px solid var(--line)}
+
+/* Address field: the chosen postal code and town, and the floor rows under each address. */
+.pl-list b{font-weight:600}.pl-list small{flex:none;max-width:55%}
+.pl .pl-list{width:100%;top:74px}
+.pl-ok{margin:4px 0 0;font-size:14px;color:#13793f;font-weight:600}.pl-ok:empty{display:none}
+.sb-addr{margin:0 0 12px;font-size:14px;line-height:1.35;color:var(--mut);overflow-wrap:anywhere;align-self:center}.sb-addr b{display:block;color:var(--ink);font-size:15px}
+@media(max-width:560px){.sb .sb-place>.sb-addr{grid-column:1/-1;margin-bottom:6px}}

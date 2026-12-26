@@ -2,7 +2,8 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { PRIVACY, TERMS, legalPath } from '@/i18n/legal';
 import { isPaymentConfirmed } from '@/lib/payment';
 import PlaceInput from '@/components/PlaceInput';
-import { exactPlace, loadPlaces, type Place } from '@/lib/places';
+import { exactAddress, loadAddresses, needsNumber, type Address } from '@/lib/addresses';
+import type { Place } from '@/lib/places';
 import { WHATSAPP_NUMBER } from '@/i18n/translations';
 import { count } from '@/lib/analytics';
 
@@ -56,7 +57,7 @@ const showDate = (s: string) => s.split('-').reverse().map(Number).join('.');
 
 const empty = {
   what: 0, from: '', to: '', date: '', time: 0,
-  a1: '', f1: '', l1: '', a2: '', f2: '', l2: '', m2: '', rooms: '', boxes: '', items: '', fix: false,
+  f1: '', l1: '', f2: '', l2: '', m2: '', boxes: '', items: '', fix: false,
   name: '', phone: '', email: '', website: '', consent: false,
 };
 
@@ -71,16 +72,15 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const [f, setF] = useState({ ...empty, what });
   const [pack, setPack] = useState<string>('');
   const [carry, setCarry] = useState<Carry>('');
-  // The city each street address was given for. If the city changes, the old street, floor and lift no longer apply.
-  const addrCity = useRef<{ from: string; to: string }>({ from: '', to: '' });
-  const [moved, setMoved] = useState({ from: false, to: false });
+  // The address each floor was given for. If the address changes, the old floor and lift no longer apply.
+  const floorFor = useRef<{ from: string; to: string }>({ from: '', to: '' });
   // How the customer wants to go on in the last step: pay later, pay the first hour now, or get a price first.
   const [pay, setPay] = useState<'after' | 'now' | 'quote'>('after');
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
   const [confirmed, setConfirmed] = useState(false);
   const [done, setDone] = useState<null | 'booking' | 'quote' | 'pay' | 'paid'>(null);
-  const [places, setPlaces] = useState<{ from: Place | null; to: Place | null }>({ from: null, to: null });
+  const [places, setPlaces] = useState<{ from: Address | null; to: Address | null }>({ from: null, to: null });
   const [bad, setBad] = useState<'from' | 'to' | null>(null);
   const [minDay, setMinDay] = useState<string>();
   const card = useRef<HTMLDivElement>(null);
@@ -99,8 +99,8 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   useEffect(() => { if (preset.n) { if (preset.pack) { setPack(preset.pack); setCarry(preset.pack === PACKS[0].value ? 'self' : preset.pack === FIXED ? '' : 'help'); } setDone(null); setStep(1); setErr(''); } }, [preset]);
 
   const set = <K extends keyof typeof empty>(k: K, v: (typeof empty)[K]) => setF((p) => ({ ...p, [k]: v }));
-  const cFrom = places.from?.label ?? '';
-  const cTo = places.to?.label ?? '';
+  const cFrom = places.from?.city ?? '';
+  const cTo = places.to?.city ?? '';
   const local = isLocal(places.from, places.to);
   const at = TIMES[f.time].n[i].toLowerCase();
   const chosen = local ? pack : FIXED;
@@ -110,15 +110,12 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
 
   const floorText = (n: string, lift: string) => `${t('kerros', 'floor')} ${n || '0'}${lift === 'y' ? t(', hissi', ', lift') : lift === 'n' ? t(', ei hissiä', ', no lift') : ''}`;
   // Size and boxes are asked only for homes and businesses, so never show or send them for a single item.
-  const extraText = [f.what !== 1 && f.m2 && `${f.m2} m²`, f.what !== 1 && f.rooms && `${f.rooms} ${t('huonetta', 'rooms')}`, f.what !== 1 && f.boxes && `${f.boxes} ${t('laatikkoa', 'boxes')}`, f.fix && t('purku/kokoaminen', 'dismantling/assembly')].filter(Boolean).join(', ');
-  const confirmCity = (id: 'from' | 'to', p: Place) => {
-    const old = addrCity.current[id];
-    addrCity.current[id] = p.city;
+  const extraText = [f.what !== 1 && f.m2 && `${f.m2} m²`, f.what !== 1 && f.boxes && `${f.boxes} ${t('laatikkoa', 'boxes')}`, f.fix && t('purku/kokoaminen', 'dismantling/assembly')].filter(Boolean).join(', ');
+  const confirmPlace = (id: 'from' | 'to', p: Address) => {
+    const key = `${p.street ?? p.name}|${p.city}`, old = floorFor.current[id];
+    floorFor.current[id] = key;
     if (id === 'from' && !canPrepay(p)) setPay((x) => (x === 'now' ? 'after' : x));
-    if (!old || old === p.city) return;
-    const had = id === 'from' ? f.a1 || f.f1 || f.l1 : f.a2 || f.f2 || f.l2;
-    if (had) setMoved((m) => ({ ...m, [id]: true }));
-    setF((x) => (id === 'from' ? { ...x, a1: '', f1: '', l1: '' } : { ...x, a2: '', f2: '', l2: '' }));
+    if (old && old !== key) setF((x) => (id === 'from' ? { ...x, f1: '', l1: '' } : { ...x, f2: '', l2: '' }));
   };
   const chooseCarry = (k: Carry) => {
     setCarry(k); setErr('');
@@ -138,16 +135,20 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   async function next(e: FormEvent) {
     e.preventDefault();
     if (step === 1) {
-      try { await loadPlaces(); } catch { return setErr(t('Paikkakuntalista ei latautunut. Yritä uudelleen.', 'The list of towns did not load. Please try again.')); }
-      const p = { from: places.from ?? exactPlace(f.from), to: places.to ?? exactPlace(f.to) };
-      setPlaces(p);
-      const miss = !p.from ? 'from' : !p.to ? 'to' : null;
-      setBad(miss);
-      if (miss) {
-        document.getElementById(`sb-${miss}`)?.focus();
-        return setErr(miss === 'from' ? t('Valitse lähtökaupunki listalta.', 'Please choose the pickup city from the list.') : t('Valitse kohdekaupunki listalta.', 'Please choose the destination city from the list.'));
+      try { await Promise.all([loadAddresses(f.from), loadAddresses(f.to)]); } catch { /* A town after the street is enough without the list. */ }
+      const found = { from: places.from ? { place: places.from, text: f.from } : exactAddress(f.from), to: places.to ? { place: places.to, text: f.to } : exactAddress(f.to) };
+      setPlaces({ from: found.from?.place ?? null, to: found.to?.place ?? null });
+      for (const id of ['from', 'to'] as const) {
+        const x = found[id], short = x && needsNumber(x.place, x.text);
+        if (x && !short) { set(id, x.text); continue; }
+        setBad(id);
+        document.getElementById(`sb-${id}`)?.focus();
+        return setErr(short ? t('Lisää talon numero osoitteeseen.', 'Please add the house number.')
+          : id === 'from' ? t('Valitse lähtöosoite listalta tai kirjoita katu ja kaupunki.', 'Please choose the pickup address from the list, or type the street and town.')
+            : t('Valitse uusi osoite listalta tai kirjoita katu ja kaupunki.', 'Please choose the new address from the list, or type the street and town.'));
       }
-      confirmCity('from', p.from!); confirmCity('to', p.to!);
+      setBad(null);
+      confirmPlace('from', found.from!.place); confirmPlace('to', found.to!.place);
       if (!f.date || f.date < today()) return setErr(t('Valitse muuttopäivä.', 'Please choose the moving date.'));
       count('step2');
       return go(2);
@@ -155,18 +156,11 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
     if (step === 2) {
       if (local && !carry && pack !== FIXED) return setErr(t('Kerro, kuka kantaa tavarat.', 'Please tell us who will carry.'));
       if (local && !pack) return setErr(t('Valitse hinta tai pyydä kiinteä hinta.', 'Please choose a price or ask for a fixed price.'));
-      count('step3');
-      return go(3);
-    }
-    if (step === 3) {
-      if (!f.a1.trim() || !f.a2.trim()) return setErr(t('Lisää molemmat osoitteet.', 'Please add both addresses.'));
       if (!/\d/.test(f.f1) || !/\d/.test(f.f2)) return setErr(t('Lisää kerros molempiin osoitteisiin.', 'Please add the floor for both addresses.'));
       if ((parseInt(f.f1.replace(/^\D+/, ''), 10) > 1 && !f.l1) || (parseInt(f.f2.replace(/^\D+/, ''), 10) > 1 && !f.l2)) return setErr(t('Kerro, onko talossa hissi.', 'Please tell us if there is a lift.'));
-      if (f.what !== 1 && (!f.m2.trim() || !f.boxes.trim())) return setErr(t('Lisää koko ja laatikoiden määrä. Arvio riittää.', 'Please add the size and number of boxes. A guess is fine.'));
-      setMoved({ from: false, to: false });
       if (!f.items.trim()) return setErr(t('Kerro lyhyesti, mitä muutetaan.', 'Please tell us briefly what we are moving.'));
-      count('step4');
-      return go(4);
+      count('step3');
+      return go(3);
     }
     void send(isQuote ? 'quote' : pay === 'now' ? 'pay' : 'booking');
   }
@@ -175,21 +169,21 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
     if (f.name.trim().length < 2 || !f.phone.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.trim())) return setErr(t('Lisää nimi, puhelin ja toimiva sähköposti.', 'Please add your name, phone and a valid email.'));
     if (!f.consent) return setErr(t('Rastita ruutu, niin voit lähettää pyynnön.', 'Please tick the box to send your request.'));
     setErr(''); setBusy(true);
-    const pickup = `${f.a1.trim()}, ${cFrom} (${floorText(f.f1, f.l1)})`;
-    const dest = `${f.a2.trim()}, ${cTo} (${floorText(f.f2, f.l2)})`;
+    const pickup = `${f.from.trim()} (${floorText(f.f1, f.l1)})`;
+    const dest = `${f.to.trim()} (${floorText(f.f2, f.l2)})`;
     try {
       await onSubmit({
         request_type: kind === 'quote' ? 'quote' : 'booking',
         name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), service: pk ? chosen : FIXED,
         pickup_location: pickup.slice(0, 300), destination: dest.slice(0, 300),
         preferred_date: f.date, preferred_time: TIMES[f.time].v, number_of_movers: pk ? pk.movers : null,
-        number_of_rooms: f.what !== 1 && f.rooms ? Number(f.rooms) || null : null,
+        number_of_rooms: null,
         large_items: f.items.trim(), message: [WHAT[f.what][i], local && carry && CARRY.find((c) => c.k === carry)?.note[i], extraText].filter(Boolean).join(' · '),
         elevator_available: null, stairs: null, parking_info: null,
         consent: true, website: f.website, pay_online: kind === 'pay', lang, return_path: window.location.pathname,
       }, kind);
       count(`sent-${kind}`);
-      setDone(kind); onMode?.(kind); go(4);
+      setDone(kind); onMode?.(kind); go(3);
     } catch (ex) {
       console.error(ex);
       count('send-failed');
@@ -199,21 +193,19 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
 
   const titles: P[] = [
     ['Mistä ja minne?', 'Where from and to?'],
-    local ? ['Kuka kantaa tavarat?', 'Who will carry?'] : ['Saat kiinteän hinnan', 'You get a fixed price'],
-    ['Osoitteet ja tavarat', 'Addresses and items'],
+    local ? ['Hinta ja tavarat', 'Price and items'] : ['Mitä muutetaan?', 'What are we moving?'],
     !hourly ? ['Yhteystietosi', 'Your contact details'] : ['Yhteystiedot', 'Your details'],
   ];
-  const wa = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`${t('Hei MoveX! Muutto', 'Hi MoveX! Move')}: ${cFrom} → ${cTo}, ${f.date ? showDate(f.date) : ''}`)}`;
+  const wa = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(cFrom && cTo ? `${t('Hei MoveX! Muutto', 'Hi MoveX! Move')}: ${f.from.trim()} → ${f.to.trim()}${f.date ? `, ${showDate(f.date)}` : ''}` : t('Hei MoveX! Haluaisin pyytää tarjouksen muutosta tai kuljetuksesta.', 'Hi MoveX! I would like a quote for a move or transport.'))}`;
 
-  const cityField = (id: 'from' | 'to', label: string) => (
+  const addressField = (id: 'from' | 'to', label: string) => (
     <PlaceInput id={`sb-${id}`} label={label} value={f[id]} place={places[id]} bad={bad === id}
-      onText={(v) => { set(id, v); setPlaces((p) => ({ ...p, [id]: null })); setBad(null); }}
-      onPick={(p) => { set(id, p.label); setPlaces((o) => ({ ...o, [id]: p })); confirmCity(id, p); setBad(null); setErr(''); }}
-      text={{ placeholder: t('Kaupunki tai alue', 'City or area'), none: t('Kirjoita tähän vain kaupunki, esim. Tampere. Katuosoite kysytään myöhemmin.', 'Type only the city here, e.g. Tampere. We ask for the street address later.') }} />
+      onChange={(v, p) => { set(id, v); setPlaces((o) => ({ ...o, [id]: p })); setBad(null); setErr(''); }}
+      text={{ placeholder: t('Katu ja numero', 'Street and number'), number: t('lisää talon numero', 'add the house number'), none: t('Katua ei löytynyt. Kirjoita katu, numero ja kaupunki, esim. Uusikatu 5, Tampere.', 'Street not found. Type the street, number and town, e.g. Uusikatu 5, Tampere.') }} />
   );
-  const place = (h: string, a: 'a1' | 'a2', fl: 'f1' | 'f2', li: 'l1' | 'l2', ph: string) => (
-    <div className="sb-place">
-      <div className="mx-f"><label htmlFor={`sb-${a}`}>{h}</label><input id={`sb-${a}`} value={f[a]} onChange={(e) => set(a, e.target.value)} placeholder={ph} maxLength={200} /></div>
+  const floorRow = (h: string, address: string, fl: 'f1' | 'f2', li: 'l1' | 'l2') => (
+    <div className="sb-place" role="group" aria-label={`${h}: ${address}`}>
+      <p className="sb-addr"><b>{h}</b>{address}</p>
       <div className="mx-f"><label htmlFor={`sb-${fl}`}>{t('Kerros', 'Floor')}</label><input id={`sb-${fl}`} inputMode="numeric" value={f[fl]} onChange={(e) => set(fl, e.target.value)} placeholder="1" maxLength={3} /></div>
       <div className="mx-f" role="group" aria-label={`${t('Hissi', 'Lift')}: ${h}`}>
         <div className="sb-tl">{t('Hissi', 'Lift')}</div>
@@ -244,7 +236,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
             ? t('Maksat ensimmäisen tunnin ennakkoon. Se vähennetään loppulaskusta.', 'You pay the first hour in advance. It is deducted from the final bill.')
             : t('Varaus ei ole vielä vahvistettu. Otamme sinuun yhteyttä, sovimme tarkan ajan ja vahvistamme varauksen.', 'Your booking is not confirmed yet. We will contact you, agree the exact time and confirm the booking.')}</p>
         <dl className="sb-sum"><dt>{t('Reitti', 'Route')}</dt><dd>{cFrom} → {cTo}</dd><dt>{t('Päivä', 'Date')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? `${pk.price} €/h, ${pk.n[i]}` : t('Kiinteä tarjous', 'Fixed quote')}</dd></dl>
-        <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); setPay('after'); onMode?.(null); setF({ ...empty, what }); setPack(''); setCarry(''); addrCity.current = { from: '', to: '' }; setPlaces({ from: null, to: null }); go(1); }}>{t('Tee uusi pyyntö', 'Make another request')}</button>
+        <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); setPay('after'); onMode?.(null); setF({ ...empty, what }); setPack(''); setCarry(''); floorFor.current = { from: '', to: '' }; setPlaces({ from: null, to: null }); go(1); }}>{t('Tee uusi pyyntö', 'Make another request')}</button>
       </div></div>
     );
   }
@@ -252,21 +244,21 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   return (
     <div className="sb" ref={card} id="varaus">
       <form onSubmit={next} noValidate>
-        <div className="sb-bar" role="progressbar" aria-valuemin={1} aria-valuemax={4} aria-valuenow={step} aria-label={t('Vaihe', 'Step')}><i style={{ width: `${step * 25}%` }} /></div>
-        <div className="sb-h"><h2 tabIndex={-1}>{titles[step - 1][i]}</h2><span>{step}/4</span></div>
+        <div className="sb-bar" role="progressbar" aria-valuemin={1} aria-valuemax={3} aria-valuenow={step} aria-label={t('Vaihe', 'Step')}><i style={{ width: `${(step / 3) * 100}%` }} /></div>
+        <div className="sb-h"><h2 tabIndex={-1}>{titles[step - 1][i]}</h2><span>{step}/3</span></div>
         {step > 1 && <p className="sb-route">{cFrom} → {cTo} · {showDate(f.date)}, {at}</p>}
 
         {step === 1 && <>
           <div className="mx-seg" role="group" aria-label={t('Mitä muutetaan', 'What are we moving')}>{WHAT.map((w, n) => <button type="button" key={w[1]} aria-pressed={n === f.what} className={n === f.what ? 'on' : ''} onClick={() => set('what', n)}>{w[i]}</button>)}</div>
-          <div className="sb-g2">{cityField('from', t('Mistä (kaupunki)', 'From (city)'))}{cityField('to', t('Minne (kaupunki)', 'To (city)'))}</div>
+          {addressField('from', t('Mistä', 'From'))}{addressField('to', t('Minne', 'To'))}
           <div className="sb-g2">
             <div className="mx-f"><label htmlFor="sb-date">{t('Päivä', 'Date')}</label><input id="sb-date" type="date" min={minDay} value={f.date} onChange={(e) => set('date', e.target.value)} /></div>
             <div className="mx-f"><label htmlFor="sb-time">{t('Aika', 'Time')}</label><select id="sb-time" value={f.time} onChange={(e) => set('time', Number(e.target.value))}>{TIMES.map((x, n) => <option key={x.n[1]} value={n}>{x.n[i]}</option>)}</select></div>
           </div>
-          <p className="sb-hint">{!cFrom || !cTo ? t('Valitse kaupunki listalta. Katuosoite kysytään myöhemmin.', 'Choose the city from the list. We ask for the street address later.') : local ? t('Paikallinen muutto: valitse tuntihinta tai kiinteä hinta.', 'Local move: choose an hourly rate or a fixed price.') : t('Muutto toiseen kaupunkiin: lähetämme sinulle kiinteän hinnan.', 'Moving to another city: we send you a fixed price.')}</p>
+          <p className="sb-hint">{!cFrom || !cTo ? t('Ala kirjoittaa katua ja valitse osoite listalta.', 'Start typing the street and choose the address from the list.') : local ? t('Paikallinen muutto: valitse tuntihinta tai kiinteä hinta.', 'Local move: choose an hourly rate or a fixed price.') : t('Muutto toiseen kaupunkiin: lähetämme sinulle kiinteän hinnan.', 'Moving to another city: we send you a fixed price.')}</p>
         </>}
 
-        {step === 2 && (local ? <>
+        {step === 2 && <>{local ? <>
           <div className="sb-carry" role="group" aria-label={t('Kuka kantaa tavarat lähtö- ja määränpäässä?', 'Who will carry at pickup and delivery?')}>
             {CARRY.map((c) => <button type="button" key={c.k} aria-pressed={carry === c.k} className={carry === c.k ? 'on' : ''} onClick={() => chooseCarry(c.k)}>{c.n[i]}</button>)}
           </div>
@@ -279,30 +271,26 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
         </> : <div className="sb-fixed">
           <p><b>{t('Yksi hinta koko muutosta.', 'One price for the whole move.')}</b> {t('Laskemme reitin ja tavaramäärän mukaan hinnan, joka sisältää lastauksen, kuljetuksen, purun ja alv:n.', 'Based on your route and items we calculate a price that includes loading, transport, unloading and VAT.')}</p>
           <ul><li>{t('Ei lisämaksuja', 'No extra charges')}</li><li>{t('Pyyntö on maksuton eikä sido sinua', 'Asking is free and without obligation')}</li></ul>
-        </div>)}
-
-        {step === 3 && <>
-          {(moved.from || moved.to) && <p className="sb-hint" role="status">{t('Kaupunki vaihtui. Lisää uusi katuosoite, kerros ja hissi.', 'The city changed. Please add the new street address, floor and lift.')}</p>}
-          {place(`${t('Lähtöosoite', 'Pickup address')}, ${cFrom}`, 'a1', 'f1', 'l1', 'Esimerkkikatu 1 A 2')}
-          {f.what !== 1 && <div className="sb-g3">
-            <div className="mx-f"><label htmlFor="sb-m2">{t('Koko, m²', 'Size, m²')}</label><input id="sb-m2" inputMode="numeric" value={f.m2} onChange={(e) => set('m2', e.target.value)} placeholder="45" maxLength={4} /></div>
-            <div className="mx-f"><label htmlFor="sb-rooms">{t('Huoneita', 'Rooms')}</label><input id="sb-rooms" inputMode="numeric" value={f.rooms} onChange={(e) => set('rooms', e.target.value)} placeholder="2" maxLength={2} /></div>
-            <div className="mx-f"><label htmlFor="sb-boxes">{t('Laatikoita', 'Boxes')}</label><input id="sb-boxes" inputMode="numeric" value={f.boxes} onChange={(e) => set('boxes', e.target.value)} placeholder="15" maxLength={3} /></div>
-          </div>}
-          {place(`${t('Uusi osoite', 'New address')}, ${cTo}`, 'a2', 'f2', 'l2', 'Mallitie 3 B 4')}
+        </div>}
+          {floorRow(t('Lähtö', 'Pickup'), f.from, 'f1', 'l1')}
+          {floorRow(t('Uusi osoite', 'New address'), f.to, 'f2', 'l2')}
           <div className="mx-f"><label htmlFor="sb-items">{t('Isot tavarat', 'Large items')}</label><textarea id="sb-items" rows={2} value={f.items} onChange={(e) => set('items', e.target.value)} placeholder={t('esim. kulmasohva 250 cm, sänky 160x200, pesukone', 'e.g. corner sofa 250 cm, bed 160x200, washing machine')} maxLength={1500} /></div>
           <label className="mx-consent"><input type="checkbox" id="sb-fix" checked={f.fix} onChange={(e) => set('fix', e.target.checked)} /><span>{t('Huonekaluja pitää purkaa tai koota', 'Some furniture needs taking apart or assembling')}</span></label>
+          {f.what !== 1 && <div className="sb-g2">
+            <div className="mx-f"><label htmlFor="sb-m2">{t('Koko, m² (jos tiedät)', 'Size, m² (if known)')}</label><input id="sb-m2" inputMode="numeric" value={f.m2} onChange={(e) => set('m2', e.target.value)} placeholder="45" maxLength={4} /></div>
+            <div className="mx-f"><label htmlFor="sb-boxes">{t('Laatikoita (arvio)', 'Boxes (a guess)')}</label><input id="sb-boxes" inputMode="numeric" value={f.boxes} onChange={(e) => set('boxes', e.target.value)} placeholder="15" maxLength={3} /></div>
+          </div>}
         </>}
 
-        {step === 4 && <>
+        {step === 3 && <>
           <div className="mx-f"><label htmlFor="sb-name">{t('Nimi', 'Name')}</label><input id="sb-name" value={f.name} onChange={(e) => set('name', e.target.value)} autoComplete="name" maxLength={120} /></div>
           <div className="sb-g2">
             <div className="mx-f"><label htmlFor="sb-phone">{t('Puhelin', 'Phone')}</label><input id="sb-phone" type="tel" value={f.phone} onChange={(e) => set('phone', e.target.value)} autoComplete="tel" maxLength={40} /></div>
             <div className="mx-f"><label htmlFor="sb-email">{t('Sähköposti', 'Email')}</label><input id="sb-email" type="email" value={f.email} onChange={(e) => set('email', e.target.value)} autoComplete="email" maxLength={254} /></div>
           </div>
           <label className="sb-hp" aria-hidden="true">Website<input tabIndex={-1} autoComplete="off" value={f.website} onChange={(e) => set('website', e.target.value)} /></label>
-          <dl className="sb-sum"><dt>{t('Aika', 'Time')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Mistä', 'From')}</dt><dd>{f.a1}, {cFrom}<br /><small>{floorText(f.f1, f.l1)}</small></dd><dt>{t('Minne', 'To')}</dt><dd>{f.a2}, {cTo}<br /><small>{floorText(f.f2, f.l2)}</small></dd>
-            <dt>{t('Tavarat', 'Items')}</dt><dd className="sb-items">{f.items.trim()}{extraText && <><br /><small>{extraText}</small></>}<br /><button type="button" className="sb-edit" onClick={() => go(3)}>{t('Muuta tietoja', 'Edit details')}</button></dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? <><b>{pk.price} €/h</b> {pk.n[i]}<br /><small>{t('Sis. alv. Laskutus alkaa noutopaikalla ja päättyy, kun purku on valmis. Vähintään 1 h, sitten 30 min jaksot.', 'Incl. VAT. Billing starts at the pickup and ends when unloading is done. Minimum 1 h, then 30 min steps.')}</small></> : <><b>{t('Kiinteä tarjous', 'Fixed quote')}</b></>}</dd></dl>
+          <dl className="sb-sum"><dt>{t('Aika', 'Time')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Mistä', 'From')}</dt><dd>{f.from}<br /><small>{floorText(f.f1, f.l1)}</small></dd><dt>{t('Minne', 'To')}</dt><dd>{f.to}<br /><small>{floorText(f.f2, f.l2)}</small></dd>
+            <dt>{t('Tavarat', 'Items')}</dt><dd className="sb-items">{f.items.trim()}{extraText && <><br /><small>{extraText}</small></>}<br /><button type="button" className="sb-edit" onClick={() => go(2)}>{t('Muuta tietoja', 'Edit details')}</button></dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? <><b>{pk.price} €/h</b> {pk.n[i]}<br /><small>{t('Sis. alv. Laskutus alkaa noutopaikalla ja päättyy, kun purku on valmis. Vähintään 1 h, sitten 30 min jaksot.', 'Incl. VAT. Billing starts at the pickup and ends when unloading is done. Minimum 1 h, then 30 min steps.')}</small></> : <><b>{t('Kiinteä tarjous', 'Fixed quote')}</b></>}</dd></dl>
           {hourly && <div className="sb-opts" role="radiogroup" aria-label={t('Maksutapa', 'Payment')}>
             <div className="sb-tl">{t('Miten haluat jatkaa?', 'How would you like to continue?')}</div>
             {([
@@ -314,11 +302,11 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
           <label className="mx-consent"><input type="checkbox" checked={f.consent} onChange={(e) => set('consent', e.target.checked)} /><span>{t('Olen lukenut ', 'I have read the ')}<a href={legalPath(PRIVACY, lang)} target="_blank" rel="noopener">{t('tietosuojaselosteen', 'privacy notice')}</a>{t(' ja hyväksyn ', ' and accept the ')}<a href={legalPath(TERMS, lang)} target="_blank" rel="noopener">{t('palveluehdot', 'terms of service')}</a>.</span></label>
         </>}
 
-        {step === 4 && <p className="sb-min">{isQuote ? t('Tämä on tarjouspyyntö, ei varaus. Aikaa ei varata vielä.', 'This is a quote request, not a booking. No time is reserved yet.') : t('Tämä on varauspyyntö. Varaus on voimassa, kun olemme vahvistaneet tarkan ajan.', 'This is a booking request. It is confirmed once we have agreed the exact time.')}</p>}
+        {step === 3 && <p className="sb-min">{isQuote ? t('Tämä on tarjouspyyntö, ei varaus. Aikaa ei varata vielä.', 'This is a quote request, not a booking. No time is reserved yet.') : t('Tämä on varauspyyntö. Varaus on voimassa, kun olemme vahvistaneet tarkan ajan.', 'This is a booking request. It is confirmed once we have agreed the exact time.')}</p>}
         {err && <p className="mx-err" role="alert">{err}</p>}
         <div className="sb-act">
           {step > 1 && <button type="button" className="mx-btn mx-gray" onClick={() => go(step - 1)}>{t('Takaisin', 'Back')}</button>}
-          <button type="submit" className="mx-btn mx-or" disabled={busy}>{busy ? t('Lähetetään…', 'Sending…') : step < 4 ? t('Jatka', 'Continue') : isQuote ? t('Pyydä maksuton tarjous', 'Request a free quote') : pay === 'now' && pk ? t(`Lähetä varauspyyntö ja maksa ${pk.price} €`, `Send booking request and pay €${pk.price}`) : t('Lähetä varauspyyntö', 'Send booking request')}</button>
+          <button type="submit" className="mx-btn mx-or" disabled={busy}>{busy ? t('Lähetetään…', 'Sending…') : step < 3 ? t('Jatka', 'Continue') : isQuote ? t('Pyydä maksuton tarjous', 'Request a free quote') : pay === 'now' && pk ? t(`Lähetä varauspyyntö ja maksa ${pk.price} €`, `Send booking request and pay €${pk.price}`) : t('Lähetä varauspyyntö', 'Send booking request')}</button>
         </div>
         <p className="sb-wa">{t('Mieluummin viestillä?', 'Prefer to message?')} <a href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
       </form>
