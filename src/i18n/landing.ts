@@ -315,8 +315,8 @@ export const landingPages: LandingPage[] = [
         {
           heading: 'Mitä voimme kuljettaa?',
           paragraphs: [
-            'Tarjoamme tavarakuljetusta Tampereella ja kuljetuspalvelua Pirkanmaalla huonekaluille, kodinkoneille, laatikoille, toimistotarvikkeille, yritysten tavaraerille, myymäläostoksille sekä Tori.fi- ja Facebook Marketplace -hankinnoille. Palveluun kuuluu myös tavaran kuljetus Tampereella, noutopalvelu ja kauppanouto sovitusta liikkeestä. EUR- ja FIN-lavojen kuljetukset sovitaan etukäteen. MoveX järjestää kuorman mukaan sopivan kuljetuskaluston sekä tarvittavat lastaus- ja purkuratkaisut, kuten trukin tai muun apuvälineen.',
-            'Kuljetuskalusto valitaan kuorman ja työn tarpeiden mukaan. Tarvittaessa järjestämme myös suuremman vuokrakaluston. EUR- ja FIN-lavojen kuljetuksiin järjestämme tarvittavat lastaus- ja purkuratkaisut etukäteen kuorman ja kohteiden mukaan.',
+            'Tarjoamme tavarakuljetusta Tampereella ja kuljetuspalvelua Pirkanmaalla huonekaluille, kodinkoneille, laatikoille, toimistotarvikkeille, yritysten tavaraerille, myymäläostoksille sekä Tori.fi- ja Facebook Marketplace -hankinnoille. Palveluun kuuluu myös tavaran kuljetus Tampereella, noutopalvelu ja kauppanouto sovitusta liikkeestä. EUR- ja FIN-lavojen kuljetukset sovitaan etukäteen. MoveX järjestää kuorman mukaan sopivan auton.',
+            'Kuljetuskalusto valitaan kuorman ja työn tarpeiden mukaan. Tarvittaessa järjestämme myös suuremman auton. EUR- ja FIN-lavojen lastauksesta ja purusta sovitaan etukäteen.',
           ],
         },
         {
@@ -339,7 +339,7 @@ export const landingPages: LandingPage[] = [
           heading: 'What can we transport?',
           paragraphs: [
             'We transport furniture, appliances, parcels, boxes, office supplies, business goods, store purchases and items bought through Tori.fi or Facebook Marketplace. EUR and FIN pallet transport can also be arranged in advance.',
-            'We arrange the transport vehicle and loading solution according to the load and job requirements. Larger rental vehicles, tail-lift vehicles and suitable handling equipment, including forklifts, can be arranged when needed. EUR and FIN pallet transport can be quoted once the load and site details are known.',
+            'We arrange a vehicle that suits the load, and a larger one when needed. EUR and FIN pallet transport can be quoted once the load and site details are known.',
           ],
         },
         {
@@ -365,7 +365,7 @@ export const landingPages: LandingPage[] = [
         { q: 'Voitteko noutaa huonekalun Tori.fi-myyjältä?', a: 'Kyllä. Kerro nouto- ja toimitusosoite, esineen koko sekä tarvitaanko kantamista molemmissa päissä.' },
         { q: 'Sisältääkö 50 €/h hinta arvonlisäveron?', a: 'Kyllä. Kuljetuspalvelun hinta alkaa 50 €/h, ja alv 25,5 % sisältyy ilmoitettuun hintaan. Ajoneuvo valitaan työn tarpeiden mukaan.' },
         { q: 'Onko saatavilla edullista kuljetuspalvelua Tampereella?', a: 'Kyllä. Pienelle kuormalle tai yksittäiselle huonekalulle pakettiauto ja kuljettaja alkaen 50 €/h voi olla sopiva vaihtoehto. Kerro tavaran koko, paino ja nouto- sekä toimitusosoitteet, jotta voimme arvioida kuljetuksen hinnan etukäteen.' },
-        { q: 'Voitteko kuljettaa yritysten tavaroita ja lavoja?', a: 'Kyllä. Sovimme yritysten tavara- ja lavakuljetuksista kuorman ja reitin perusteella. MoveX järjestää tarvittavan kuljetuskaluston sekä lastaus- ja purkuratkaisut, kuten trukin tai muun apuvälineen, työn tarpeiden mukaan.' },
+        { q: 'Voitteko kuljettaa yritysten tavaroita ja lavoja?', a: 'Kyllä. Sovimme yritysten tavara- ja lavakuljetuksista kuorman ja reitin perusteella. Järjestämme kuormaan sopivan auton. Lastauksesta ja purusta sovitaan etukäteen.' },
         { q: 'Kuljetatteko paketteja ja myymäläostoksia?', a: 'Kyllä. Voimme noutaa ja toimittaa sopivia paketteja, huonekaluja, kodinkoneita ja myymäläostoksia Tampereella ja Pirkanmaalla.' },
         { q: 'Voitteko kuljettaa tavaroita Tampereen ulkopuolelle?', a: 'Kyllä. Pirkanmaan ulkopuolisista ja pidemmistä kuljetuksista annamme tarjouksen koko reitin ja työn tietojen perusteella.' },
       ],
@@ -375,7 +375,7 @@ export const landingPages: LandingPage[] = [
         { q: 'Can you collect furniture from a Tori.fi seller?', a: 'Yes. Share the pickup and delivery addresses, item size and whether carrying help is needed at either location.' },
         { q: 'Does the €50/hour price include VAT?', a: 'Yes. Van + driver starts at €50/hour, including Finnish VAT (25.5%).' },
         { q: 'Do you offer affordable transport in Tampere?', a: 'Yes. For a small load or a single piece of furniture, a van and driver from €50/hour may be a suitable option. Share the item size, weight, pickup and delivery addresses so we can estimate the price in advance.' },
-        { q: 'Can you transport business goods and pallets?', a: 'Yes. Business goods and pallet transport can be arranged based on the load and route. MoveX arranges suitable loading and unloading solutions in advance according to the load and locations, including forklifts or other handling equipment when required.' },
+        { q: 'Can you transport business goods and pallets?', a: 'Yes. Business goods and pallet transport can be arranged based on the load and route. We arrange a vehicle that suits the load. Loading and unloading are agreed in advance.' },
         { q: 'Do you deliver parcels and store purchases?', a: 'Yes. We can collect and deliver suitable parcels, furniture, appliances and store purchases in Tampere and Pirkanmaa.' },
         { q: 'Can you transport items outside Tampere?', a: 'Yes. We quote transport outside Pirkanmaa and longer routes based on the complete route and job details.' },
       ],
@@ -523,8 +523,8 @@ export const landingPages: LandingPage[] = [
     },
     h1: { fi: 'IKEA-kuljetus Tampereella', en: 'IKEA delivery in Tampere' },
     intro: {
-      fi: 'Ostitko sängyn, sohvan, kaapin tai monta pakettia IKEAsta, mutta auto on liian pieni? MoveX Logistics noutaa ostokset puolestasi tai yhdessä kanssasi ja toimittaa ne kotiovelle Tampereella ja Pirkanmaalla. Käytössä on tilava pakettiauto (Fiat Ducato, noin 13 m³) ja tarvittaessa kantoapu.',
-      en: 'Bought a bed, sofa, wardrobe or a stack of flat-pack boxes at IKEA but your car is too small? MoveX Logistics collects the items for you or together with you and delivers them to your door in Tampere and Pirkanmaa. We use a spacious van (Fiat Ducato, about 13 m³) and can add carrying help.',
+      fi: 'Ostitko sängyn, sohvan, kaapin tai monta pakettia IKEAsta, mutta auto on liian pieni? MoveX Logistics noutaa ostokset puolestasi tai yhdessä kanssasi ja toimittaa ne kotiovelle Tampereella ja Pirkanmaalla. Järjestämme tavaramäärään sopivan auton ja tarvittaessa kantoapua.',
+      en: 'Bought a bed, sofa, wardrobe or a stack of flat-pack boxes at IKEA but your car is too small? MoveX Logistics collects the items for you or together with you and delivers them to your door in Tampere and Pirkanmaa. We arrange a vehicle that suits the amount of goods and can add carrying help.',
     },
     sections: {
       fi: [
@@ -553,13 +553,13 @@ export const landingPages: LandingPage[] = [
     faq: {
       fi: [
         { q: 'Voitteko noutaa IKEA-tilauksen ilman minua?', a: 'Kyllä, kun tilaus on maksettu ja noudettavissa. Lähetä meille tilausnumero tai noutovahvistus ja noutoon tarvittavat tiedot.' },
-        { q: 'Mahtuuko isompi kalustekokonaisuus kerralla?', a: 'Pakettiauton kuormatila on noin 13 m³, joten tavallinen keittiö-, makuuhuone- tai olohuoneen kalustekokonaisuus mahtuu yleensä yhdellä kertaa. Kerro suurimmat paketit tarjouspyynnössä.' },
+        { q: 'Mahtuuko isompi kalustekokonaisuus kerralla?', a: 'Yleensä kyllä. Valitsemme auton tavaramäärän mukaan. Kerro pakettien määrä ja suurimmat paketit pyynnössä.' },
         { q: 'Kantavatteko tuotteet sisälle?', a: 'Kyllä, kun valitset palvelun, jossa on mukana muuttomies. Kerro kerros ja onko talossa hissi.' },
         { q: 'Paljonko IKEA-kuljetus maksaa?', a: 'Pakettiauto ja kuljettaja maksaa 50 €/h ja 1 muuttomies + auto 75 €/h (sis. alv 25,5 %). Vähimmäisvaraus on yksi tunti.' },
       ],
       en: [
         { q: 'Can you collect my IKEA order without me?', a: 'Yes, once the order is paid and ready for collection. Send us the order number or pickup confirmation and the details needed for the pickup.' },
-        { q: 'Will a larger furniture set fit in one trip?', a: 'The van has about 13 m³ of cargo space, so a typical kitchen, bedroom or living-room set usually fits in one trip. List the largest packages in your quote request.' },
+        { q: 'Will a larger furniture set fit in one trip?', a: 'Usually yes. We choose the vehicle according to the amount of goods. Tell us the number of packages and the largest ones in your request.' },
         { q: 'Do you carry the items inside?', a: 'Yes, when you choose a service that includes a mover. Tell us the floor and whether there is a lift.' },
         { q: 'How much does IKEA delivery cost?', a: 'A van and driver costs €50/hour and one mover plus van €75/hour (Finnish VAT 25.5% included). The minimum booking is one hour.' },
       ],
@@ -718,13 +718,13 @@ export const landingPages: LandingPage[] = [
     faq: {
       fi: [
         { q: 'Mikä on edullisin vaihtoehto opiskelijamuuttoon?', a: 'Jos jaksat kantaa itse tai sinulla on kavereita apuna, pakettiauto + kuljettaja 50 €/h on edullisin vaihtoehto.' },
-        { q: 'Mahtuuko yksiön tavarat yhdellä kertaa?', a: 'Pakettiauton kuormatila on noin 13 m³, joten tavallisen yksiön tai soluhuoneen tavarat mahtuvat yleensä yhdellä kertaa.' },
+        { q: 'Mahtuuko yksiön tavarat yhdellä kertaa?', a: 'Yleensä kyllä. Valitsemme auton tavaramäärän mukaan, joten kerro pyynnössä isot huonekalut ja laatikoiden määrä.' },
         { q: 'Voinko muuttaa viikonloppuna?', a: 'Palvelemme joka päivä klo 7–21. Varaa aika etukäteen, varsinkin kuun lopussa.' },
         { q: 'Paljonko opiskelijamuutto maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h ja 1 muuttomies + auto 75 €/h (sis. alv 25,5 %). Vähimmäisvaraus on yksi tunti.' },
       ],
       en: [
         { q: 'What is the most affordable option for a student move?', a: 'If you can carry yourself or have friends helping, van + driver at €50/hour is the most affordable option.' },
-        { q: 'Will a studio’s belongings fit in one trip?', a: 'The van has about 13 m³ of cargo space, so the belongings of a typical studio or shared-flat room usually fit in one trip.' },
+        { q: 'Will a studio’s belongings fit in one trip?', a: 'Usually yes. We choose the vehicle according to the amount of goods, so tell us the large furniture and number of boxes in your request.' },
         { q: 'Can I move at the weekend?', a: 'We serve every day from 7:00 to 21:00. Book in advance, especially at the end of the month.' },
         { q: 'How much does a student move cost?', a: 'Van + driver €50/hour and 1 mover + van €75/hour (Finnish VAT 25.5% included). The minimum booking is one hour.' },
       ],
