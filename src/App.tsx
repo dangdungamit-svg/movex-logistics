@@ -13,6 +13,7 @@ import { getLandingPage } from '@/i18n/landing';
 import { getLegalPage } from '@/i18n/legal';
 import { SERVICES } from '@/i18n/servicesPage';
 import { setHreflangLinks } from '@/lib/seo';
+import { count } from '@/lib/analytics';
 import '@/smart.css';
 
 function setHomepageMetadata(lang: 'fi' | 'en') {
@@ -64,14 +65,24 @@ function AppContent() {
     const id = decodeURIComponent(window.location.hash.slice(1));
     document.getElementById(id)?.scrollIntoView();
   }, [isAdmin, isBlog, landing, legal]);
+  useEffect(() => {
+    if (isAdmin) return;
+    const onClick = (e: MouseEvent) => {
+      const href = (e.target as Element | null)?.closest?.('a')?.getAttribute('href') ?? '';
+      if (href.startsWith('https://wa.me/')) count('whatsapp');
+      else if (href.startsWith('tel:')) count('call');
+    };
+    document.addEventListener('click', onClick);
+    return () => document.removeEventListener('click', onClick);
+  }, [isAdmin]);
   if (isAdmin) return <Admin loginOnly={pathname === '/admin/login'} />;
 
   return (
     <div className="min-h-screen bg-white">
-      <Header />
+      <Header formHere={!!landing} />
       {legal ? <LegalPage page={legal} /> : allServices ? <ServicesPage /> : landing ? <LandingPage page={landing} /> : isBlog ? <BlogPage /> : <main><HomePage /></main>}
       <div className="sb-foot"><Footer /></div>
-      <MobileContactBar />
+      <MobileContactBar formHere={!!landing} />
     </div>
   );
 }

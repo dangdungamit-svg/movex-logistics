@@ -1,16 +1,21 @@
 import { useEffect } from 'react';
-import { ArrowRight, MessageCircle, Phone } from 'lucide-react';
+import { MessageCircle, Phone } from 'lucide-react';
 import { getWhatsAppLink, useLanguage } from '@/i18n/LanguageContext';
 import { COMPANY } from '@/i18n/translations';
 import { landingPages, getLocalizedPath, type LandingPage as LandingPageData } from '@/i18n/landing';
 import { REVIEWS, REVIEWS_URL } from '@/lib/reviews';
 import { setHreflangLinks } from '@/lib/seo';
+import { submitQuote } from '@/lib/submitQuote';
+import SmartBooking from '@/components/SmartBooking';
 
 const origin = 'https://movexlogistics.fi';
 
 function canonicalUrl(path: string) {
   return `${origin}${path === '/' ? '/' : `${path.replace(/\/+$/, '')}/`}`;
 }
+// On these pages customers mostly move one or two things, so the form starts with "Single item".
+const SINGLE_ITEM = /^\/(huonekalukuljetus|ikea|tori|kodinkone)/;
+const PRESET = { n: 0 };
 const textLinkClass =
   'font-semibold text-slate-700 underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2';
 
@@ -80,10 +85,11 @@ export default function LandingPage({ page }: { page: LandingPageData }) {
       <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <h1 className="font-display text-3xl font-bold leading-tight text-slate-900 sm:text-5xl">{page.h1[lang]}</h1>
         <p className="mt-5 text-lg leading-relaxed text-slate-600">{page.intro[lang]}</p>
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <a href={lang === "en" ? "/en/#contact" : "/#contact"} className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white">
-            {t.nav.getQuote} <ArrowRight className="h-4 w-4" />
-          </a>
+        <a href={REVIEWS_URL} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-slate-700 hover:underline">
+          <span aria-hidden="true" className="tracking-wide text-amber-600">★★★★★</span>{lang === 'fi' ? '20 viiden tähden arvostelua Googlessa' : '20 five-star reviews on Google'}
+        </a>
+        <div id="contact" className="mx sb-anchor sb-inpage"><SmartBooking lang={lang} preset={PRESET} what={SINGLE_ITEM.test(page.path) ? 1 : 0} onSubmit={submitQuote} /></div>
+        <div className="mt-4 flex flex-col gap-3 sm:flex-row">
           <a href={getWhatsAppLink(lang)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-3 text-sm font-semibold text-slate-950">
             <MessageCircle className="h-4 w-4" /> WhatsApp
           </a>

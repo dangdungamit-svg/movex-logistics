@@ -147,3 +147,6 @@
   .mx-hero.sb-hero::after{background:linear-gradient(180deg,rgba(15,31,58,.02) 0%,rgba(15,31,58,.1) 26%,rgba(15,31,58,.6) 46%,rgba(15,31,58,.82) 68%,#0f1f3a 100%)}
 }
 .sb-credit{margin:28px 0 0;font-size:13px;color:var(--mut)}
+
+/* The booking form inside service and town pages */
+.mx.sb-inpage{background:none;margin-top:12px}.sb-inpage .sb{box-shadow:0 10px 30px rgba(8,16,32,.12);border:1px solid var(--line)}

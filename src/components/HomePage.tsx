@@ -2,9 +2,7 @@ import { Fragment, useEffect, useRef, useState } from 'react';
 import { useLanguage, getWhatsAppLink } from '@/i18n/LanguageContext';
 import { COMPANY } from '@/i18n/translations';
 import { servicesPath } from '@/i18n/servicesPage';
-import { supabase } from '@/lib/supabase';
-import { trackContactConversion } from '@/lib/analytics';
-import { goToCheckout } from '@/lib/payment';
+import { submitQuote } from '@/lib/submitQuote';
 import IntroSplash from '@/components/IntroSplash';
 import SmartBooking, { FIXED, PACKS, type L, type Preset } from '@/components/SmartBooking';
 import { pickClip, snowExpected } from '@/lib/heroClips';
@@ -25,14 +23,6 @@ const PHOTOS = [
 ];
 
 const LOC = ['Tampere', 'Helsinki', 'Espoo', 'Vantaa'];
-
-async function submit(body: Record<string, unknown>) {
-  if (!supabase) throw new Error('not configured');
-  const { data, error } = await supabase.functions.invoke('submit-quote', { body });
-  if (error || data?.success !== true) throw new Error('not saved');
-  trackContactConversion();
-  if (typeof data.checkout_url === 'string' && data.checkout_url.startsWith('https://buy.stripe.com/')) goToCheckout(data.checkout_url);
-}
 
 export default function HomePage() {
   const { lang } = useLanguage();
@@ -79,7 +69,7 @@ export default function HomePage() {
             <ul className="mx-ben"><li>{t('Selkeät hinnat, ei yllätyksiä', 'Clear prices, no surprises')}</li><li>{t('Palvelemme joka päivä, myös viikonloppuisin', 'Open every day, weekends too')}</li><li>{t('Huonekalut suojataan muuttopeitteillä', 'Furniture wrapped in moving blankets')}</li></ul>
             <a className="sb-google" href={REVIEWS_URL} target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★★★★★</span>{t('20 viiden tähden arvostelua Googlessa', '20 five-star reviews on Google')}</a>
           </div>
-          <div id="contact" className="sb-anchor"><SmartBooking lang={lang as L} preset={preset} onSubmit={submit} /></div>
+          <div id="contact" className="sb-anchor"><SmartBooking lang={lang as L} preset={preset} onSubmit={submitQuote} /></div>
         </div>
       </section>
 

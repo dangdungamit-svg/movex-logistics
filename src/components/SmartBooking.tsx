@@ -4,6 +4,7 @@ import { isPaymentConfirmed } from '@/lib/payment';
 import PlaceInput from '@/components/PlaceInput';
 import { exactPlace, loadPlaces, type Place } from '@/lib/places';
 import { WHATSAPP_NUMBER } from '@/i18n/translations';
+import { count } from '@/lib/analytics';
 
 export type L = 'fi' | 'en';
 type P = [string, string];
@@ -51,15 +52,15 @@ const empty = {
   name: '', phone: '', email: '', website: '', consent: false,
 };
 
-export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
-  lang: L; preset: Preset;
+export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode }: {
+  lang: L; preset: Preset; what?: number;
   onSubmit: (body: Record<string, unknown>, kind: 'booking' | 'quote' | 'pay') => Promise<void>;
   onMode?: (kind: 'booking' | 'quote' | 'pay' | null) => void;
 }) {
   const i = lang === 'fi' ? 0 : 1;
   const t = (fi: string, en: string) => (i ? en : fi);
   const [step, setStep] = useState(1);
-  const [f, setF] = useState(empty);
+  const [f, setF] = useState({ ...empty, what });
   const [pack, setPack] = useState<string>(PACKS[2].value);
   // How the customer wants to go on in the last step: pay later, pay the first hour now, or get a price first.
   const [pay, setPay] = useState<'after' | 'now' | 'quote'>('after');
@@ -118,15 +119,17 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
         return setErr(miss === 'from' ? t('Valitse lähtökaupunki listalta.', 'Please choose the pickup city from the list.') : t('Valitse kohdekaupunki listalta.', 'Please choose the destination city from the list.'));
       }
       if (!f.date || f.date < today()) return setErr(t('Valitse muuttopäivä.', 'Please choose the moving date.'));
+      count('step2');
       return go(2);
     }
-    if (step === 2) return go(3);
+    if (step === 2) { count('step3'); return go(3); }
     if (step === 3) {
       if (!f.a1.trim() || !f.a2.trim()) return setErr(t('Lisää molemmat osoitteet.', 'Please add both addresses.'));
       if (!/\d/.test(f.f1) || !/\d/.test(f.f2)) return setErr(t('Lisää kerros molempiin osoitteisiin.', 'Please add the floor for both addresses.'));
       if ((parseInt(f.f1.replace(/^\D+/, ''), 10) > 1 && !f.l1) || (parseInt(f.f2.replace(/^\D+/, ''), 10) > 1 && !f.l2)) return setErr(t('Kerro, onko talossa hissi.', 'Please tell us if there is a lift.'));
       if (f.what !== 1 && (!f.m2.trim() || !f.boxes.trim())) return setErr(t('Lisää koko ja laatikoiden määrä. Arvio riittää.', 'Please add the size and number of boxes. A guess is fine.'));
       if (!f.items.trim()) return setErr(t('Kerro lyhyesti, mitä muutetaan.', 'Please tell us briefly what we are moving.'));
+      count('step4');
       return go(4);
     }
     void send(isQuote ? 'quote' : pay === 'now' ? 'pay' : 'booking');
@@ -151,9 +154,11 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
         elevator_available: null, stairs: null, parking_info: null,
         consent: true, website: f.website, pay_online: kind === 'pay', lang, return_path: window.location.pathname,
       }, kind);
+      count(`sent-${kind}`);
       setDone(kind); onMode?.(kind); go(4);
     } catch (ex) {
       console.error(ex);
+      count('send-failed');
       setErr(t('Lähetys epäonnistui. Kokeile uudelleen tai lähetä WhatsApp-viesti.', 'Sending failed. Please try again or message us on WhatsApp.'));
     } finally { setBusy(false); }
   }
@@ -205,7 +210,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
             ? t('Maksat ensimmäisen tunnin ennakkoon. Se vähennetään loppulaskusta.', 'You pay the first hour in advance. It is deducted from the final bill.')
             : t('Varaus ei ole vielä vahvistettu. Otamme sinuun yhteyttä, sovimme tarkan ajan ja vahvistamme varauksen.', 'Your booking is not confirmed yet. We will contact you, agree the exact time and confirm the booking.')}</p>
         <dl className="sb-sum"><dt>{t('Reitti', 'Route')}</dt><dd>{cFrom} → {cTo}</dd><dt>{t('Päivä', 'Date')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? `${pk.price} €/h, ${pk.n[i]}` : t('Kiinteä tarjous', 'Fixed quote')}</dd></dl>
-        <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); setPay('after'); onMode?.(null); setF(empty); setPlaces({ from: null, to: null }); go(1); }}>{t('Tee uusi pyyntö', 'Make another request')}</button>
+        <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); setPay('after'); onMode?.(null); setF({ ...empty, what }); setPlaces({ from: null, to: null }); go(1); }}>{t('Tee uusi pyyntö', 'Make another request')}</button>
       </div></div>
     );
   }
