@@ -10,7 +10,7 @@ export interface LegalPage {
   sections: Record<Lang, Section[]>;
 }
 
-export const LEGAL_UPDATED = '25.12.2026';
+export const LEGAL_UPDATED = '26.12.2026';
 
 export const PRIVACY: LegalPage = {
   path: '/tietosuoja',
@@ -53,7 +53,7 @@ export const TERMS: LegalPage = {
       { heading: 'Varaus ja tarjouspyyntö', paragraphs: ['Verkossa lähetetty varaus on pyyntö. Varaus on voimassa, kun olemme vahvistaneet sen sinulle ja sopineet tarkan ajan.', 'Tarjouspyyntö ei ole varaus. Saat meiltä hinnan ja päätät itse, hyväksytkö sen.'] },
       { heading: 'Tuntihinta', paragraphs: ['Hinta on valitun palvelun tuntihinta, ja se sisältää arvonlisäveron, auton ja polttoaineen. Laskutus alkaa, kun saavumme noutopaikalle, ja päättyy, kun purku uudessa osoitteessa on valmis. Vähimmäisveloitus on 1 tunti, sen jälkeen laskutus jatkuu 30 minuutin jaksoissa.'] },
       { heading: 'Kiinteä hinta', paragraphs: ['Kiinteä hinta perustuu antamiisi tietoihin reitistä ja tavaroista. Jos ne muuttuvat olennaisesti, sovimme uudesta hinnasta kanssasi ennen työn aloittamista.'] },
-      { heading: 'Maksaminen', paragraphs: ['Voit maksaa etukäteen tai muuton jälkeen kortilla, MobilePaylla, tilisiirrolla tai käteisellä. Verkossa etukäteen maksettu ensimmäinen tunti vähennetään loppulaskusta.'] },
+      { heading: 'Maksaminen', paragraphs: ['Voit maksaa etukäteen tai muuton jälkeen kortilla, MobilePaylla, tilisiirrolla tai käteisellä. Verkossa etukäteen maksettu summa (1–6 tuntia) vähennetään loppulaskusta.'] },
       { heading: 'Peruutus ja muutokset', paragraphs: ['Voit perua varauksen maksutta viimeistään 48 tuntia ennen sovittua alkamisaikaa. Verkossa maksamasi ennakko palautetaan silloin kokonaan.', 'Jos päivä, osoite tai tavaramäärä muuttuu, ilmoita siitä meille mahdollisimman pian.'] },
       { heading: 'Arvoesineet', paragraphs: ['Emme kuljeta käteistä rahaa, koruja, kultaa, hopeaa tai muita vastaavia arvoesineitä. Pidä ne mukanasi muuton ajan.', 'Kerro meille ennen muuttopäivää, jos mukana on muita erityisen arvokkaita tai helposti särkyviä tavaroita, kuten taidetta tai antiikkia.'] },
       { heading: 'Ongelmatilanteet', paragraphs: ['Jos jokin ei mennyt niin kuin piti, ota meihin yhteyttä heti, kun huomaat asian. Lähetä kuvaus ja tarvittaessa kuvia sähköpostilla info@movexlogistics.fi tai WhatsAppilla.'] },
@@ -63,7 +63,7 @@ export const TERMS: LegalPage = {
       { heading: 'Bookings and quote requests', paragraphs: ['A booking sent on the website is a request. It is confirmed once we have confirmed it to you and agreed the exact time.', 'A quote request is not a booking. We send you a price and you decide whether to accept it.'] },
       { heading: 'Hourly rate', paragraphs: ['The price is the hourly rate of the service you choose. It includes VAT, the van and fuel. Billing starts when we arrive at the pickup address and ends when unloading is done at the new address. The minimum charge is 1 hour, then billing continues in 30-minute steps.'] },
       { heading: 'Fixed price', paragraphs: ['A fixed price is based on the route and items you tell us about. If these change significantly, we agree a new price with you before starting the work.'] },
-      { heading: 'Payment', paragraphs: ['You can pay in advance or after the move, by card, MobilePay, bank transfer or cash. If you pay the first hour online in advance, it is deducted from the final bill.'] },
+      { heading: 'Payment', paragraphs: ['You can pay in advance or after the move, by card, MobilePay, bank transfer or cash. You can pay 1–6 hours online in advance, and the payment is deducted from the final bill.'] },
       { heading: 'Cancellation and changes', paragraphs: ['You can cancel free of charge up to 48 hours before the agreed start time. Any advance paid online is then refunded in full.', 'If the date, address or amount of items changes, tell us as soon as possible.'] },
       { heading: 'Valuables', paragraphs: ['We do not transport cash, jewellery, gold, silver or similar valuables. Please keep them with you during the move.', 'Tell us before the moving day if you have other especially valuable or fragile items, such as art or antiques.'] },
       { heading: 'If something goes wrong', paragraphs: ['Contact us as soon as you notice a problem. Send a description, and photos if needed, by email to info@movexlogistics.fi or on WhatsApp.'] },

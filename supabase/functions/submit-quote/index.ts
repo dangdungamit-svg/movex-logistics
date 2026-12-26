@@ -28,11 +28,12 @@ interface QuoteRequest {
 interface SubmitQuoteBody extends Partial<QuoteRequest> {
   website?: unknown;
   pay_online?: unknown;
+  advance_hours?: unknown;
   lang?: unknown;
   return_path?: unknown;
 }
 
-// Online booking advance = price of the first hour (minimum booking), VAT included.
+// Price of one hour, VAT included. The online booking advance is 1 to 6 hours in half-hour steps.
 const advanceCentsByMovers = new Map<number, number>([
   [0, 5000],
   [1, 7500],
@@ -88,25 +89,31 @@ function validDate(value: string | null | undefined): value is string | null {
   return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
 }
 
-// Stripe Payment Links (created in the Stripe dashboard, MoveX Logistics account).
+// Stripe Payment Links (created in the MoveX Logistics Stripe account), one for every package and length: 1, 1.5, 2 … 6 hours.
 // No API key is needed: the quote id is passed as client_reference_id and the
 // stripe-webhook function marks the quote as paid on checkout.session.completed.
-const paymentLinkByMovers = new Map<number, string>([
-  [0, 'https://buy.stripe.com/fZuaEZ1v9dRd6iZf2ReZ200'], // 50 EUR
-  [1, 'https://buy.stripe.com/6oU14p8XB4gDazf6wleZ201'], // 75 EUR
-  [2, 'https://buy.stripe.com/8x200la1FdRd36N4odeZ202'], // 100 EUR
-  [3, 'https://buy.stripe.com/8x228tgq34gD6iZf2ReZ203'], // 125 EUR
-]);
+const paymentLinks: string[][] = [
+  // Pakettiauto + kuljettaja, 50 EUR/h
+  ['fZuaEZ1v9dRd6iZf2ReZ200', 'eVqdRb7TxbJ5fTzaMBeZ208', 'dRm3cxa1F9AXgXD7ApeZ204', '7sY4gB6Pt7sPcHn4odeZ209', '4gM4gB8XB28v22J1c1eZ20a', '6oU14p7Tx9AX6iZf2ReZ20b', 'dRm9AVb5J8wT5eV7ApeZ20c', '5kQcN78XB28vbDjcUJeZ20d', '7sY28t3Dh7sP0YFbQFeZ20e', 'dRm8wRddReVh7n3dYNeZ20f', '4gM3cxa1F14rbDj07XeZ20g'],
+  // 1 muuttomies + auto, 75 EUR/h
+  ['6oU14p8XB4gDazf6wleZ201', '3cIeVfgq38wTgXD4odeZ20h', '6oU4gB2zdcN9bDj4odeZ205', 'eVq5kFc9N28vePv2g5eZ20i', '7sY14pflZbJ536N07XeZ20j', '7sYfZjc9N5kHePv2g5eZ20k', '9B628tb5JdRd8r74odeZ20l', '14A5kFgq3cN9gXDg6VeZ20m', 'aFa00lddR5kHcHn6wleZ20n', 'cNi3cx6Pt14rgXD3k9eZ20o', 'fZu3cxgq314rfTzf2ReZ20p'],
+  // 2 muuttomiestä + auto, 100 EUR/h
+  ['8x200la1FdRd36N4odeZ202', 'cNi3cxflZ7sP0YF2g5eZ20q', 'aFa28t4Hl4gD9vb5sheZ206', '14AfZjehVfZl9vbf2ReZ20r', '5kQeVfehVaF1azfdYNeZ20s', 'dRm7sNc9NeVhgXD8EteZ20t', '14AeVf3Dh3czfTzaMBeZ20u', '14A4gB7TxbJ50YFdYNeZ20v', 'eVq14p3Dh00n9vb8EteZ20w', '7sY14pgq300n4aR5sheZ20x', '8x25kF1v900n8r72g5eZ20y'],
+  // 3 muuttomiestä + auto, 125 EUR/h
+  ['8x228tgq34gD6iZf2ReZ203', '5kQ8wR3DhcN936Ng6VeZ20z', 'bJe3cxa1F8wT5eV07XeZ207', '28E7sN8XB8wT6iZ1c1eZ20A', '4gM3cx8XBfZl7n33k9eZ20B', '28EaEZflZaF1ePv8EteZ20C', '3cI00lgq35kH6iZdYNeZ20D', '28E00l8XB00ndLr2g5eZ20E', '7sYaEZa1FdRd22J6wleZ20F', '4gM6oJ1v914rcHnf2ReZ20G', '28E5kFa1FdRdazf5sheZ20H'],
+];
+const linkIndex = (hours: number) => (hours - 1) * 2;
+const validHours = (h: unknown): h is number => typeof h === 'number' && h >= 1 && h <= 6 && Number.isInteger(h * 2);
 
-function paymentLinkUrl(options: { quoteId: string; movers: number; email: string; lang: 'fi' | 'en' }): string | null {
-  const base = paymentLinkByMovers.get(options.movers);
-  if (!base) return null;
+function paymentLinkUrl(options: { quoteId: string; movers: number; hours: number; email: string; lang: 'fi' | 'en' }): string | null {
+  const code = paymentLinks[options.movers]?.[linkIndex(options.hours)];
+  if (!code) return null;
   const params = new URLSearchParams({
     client_reference_id: options.quoteId,
     prefilled_email: options.email,
     locale: options.lang,
   });
-  return `${base}?${params.toString()}`;
+  return `https://buy.stripe.com/${code}?${params.toString()}`;
 }
 
 
@@ -135,7 +142,7 @@ async function sendOwnerEmail(subject: string, fields: Record<string, string>) {
   }
 }
 
-async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: number }, note?: string) {
+async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: number; hours: number }, note?: string) {
   const isQuote = request.number_of_movers === null;
   const label = isQuote ? 'TARJOUSPYYNTÖ (ei varaus)' : payment ? 'UUSI VARAUS – odottaa maksua' : 'UUSI VARAUS – vahvista aika';
   await sendOwnerEmail(`${label}: ${request.name.replace(/[\r\n]+/g, ' ').trim()}`, {
@@ -151,7 +158,7 @@ async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: num
     'Preferred time': partOfDay[request.preferred_time ?? ''] ?? request.preferred_time ?? 'Flexible',
     'Large items': request.large_items ?? '-',
     'Online payment': payment
-      ? `Customer is paying the booking advance €${(payment.amountCents / 100).toFixed(2)} online (wait for the PAID email)`
+      ? `Customer is paying the booking advance €${(payment.amountCents / 100).toFixed(2)} (${payment.hours} h) online (wait for the PAID email)`
       : isQuote ? '-' : 'No – the customer pays after the move',
     Message: request.message ?? '-',
   });
@@ -196,6 +203,7 @@ runtime?.serve(async (request) => {
   const elevatorAvailable = body.elevator_available;
   const stairs = body.stairs;
   const payOnline = body.pay_online === true;
+  const advanceHours = body.advance_hours ?? 1;
   const lang: 'fi' | 'en' = body.lang === 'en' ? 'en' : 'fi';
 
   if (
@@ -219,6 +227,7 @@ runtime?.serve(async (request) => {
     elevatorAvailable !== null && elevatorAvailable !== undefined && typeof elevatorAvailable !== 'boolean' ||
     stairs !== null && stairs !== undefined && typeof stairs !== 'boolean' ||
     body.consent !== true ||
+    (payOnline && !validHours(advanceHours)) ||
     (payOnline && (numberOfMovers === null || !advanceCentsByMovers.has(numberOfMovers)))
   ) {
     return jsonResponse({ success: false }, 400);
@@ -241,7 +250,7 @@ runtime?.serve(async (request) => {
   }
 
   const quoteId = crypto.randomUUID();
-  const advanceCents = payOnline && numberOfMovers !== null ? advanceCentsByMovers.get(numberOfMovers)! : null;
+  const advanceCents = payOnline && numberOfMovers !== null ? advanceCentsByMovers.get(numberOfMovers)! * (advanceHours as number) : null;
 
   const quote: QuoteRequest = {
     name,
@@ -301,10 +310,10 @@ runtime?.serve(async (request) => {
     return jsonResponse({ success: false }, 500);
   }
 
-  await notifyByEmail(quote, advanceCents !== null ? { amountCents: advanceCents } : undefined, note);
+  await notifyByEmail(quote, advanceCents !== null ? { amountCents: advanceCents, hours: advanceHours as number } : undefined, note);
 
   if (advanceCents !== null && numberOfMovers !== null) {
-    const checkoutUrl = paymentLinkUrl({ quoteId, movers: numberOfMovers, email: quote.email, lang });
+    const checkoutUrl = paymentLinkUrl({ quoteId, movers: numberOfMovers, hours: advanceHours as number, email: quote.email, lang });
     if (!checkoutUrl) return jsonResponse({ success: true, checkout_error: true });
     return jsonResponse({ success: true, checkout_url: checkoutUrl });
   }

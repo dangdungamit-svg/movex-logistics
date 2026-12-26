@@ -90,8 +90,10 @@ async function sendOwnerEmail(subject: string, fields: Record<string, string>) {
 
 async function notifyPaid(row: Record<string, unknown> | null, amountCents: number) {
   if (!row) return;
+  const hourly = Number(String(row.service ?? '').match(/€(\d+)\/h/)?.[1]) * 100;
+  const hours = hourly ? amountCents / hourly : 0;
   await sendOwnerEmail(`PAID booking advance €${(amountCents / 100).toFixed(2)} – ${String(row.name ?? '').replace(/[\r\n]+/g, ' ')}`, {
-    Paid: `€${(amountCents / 100).toFixed(2)} (booking advance, 1st hour)`,
+    Paid: `€${(amountCents / 100).toFixed(2)} (booking advance${hours ? `, ${hours} h` : ''})`,
     Name: String(row.name ?? '-'),
     Phone: String(row.phone ?? '-'),
     Email: String(row.email ?? '-'),
