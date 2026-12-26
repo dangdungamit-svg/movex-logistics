@@ -587,7 +587,7 @@ export const landingPages: LandingPage[] = [
           heading: 'Näin nouto toimii',
           paragraphs: [
             'Sovi kauppa ja maksu myyjän kanssa ennen noutoa. Lähetä meille myyjän osoite, toimitusosoite, toivottu aika sekä kuvaus tai kuva tavarasta (koko, paino, kerros ja hissi molemmissa päissä). Sovimme ajan ja hoidamme noudon ja kuljetuksen.',
-            'Painavat tavarat, kuten pesukoneet, jääkaapit ja isot sohvat, vaativat yleensä kaksi kantajaa. Valitse silloin palvelu, jossa on mukana muuttomies.',
+            'Painavat tavarat, kuten pesukoneet, jääkaapit ja isot sohvat, vaativat yleensä kaksi kantajaa. Valitse silloin 2 muuttomiestä + auto (100 €/h), tai 1 muuttomies + auto (75 €/h), jos autat itse kantamisessa.',
           ],
         },
         { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
@@ -598,7 +598,7 @@ export const landingPages: LandingPage[] = [
           heading: 'How the pickup works',
           paragraphs: [
             'Agree the purchase and payment with the seller before the pickup. Send us the seller’s address, the delivery address, your preferred time and a description or photo of the item (size, weight, floor and lift at both ends). We agree a time and take care of the pickup and delivery.',
-            'Heavy items such as washing machines, fridges and large sofas usually need two people to carry. In that case, choose a service that includes a mover.',
+            'Heavy items such as washing machines, fridges and large sofas usually need two people to carry. In that case, choose 2 movers + van (€100/h), or 1 mover + van (€75/h) if you help with the carrying.',
           ],
         },
         { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
@@ -609,13 +609,13 @@ export const landingPages: LandingPage[] = [
       fi: [
         { q: 'Maksatteko tavaran myyjälle puolestani?', a: 'Emme. Sovi kauppa ja maksu suoraan myyjän kanssa ennen noutoa, niin nouto sujuu nopeasti.' },
         { q: 'Onnistuuko nouto samana päivänä?', a: 'Usein onnistuu, jos aikataulu sallii. Soita tai lähetä WhatsApp-viesti, niin kerromme vapaat ajat.' },
-        { q: 'Tarvitsenko kantoapua?', a: 'Kevyet tavarat kuljettaja voi hoitaa. Painavat tai isot tavarat, kuten pesukoneet ja sohvat, vaativat yleensä kaksi kantajaa – valitse silloin 1 muuttomies + auto.' },
+        { q: 'Tarvitsenko kantoapua?', a: 'Kevyisiin tavaroihin riittää 1 muuttomies + auto (75 €/h). Painavat tai isot tavarat, kuten pesukoneet ja sohvat, vaativat yleensä kaksi kantajaa – valitse silloin 2 muuttomiestä + auto (100 €/h), tai 1 muuttomies + auto, jos autat itse kantamisessa.' },
         { q: 'Paljonko nouto maksaa?', a: 'Pakettiauto ja kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h (sis. alv 25,5 %). Vähimmäisvaraus on yksi tunti.' },
       ],
       en: [
         { q: 'Do you pay the seller on my behalf?', a: 'No. Agree the purchase and payment directly with the seller before the pickup so it goes quickly.' },
         { q: 'Is same-day pickup possible?', a: 'Often, if the schedule allows. Call or send a WhatsApp message and we will tell you the available times.' },
-        { q: 'Do I need carrying help?', a: 'The driver can handle light items. Heavy or bulky items such as washing machines and sofas usually need two people – choose 1 mover + van.' },
+        { q: 'Do I need carrying help?', a: 'For light items, 1 mover + van (€75/h) is enough. Heavy or bulky items such as washing machines and sofas usually need two people – choose 2 movers + van (€100/h), or 1 mover + van if you help with the carrying.' },
         { q: 'How much does a pickup cost?', a: 'Van and driver €50/hour, 1 mover + van €75/hour (Finnish VAT 25.5% included). The minimum booking is one hour.' },
       ],
     },
@@ -642,7 +642,7 @@ export const landingPages: LandingPage[] = [
           heading: 'Näin valmistaudut kodinkoneen kuljetukseen',
           paragraphs: [
             'Irrota laite vesi- ja sähköliitännöistä ennen noutoa. Pesukoneeseen kannattaa asentaa kuljetuslukitus, jos se on tallessa. Sulata ja kuivaa jääkaappi tai pakastin edellisenä päivänä.',
-            'Kerro tarjouspyynnössä laitteen tyyppi, kerrokset ja onko molemmissa päissä hissi. Kahden kantajan työ sujuu turvallisesti, kun valitset 1 muuttomies + auto -palvelun.',
+            'Kerro tarjouspyynnössä laitteen tyyppi, kerrokset ja onko molemmissa päissä hissi. Painaviin laitteisiin tarvitaan yleensä kaksi kantajaa: valitse 2 muuttomiestä + auto (100 €/h), tai 1 muuttomies + auto (75 €/h), jos autat itse kantamisessa.',
           ],
         },
         { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
@@ -653,7 +653,7 @@ export const landingPages: LandingPage[] = [
           heading: 'How to prepare an appliance for transport',
           paragraphs: [
             'Disconnect the appliance from water and power before the pickup. If you still have the washing machine’s transport bolts, fit them. Defrost and dry a fridge or freezer the day before.',
-            'In your quote request, tell us the type of appliance, the floors and whether there is a lift at both ends. Carrying with two people is safe when you choose the 1 mover + van service.',
+            'In your quote request, tell us the type of appliance, the floors and whether there is a lift at both ends. Heavy appliances usually need two people: choose 2 movers + van (€100/h), or 1 mover + van (€75/h) if you help with the carrying.',
           ],
         },
         { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
@@ -663,13 +663,13 @@ export const landingPages: LandingPage[] = [
     faq: {
       fi: [
         { q: 'Kuljetatteko pesukoneen tai jääkaapin Tori.fi-myyjältä?', a: 'Kyllä. Sovi kauppa ja maksu myyjän kanssa, ja lähetä meille nouto- ja toimitusosoite sekä kerrokset.' },
-        { q: 'Tarvitaanko kaksi kantajaa?', a: 'Pesukoneet, jääkaapit ja pakastimet ovat yleensä niin painavia, että suosittelemme palvelua 1 muuttomies + auto (75 €/h).' },
+        { q: 'Tarvitaanko kaksi kantajaa?', a: 'Yleensä kyllä, sillä pesukoneet, jääkaapit ja pakastimet ovat painavia. Suosittelemme palvelua 2 muuttomiestä + auto (100 €/h). Jos autat itse kantamisessa, 1 muuttomies + auto (75 €/h) riittää.' },
         { q: 'Mitä minun pitää tehdä ennen noutoa?', a: 'Irrota laite liitännöistä, sulata jääkaappi tai pakastin ja varmista, että kulkureitti on vapaa.' },
         { q: 'Paljonko kodinkonekuljetus maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h, 1 muuttomies + auto 75 €/h (sis. alv 25,5 %). Vähimmäisvaraus on yksi tunti.' },
       ],
       en: [
         { q: 'Can you collect a washing machine or fridge from a Tori.fi seller?', a: 'Yes. Agree the purchase and payment with the seller, then send us the pickup and delivery addresses and the floors.' },
-        { q: 'Are two people needed?', a: 'Washing machines, fridges and freezers are usually heavy enough that we recommend the 1 mover + van service (€75/hour).' },
+        { q: 'Are two people needed?', a: 'Usually yes, because washing machines, fridges and freezers are heavy. We recommend 2 movers + van (€100/hour). If you help with the carrying, 1 mover + van (€75/hour) is enough.' },
         { q: 'What should I do before the pickup?', a: 'Disconnect the appliance, defrost a fridge or freezer and make sure the route out is clear.' },
         { q: 'How much does appliance transport cost?', a: 'Van + driver €50/hour, 1 mover + van €75/hour (Finnish VAT 25.5% included). The minimum booking is one hour.' },
       ],
