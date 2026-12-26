@@ -37,7 +37,11 @@ export default function PlaceInput({ id, label, value, place, onChange, text, ba
       <input ref={input} id={id} value={value} placeholder={text.placeholder} autoComplete="off" autoCorrect="off" spellCheck={false} autoCapitalize="words" maxLength={160}
         role="combobox" aria-expanded={list.length > 0} aria-controls={`${id}-list`} aria-autocomplete="list" aria-invalid={bad || undefined} aria-describedby={`${id}-n`}
         aria-activedescendant={list.length ? `${id}-o${at}` : undefined}
-        onFocus={() => { load(value); setOpen(true); }}
+        onFocus={() => {
+          load(value); setOpen(true);
+          // Coming back to a street without a number: put the cursor where the number goes.
+          if (place?.street && nr === '') { const v = `${place.street} `; onChange(v, place); requestAnimationFrame(() => input.current?.setSelectionRange(v.length, v.length)); }
+        }}
         onChange={(e) => {
           const v = e.target.value, keep = !!place && numberIn(place, v) !== null;
           onChange(v, keep ? place : null); setOpen(true); setAt(0);

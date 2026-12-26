@@ -43,12 +43,12 @@ function split(text: string) {
   return { street: (m?.[1] ?? head).trim(), nr, tail: tail.replace(/\b\d{5}\b/, '').trim(), code: rest.join(' ').match(/\b\d{5}\b/)?.[0] };
 }
 
-function codesFor(codes: Code[], nr: string): Code[] {
+// Postal codes of a street where this house number exists. All of them if there is no number yet.
+function covering(codes: Code[], nr: string): Code[] {
   const n = parseInt(nr, 10);
-  if (!n) return codes;
-  const hit = codes.filter((c) => { const r = n % 2 ? c.odd : c.even; return r && n >= r[0] && n <= r[1]; });
-  return hit.length ? hit : codes;
+  return n ? codes.filter((c) => { const r = n % 2 ? c.odd : c.even; return r && n >= r[0] && n <= r[1]; }) : codes;
 }
+function codesFor(codes: Code[], nr: string): Code[] { const hit = covering(codes, nr); return hit.length ? hit : codes; }
 
 const full = (street: string, nr: string, codes: Code[], city: string) => `${street}${nr ? ` ${nr}` : ''}, ${codes.length === 1 ? `${codes[0].code} ` : ''}${city}`;
 const streetHit = (s: Street, nr: string, codes: Code[]): Hit => {
@@ -58,7 +58,7 @@ const streetHit = (s: Street, nr: string, codes: Code[]): Hit => {
 };
 
 function streets(text: string): { s: Street; score: number }[] {
-  const { street, tail, code } = split(text), q = plain(street), town = plain(tail);
+  const { street, nr, tail, code } = split(text), q = plain(street), town = plain(tail);
   const rows = files.get(fileKey(street));
   if (!rows || q.length < 2) return [];
   const rank = (s: Street) => { const i = TOP.indexOf(s.city); return i < 0 ? 50 : i; };
@@ -66,15 +66,16 @@ function streets(text: string): { s: Street; score: number }[] {
     if (town && !plain(s.city).startsWith(town)) return [];
     if (code && !s.codes.some((c) => c.code === code)) return [];
     const base = s.key === q ? 0 : s.key.startsWith(q) ? 1000 : !tail && `${s.key} ${plain(s.city)}`.startsWith(q) ? 0 : -1;
-    return base < 0 ? [] : [{ s, score: base + rank(s) * 4 + Math.min(s.key.length, 40) / 10 }];
+    return base < 0 ? [] : [{ s, score: base + (covering(s.codes, nr).length ? 0 : 300) + rank(s) * 4 + Math.min(s.key.length, 40) / 10 }];
   }).sort((a, b) => a.score - b.score || a.s.city.localeCompare(b.s.city, 'fi'));
 }
 
 export function searchAddresses(text: string): Hit[] {
   if (text.trim().length < 2) return [];
   const { nr } = split(text);
-  const cities = nr || text.includes(',') ? [] : searchPlaces(text).slice(0, 3).map((p) => ({ place: p, title: p.name, note: p.name === p.city ? '' : p.city, text: p.label }));
-  const found = streets(text).slice(0, 8).flatMap(({ s }) => { const c = codesFor(s.codes, nr); return nr && c.length < 4 ? c.map((x) => streetHit(s, nr, [x])) : [streetHit(s, nr, c)]; });
+  const digits = /^\s*\d{2,5}\s*$/.test(text), q = plain(text);
+  const cities = !digits && (nr || text.includes(',')) ? [] : searchPlaces(text).filter((p) => digits || plain(p.label).startsWith(q)).slice(0, digits ? 6 : 3).map((p) => ({ place: p, title: p.name, note: p.name === p.city ? '' : p.city, text: p.label }));
+  const found = streets(text).slice(0, 8).flatMap(({ s }) => { const c = codesFor(s.codes, nr); return nr && c.length < 4 && covering(s.codes, nr).length ? c.map((x) => streetHit(s, nr, [x])) : [streetHit(s, nr, c)]; });
   return [...cities, ...found].slice(0, 8);
 }
 
