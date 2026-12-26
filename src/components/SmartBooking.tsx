@@ -162,7 +162,7 @@ export default function SmartBooking({ lang, preset, onSubmit, onMode }: {
     ['Mistä ja minne?', 'Where from and to?'],
     local ? ['Valitse hinta', 'Choose your price'] : ['Saat kiinteän hinnan', 'You get a fixed price'],
     ['Osoitteet ja tavarat', 'Addresses and items'],
-    !hourly ? ['Kenelle lähetämme hinnan?', 'Who do we send the price to?'] : ['Yhteystiedot', 'Your details'],
+    !hourly ? ['Yhteystietosi', 'Your contact details'] : ['Yhteystiedot', 'Your details'],
   ];
   const wa = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`${t('Hei MoveX! Muutto', 'Hi MoveX! Move')}: ${cFrom} → ${cTo}, ${f.date ? showDate(f.date) : ''}`)}`;
 
