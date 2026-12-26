@@ -1,0 +1,83 @@
+IV Asemakuja|16|30420:1-9:2-14
+IV Linja|16|30100:3-21:4-20
+IV Rantakuja|16|30100:3-3:6-6
+Ivalampi|117|93900::
+Ivalo|49|99800::
+Ivalojoki|49|99800:359-15021:4518-15024,99830::9636-9656
+Ivalojoki Törmänen|49|99800::
+Ivalojokisuu|49|99800::
+Ivalon Lentoasema|49|99800::
+Ivalon Matti|49|99800::
+Ivalon toimintakeskus|49|99800:15-15:
+Ivalon-Matti|49|99800::
+Ivalonkatu|43|74100:7-7:,74130:1-11:8-8
+Ivalontie|49|99800:5-71:2-88
+Ivalontie|250|99600:75-6951:2-8470,99650:941-1669:940-1258,99660:1797-2343:1938-2188,99670:2829-3973:2996-2996,99690:8461-11411:8470-10820,99695::9620-9620,99830::11776-11776
+Ivalontie 10695 A727 Tankapirtti|250|99690::
+Ivalontie 1329 Hietakangas|250|99650::
+Ivalontie 1509 D Hietakangas|250|99650::
+Ivalontie 1509 E Hietakangas|250|99650::
+Ivalontie 1563 A Ollila|250|99650::
+Ivalontie 1563 B Ollila|250|99650::
+Ivalontie 1601 Ollila|250|99650::
+Ivalontie 1647 B Ollila|250|99650::
+Ivalontie 1669 Ollila|250|99650::
+Ivalontie 2393 Hannunoja|250|99600::
+Ivalontie 2652 Mukkala|250|99600::
+Ivalontie 2696 Moilanen|250|99600::
+Ivalontie 2951 Väisänen|250|99600::
+Ivalontie 4307 Puisuvanto|250|99600::
+Ivalontie 5037 Peurasuvanto|250|99600::
+Ivalontie 5068 Peurasuvanto|250|99600::
+Ivalontie 5086 Peurasuvanto|250|99600::
+Ivalontie 5541 Almanpalo|250|99600::
+Ivalontie 5583 Almanpalo|250|99600::
+Ivalontie 5691 Almanpalo|250|99600::
+Ivalontie 5714 Almanpalo|250|99600::
+Ivalontie 5737 Köngäs|250|99600::
+Ivalontie 5802 Köngäs|250|99600::
+Ivalontie 5936 Köngäs|250|99600::
+Ivalontie 6379 Pikku-Poikela|250|99600::
+Ivalontie 6432 Pikku-Poikela|250|99600::
+Ivalontie 6566 Iissi|250|99600::
+Ivalontie 6927 Lohijoki|250|99600::
+Ivalontie 7995 A A727 Roivainen|250|99690::
+Ivalontie 7995 B Roivainen|250|99690::
+Ivalontie 8461 B A727 Hyvönen|250|99690::
+Ivalontie Ahvenjärvi Sahankangas|250|99650::,99665::
+Ivalontie Hämäläinen|250|99600::
+Ivalontie Kakslauttasen Aut Keskus|250|99695::
+Ivalontie Köngäs|250|99600::
+Ivalontie Mutijärvi|250|99660::
+Ivalontie Peurasuvanto|250|99600::
+Ivalontie Ppa 1 Köngäs|250|99600::
+Ivalontie Roivainen|250|99600:7955-7955:
+Ivalontie Yli-Kitisen Puh asema|250|99600::
+Ivan Falinin kuja|33|00980:1-1:,00990:1-3:2-2
+Ivan Falins gränd|33|00980:1-1:,00990:1-3:2-2
+Ivar Ståhlen kuja|11|02360:1-9:4-6
+Ivar Ståhles gränd|11|02360:1-9:4-6
+Ivarhavsvägen|15|22220:19-19:16-16,22410:19-19:
+Ivars gränd|234|25630:1-3:
+Ivars gränd|274|20320:1-7:2-14
+Ivarsholm|143|07780:1-1:
+Ivarsholmsvägen|24|22240:25-25:76-84
+Ivarsintie|65|04480::62-66
+Ivarsintie|201|06830:5-45:
+Ivarsintie|248|04430:5-15:,04480:61-61:
+Ivarsvägen|11|02360:1-11:2-8
+Ivarsvägen|33|00760:1-15:2-16
+Ivarsvägen|201|06830:5-45:
+Ivarsvägen|248|04430:5-15:,04480:61-61:
+Iversintie|184|21710:21-39:6-66,21720::28-30
+Iversvägen|184|21710:21-39:6-66,21720::28-30
+Ivervägen|11|02360:1-7:2-4
+Ivisliden|11|02260:3-5:2-2
+Ivisnäsgatan|11|02260:1-3:2-4
+Ivisnäsgränden|11|02260::2-4
+Ivisnäsplanen|11|02260:1-3:2-4
+Ivisnäsvägen|11|02260:1-1:2-6
+Ivonkaari|48|55100:5-5:2-6
+Ivontie|48|55100:3-13:
+Ivontie|54|80230:5-11:8-8,80260:1-11:
+Ivontie|224|85900:81-165:76-294

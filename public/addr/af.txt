@@ -1,0 +1,34 @@
+A F Aironkatu|31|18100:3-3:
+A. F. Airon katu|31|18100:5-5:
+A.F. Airon katu|31|18100:1-3:
+Affärsflygvägen|288|01530::8-10
+Affärsgatan|286|65380::
+Affärsgränden|286|65380:7-7:2-2
+Affärsstigen|33|00730:1-5:2-2
+Affärsvägen|33|00730:3-41:8-46
+Affärsvägen|248|01150::2-2
+Afrikanpiha|266|33720:3-3:
+Afrikantie|248|04130:31-117:2-68
+Afrikavägen|248|04130:31-117:2-68
+Aftonglödsvägen|11|02120:3-3:2-4
+Aftongränd|184|21600:3-9:2-8
+Aftonrodnadsvägen|94|02880:15-43:34-44
+Aftonrodnadsvägen|100|67400:19-19:,67900:1-19:2-20
+Aftonrådevägen|33|00750:1-7:2-18
+Aftonsolsstigen|11|02740::6-6
+Aftonstjärnan|11|02240:5-13:2-8
+Aftonstjärnegränden|33|00740:1-1:2-8
+Aftonstjärnegränden|288|01450::2-8
+Aftonstjärnestigen|33|00740::2-4
+Aftonstjärnestigen|201|07280::18-18
+Aftonstjärnevägen|33|00740:1-19:6-30
+Aftonstjärnevägen|288|01450:3-3:4-12
+Aftonstjärnevägen|201|07280:21-21:104-106
+Aftonstjärnevägen|274|20200:1-7:2-8
+Aftonvindsvägen|94|02880:1-11:2-8
+Aftonvägen|100|67900:1-5:2-8
+Åfva|7|22940::
+Åfvensår|184|21660::,21710::,21750::
+Åfvensår Auklot|184|21710::,21750::
+Åfältsvägen|8|22270:5-5:8-16
+Åfältsvägen|33|00720:1-19:4-18

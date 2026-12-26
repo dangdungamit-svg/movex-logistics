@@ -1,0 +1,19 @@
+Pj 430 Heikinsaari|273|95500::
+Pj Haapapuro|159|95950::
+Pj Honka-Aho|222|73900::
+Pja 2 Kuusela|268|95300::
+Pjelax skola|174|64250::
+Pjelaxvägen|174|64250:1-69:18-50
+Pjl 3 Koskipohja|97|74700::
+Pjl 5966 Pajupelto|256|58700::5966-5966
+Pjl 5966 Ukonpelto|256|58700::
+Pjl Hietalahti|31|18300::
+Pjuckvägen|160|66540:5-5:14-14
+Pjuckvägen|174|64250:57-79:42-42
+Pjukalantie|184|21600:65-125:78-134
+Pjukalavägen|184|21600:65-125:78-134
+Pjukörintie|100|68550:23-59:
+Pjukörsvägen|100|68550:23-59:
+Pjuutinmaantie|284|23930:49-51:24-52
+Pjäxstigen|33|00720:1-5:
+Pjåsan|149|66100::

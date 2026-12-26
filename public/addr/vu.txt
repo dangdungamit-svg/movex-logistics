@@ -1,0 +1,1317 @@
+VUOGOJÄRVI|281|99980::
+VUOLENKOSKENTIE|44|19160:1067-1067:
+VUONTISJÄRVI|159|99300::
+VUORIJÄRVI|186|39700::
+VUOSAMONTIE|233|98600:1-1:
+Vuaskutupeluodda|49|99860::48-94
+Vuennonkoski|302|95615::4-30
+Vunninlammentie|239|58300::174-174,58360::256-274
+Vuodenkiero|206|89200:3-3:
+Vuodenkierto|206|89140:1-3:
+Vuodeosasto|88|25700::
+Vuodeosasto I|95|82500::
+Vuodeosasto III|95|59800::
+Vuodeosasto IV|231|82300::
+Vuodinniementie|232|43130::4-4
+Vuodontie|115|66340:5-211:152-188
+Vuogojärvi|281|99800::,99980::
+Vuogujärvi|281|99980::
+Vuohelanpolku|107|46230::44-44
+Vuohelantie|28|19600:65-75:28-80
+Vuohelantie|40|39200:1-15:2-16
+Vuohelantie|58|19650:11-11:2-66
+Vuohelantie|62|41820:31-49:
+Vuohelantie|236|38250::34-54
+Vuohenhiekankatu|266|33700:1-7:4-16
+Vuohenkalliontie|41|13270:7-137:22-22
+Vuohenkalliontie|107|47910:21-57:
+Vuohenkalmabrinken|140|08680:11-23:2-66
+Vuohenkalmanrinne|140|08680:11-23:2-66
+Vuohenkalmantie|35|15880:1-13:
+Vuohenkalmantie|90|04200:3-21:4-22
+Vuohenkalmantie|140|08680:1-53:8-30
+Vuohenkatu|128|53850:3-13:2-14,54300::10-10
+Vuohenkello|35|15860:1-7:2-10
+Vuohenkellonkatu|106|48800:1-17:2-16
+Vuohenkellotie|179|90580:1-15:8-12
+Vuohenkoskentie|229|34450:103-103:114-124
+Vuohenkuja|266|33700:1-1:2-4
+Vuohenmaantie|124|23800:9-255:2-352
+Vuohenmäentie|273|95460:13-13:
+Vuohenniityntie|213|36600:109-109:,36640:31-111:24-96
+Vuohennokantie|276|04330:1-13:2-12
+Vuohenojagränden|94|02880:5-7:2-22
+Vuohenojankatu|266|33700:27-35:26-40
+Vuohenojankuja|94|02880:5-7:2-22
+Vuohenojanpolku|295|03100::30-30
+Vuohenojantie|4|17240:83-137:
+Vuohenorkontie|137|21360:35-35:44-56
+Vuohenpolku|266|33700:1-3:
+Vuohenputki|54|80230:1-7:2-8
+Vuohenrannantie|213|37600::
+Vuohenranta|177|35300:1-3:2-10
+Vuohensaarentie|213|37600:33-35:
+Vuohensaari|193|72740::
+Vuohensaari|213|37600::
+Vuohensaari|234|24100::
+Vuohensaari Koivujärvi|97|74700::
+Vuohensillankatu|266|33700:11-27:6-18
+Vuohensola|41|14500::2-2
+Vuohentaival|266|33700:1-7:2-4
+Vuohentie|276|04320:1-13:2-12
+Vuohijoentie|12|27400::70-70,27450:3-221:10-284
+Vuohijoentie|165|35800:5-149:2-200
+Vuohijoentie|236|38210:35-151:24-352
+Vuohijoki|236|38210::
+Vuohijärven Honkasaari|107|47900::10-20
+Vuohijärven Muurahaissaaret|107|47710::34-34,47760::26-84
+Vuohijärven Ratapiha-Alue|107|47900::
+Vuohijärventie|107|47810::6-242,47900:293-367:368-368
+Vuohijärvi|166|52920::,52960::
+Vuohijärvi Leppäniemi|166|52920::
+Vuohijärvi Ukonniemi|166|52920::
+Vuohikallio|11|02860:1-13:2-16
+Vuohikallionkatu|107|45810:9-9:
+Vuohikalliontie|31|18200::8-8
+Vuohikalliontie|234|24800::34-34
+Vuohikatu|36|32700:1-3:2-4
+Vuohikatu|65|04430:3-23:2-12
+Vuohikatu|107|45810:13-27:8-24
+Vuohikkaankaari|276|04300:3-65:26-44
+Vuohikkaankuja|276|04300:9-21:
+Vuohikkaanraitti|276|04300:59-81:20-82
+Vuohikkaantie|276|04300:23-77:8-132
+Vuohikoskentie|35|16500:1-9:6-44
+Vuohikoskentie|142|12640::4-4,12700::10-10
+Vuohikuja|33|00780:1-3:2-2
+Vuohikuja|288|01480:1-9:2-14
+Vuohikuja|36|32700:3-3:
+Vuohikuja|64|42300:1-7:2-6
+Vuohikuja|107|45810:3-3:2-4
+Vuohikuja|113|70780:3-3:2-2
+Vuohikuja|230|21290:1-1:2-2
+Vuohilahdentie|64|35600::24-50
+Vuohilahdentie|111|17780::90-90,17800::28-28
+Vuohilahdentie|287|37600:41-41:4-48
+Vuohilammentie|11|02820:5-47:4-26
+Vuohilammentie|304|34330:141-141:
+Vuohilampivägen|11|02820:5-47:4-26
+Vuohiluodontie|274|20960:91-91:20-148
+Vuohiluomantie|115|61600::52-146
+Vuohiluoto|167|21150::
+Vuohiluoto|207|52200::
+Vuohiluotovägen|274|20960:91-91:30-148
+Vuohimetsäntie|165|35800::2-10
+Vuohimäenkatu|16|30100:1-15:2-10
+Vuohimäenraitti|164|04600:1-1:
+Vuohimäentie|43|74100:249-249:,74420:21-159:24-180
+Vuohimäentie|91|42910:39-145:74-216
+Vuohimäentie|94|02460:91-177:148-176,02480:67-67:
+Vuohimäentie|164|04600:1-7:2-10
+Vuohimäentie|182|21530:21-65:10-240
+Vuohimäentie|239|57810::40-60
+Vuohimäentie|253|74300:125-125:
+Vuohimäki|168|29250::
+Vuohimäki Kp|168|29250:7-7:
+Vuohiniementie|29|14430:1-677:4-384,14450:675-675:
+Vuohiniementie|41|14430:795-795:,14450:795-887:758-758
+Vuohiniementie|31|18130:3-3:
+Vuohiniementie|55|31620:27-37:8-10
+Vuohiniementie|70|36200:75-75:,36340:75-91:50-54
+Vuohiniementie|71|51200::350-350,51310::80-382
+Vuohiniementie|77|43610::12-18
+Vuohiniementie|107|45370::,46430:29-89:44-104
+Vuohiniementie|156|50200:11-11:12-18
+Vuohiniementie|191|41900:93-93:86-86
+Vuohiniementie|199|28900:27-37:52-70
+Vuohiniementie|213|36910:13-125:10-122
+Vuohiniementie|221|77700:1-5:6-10
+Vuohiniementie|259|77600::16-184
+Vuohiniementie|260|19230::28-40
+Vuohiniementie|275|71240::110-110
+Vuohiniementie 125 Kourasaari|213|36910::
+Vuohiniemi|29|14430::
+Vuohiniemi|77|43610::
+Vuohiniemi Myllykylä|29|13100::
+Vuohiniityntie|72|38700::2-2,38710::2-8
+Vuohinummentie|252|31470:121-237:64-118
+Vuohiojantie|162|23140:57-57:42-56
+Vuohionpolku|133|37570:83-89:
+Vuohiontie|133|37570:1-7:4-90
+Vuohipellontie|177|35100:5-5:2-8,35300:3-3:8-8
+Vuohipolku|288|01480:1-7:
+Vuohipolku|62|41820:69-69:
+Vuohipolku|107|45810:1-1:4-6
+Vuohirinne|288|01480:1-13:2-20
+Vuohisaarenkatu|239|57220:5-5:
+Vuohisaarentie|41|14700:31-49:
+Vuohisaarentie|79|64260:37-79:22-60
+Vuohisaarentie|107|47850::30-60
+Vuohisaarentie|161|40900::12-12,40950:3-9:2-12
+Vuohisaarentie|239|57810::12-40
+Vuohisaari|3|61170::
+Vuohisaari|23|49400::
+Vuohisaari|28|19600::
+Vuohisaari|35|17110:1-1:
+Vuohisaari|53|14140::
+Vuohisaari|58|19650::
+Vuohisaari|64|42100::60-202,42140::32-130
+Vuohisaari|79|64260::
+Vuohisaari|84|72600::
+Vuohisaari|106|46930:69-69:14-14
+Vuohisaari|134|79140::74-74
+Vuohisaari|156|52100::,52300::4-4,52420:11-11:,52830:3-11:2-10
+Vuohisaari|166|52740::
+Vuohisaari|165|35700:1-1:
+Vuohisaari|191|41925:119-177:2-190
+Vuohisaari|193|72400::
+Vuohisaari|207|58610::,58620::
+Vuohisaari|232|43240:1-1:
+Vuohisaari|238|52830::8-8,54950::8-8
+Vuohisaari|239|57310:3-3:2-2,57810:1-11:2-10
+Vuohisaari|296|44500:105-333:
+Vuohisaari|304|34550::
+Vuohisaari|307|44460::
+Vuohisaari Kallavesi|166|52700::
+Vuohisaari, Pohjataipaleentie|32|79700:47-47:
+Vuohiselänpolku|64|42330:13-33:
+Vuohiseläntie|64|35800::18-46,35820::12-56
+Vuohisillantie|194|68600:3-49:18-46
+Vuohitie|288|01480:1-15:2-14
+Vuohitie|140|03600:29-39:20-40,03850::40-40
+Vuohitie|278|28400:15-15:4-18
+Vuohkalliontie|31|18100::14-14,18200:1-15:2-18
+Vuohlantie|218|58830:45-45:66-94
+Vuohtiankatu|122|15800:9-53:2-44
+Vuohtojärventie|195|44880:13-145:2-116
+Vuohtolahdentie|224|85900:5-23:2-26
+Vuohtoniementie|210|86800:241-537:438-562,86810:307-307:
+Vuojalahdentie|71|51200::116-116,51440:11-65:16-192
+Vuojalahti|71|51200::
+Vuojanranta|291|72380::
+Vuojansalo|64|42440::346-612
+Vuojasaari|71|51440:185-185:130-160
+Vuojelantie|116|23360::22-52
+Vuojoentie|62|41800:9-9:34-34,41860:17-17:
+Vuojoki|13|27100::
+Vuojonrannantie|291|72350:143-153:156-156,72380:117-143:34-34
+Vuojonranta|291|72380::
+Vuojontie|291|72350:179-179:74-180,72380:175-175:4-160
+Vuojärven Puistotie|130|41340:1-11:2-8
+Vuojärventie|109|68700:71-323:62-524
+Vuojärventie|130|41340:1-7:2-10
+Vuojärventie|250|99530::18-74
+Vuojärvi|250|99530::,99600::
+Vuojärvvägen|109|68700:71-323:62-524
+Vuokaari|130|41340:1-5:2-4
+Vuokakuja|266|33820:3-5:2-4
+Vuokalanraitti|239|58300:1-29:8-20
+Vuokalansaarentie|239|58300::156-274,58360:117-117:102-238
+Vuokalantie|239|58300:99-293:36-300
+Vuokatin asematie|254|88610:3-3:4-4
+Vuokatinhovintie|254|88610:3-17:2-14
+Vuokatinportintie|254|88610:1-1:4-8
+Vuokatinrannantie|254|88610::2-8
+Vuokatinrinteet|254|88610::
+Vuokatintie|68|87950:17-453:12-578
+Vuokatintie|254|87950::554-554,88490::578-578,88600::70-72,88610::2-64
+Vuokatinvaarantie|254|88610:11-19:18-18
+Vuokilantie|268|95300:5-5:,95330:5-21:26-26
+Vuokilantie|273|94430::6-14
+Vuokin kirkkotie|258|89600:3-3:2-2
+Vuokinjoentie|258|89600::4-8
+Vuokinniementie|258|89600::12-12
+Vuokinrannantie|258|89600:77-79:10-56
+Vuokkiniemenkatu|33|00920:11-11:6-30
+Vuokkiniementie|113|71490:37-37:64-64
+Vuokkiniemi|258|89600::
+Vuokkiniemigatan|33|00920:11-11:30-30
+Vuokkoharjuntie|119|16600:1-9:2-18
+Vuokkokatu|119|16600::
+Vuokkokatu|167|21110:1-5:2-8
+Vuokkokatu|170|37120:1-7:2-10
+Vuokkokuja|30|12240:1-7:2-4
+Vuokkokuja|124|23800:5-13:
+Vuokkokuja|137|21420:1-5:2-6
+Vuokkokuja|140|08700:1-7:2-10
+Vuokkokuja|177|35300:1-1:2-2
+Vuokkokuja|220|27230:1-5:2-2
+Vuokkokuja|234|24240:3-3:4-4
+Vuokkokuja|304|33480:1-5:2-4
+Vuokkolantie|44|47310:45-115:12-34
+Vuokkolantie|54|82200:9-19:2-24
+Vuokkolantie|107|47710:1-1:2-2
+Vuokkolantie|116|23360:11-11:30-30
+Vuokkolantie|177|35300:19-33:38-60,35480::38-38
+Vuokkolantie|286|65280:1-5:
+Vuokkolantie|304|33480:5-5:
+Vuokkolavägen|286|65280:1-5:
+Vuokkomäenkuja|276|04380::10-14
+Vuokkomäentie|107|45100:11-11:12-12
+Vuokkoniementie|236|38100:17-21:6-12
+Vuokkopolku|31|18200:1-1:
+Vuokkopolku|66|20660:1-7:4-6
+Vuokkopolku|124|23800:1-3:2-2
+Vuokkopolku|173|05620:31-31:36-36
+Vuokkorinteentie|220|26740:15-15:18-20
+Vuokkotie|29|13500::2-10,13800::4-4
+Vuokkotie|288|01490:3-9:4-4
+Vuokkotie|119|16600:1-5:2-6
+Vuokkotie|181|17500:1-11:10-12
+Vuokkotie|201|06400:9-13:6-14
+Vuokkotie|225|11120:3-11:2-16
+Vuokkotie|266|33800:129-155:130-154
+Vuokkovahe|220|26100:1-5:2-6
+Vuokkovägen|288|01490:3-9:4-4
+Vuokojärvi|281|99980::
+Vuokonkatu|39|05800:1-5:2-8
+Vuokonkatu|122|15500:1-11:2-12
+Vuokonkatu|128|53810:1-17:2-18
+Vuokonkatu|239|57200::10-10,57220:1-23:2-22
+Vuokonkatu|241|60510:1-3:2-10
+Vuokonkuja|3|63300:3-3:4-4
+Vuokonkuja|6|21380:5-5:2-6
+Vuokonkuja|48|55100:1-3:2-12
+Vuokonkuja|64|42440:1-5:2-2
+Vuokonkuja|152|21250:1-1:2-2
+Vuokonkuja|223|56800:1-7:2-6
+Vuokonkuja|227|96190:1-3:2-4
+Vuokonkuja|286|66440:1-1:2-2
+Vuokonkuja|303|84100:1-3:2-4
+Vuokonmutka|54|82200:3-23:4-14
+Vuokonniementie|59|83900::164-436
+Vuokonpolku|68|87500:1-29:2-20
+Vuokonpolku|141|32200::4-12
+Vuokonpolku|240|98800:1-1:
+Vuokonraitti|266|33270:3-5:
+Vuokonrannantie|192|77330:3-3:
+Vuokontie|23|49540:11-49:
+Vuokontie|41|13500:1-23:2-42
+Vuokontie|59|83900:15-1623:4-1658
+Vuokontie|140|09120:1-23:4-22
+Vuokontie|179|90410:1-27:4-26
+Vuokontie|192|76850:1-9:2-18
+Vuokontie|199|28660:1-17:2-18
+Vuokontie|252|31400::4-4
+Vuokontie|273|95420:3-7:4-12
+Vuokraajankuja|33|00410::2-2
+Vuokraajanpolku|33|00410:1-5:2-16
+Vuokramiehenkatu|128|53500:3-11:2-12
+Vuokramiehenkatu|274|20540:1-11:2-10
+Vuokramiehentie|184|21660:1-9:
+Vuokratalo|281|99980::
+Vuokselankuja|41|14500:1-21:2-2
+Vuokselantie|11|02140:1-27:2-16
+Vuokselavägen|11|02140:1-27:2-16
+Vuoksen rantatie|48|55100:69-105:
+Vuoksenkatu|36|32700:1-1:2-2
+Vuoksenkatu|122|15100:9-11:2-10
+Vuoksenkuja|23|49420:1-19:2-18
+Vuoksenkuja|166|19430:5-5:
+Vuoksenniskagatan|274|20200:1-7:2-6
+Vuoksenniskankatu|274|20200:1-7:2-6
+Vuoksenniskantie|48|55510:3-5:,55800:21-121:26-100
+Vuoksenrannankatu|48|55100:21-21:32-32
+Vuoksenrannantie|28|19600:5-5:4-12
+Vuoksenrannantie|166|19430:1-7:
+Vuoksensalmi|144|19950::
+Vuoksentie|4|17200:1-7:2-14
+Vuoksentie|27|29200:3-5:4-4
+Vuoksentie|33|00560:1-1:2-2
+Vuoksentie|41|13600:3-19:2-13600,14450:207-207:,14500:201-201:
+Vuoksentie|31|18100:3-25:10-34
+Vuoksentie|48|55100:1-1:4-8,55120:21-43:22-28
+Vuoksentie|304|33450:1-3:2-6
+Vuoksenvirrantie|41|14500:17-207:
+Vuoksenvägen|33|00560:1-1:2-2
+Vuoksi|167|21100::4-4
+Vuoksisentie|72|38770:7-7:2-18
+Vuolahdentie|66|21620:11-307:62-368
+Vuolankuja|284|23500:11-33:52-164
+Vuolenkoskentie|31|19110:3-337:80-588,19120::416-588
+Vuolenkoskentie|44|19110::544-544,19120::508-508,19160:845-1945:790-1922,47520:1585-1585:1574-1574
+Vuolenkoskentie|122|19160::1162-1162
+Vuolevinkuja|101|95900::2-4
+Vuolevinniemi|101|95900::
+Vuoliainen|156|50170:3-7:4-18
+Vuoliaistie|179|90540:1-23:2-10
+Vuolijoentie|68|88270:1-15:2-12
+Vuolijoentie|213|36600:173-637:416-560,36720:701-701:628-702
+Vuolijoentie|285|91700:217-891:244-808,91760:1297-3029:1456-2582,92830::2314-2314
+Vuolijoentie|245|92700:29-2043:48-1916
+Vuolijoentie|294|74250:23-791:38-854
+Vuolijoentie 2085|285|91760::
+Vuolijoentie 2323|285|91760::
+Vuolijoki|41|14690::,36660::
+Vuolijoki|213|36660::
+Vuolikaisentie|273|95420:1-23:2-44
+Vuolingonkatu|156|50150::6-6
+Vuolingontie|156|50600::
+Vuolinkaisentie|273|95420:37-37:
+Vuolinko|156|50100::
+Vuolinniementie|191|41900:69-69:2-2,42440:31-71:28-66
+Vuolintie|31|18300:161-365:194-368
+Vuolipurontie|68|88270:1-1:
+Vuolisjärventie|0|37830::110-110
+Vuolisjärventie|292|37420:215-215:214-214
+Vuolle|41|14680::,14700::
+Vuolle|97|74700::
+Vuolle|169|85540::
+Vuolle|177|33680:31-375:142-180,35100::150-150
+Vuolle-Apialantie|91|42560::44-44,42700::18-44,42850::36-44
+Vuollebornas kyrkstig|100|68210:75-75:
+Vuollekeskinen|41|14930::
+Vuollekuja|48|55100::2-2
+Vuollekuja|229|34870:1-3:2-2
+Vuollelaisten kirkkopolku|100|68210:75-75:
+Vuollemutka|288|01600:3-9:2-4
+Vuolleniementie|41|14930:25-89:78-100
+Vuolleniementie|229|34870:1-51:6-138
+Vuolleniementie 53 Haapasaari 78|229|34870::
+Vuollepolku|208|49290:33-33:2-34
+Vuollesaari|292|37500::
+Vuolletansuvanto|96|99130::
+Vuolletie|99|32800:1-9:2-8
+Vuolletie|303|84100:9-105:50-106
+Vuolletvägen|286|66440:21-21:
+Vuollikantie|10|99400::26-26
+Vuollosvaarantie|250|99645:251-251:396-952
+Vuollosvaarantie Lampivuotso|250|99645::
+Vuolluntie|16|31110:63-269:82-354
+Vuollusvaarantie|250|99645:251-917:320-952
+Vuolmiontie|250|99560:169-169:
+Vuolokarintie|220|26410:9-9:14-62
+Vuolteenahontie|169|85500:19-43:30-36
+Vuolteenkatu|266|33100:1-5:2-22
+Vuolteenkoskentie|30|12100:7-113:72-72
+Vuolteenkuja|99|32920::10-78
+Vuolteenkuja|133|37500:1-3:2-4
+Vuolteenmetsäntie|164|04600:7-55:4-48
+Vuolteenmäentie|164|04600:3-13:2-8
+Vuolteenmäki|173|01940:33-51:38-48
+Vuolteentie|3|63300:165-165:,63330:69-165:76-176
+Vuolteentie|6|21380::30-30
+Vuolteentie|55|31600:1-5:2-8
+Vuolteentie|80|61800:5-25:2-20,61850::36-38
+Vuolteentie|100|68300:19-557:150-656
+Vuolteentie|106|48400:1-37:2-34
+Vuolteentie|115|61710:133-133:10-10
+Vuolteentie|119|16600:3-7:2-8
+Vuolteentie|131|54710:109-263:18-306
+Vuolteentie|133|37500:1-17:6-6
+Vuolteentie|141|32440::226-226
+Vuolteentie|155|49750:59-59:20-56
+Vuolteentie|166|52700::78-128
+Vuolteentie|169|85500:95-115:6-58,85540:159-295:214-276
+Vuolteentie|199|28580:19-27:30-48
+Vuolteentie|207|52230:245-349:48-354
+Vuolteentie|236|38360:5-5:8-28
+Vuolteentie|265|31230:41-45:16-54,31250::24-24
+Vuolteentie|286|66440:21-31:4-30
+Vuolteentie|287|37600::210-210
+Vuolteentie|298|49750:125-125:
+Vuolteentori|266|33100:5-5:2-6
+Vuolteenvirrantie|41|14700::4-20
+Vuoltinen|250|99645::
+Vuoltisentie|250|99645:11-69:10-40
+Vuoltistunturi|250|99645::,99690::
+Vuolukantie|268|95300:1-11:4-18
+Vuolukivenkuja|288|01700:3-3:4-6
+Vuolukivenkuja|48|55910:1-9:2-10
+Vuolukiventie|33|00710:1-11:2-14
+Vuolukiventie|288|01700:1-3:2-6
+Vuolukiventie|35|15270:3-7:2-10
+Vuolukiventie|173|01840:1-5:2-14
+Vuolukivikatu|266|33710:1-13:12-14
+Vuoluntie|244|92470:3-25:
+Vuoluntuvantie|244|92400:1-1:24-24
+Vuolupolku|288|01650:1-3:4-4
+Vuoluraudantie|179|90420:1-17:2-16
+Vuolutie|288|01650:1-21:2-16
+Vuoma|96|97420::
+Vuomajoen Puh asema|49|99800::
+Vuomajoki|49|99870:419-419:,99950::
+Vuomajärventie|96|99100:3-9:2-8
+Vuomakasjärvi|10|99490::
+Vuomakeino|250|99830:3-5:8-14
+Vuomankatu|85|94700:3-13:8-16
+Vuomantie|96|97420:113-327:184-1150,97470::1100-1100
+Vuomantie|101|95840:3-3:
+Vuomantie 1150 Mäyräkumpu|96|97420::
+Vuomantie 1328 Porkkaojan Ala-Aste|96|97420::
+Vuomantie 1333 Vuoma|96|97420::
+Vuomantie 60 Tuuliharju|96|97420::
+Vuomantie 600 Veittivuoma|96|97420::
+Vuomaojantie|10|99400:1-33:46-62
+Vuomaseläntie|250|99690::604-604
+Vuomatie|96|99100::6-8,99120::12-18
+Vuomatie|159|99320::30-30
+Vuomatie|227|96500:1-19:2-20
+Vuonajärventie|13|27100:27-27:,27170:125-141:
+Vuonajärvi|13|27100::
+Vuonamo|84|72600::
+Vuonamo Louhula|84|72600::
+Vuonamo Pellonpää|84|72600::
+Vuonamo Päiväranta|84|72600::
+Vuonamonniementie|84|72600:171-335:12-524
+Vuonamonniemi|84|72600::
+Vuonamonniemi Rajala|84|72600::
+Vuonankuja|48|55100:1-13:2-16
+Vuonankuja|54|80140:1-7:2-8
+Vuonankuja|107|45700:1-3:2-4
+Vuonaspurantie|250|99710:17-67:60-60
+Vuonelo|49|99830:1-7:2-8
+Vuonelo|188|98530:5-5:10-10
+Vuonelontie|101|95900:5-5:10-14
+Vuonelontie|219|97700::2-2
+Vuonelontie|227|96400:1-31:2-28
+Vuongelijärvi|49|99870:45-45:
+Vuongelontie|96|99130:1-11:2-14
+Vuongelotie|96|99130::6-6
+Vuoniementie|231|82290:99-107:10-426
+Vuoniementie|256|58700:101-101:30-130
+Vuoniementie 250|231|82290::
+Vuoniemi|231|82290::
+Vuoniemi|256|58700::
+Vuoniksenvaarantie|96|99340:51-51:6-84
+Vuonilantie|245|92620:5-11:2-4
+Vuonimatie|250|99600:1-13:2-8
+Vuonisjärven Puhelinasema|136|81560::
+Vuonisjärventie|136|81560:3-55:2-42,81590:67-85:68-74
+Vuonislahden Puhelinasema|136|81590::
+Vuonislahdentie|136|81570::,81590:141-221:134-214,81720:129-129:126-126
+Vuonissaari|199|29680::
+Vuonnantie|233|98600:1-3:2-4
+Vuonnoksenpalontie|188|98530:1-5:2-6
+Vuonoksen Talkkitehdas Suodattamo-Korjaamorak|180|83500::
+Vuonoksentie|180|83500:3-35:2-44
+Vuononkuja|101|95800:3-3:
+Vuononperälahti|49|99800::
+Vuononranta|273|95500:11-21:18-20
+Vuonontie|173|05200:1-23:2-28
+Vuonos|180|83500::
+Vuonos Autovarikko|180|83500::
+Vuonos Hienomurskaamo|180|83500::
+Vuonos Huoltorakennus|180|83500::
+Vuonos Kaarihalli|180|83500::
+Vuonos Karkeamurskaamo|180|83500::
+Vuonos Kiisuvarasto|180|83500::
+Vuonos Rikastamo|180|83500::
+Vuonos Toripiha|180|83500::
+Vuonos Viljankuivaamo|180|83500::
+Vuonosahontie|180|83500:1-7:2-8
+Vuonotie|113|71775:51-273:130-130
+Vuontee|130|41330::376-376,41340::
+Vuonteensalmenkatu|130|41330:1-23:2-16
+Vuonteentie|110|88900:59-59:36-60
+Vuontie|134|79100:1-3:2-2
+Vuontisjoki|10|99400:37-37:140-140,99410:199-203:184-184
+Vuontisjärven Koulu|10|99410::
+Vuontisjärven alue|10|99340::
+Vuontisjärvi|49|99870::
+Vuontisjärvi|159|99300::1610-1620
+Vuontisjärvi Var|159|99300::
+Vuontiskero|288|01280:5-13:
+Vuontislompolo|49|99930::
+Vuontislompolontie|10|99340::6-24
+Vuontispirtintie|10|99340:1-285:12-156
+Vuontispirtti|10|99340::
+Vuontispirtti Ahovaara|10|99400::
+Vuontisporontie|10|99340:23-99:98-98
+Vuontisrannantie|10|99340:5-35:12-18
+Vuontisrova|159|99300::
+Vuontisrovantie|159|99300::426-426
+Vuontissuvanto|250|99750::
+Vuopajankatu|86|98440:7-9:
+Vuopajankuja|86|98440:3-3:4-4
+Vuopajanmutka|227|97110:5-5:14-18
+Vuopajanperäntie|49|99860::22-30
+Vuopajanpisto|86|98440:1-1:
+Vuopajanranta|227|96400:1-21:2-12
+Vuopajantie|227|96400:1-35:2-44,96460:15-15:
+Vuopiolammentie|227|97520::164-164,97530:111-205:70-164
+Vuopiontie|302|95630:9-29:30-30
+Vuorealantie|75|64350:41-41:
+Vuoreistenraitti|228|56310:53-53:40-58
+Vuoreksen puistokatu|266|33870:51-95:40-98
+Vuoreksenkatu|133|33880::
+Vuoreksenkatu|266|33850:1-1:
+Vuoreksentie|133|33850::
+Vuorela|58|19650::
+Vuorela|71|51310::
+Vuorela|98|43800::
+Vuorela|267|72220::
+Vuorela|295|03100::
+Vuorela|296|44610::
+Vuorela Luvasjärvi|166|52890::
+Vuorelan Teollisuusalue|246|70910::
+Vuorelankatu|113|70300:5-9:6-18
+Vuorelankatu|128|53420:1-19:4-8
+Vuorelankatu|217|20320:11-11:4-4,21280:3-9:
+Vuorelankuja|64|42440:1-1:
+Vuorelankuja|107|47650::18-36
+Vuorelankuja|148|54530::12-12
+Vuorelankuja|164|04480::20-28
+Vuorelankuja|284|23500::16-26
+Vuorelankulma|106|48100::2-2
+Vuorelanmäenkuja|107|46900:3-7:2-8
+Vuorelanmäki|90|04260:1-7:2-2
+Vuorelanpolku|107|47650:19-41:
+Vuorelanraitti|155|49750:7-19:2-2
+Vuorelanranta|64|35600:7-13:
+Vuorelanrinne|156|52320:31-59:64-64
+Vuorelantie|0|37830::90-90
+Vuorelantie|25|41500:5-5:
+Vuorelantie|28|19600::54-54,19850::50-76
+Vuorelantie|40|39290:39-39:
+Vuorelantie|41|14700:11-11:12-24
+Vuorelantie|44|45810:53-115:86-86
+Vuorelantie|53|12400:3-3:2-22
+Vuorelantie|58|19650:207-267:24-276
+Vuorelantie|62|40900:1-21:4-24
+Vuorelantie|64|35400::10-178
+Vuorelantie|71|51260:189-189:200-200
+Vuorelantie|76|03620::28-44
+Vuorelantie|80|61820:3-43:10-54
+Vuorelantie|91|42700::30-84
+Vuorelantie|93|43900:35-35:22-22
+Vuorelantie|94|02400:1-5:4-4
+Vuorelantie|107|47650:21-91:20-76
+Vuorelantie|110|88900:53-769:596-770
+Vuorelantie|113|72100:5-45:50-110
+Vuorelantie|115|61230:53-53:8-56
+Vuorelantie|122|15460::10-16
+Vuorelantie|123|66400:1-9:24-48
+Vuorelantie|130|41370:11-67:
+Vuorelantie|131|54820:7-65:112-132
+Vuorelantie|133|37530:11-83:14-14
+Vuorelantie|134|79100:11-75:
+Vuorelantie|140|09120:195-195:,09220:139-231:10-160
+Vuorelantie|184|21630:49-137:2-98
+Vuorelantie|154|29700::32-48
+Vuorelantie|156|50100::18-18,50130:25-25:4-24
+Vuorelantie|162|23100:3-21:
+Vuorelantie|166|19460:205-205:124-324
+Vuorelantie|167|21100:5-87:
+Vuorelantie|173|01860:75-251:16-58
+Vuorelantie|177|35400::182-210
+Vuorelantie|185|59310:1-33:4-292
+Vuorelantie|191|41920::48-48
+Vuorelantie|199|29600:7-19:20-60
+Vuorelantie|220|27250:9-19:4-10
+Vuorelantie|221|77700:11-11:30-30
+Vuorelantie|229|34640:115-115:94-94,34870:115-115:
+Vuorelantie|232|43100:69-241:6-6
+Vuorelantie|234|25240:1-15:4-46
+Vuorelantie|246|70910:5-7:2-18
+Vuorelantie|252|31400:15-23:10-30
+Vuorelantie|259|77600:53-107:106-106
+Vuorelantie|236|38140:19-93:40-168
+Vuorelantie|274|20720:1-3:6-6
+Vuorelantie|189|95700:5-9:4-12
+Vuorelantie|280|91600:1-21:6-16
+Vuorelantie|289|78310:15-31:22-28
+Vuorelantie|290|23200:47-135:82-82
+Vuorelantie|295|03100:71-89:22-78
+Vuorelantie|296|44500::2-2
+Vuorelantie|304|34150::70-70
+Vuorelantie 58 Opistola|295|03100::
+Vuorelantien Venepaikka|28|19850::
+Vuorelavägen|184|21630:49-137:2-98
+Vuorelavägen|274|20720:1-3:6-6
+Vuorelnatie|232|43100:125-125:
+Vuoremaantie|124|23800:57-57:32-58
+Vuorenahontie|28|19850:29-29:218-224
+Vuorenahontie|158|42600:95-115:94-94
+Vuorenahteentie|304|33430:1-9:2-20
+Vuorenalantie|75|64350:3-85:50-88
+Vuorenalhontie|220|26510:25-113:142-162
+Vuorenaluksentie|61|51980:17-17:18-38
+Vuorenalus|106|48310:1-11:2-6
+Vuorenalus|239|57810::36-82
+Vuorenalustie|31|18300:1-15:2-8
+Vuorenhaantie|196|33960:1-11:2-18
+Vuorenhaltijantie|173|01820:11-11:
+Vuorenhaltijantie|239|58680:83-83:
+Vuorenharjantie|230|21290:1-9:2-10
+Vuorenharjunkatu|234|24130:7-15:4-14
+Vuorenharjuntie|41|13130:1-15:4-14
+Vuorenhovintie|170|37240:1-9:2-12
+Vuorenjuurenpolku|33|00410:3-3:4-4
+Vuorenjuuri|11|02330:1-3:4-8
+Vuorenjuuri|33|00410:3-5:2-50
+Vuorenjuuri|64|42100:1-5:2-10
+Vuorenjuuri|161|40950:3-5:2-6
+Vuorenkaari|295|03400:1-5:2-8
+Vuorenkangas|70|36840::56-56
+Vuorenkatu|234|24130:1-5:2-4
+Vuorenkiventie|165|35700:1-11:2-6
+Vuorenkujantie|113|71330:87-87:
+Vuorenkullantie|304|33430:3-5:2-2
+Vuorenkulma|11|02330::4-6
+Vuorenkulmantie|70|35240:141-141:152-188
+Vuorenkurkunkuja|284|23600:99-99:
+Vuorenkylä|28|19850::
+Vuorenkyläntie|28|19600:1-1279:36-1324,19850:1069-2831:1862-2850
+Vuorenkyläntie|58|19650::2474-3162,19850:2547-2591:2454-2624,19920:2891-3213:2528-2528
+Vuorenlaaksontie|64|42100:173-173:
+Vuorenlahdenkatu|62|40900:5-53:2-52
+Vuorenlahdentie|161|40950:13-131:8-46
+Vuorenlahti|31|18300:29-43:44-44
+Vuorenlahti|70|36840:39-65:
+Vuorenlammintie|4|17220:223-223:
+Vuorenlähteentie|41|14810:51-51:18-18
+Vuorenmaa|61|51860::
+Vuorenmaa|261|27860::
+Vuorenmaankatu|266|33850::2-14
+Vuorenmaankuja|129|62100:7-119:60-122
+Vuorenmaanpolku|170|37140:15-15:14-16
+Vuorenmaanrinne|241|60220:1-33:2-34
+Vuorenmaantie|1|62900:55-55:,63540:3-47:10-68
+Vuorenmaantie|3|63600:1-9:4-14
+Vuorenmaantie|13|27150:29-133:30-38
+Vuorenmaantie|40|37200:7-67:24-38
+Vuorenmaantie|61|51850:107-961:460-1012,51860:3-39:2-324,51900:181-181:
+Vuorenmaantie|78|39940::10-96
+Vuorenmaantie|115|61680:91-175:62-200
+Vuorenmaantie|166|52730:111-139:
+Vuorenmaantie|165|35700:31-103:124-156
+Vuorenmaantie|170|37140:7-41:2-36
+Vuorenmaantie|229|34450:17-145:30-144
+Vuorenmaantie|251|63800:143-267:120-280
+Vuorenmaantie|261|27710::468-468,27800::86-352,27860:345-791:468-754
+Vuorenmaantie|299|34800:21-39:16-20
+Vuorenmaantie|304|34510:27-27:20-26
+Vuorenmäenkatu|130|41160:5-5:
+Vuorenmäentie|25|41500:5-61:,41580:61-61:
+Vuorenmäentie|44|47310::200-200,47400::200-200
+Vuorenmäentie|80|61800:31-281:14-344
+Vuorenmäentie|122|15580:33-33:,19160::10-104
+Vuorenmäentie|134|79140::180-260
+Vuorenmäentie|162|23100:1-23:
+Vuorenmäentie|170|37310:29-51:40-50
+Vuorenmäentie|192|41500:31-31:
+Vuorenmäentie|212|27320:5-23:6-8
+Vuorenmäentie|304|33480:15-27:2-2
+Vuorennevantie|80|61800:17-129:2-148
+Vuorenniityntie|39|05880:47-47:88-88
+Vuorenojansaarentie|292|37420:25-65:
+Vuorenojansaari|292|37420::
+Vuorenojantie|205|31900:31-81:46-70
+Vuorenojantie|292|37420:75-75:16-78,37500:63-63:
+Vuorenpaltta|137|21360::2-2
+Vuorenpeikonkatu|266|33710:1-1:4-14
+Vuorenpeikonkuja|94|02400:1-3:2-6
+Vuorenpeikonrinne|94|02400:1-5:2-6
+Vuorenpeikontie|33|00820:1-7:2-4
+Vuorenpeikontie|94|02400:5-21:2-14
+Vuorenpeikontie|173|01820:1-17:2-12
+Vuorenpeikontie|201|06650:1-29:2-28
+Vuorenpellontie|41|13500:21-21:2-14
+Vuorenperäntie|239|58650:101-101:30-194
+Vuorenpihantie|93|43900:11-11:
+Vuorenpolku|4|17220:35-43:30-30
+Vuorenpolku|6|21370::30-30
+Vuorenpolku|69|85100:3-3:4-4
+Vuorenpolku|137|21370::10-10
+Vuorenpolvenkuja|128|54230:1-1:2-2
+Vuorenpolventie|128|54230:1-13:2-14
+Vuorenpää|23|49520:25-75:
+Vuorenpää|53|14140:17-17:
+Vuorenpää|64|42100:25-25:10-18
+Vuorenpää|199|28190::
+Vuorenpää|264|23310::
+Vuorenpäänkatu|217|21210:1-19:2-22
+Vuorenpäänkuja|154|29900:11-11:4-12
+Vuorenpäänraitti|64|42440:47-99:
+Vuorenpääntie|28|19650:27-29:22-22
+Vuorenpääntie|45|38800::222-222
+Vuorenpääntie|63|38800::246-246
+Vuorenpääntie|64|35630:13-355:60-722
+Vuorenpääntie|71|51200::190-190,51360::136-162
+Vuorenpääntie|91|42930:55-55:
+Vuorenpääntie|99|32800::14-14,32810:5-55:4-18
+Vuorenpääntie|124|23800:7-63:28-28
+Vuorenpääntie|137|20660:21-139:6-110
+Vuorenpääntie|184|21660::20-40
+Vuorenpääntie|152|21250:33-81:30-42
+Vuorenpääntie|162|23100:31-33:38-66
+Vuorenpääntie|167|21150:29-75:18-74
+Vuorenpääntie|191|41920:7-9:22-22
+Vuorenpääntie|220|26510:1-9:4-10
+Vuorenpääntie|262|54915::52-66
+Vuorenpäänvahe|220|26510:1-3:2-6
+Vuorenpäävägen|184|21660::20-40
+Vuorenranta|70|36810:31-55:22-26
+Vuorenranta|181|17500::2-10
+Vuorenrinne|3|63410::4-4
+Vuorenrinne|106|48350:7-19:2-8
+Vuorenrinne|107|45810:1-17:6-6
+Vuorenrinne|156|50100::4-4,50130:1-5:
+Vuorenrinne|161|40950:1-11:8-16
+Vuorenrinne|292|37370:1-9:2-10
+Vuorenrinteentie|61|51850:1-175:10-160
+Vuorenrinteentie|122|15230:61-101:,15320:91-105:
+Vuorenrinteentie|165|35700:3-7:6-6
+Vuorenrinteentie|176|32500:1-3:2-4
+Vuorensaari|166|19420::
+Vuorensivuntie|64|35600:3-79:36-130,35630::276-276
+Vuorensolantie|50|10210:11-11:6-16
+Vuorensyrjä|33|00770:1-7:4-8
+Vuorensyrjä|180|83660::
+Vuorensyrjä|287|37770:135-135:78-100
+Vuorensyrjänkatu|274|20380:1-11:2-12
+Vuorensyrjäntie|41|14300:45-45:28-122
+Vuorensyrjäntie|81|62260:11-255:2-256
+Vuorensyrjäntie|176|32500:3-55:
+Vuorensyrjäntie|213|36720:1-15:2-8
+Vuorentaantie|41|13130:1-3:2-10
+Vuorentaantie|234|24800:93-93:,24910:65-93:90-92
+Vuorentaantie|274|20300:3-19:2-24
+Vuorentaka|41|13500::
+Vuorentakavägen|274|20300:3-19:2-24
+Vuorentauksentie|127|62640:3-29:,68630:3-3:
+Vuorentaustantie|41|14820:107-107:16-146,14840:15-151:2-180
+Vuorentaustantie|55|31610:7-7:4-6
+Vuorentaustantie|124|23800:3-79:4-18,23880::6-6
+Vuorentaustantie|171|21270::2-4
+Vuorentaustantie|176|32500:5-5:4-4
+Vuorentaustantie|266|33420:1-19:2-30
+Vuorentie|4|17130:9-25:10-10
+Vuorentie|12|27650:17-17:36-38
+Vuorentie|25|41490:95-95:166-240
+Vuorentie|34|52550::8-38
+Vuorentie|35|16790:3-3:6-48
+Vuorentie|41|14700:1-21:2-138
+Vuorentie|59|83900:11-27:12-54
+Vuorentie|67|73645::88-88
+Vuorentie|69|85100:3-7:8-8
+Vuorentie|72|38920::20-20
+Vuorentie|95|82430:3-3:8-8
+Vuorentie|128|53500:17-25:6-26
+Vuorentie|130|41370:55-111:90-140
+Vuorentie|140|03850:1-3:4-4
+Vuorentie|161|40950:1-7:2-10
+Vuorentie|165|35800::6-6,35820:1-19:2-70
+Vuorentie|267|72210:63-63:,72220:127-145:
+Vuorentie|278|28400:1-13:2-10
+Vuorenvainionkuja|165|35700:7-7:4-4
+Vuorenvainiontie|165|35700::6-6
+Vuorenvarjontie|166|52700:11-353:102-266
+Vuoresaukio|266|33870:1-1:
+Vuoreslahdentie|68|87100:1199-1199:,87700:79-79:4-4,87800:387-3453:364-3402
+Vuoresojantie|266|33840:81-81:,33850:65-85:66-76
+Vuori|25|41500::,41520::
+Vuori-Hokkasentie|165|35700:69-117:76-210
+Vuori-Marjakari|167|21140::,21150::
+Vuori-Mokanlenkki|205|31860:91-193:20-124
+Vuori-Mokantie|205|31810:375-379:,31860:51-275:76-320
+Vuori-Nautta|128|53100:71-71:,53950:53-251:
+Vuori-Pitkäjärventie|177|35420:59-93:,35480:87-87:
+Vuori-Pukki|113|71360:1-1:
+Vuori-Ryöskä|289|78710::26-26
+Vuori-Saukoluoto|167|21195::
+Vuori-mokantie|205|31810:375-375:
+Vuoriahontie|192|77350:11-15:48-48
+Vuoriaro|49|99800::
+Vuoriharjunkuja|11|02330:3-7:2-18
+Vuoriharjunpuisto|11|02330:1-23:2-32
+Vuoriharjuntie|11|02330:7-51:6-44
+Vuorijoki|186|39700::
+Vuorijärvenpolku|238|54800:15-15:18-56
+Vuorijärventie|45|39450:223-223:
+Vuorijärventie|156|52100::6-58
+Vuorijärventie|166|52700:5-19:6-20
+Vuorijärventie|165|42830::80-234
+Vuorijärventie|192|77570::104-104,77580::20-104
+Vuorijärventie|199|38600:7-193:24-100
+Vuorijärventie|228|56410:17-59:4-214,56440::200-220
+Vuorijärventie|229|34870:377-377:10-364
+Vuorijärventie|238|54800::44-162
+Vuorijärventie|243|28400:319-319:,29810:87-523:86-498
+Vuorijärventie|259|77700::274-274
+Vuorijärventie|296|44730:283-283:238-238
+Vuorijärvi|45|39450::
+Vuorijärvi|58|19650::
+Vuorijärvi|177|35320:153-387:346-352
+Vuorijärvi|186|39700::
+Vuorijärvi|296|44730::
+Vuorijärvi Kirsinkaski|156|52100::
+Vuorikaarteentie|289|78710:23-49:
+Vuorikallionkuja|23|49660::34-34
+Vuorikalliontie|81|62200:61-61:90-90,62240:25-61:110-110
+Vuorikalliontie|304|34110:7-31:10-30
+Vuorikangas|61|51900::
+Vuorikangas|244|92400::
+Vuorikankaantie|45|39450:59-59:
+Vuorikankaantie|58|19650:41-73:2-8
+Vuorikankaantie|61|51900:87-87:98-126
+Vuorikankaantie|244|92400:23-45:46-58
+Vuorikari|284|23310::20-40
+Vuorikarinkuja|107|46910:1-21:4-10
+Vuorikatu|23|49400:3-15:2-12
+Vuorikatu|26|10900:1-21:4-18
+Vuorikatu|33|00100:1-19:2-22
+Vuorikatu|41|13100:1-25:4-26,13130:27-29:
+Vuorikatu|31|18130:3-21:2-24
+Vuorikatu|62|40630:7-13:4-30
+Vuorikatu|68|87100:1-5:2-4
+Vuorikatu|79|64260:17-73:8-68
+Vuorikatu|106|48100:1-13:2-12
+Vuorikatu|107|45100:1-1:8-10
+Vuorikatu|113|70100:1-35:4-46
+Vuorikatu|122|15100:35-37:,15110:1-31:2-24
+Vuorikatu|156|50100:3-35:2-36
+Vuorikatu|165|35700:1-1:
+Vuorikatu|201|06100:1-17:2-20
+Vuorikatu|217|21280:3-3:
+Vuorikatu|220|26100:1-9:2-14
+Vuorikatu|223|56800:3-11:2-14
+Vuorikatu|225|11130:3-27:2-36
+Vuorikatu|216|10300:3-5:2-6
+Vuorikatu|239|57130::2-6
+Vuorikatu|266|33100:3-3:6-6
+Vuorikatu|274|20700:1-7:4-10
+Vuorikatu|284|23500:1-37:4-34
+Vuorikatu|286|65100:5-11:2-22
+Vuorikatu Vr Rak|79|64260:5-15:
+Vuorikaunokinpiha|248|01150:5-5:4-4
+Vuorikivenkatu|48|55910:3-15:6-6
+Vuorikiventie|304|33480:1-7:2-2
+Vuorikontie|111|17800:17-71:50-86
+Vuorikoskentie|9|58170:43-707:22-644,58175:869-869:640-918
+Vuorikoskentie|45|34150:1-1:,39450:31-513:340-456
+Vuorikuja|11|02330:3-7:4-6
+Vuorikuja|288|01390:1-7:4-8
+Vuorikuja|64|42100:1-9:2-10
+Vuorikuja|91|42800::4-4
+Vuorikuja|107|45810:1-1:10-10
+Vuorikuja|115|61230:15-29:24-24
+Vuorikuja|124|23800:1-5:4-4
+Vuorikuja|137|20660:1-9:
+Vuorikuja|186|39700:3-13:2-2
+Vuorikuja|194|68600:1-5:2-12
+Vuorikuja|196|33960:1-19:2-24
+Vuorikuja|217|21280:1-3:
+Vuorikuja|234|24100:1-3:2-6
+Vuorikuja|260|19740:65-65:20-62
+Vuorikuja|236|38200:5-5:4-4,38250:1-3:8-8
+Vuorikuja|274|20700:1-1:2-2
+Vuorikuja|301|66600:1-5:
+Vuorikuja|306|63700:5-7:4-4
+Vuorikuja|307|44200:1-15:4-6
+Vuorikukantie|11|02330:3-9:2-12
+Vuorikummunpolku|33|00390:1-1:2-8
+Vuorikummuntie|33|00390:1-9:2-20
+Vuorikyläntie|193|72570:55-71:8-96
+Vuorilaaksonpolku|100|67300:1-15:2-8
+Vuorilaaksontie|64|42100:51-173:26-86
+Vuorilaaksontie|107|45700::2-14
+Vuorilaaksontie|213|36600:9-71:40-40
+Vuorilahdenpolku|91|42910::56-72
+Vuorilahdentie|33|00870:1-7:2-2
+Vuorilahdentie|61|51760:1065-1065:,51780::78-78
+Vuorilahdentie|73|43300:1335-1335:,44590:965-1205:930-1204
+Vuorilahdentie|77|43520::22-80
+Vuorilahdentie|91|42930:259-259:224-224
+Vuorilahdentie|110|88900:205-205:,88930:9-9:10-220
+Vuorilahdentie|166|52700:7-37:32-54
+Vuorilahdentie|177|35300:7-13:10-326
+Vuorilahdentie|199|28610:3-21:4-26
+Vuorilahdentie|207|52230:155-455:74-300
+Vuorilahdentie|228|56310:67-75:78-78
+Vuorilahdentie|231|82300:27-335:4-202
+Vuorilahdentie|239|58580:27-33:30-30
+Vuorilahdentie|256|58700:17-17:18-34
+Vuorilahdentie|275|71280::12-100
+Vuorilahdentie|296|44500:561-561:,44580:75-179:84-398,44590:445-961:490-832
+Vuorilahdentie 104|231|82300::
+Vuorilahdentiee|77|43520::34-34
+Vuorilahti|61|51780::
+Vuorilahti|77|43520::
+Vuorilammentie|23|49570:123-123:
+Vuorilammentie|57|79600::42-84
+Vuorilammentie|156|52830::32-32
+Vuorilammentie|191|41900:77-99:64-168
+Vuorilammentie|228|52830::258-310,56800::258-258
+Vuorilammentie|239|58650:145-145:54-54,58680:137-137:
+Vuorilammentie|264|23310::14-24
+Vuorilammintie|198|29630:41-121:42-132
+Vuorilampi|3|63350::
+Vuorilantie|167|21180::84-84,21195:3-93:76-76
+Vuorilantie|224|85900::2-16
+Vuorilantie|264|23310:9-17:14-14
+Vuorilehdonkuja|288|01200:1-3:2-4
+Vuorilehdontie|288|01200:3-3:10-20
+Vuorilehdontie|61|51780:31-65:
+Vuorilinnakkeenpolku|33|00430:1-3:4-4
+Vuorilinnakkeentie|33|00430:1-15:2-22
+Vuorilinnantie|234|25500:1-7:12-12
+Vuoriluodontie|162|23120::72-86
+Vuoriluoto|116|23360::74-200
+Vuorimaantie|58|41770:1-7:2-16
+Vuorimestari|241|60200:1-5:2-10
+Vuorimestarinkatu|140|08200:1-3:2-4
+Vuorimetsäntie|239|57810:71-133:12-134
+Vuorimiehenkatu|33|00140:1-33:2-18,00150:35-35:20-20
+Vuorimiehenkuja|137|21420:1-9:2-4
+Vuorimiehenpuistikko|33|00140::2-8
+Vuorimiehentie|11|02150:1-5:2-2
+Vuorimiehentie|68|88200:5-15:2-10
+Vuorimunkintie|107|45120:3-7:4-12
+Vuorimäenkatu|241|60320:1-11:2-10
+Vuorimäenpolku|91|42800::160-160,42910::4-160
+Vuorimäenraitti|158|42600:135-135:10-120
+Vuorimäentie|3|63350::52-70
+Vuorimäentie|64|41800::94-112,42440:113-113:166-166
+Vuorimäentie|91|42600:5-159:,42700:171-171:,42800:193-193:,42820:171-171:10-196
+Vuorimäentie|161|40950:45-97:34-158
+Vuorimäentie|191|41920:125-125:
+Vuorimäentie|222|73900:11-1307:6-1070
+Vuorimäentie|253|74100:55-55:,74300::44-44,74420:55-153:16-168
+Vuorimäentie|266|34260::4-20
+Vuorimäentie|296|44760:173-173:170-290,44790:7-173:20-62
+Vuorimäentie|306|63700::538-684,63770:19-573:10-684
+Vuorimäki|222|73900::
+Vuorimäki|253|74100::,74420::,74490::
+Vuorimännynkatu|65|04480:1-5:4-6
+Vuorimännyntie|107|45610:1-9:2-14
+Vuorimännyntie|122|15540:1-7:2-4
+Vuorinen|126|73100::,73200::
+Vuorinen|294|74200::,74270::
+Vuorinen Pekka perikunta|237|21590::
+Vuorineuvoksenkatu|48|55610:1-3:
+Vuorineuvoksentie|33|00570::4-8
+Vuoriniemenpolku|113|71150:41-41:2-42
+Vuoriniementie|3|63680:47-69:142-190
+Vuoriniementie|38|89400::12-28
+Vuoriniementie|113|71520::40-40
+Vuoriniementie|117|93700:13-23:6-24
+Vuoriniementie|140|09120:55-93:22-60
+Vuoriniementie|156|50100:7-7:,52110:5-7:8-8
+Vuoriniementie|166|52700:1-65:2-46
+Vuoriniementie|185|59210:5-359:208-358
+Vuoriniementie|207|52200::98-98
+Vuoriniementie|239|58580:41-77:8-294
+Vuoriniementie|256|58700:125-139:134-134
+Vuoriniementie|260|19700:9-125:20-150,19730:9-9:70-70
+Vuoriniementie|262|54960:35-227:52-196
+Vuorinkarta|284|23930:1-1:
+Vuorionmäentie|35|15270:1-13:2-14
+Vuoriontie|99|32800:67-67:48-48,32830:67-97:22-104
+Vuoriontie|115|61270:25-179:94-210
+Vuoriontie|125|07820:31-31:24-24
+Vuoriontie|236|32740::2-2
+Vuoriperäntie|3|63700:17-17:
+Vuoriperäntie|306|63700:53-139:48-184,63770:81-261:80-284
+Vuoripirtintie|11|02330:5-11:2-6
+Vuoripojankatu|122|15210:3-35:8-40
+Vuoripolku|31|18300:5-13:2-28
+Vuoripolku|50|10210:5-27:4-20
+Vuoripolku|64|42100:1-5:4-4
+Vuoripolku|91|42700:3-3:2-4
+Vuoripolku|106|48720::2-4
+Vuoripolku|107|45810:5-5:
+Vuoripolku|108|64100:35-35:,64460::28-28
+Vuoripolku|113|70870:5-5:4-4
+Vuoripolku|130|41400:1-3:4-6
+Vuoripolku|161|40950:1-3:4-4
+Vuoripolku|167|21100:1-3:2-4
+Vuoripolku|301|66600:3-3:
+Vuoripoluntie|152|21250:29-29:6-22
+Vuoripurontie|113|73320:83-91:20-270
+Vuoripääntie|166|52700::54-146
+Vuoripöllönkatu|106|48100:1-1:2-4
+Vuorirannantie|192|77580:71-71:40-40
+Vuoriranta|148|54590:53-77:80-80
+Vuorisaari|106|48100:93-675:106-722
+Vuorisaari|218|58830::
+Vuorisaari|239|58580:1-1:
+Vuorisaari|260|19740::2-48
+Vuorisaari|267|72220::
+Vuorisaari|291|72330::
+Vuorisaari, Pieni-Tipasjärvi|254|88600::
+Vuorisaari/Pylkönniemi|239|58140:1-1:2-2
+Vuorisalon Erakonsaari|113|71330:1-1:
+Vuorisalon Hautosaari|113|71330::52-200
+Vuorisalon Hoikkasalo|113|71310::160-160,71330::20-284
+Vuorisalon Korppi|113|71330:1-1:
+Vuorisalon Lokkisaari|113|71330:1-1:
+Vuorisalon Matelit|113|70840::10-30
+Vuorisalon Mäkisalo|113|70840::192-218
+Vuorisalon Patterisaari|113|71330::28-28
+Vuorisalon Pieni-Metso|113|71330:1-1:
+Vuorisalon Pönttösaari|113|71330:1-1:
+Vuorisalon Ristiluoto|113|71330:1-1:
+Vuorisalon Soukonsaari|113|71330:1-1:
+Vuorisalon Tuohisaari|113|71330:1-1:
+Vuorisalon saari|71|51200::470-470
+Vuorisalonhovi|113|71360:49-49:30-62
+Vuorisalonsaari (Puula)|71|51200:349-355:214-894
+Vuorisalontie|113|71360:515-515:90-580
+Vuorisalontie|199|28560:21-43:2-2
+Vuorisalontie|234|25390:29-47:34-84
+Vuorisalontie|243|29810:33-33:
+Vuorisalontie|260|19700::36-190,19740:283-283:22-290,19950::184-190
+Vuorisarantie|46|60720:1-11:2-16
+Vuorisen Monttu|126|73200::
+Vuorisenjärvi|148|54530::
+Vuorisenkatu|23|49400:1-5:2-10
+Vuorisenkatu|122|15950:1-5:4-4
+Vuorisenlahdentie|228|56410:51-123:36-36
+Vuorisenlammintie|155|49720:99-99:
+Vuorisenpolku|228|56410:25-47:
+Vuorisenpääntie|126|73200:537-537:
+Vuorisentie|32|79700::6-10
+Vuorisentie|39|05830:5-9:4-10
+Vuorisentie|99|32860::48-48
+Vuorisentie|107|46430:7-545:234-550
+Vuorisentie|115|66300::2-4
+Vuorisentie|123|66470::32-56
+Vuorisentie|126|73100:563-563:,73200:1-1029:10-1020
+Vuorisentie|128|54410:3-227:44-226
+Vuorisentie|134|71460:11-305:38-298
+Vuorisentie|278|29340:25-125:120-120
+Vuorisentie|284|23450::8-34
+Vuorisentie|286|66500:7-9:8-8
+Vuorisiintie|223|56610:157-157:
+Vuorisjoentie|275|71200:149-275:
+Vuorisjärventie|64|42100:313-541:356-596
+Vuorisjärventie|91|35820::18-18,42700:87-411:
+Vuorisjärvi|64|42100::
+Vuorissalo|64|42100::2-328
+Vuoristentie|294|74200:11-383:56-394
+Vuoristo|130|41310::
+Vuoristontie|70|36340:9-9:10-48
+Vuoristontie|220|26950:11-15:12-36
+Vuoristontie|269|64700:65-65:,64760:49-65:40-122,64770:185-185:198-216
+Vuoristotie|80|61940:7-25:
+Vuoristotie|162|23140:5-7:
+Vuoristotie|204|07560:1-9:2-14
+Vuoristotie|290|23260:11-17:4-14
+Vuoritie|3|63600:19-21:22-22
+Vuoritie|0|37800::2-2
+Vuoritie|11|02330:5-15:8-16
+Vuoritie|23|49510:11-13:14-20
+Vuoritie|30|12310:1-17:4-10
+Vuoritie|288|01390:1-23:2-16
+Vuoritie|65|04400:3-27:2-32
+Vuoritie|72|38770:5-31:
+Vuoritie|91|42800::2-10
+Vuoritie|94|02880:3-9:2-8
+Vuoritie|102|44300:1-3:4-6
+Vuoritie|107|46900:1-21:4-44
+Vuoritie|108|64300::2-4
+Vuoritie|115|61760:147-203:2-150
+Vuoritie|130|41310:1-5:4-8
+Vuoritie|136|81700:11-25:
+Vuoritie|139|83150:15-15:,83160:3-33:18-24
+Vuoritie|140|03850:1-7:
+Vuoritie|184|21600:1-21:2-20
+Vuoritie|152|21250::2-10
+Vuoritie|175|16260::26-44
+Vuoritie|181|17610::26-30
+Vuoritie|186|39700:9-59:30-60
+Vuoritie|191|41900:7-17:4-14
+Vuoritie|195|44800:1-1:
+Vuoritie|214|21890:7-43:28-38
+Vuoritie|201|06750:3-9:2-10
+Vuoritie|217|20320:5-5:
+Vuoritie|241|60200:1-147:8-8
+Vuoritie|260|19740:31-75:
+Vuoritie|236|38200:21-29:18-18,38250:11-29:10-20
+Vuoritie|266|33610:1-19:4-30
+Vuoritie|279|31760:3-7:2-16
+Vuoritie|292|37380:41-287:16-28
+Vuoritie|295|03400:3-3:2-6
+Vuoritie|299|34800:1-23:2-22
+Vuoritie|301|66600:1-17:
+Vuoritie|304|34300:1-9:2-10
+Vuoritievantie|10|99340::
+Vuoritontunkuja|11|02200::4-6
+Vuoritontuntie|11|02200:1-3:2-22
+Vuoritsalo|62|40820:1-909:50-960
+Vuorityömiehenkatu|274|20810:1-11:4-10
+Vuorivaara|258|89600::
+Vuorivaarantie|254|88600::2-10
+Vuorivaarantie|258|89600:7-9:
+Vuoriviita|241|60150:7-11:8-20,60200::18-18
+Vuorivillantie|128|53500::16-20,53650::2-2
+Vuorkaojantie|101|95800::4-4,95860::8-8
+Vuorlahdentie|62|41450:57-123:126-128
+Vuorlahdentie|130|41340:185-185:,41450:185-185:
+Vuorlahdentie rak 2|130|41450:75-75:
+Vuormanmutka|227|96900:1-3:2-12
+Vuormantie|203|93140:31-439:56-76
+Vuormuntie|253|74300:33-33:52-100
+Vuornos|42|91140::
+Vuornoskankaantie|179|91200:1215-1233:940-1228
+Vuornosojantie|42|91140:25-75:2-22
+Vuornosperä|42|91140::
+Vuornosvarrentie|42|91140:39-87:12-96
+Vuorokkaantie|68|88200:35-35:16-164
+Vuoromyllynkatu|241|60220::2-4
+Vuorosuontie|31|18100:3-13:2-16
+Vuorsa|49|99830:1-5:4-6
+Vuorsaari|262|54960:77-77:54-54
+Vuorsamonseläntie|227|97280:5-49:,97290:5-49:
+Vuorsamontie|227|97280:1-13:,97290:11-27:44-74
+Vuorsopolku|96|99135::12-12
+Vuorsotie|96|99130:1-5:2-6
+Vuorsyväntie|34|52550:61-133:46-168
+Vuorsyväntie 165b Sätkysaari|34|52550::
+Vuorsyväntie 165c Sätkysaari|34|52550::
+Vuorsyväntie 166 Vuorisyvänsaari|34|52550::
+Vuorsyväntie 167 Pieni-Seilo|34|52550::
+Vuorsyväntie 93a Sätkysaari|34|52550::
+Vuorsyväntie 93b Sätkysaari|34|52550::
+Vuorsyväntie 93b sät|34|52550::
+Vuorte|264|23310::
+Vuortentie|241|60510:1-1:
+Vuortentie|264|23310::2-158
+Vuortlahdentie|262|53850::16-206
+Vuorttontie|284|23450:9-181:34-178
+Vuoruusentie|123|66450:5-5:
+Vuosaaren metrosilta|33|00980::
+Vuosaaren satamatie|33|00980:1-1:
+Vuosaarenpolku|273|95450::4-4
+Vuosaarentie|33|00980:1-11:2-12
+Vuosaaret|134|79100:1-1:
+Vuosalmentie|41|14500::40-54
+Vuosalmentie|228|56330:263-263:92-312
+Vuosalmi|139|83160::
+Vuosalmi|228|56140::
+Vuosalo|134|78480::100-600,79100::2-670
+Vuosamontie|86|98710:79-109:10-140
+Vuosamontie|233|98600:3-5:,98710:1-7:4-4
+Vuosangantie|110|88730:901-1945:966-1370,88740:967-967:,88900:135-223:1918-1918
+Vuosanganvaarantie|110|88730:53-211:46-188
+Vuoseljän metsäautotie|250|99530::
+Vuoseljän metsäautotie Vuovaar|250|99530::
+Vuosikuja|11|02200:3-3:2-4
+Vuosioja|42|91140::,91150::
+Vuosiojantie|42|91140:85-211:86-212,91150:75-351:100-450
+Vuosiontie|212|27320:9-33:54-82
+Vuosjoentie|232|43100:59-97:56-56
+Vuosjärven Korpisaari|296|44500:157-157:,44590:235-299:102-366
+Vuosjärventie|81|62200::78-78
+Vuoska|202|97965:7-11:2-2
+Vuoskoskentie|81|62310:15-15:12-14
+Vuoskoski|73|43300::,43390::,44580::
+Vuoskoski Kotikolo|73|44590::
+Vuoskujärventie|227|97615:395-395:,97620:567-883:266-944
+Vuoskujärvi|227|97620::
+Vuoskunkuja|302|95620:3-17:6-16
+Vuoskunpolku|227|97615::10-10,97620::10-14
+Vuoskuntie|227|97620::
+Vuoskuntie|189|97335:19-23:18-20
+Vuosnainen|116|23360::
+Vuosnaistentie|116|23360:135-621:60-616
+Vuosnanmännikkö|233|98900:3-5:
+Vuosnevantie|81|62300:33-103:58-58
+Vuospalantie|185|59130:127-127:16-128
+Vuossaarentie|128|54300:113-113:110-110
+Vuossaari|156|50600:1-1:,51600:35-55:
+Vuosseimentie|12|27400:13-51:16-70
+Vuosselijoentie|117|93830::6-6
+Vuosselinrinne|117|93830:1-23:2-28
+Vuosselintie|117|93830:11-95:8-96
+Vuostimajärvi|49|99800::
+Vuostimo|86|98360::
+Vuostimojärventie|86|98360:5-59:22-46,98530::46-46
+Vuostimojärvi|49|99800::
+Vuostimojärvi|86|98360::
+Vuostimosaari|86|98360:1-1:2-6
+Vuostimosalmentie|86|98360::24-44
+Vuostojoki|10|99410:51-51:18-18
+Vuostumajärvi|49|99800::
+Vuotakuja|11|02780:1-11:8-10
+Vuotakuja|142|12600:1-7:
+Vuotamankuja|217|21120:1-11:
+Vuotamantie|217|21120:1-17:2-34
+Vuotavanpolku|164|04600::72-80
+Vuotavanrannantie|167|21140:7-7:12-24
+Vuotavantie|164|04600:1-697:14-568
+Vuotavantie|176|32500:17-361:16-372
+Vuoteenkoskentie|28|19600:11-11:8-20
+Vuoteenkoskentie|200|07150:91-105:
+Vuoteenkoski|200|07150::
+Vuoti|244|92400::
+Vuoti Leevi|209|86170::
+Vuotie|33|00980:7-45:4-4,00990:47-61:
+Vuotikankuja|21|90480:51-51:8-60
+Vuotilankuja|138|91900:1-5:2-6
+Vuotilantie|138|91900:7-7:2-6
+Vuotilantie|209|86100:3-7:4-6
+Vuotilantie|214|21900:35-97:42-46,27820:35-35:
+Vuotilantie|225|11710:33-55:
+Vuotilantie|261|27800:23-29:
+Vuotinainen|76|03600::
+Vuotinainen|140|03850::
+Vuotinaistentie|76|03600:5-619:24-712
+Vuotinperäntie|153|86240::140-200
+Vuotinperäntie|209|86160:109-109:64-88,86240:59-77:34-204
+Vuotintie|153|86240:9-9:
+Vuotintie|209|86240::58-58
+Vuotintie|273|95420:19-59:32-62
+Vuotjärven Iso-Karkeinen|113|73500::524-1070
+Vuotjärven Iso-Kokko|113|73770::22-22
+Vuotjärven Kalmonsaari|113|73500::2-2
+Vuotjärven Kapeasalmi|113|73500:1-1:
+Vuotjärven Keskisaari|113|73500::42-42
+Vuotjärven Ketunhäntä|113|73500:1-1:
+Vuotjärven Kinnunsaari|113|73320::24-50
+Vuotjärven Koivusaari|113|73710:1-1:
+Vuotjärven Kuronen|113|73770::116-116
+Vuotjärven Kuvajansaari|113|73320:431-435:134-368
+Vuotjärven Lamposaari|113|73320::182-182
+Vuotjärven Lemetti|113|73320:1-1:,73500:1-1:
+Vuotjärven Lierisaari|113|73710::56-56
+Vuotjärven Majasaari|113|73500::6-6
+Vuotjärven Murtosaari|113|73710::2-68
+Vuotjärven Noponlinna|113|73320:1-1:
+Vuotjärven Näppälänsaari|113|73710::20-20
+Vuotjärven Ollinsaari|113|73500::20-20
+Vuotjärven Pajukannansaari|113|73500::14-14
+Vuotjärven Palosaari|113|73500::28-28
+Vuotjärven Petäjäsaari|113|73320::200-200
+Vuotjärven Pieni-Karkeinen|113|73500::28-28
+Vuotjärven Pieni-Kokko|113|73770::16-16
+Vuotjärven Pieni-Myhkyri|113|73710:1-1:
+Vuotjärven Pyykkisaari|113|73710:1-1:
+Vuotjärven Pärnäsaari|113|73500::12-56
+Vuotjärven Repale|113|73500:1-1:
+Vuotjärven Reunasaari|113|73500::82-110
+Vuotjärven Ristisaari|113|73500::122-226
+Vuotjärven Särkiluoto|113|73710::40-40
+Vuotjärven Tahvonsaari|113|73500:1-1:
+Vuotjärven Teerisaari|113|73710:1-1:
+Vuotjärven Tökrönluoto|113|73500::26-26
+Vuotjärven Viinasaari|113|73500::26-26
+Vuotjärven Virtasaari|113|73320::22-22
+Vuotjärven Vuohisaari|113|73710::2-34
+Vuotjärventie|113|73300:267-267:774-774,73320:773-889:704-904,73460:635-635:,73500:25-685:64-466
+Vuotjärvi|113|73300::
+Vuotkunmutkantie|188|98500::,98530:7-27:2-20
+Vuotlahdentie|113|73300::120-120,73500::68-134
+Vuotniementie|262|54960::
+Vuotoksentie|188|98500::10-2276
+Vuotonnokantie|68|88270:79-101:62-90
+Vuotontie|68|88270:311-311:106-338
+Vuotostie|250|99600:1-17:2-10
+Vuotsa|47|81280::
+Vuotsanmäentie|47|81420::4-4
+Vuotsantie|47|81280:25-25:
+Vuotsipalo Orakylä|250|99600::
+Vuottojoentie|68|88200::30-196
+Vuottolahdentie|68|88200:897-1357:1084-1316,88270:77-1243:58-882
+Vuottoniementie|179|91300:11-11:10-10
+Vuottoraippa|227|96440:1-13:4-12
+Vuottorannantie|179|91300:51-57:54-54
+Vuotturaipantie|10|99400::2-6
+Vuotturaippa|188|98530:1-9:4-12
+Vuotturaippa|250|99600:21-53:8-24
+Vuotungintie|117|93600:21-97:12-32,93800:19-341:18-342
+Vuotunkijärventie|117|93800:17-21:2-2
+Vuovaarantie 696 vuo|250|99530::
+Vuáskutupeluoddâ|49|99860::48-48

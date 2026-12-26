@@ -1,0 +1,96 @@
+Tvaröntie|100|68550::78-814
+Tvarövägen|100|68550::78-814
+Tveggskär|132|22610::
+Tverinkatu|41|13500:1-3:2-4
+Tveskiftsholm|184|21720::
+Tvetholmen|88|25830::
+Tvh|304|34300::
+Tvietörsvägen|7|22920:5-9:40-40
+Tvihjälp|11|02380::
+Tvijälp|11|02160::,02380::16-16
+Tvillingarnas väg|33|00740:1-5:2-6
+Tvillingbergsvägen|94|02400:1-23:4-20
+Tvillinggränden|94|02400:1-3:
+Tvillinggränden|216|10420:3-3:2-10
+Tvillingsbacken|94|02400:1-11:2-24
+Tvillingsbergsvägen|94|02400:7-11:6-6
+Tvillingsgränden|94|02400:5-5:
+Tvillingsstensvägen|11|02760:1-49:4-50
+Tvillingsören|248|01120:1-1:
+Tvillingvägen|56|22130::10-10
+Tvisvedsvägen|33|00390:7-21:8-28
+Tvisäcken|216|10710::
+Tvl|5|07510::
+Tvl|10|99490::
+Tvl|49|99830::
+Tvl|203|93270::
+Tvl|227|97340::
+Tvl|216|10360::
+Tvl Kaamanen|49|99910::
+Tvl Kanavatoimisto|32|79810::
+Tvl Konesuoja|96|99100::
+Tvl Koskenranta|49|99910::
+Tvl Mustio|216|10360::
+Tvl Ors|50|10270::
+Tvl Rak 202|250|99600::
+Tvl Svartå|216|10360::
+Tvl Tiemestarin Asunto Rak|281|99980:106681-106681:
+Tvl Varasto|96|99100::
+Tvl-Lossitupa|96|99150::
+Tvl-N Tukikohta|281|99980::
+Tvl-N Varasto Rak|281|99980:905681-905681:
+Tvln Sivutukikohta|281|99950::
+Tväggskär|132|22610::
+Tvära|50|10160::
+Tvära Bergkulla|50|10160::
+Tvärabrontie|50|10140::20-132
+Tvärabrovägen|50|10140::20-132
+Tvärantie|50|10160:155-155:92-208
+Tväravägen|50|10160:155-155:92-208
+Tvärfingersgränden|286|66510:1-1:2-4
+Tvärgatan|100|67100:1-1:2-8
+Tvärgatan|187|68870:1-23:2-10
+Tvärgatan|283|66900:3-7:4-10
+Tvärgatan|301|66600::134-134
+Tvärgränd|88|25860:1-1:2-4
+Tvärgränd|150|22100:1-1:2-6
+Tvärgränd|187|68800:1-1:
+Tvärgränden|286|65100:1-7:4-6
+Tvärhandsgränden|286|66510:3-3:2-4
+Tvärminne|26|10820::,10900:401-465:330-370,10960::
+Tvärminne 100 Svanvik|26|10900::
+Tvärminne Box|26|10900:205-205:
+Tvärminne Lokero|26|10900:205-205:
+Tvärminne Pb|26|10900:431-431:210-250
+Tvärminne Pl|26|10900:431-431:210-250
+Tvärminne Sandmo|26|10900::
+Tvärminne Sjöbjörkskär|26|10900::
+Tvärminne Storlandet|26|10900::
+Tvärminne Svanvik|26|10900::100-100
+Tvärminne Zoologiska station|26|10900::
+Tvärminnegatan|26|10900::30-30,10960:11-45:14-38
+Tvärminnen Eläinteiteellinen asema|26|10900::
+Tvärminnen Eläintieteellinen asema|26|10900::
+Tvärminnenkatu|26|10900::30-30,10960:11-45:14-38
+Tvärminnentie|26|10900:395-411:42-722
+Tvärminnevägen|26|10900:395-411:42-722
+Tvärskogen|11|02300:1-1:4-8
+Tvärstigen|140|08150:3-5:2-4
+Tvärvägen|109|68700:1-1:2-2
+Tvärvägen|88|25870:3-17:4-18
+Tvärvägen|149|66140:51-51:10-10
+Tvärvägen|160|66530::2-4
+Tvärvägen|163|07600:1-1:2-2
+Tvärvägen|201|06100:1-5:4-8
+Tvärvägen|216|10620:1-11:4-14,10660::10-10
+Tvärvägen|301|66600:23-121:82-82
+Tväråntie|216|10420:1-115:14-232
+Tväråvägen|216|10420:1-115:14-232
+Tvättbjörnsvägen|201|06750:1-15:6-10
+Tvättstugavägen|88|25900::4-10
+Tvåan|11|02820:3-13:4-14
+Tvåklobbören|286|65280::
+Tvåknopsvägen|286|65410::16-46
+Tvåspannet|201|06100:1-13:2-10
+Tvåspannsgränden|33|00410::2-6
+Tvåspannsvägen|33|00410::2-12

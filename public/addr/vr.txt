@@ -1,0 +1,33 @@
+Vr Asema-Alue|225|11130::
+Vr Asetinlaite I|107|45200::
+Vr Asuinrak|25|41490:3521-3521:
+Vr Autotalli|199|28130::
+Vr Kaukolan Vaihdekoppi|107|45200::
+Vr N Ratapiha Vaihdemiesten Esimiesten Huone|107|45120::
+Vr N Rautatiealue|100|67100::
+Vr Rak|29|13720:17-17:
+Vr Rak|54|81200:15-15:
+Vr Rak|170|37100::20-20
+Vr Rata-Alueen Tsto|100|67100::
+Vr Tavara-As|199|28130::
+Vr Tavara-Aukio|225|11130::
+Vr Valkama Vaihdekoppi|107|45200::
+Vr n Rak|185|59100::
+Vr-Asema-Alue|246|71800::
+Vr-Kolarin asema|101|95900::
+Vrakholm|216|10600::
+Vrakholmen|33|00570::
+Vrakholmen|216|10600::
+Vranggrundet|18|22340::
+Vrangövägen|94|02480:7-17:2-8
+Vreta|88|25700::,25710::
+Vretantie|88|25700:1-63:2-54,25710:29-59:34-70
+Vretavägen|88|25700:1-63:2-54,25710:29-59:34-70
+Vrn Rak|170|37100:19-19:
+Vrn Rakennus|27|29200::
+Vrn Rautatiealue|47|82900::
+Vrn Talo|54|80200:69-69:60-66
+Vrn Vahtitupa Nokka|94|02440::
+Vrsk Rak Nro|107|45410:23-23:,46140::4-4
+Vräkinkatu|274|20900:1-23:2-18
+Vråkvägen|56|22150:7-11:4-12

@@ -1,0 +1,23 @@
+Ymmerstabacken|11|02750:3-11:2-26
+Ymmerstabranten|11|02750:3-15:2-4
+Ymmerstanmäki|11|02750:3-11:2-26
+Ymmerstanportti|11|02750:3-9:4-14
+Ymmerstanrinne|11|02750:3-15:2-4
+Ymmerstaporten|11|02750:3-9:4-14
+Ymmyrkäisenkuja|42|91100:37-41:
+Ymmyrkäisentie|42|91100:69-69:30-70
+Ymmyrkäisentie|69|85100:7-13:4-16
+Ymmyrkäisentie|179|90580:1-15:2-10
+Ymmyrsuonkatu|274|20400:3-11:2-18
+Ymmyräiskankaantie|74|69170:209-209:
+Ymmyräiskuruntie|69|85100::14-100
+Ympyriäinenmaa|220|26410::26-254
+Ympyriäisen Leppäkari|220|26410::22-46
+Ympyriäisenrinne|266|34260:5-7:54-54
+Ympyrätie|143|07920:1-19:2-38
+Ympyrätie|238|54800:3-19:2-18
+Ympyrätie|286|65230:1-33:2-28
+Ympäristöosasto pl 3|286|65100::
+Ympäristöpolku|139|80400:3-9:
+Ympäristötie|88|25830:9-27:92-92
+Ympärsjärventie|234|25500:21-123:124-124

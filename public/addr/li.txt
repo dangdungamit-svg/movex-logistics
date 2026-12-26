@@ -1,0 +1,3405 @@
+LIETTEENTIE|103|81160:3-3:
+LIIMATANTIE|268|95300:7-7:
+LIisanvaara|148|54500::114-114
+LIntukkatie|247|95210:3-3:
+LIntulantie|115|61270::262-262
+LIntulantie|148|54500::204-204
+Liaistensalmentie|134|79160:141-225:106-106
+Liakan Nuorisotalo|273|95420::
+Liakanpolku|188|98500:3-3:
+Liakantie|273|95460:21-491:26-484
+Liakapolku|188|98500:3-5:
+Liakka|273|95420::
+Lianniementie|203|93390::106-120
+Lianniementie|239|58520:71-105:
+Liansaari|144|19910::
+Liantorpantie|157|91670:19-19:
+Liaskarin saari|13|27150:1-1:
+Liastensaari|134|79160::4-220
+Liattulankuja|62|40520:3-5:2-6
+Libeckinkatu|100|67200:1-59:2-60
+Libecksgatan|100|67200:1-59:2-60
+Libersticksgränden|288|01400:1-7:2-14
+Libikinraitti|109|68500:9-15:18-18
+Libiktåge|109|68500:9-15:18-18
+Libyvägen|235|22430:11-73:14-64
+Lid-Söråkersvägen|174|66295:1-101:12-150
+Lidbacken|11|02760:1-1:
+Lidbergsgatan|216|10300::6-6
+Lidbäcktåget|174|64610:7-61:2-66
+Liden|33|00630:3-7:2-8
+Liden|50|10120:5-5:8-30
+Liden|108|64140::
+Liden|174|64530::
+Lidenintie|108|64140:35-985:2-1034,64370:1045-1045:854-854
+Lidenintie Åback|108|64140::
+Lidgärdsvägen|286|65410:3-37:2-38
+Lidkroksvägen|235|22430:11-11:6-26
+Lidmalmsstigen|33|00730::6-6,00740::2-2
+Lidmalmsvägen|33|00740:1-7:4-14
+Lidmansvägen|149|66240:39-77:
+Lidslentie|100|67400:9-31:2-24
+Lidslevägen|100|67400:9-31:2-24
+Lidtåget|174|64220:9-89:32-62
+Lidvägen|108|64140:35-985:2-1034,64370:1045-1045:854-854
+Lidvägen|174|64530:7-7:12-12
+Lidvägen|216|10600:1-1:
+Lidvägen|274|20960:9-51:10-52
+Liedeksentie|22|69510:9-131:48-140
+Liedeksimintie|236|38220:11-43:20-140
+Liedenpohjantie|299|34800:19-575:396-916,34930:1081-1511:808-1596
+Liedonkatu|266|33580:1-5:2-4
+Liedonojantie|234|25260:11-55:30-46
+Liedonperäntie|6|21370:259-259:
+Liedonperäntie|137|21430:7-437:4-436,21450:455-1267:470-1262
+Liedonrannantie|88|25730:51-51:140-176
+Liedontie|39|05460:1-7:2-6
+Liedontie|66|21420:235-235:,21500:53-133:58-128
+Liedontie|137|21420::202-204
+Liedontie|164|04600:3-45:2-44
+Liedontie|287|37600:29-181:46-200
+Liehugränden|163|07600:9-91:
+Liehujärventie|111|17930::88-88
+Liehukuja|163|07600:9-97:92-92
+Liehun Metsätie|111|17930::102-116
+Liehunkulmantie|111|17930:23-65:40-68
+Liehuntie|0|37800:1-5:2-20
+Liehuntie|70|36880:55-287:14-242
+Liehuntie|111|17930:443-443:,36880::380-380
+Liehuntie|177|17930:831-915:652-918
+Liehuntie|279|31830:21-207:166-244
+Liehupolku|163|07600:1-13:14-14
+Liehustigen|163|07600:1-13:14-14
+Liehuvantie|156|52100:7-45:32-46
+Liejankivaara|10|99440::
+Lieju|97|74700::
+Liejuntie|259|77600:75-75:4-44
+Liekakatu|122|15680:3-3:2-4
+Liekakatu|274|20380:1-7:2-4
+Liekakuja|234|24800:1-7:2-8
+Liekinvaarantie|110|88930:499-1593:510-1602,88940:537-537:
+Liekki|33|00810:1-1:2-2
+Liekkiinojantie|185|56800:57-175:
+Liekkikuja|286|65300:1-33:2-10
+Liekkitie|136|81700:1-9:2-6
+Lieko|62|40530:1-5:4-6
+Liekokatu|48|55510::2-14
+Liekokatu|66|21620:1-5:2-6
+Liekokatu|72|38700:1-3:2-6
+Liekokatu|122|15230:1-9:2-8
+Liekokatu|170|37150:1-1:2-4
+Liekokuja|4|17200:3-3:4-6
+Liekokuja|19|85800::2-6
+Liekokuja|288|01300:3-7:2-6
+Liekokuja|113|70870:1-1:
+Liekokuja|248|01150:3-9:4-8
+Liekokuja|254|88610:1-7:8-8
+Liekokuja|295|03100:3-5:4-6
+Liekokylä|203|93190::
+Liekokyläntie|203|93190:11-977:18-1072
+Liekolankatu|236|38200:1-15:4-12
+Liekonen|29|14530::
+Liekonkuja|276|04300:5-9:6-14
+Liekopalo|159|99360::
+Liekopiha|11|02920:3-5:2-4
+Liekopolku|0|37800:3-7:4-14
+Liekopolku|33|00730:1-1:
+Liekorinne|11|02920:3-5:2-6
+Liekorinne|86|98530::16-16
+Liekosaari 105 Liekovesi|236|38200::
+Liekosaari 111 Liekovesi|236|38200::
+Liekosaari 115 Liekovesi|236|38200::
+Liekosaari 121 Liekovesi|236|38200::
+Liekosaari 145 Liekovesi|236|38200::
+Liekosaari 151 Liekovesi|236|38200::
+Liekosaari 155 Liekovesi|236|38200::
+Liekosaari 161 Liekovesi|236|38200::
+Liekosaari 165 Liekovesi|236|38200::
+Liekosaari 87 Liekovesi|236|38200::
+Liekosillantie|287|37740:7-147:8-180
+Liekotie|288|01300:1-7:2-14
+Liekotie|66|21500:1-13:4-10
+Liekotie|84|72600:1-1:
+Liekotie|107|45200:1-13:2-14
+Liekotie|137|21450:1-9:4-8
+Liekotie|140|03850::4-4
+Liekotie|179|91300:1-5:2-20
+Liekotie|211|92930:3-3:2-4
+Liekotie|241|60510:1-3:2-6
+Liekotie|280|91660::44-78
+Lieksan Satama|136|81700::
+Lieksantie|54|81290:111-809:110-400,81295:591-809:570-574
+Lieksantie|65|04410:9-17:
+Lieksantie|103|81220:71-99:34-112
+Lieksantie|110|88900:3-2793:194-3106
+Lieksantie|172|75500:3-207:16-212,75990::174-174
+Lieksanvaarantie|136|81860:9-9:2-14
+Lieksentie|42|91100:3-13:2-12
+Lielahden rantatie|184|21630:17-47:26-82
+Lielahdenkatu|266|33400:15-15:2-8,33410:27-45:40-44
+Lielahdentie|29|13880:29-73:10-72
+Lielahdentie|33|00200:1-9:2-16
+Lielahdentie|45|39430::86-86
+Lielahdentie|92|39820:1-7:2-8
+Lielahdentie|184|21600:373-373:244-244,21610:3-235:2-244,21630:31-383:220-398
+Lielahdentie|236|38140:5-279:22-230,38200::230-230
+Lielax strandväg|184|21630:17-47:26-82
+Lielaxvägen|184|21600:373-373:244-244,21610:3-235:2-244,21630:31-383:220-398
+Liemolantie|199|28560:9-55:2-70
+Lieniementie|111|17800:19-67:56-56,17870:19-69:56-56,35270:19-19:
+Lieninniementie|166|52700:33-83:70-70
+Lieniöntie|249|02570::80-80
+Lienperäntie|91|42910:365-673:244-410
+Liepalantie|47|81450:19-23:6-20
+Liepantie|258|89440:1-9:2-6
+Liepaslahdentie|58|19650:7-7:30-32
+Liepaslahti|58|19650::
+Liepeeläntie|97|74700:41-49:130-180
+Liepeen pappila|203|93100:1-1:2-2
+Liepeentie|91|42800::4-6
+Liepeentie|111|17930:13-17:
+Liepeentie|130|41400:1-607:2-786,41490::788-788
+Liepeentie|203|93100:1-5:2-10
+Liepimä|159|99300::
+Liepimä Paloniemi|159|99300::
+Liepimä Roin Puh Piiri|159|99300::
+Liepimäjärventie|159|99300:11-61:4-50
+Liepimäjärvi|159|99300::510-510
+Liepimän Aut Keskus|159|99300::
+Lieppiahontie|258|89600:1-11:10-10
+Lierantie|35|15700:63-161:38-244
+Lierinkuja|107|45720:1-7:
+Lierintie|107|45720:1-11:2-10
+Lierosaarentie|156|51670:125-125:150-234
+Lieruntie|241|61650:17-17:260-260
+Liesharjunkatu|128|53850:1-11:2-8
+Liesienvuorentie|262|53850:29-51:
+Liesihaara|292|37370:19-25:24-24
+Liesijoentie|233|98960::60-60
+Liesijoentie|240|98830:1289-1289:
+Liesijärven ranta-alue|186|39700::
+Liesijärvenhaara|304|34300:59-59:,34510::24-58
+Liesijärvenkuja|304|34510:13-15:2-68
+Liesijärventie|304|34510:141-283:42-456
+Liesijärvi|186|39700::
+Liesikatu|286|65320:3-5:2-8
+Liesikuja|288|01600:1-7:4-10
+Liesimäentie|229|34300:25-25:,35300:185-215:
+Liesintie|64|35530:105-105:
+Liesintie|250|99600:33-71:
+Liesipolku|33|00630:1-7:2-8
+Liesitarha|274|20380:1-7:2-8
+Liesitie|90|04200:1-13:2-8
+Liesitie|220|27230:3-11:2-8
+Liesitori|288|01600:1-1:
+Liesivuorentie|41|14680::24-24
+Liesiöntie|207|52200:5-99:
+Liesjoentie|113|71670::16-62
+Liesjoentie|304|39410::42-42
+Liesjoki|267|71640::
+Liesjärventie|12|27600:269-269:94-272
+Liesjärventie|64|35820:11-329:44-202,42100::190-190
+Liesjärventie|113|71650:405-405:,71670:75-471:30-570,71680:581-581:
+Liesjärventie|124|23800:327-327:286-428,27600:327-465:286-456
+Liesjärventie|140|03600:27-157:100-158
+Liesjärventie|186|39700:175-365:
+Liesjärventie|265|31300::718-718,31340:13-1073:4-606,31350:527-1349:456-1378,31750::458-458
+Liesjärventie|306|63700:5-627:54-304
+Liesjärvi|12|27600::
+Liesjärvi|91|42700::
+Liesjärvi|140|03850::
+Liesjärvi|265|31230::
+Liesjärvi Piippukorpi|267|71640::
+Lieskakatu|122|15320:1-3:2-4
+Lieskalliontie|181|17630:19-19:32-48
+Lieskankaantie|3|63610:177-187:,63680::54-54
+Lieskankaantie|179|90910:17-17:14-14
+Lieskantie|70|36810:107-123:100-122
+Lieskari|212|27340::
+Lieskatie|241|60510:1-9:2-2
+Lieskoskentie|267|71640::30-30
+Lieslahdentie|131|54850:29-87:10-36
+Liesluodonkallio|284|23930:53-77:
+Liesluodonpolku|284|23930:13-27:20-20
+Liesluodontie|284|23930:83-155:106-162
+Liesmäentie|12|27600::112-112
+Liesmäentie|35|16500:45-45:42-46
+Liesniementie|119|16600:1-75:2-74
+Liesniementie|237|21570:11-11:50-50
+Liesniemi|237|21570::
+Lieso|41|16900::
+Lieso Soimanpohja|41|17610::
+Liesojantie|42|91100:7-51:8-56
+Liesonkylä|41|16900::
+Liesontie|41|16900:205-593:10-594
+Liessaarenkatu|140|08100:1-3:2-2
+Liessaari|140|08100::,08700::
+Liessaari|213|36640::,37600::
+Liessaarigatan|140|08100:1-3:2-2
+Liestyntie|113|73300:25-65:20-58
+Liesulammentie|57|79620:37-37:
+Liesuniementie|130|41325:137-137:
+Liesunlammentie|57|77460::144-144,79620:37-37:52-162
+Liesunniementie|130|41325::12-190,41370:77-139:72-190
+Liesunniementie 16 Humalasaari|130|41340::
+Liesunniemi|130|41325::,41370::
+Lietekuja|254|88610:1-3:2-2
+Lietekylä Syväjoki|38|89400::
+Lietekyläntie|38|89400:25-195:18-180
+Lieteniementie|267|77600:23-235:80-80
+Lieteniemi|54|81200:1-1:
+Lieteniemi|267|77600::
+Lieteniemi L|267|77600::566-566
+Lieteniemi Lehtola|267|77600::
+Lietepalontie|219|97700:3-3:2-4
+Lietissaari|213|36450::
+Lietistentie|213|36450:71-145:,36520:11-11:
+Lietjärvenkatu|128|53300:1-15:2-16
+Lietlahdentie|156|51540:743-981:478-954,51600:155-955:22-22
+Lietlahdentie|228|56510:27-37:60-92
+Lietlahdetie|228|56510::70-70
+Lietmetsänkuja|137|21420:1-7:2-8
+Lietniemenkuja|137|21420::6-10
+Lietniemenpolku|137|21420:7-7:
+Lietniementie|137|21420:33-61:22-60
+Lietniementie|156|51600:85-131:
+Lietniementie|161|40950:27-339:56-250
+Lietniementie|207|52200:11-109:
+Lietniementie|304|39310::146-146
+Lietniementie 121vv1|156|51600::
+Lietniementie 121vv2|156|51600::
+Lietniementie 121vv4|156|51600::
+Lietniementie 121vv6|156|51600::
+Lietniementie 121vv7|156|51600::
+Lietniemi|137|21420:1-1:2-2
+Lietniemi|207|52200::
+Lietojoentie|122|16160:39-55:38-38
+Lietokatu|128|53500:1-33:2-48
+Lietolankuja|137|21420::18-28
+Lietorova|101|95930::
+Lietsa|41|14300::
+Lietsa|214|21900::
+Lietsaari|177|35300:121-207:10-208
+Lietsaari|181|17200::102-112,17500::214-350,17510::152-290
+Lietsalantie|152|21110::384-384,21250:11-373:116-294
+Lietsalantie|167|21110:1-11:2-4
+Lietsalmentie|207|52200:35-239:54-230
+Lietsalmentie Hansasensaari|207|52200::
+Lietsalmi|207|52200::
+Lietsalmi Rokansalo|207|52200::
+Lietsalmi-Hansasensaari|207|52200::
+Lietsamontie|133|37500:3-7:4-6
+Lietsantie|214|21900:29-331:26-332
+Lietsontie|95|82500:3-25:2-34,82580:19-85:32-82
+Lietsuontie|6|21370:377-423:,21380:39-245:102-306
+Lietteentie|57|79600:149-177:58-118
+Lietteentie|103|81100::26-26,81160:3-3:4-26
+Lietteentie|239|58570::42-74
+Lietteentie|273|94430:91-121:58-134
+Liettiinkankaantie|239|58570:51-63:
+Liettinen|167|21150:55-55:20-50,21160:1-105:4-110
+Liettu|68|87950:33-147:60-124
+Liettyänniementie|165|42850:13-159:
+Lietukantie|59|83880:315-315:300-300
+Lietukantie|180|83500:11-11:6-20,83660::10-20
+Lietveden Lossi|207|52200::
+Lietvedentie|207|52200:451-2069:340-3022,52230:2203-3025:2088-3086
+Lietvesi|207|52200::
+Lietvesi Peltosaari|207|52200::
+Lietvesi Pistohiekka|207|52200::
+Lievejärventie|111|17800::304-324
+Lievestuoreen Liisan tie|130|41400:3-15:6-12
+Lievestuoreentie|272|41400:305-305:,41410:9-557:24-372
+Lievijärventie|99|32800:165-165:,32920:5-165:18-34
+Lievisenmäentie|222|73900:37-131:42-198
+Lievisenmäki|222|73900::
+Lieviskä|207|58620::,58720::
+Lieviskäntie|207|52200::148-542,58620:151-1011:58-570
+Lievisuontie|99|32920:151-153:
+Lieviö|140|08680::
+Lieviö|249|08680::
+Lieviöntie|140|08680:389-535:340-560
+Lieviöntie|249|02570:17-367:18-216,08680:427-427:
+Lievolantie|134|79150:55-55:44-140
+Lievolantie|231|82300:5-107:100-100
+Lievonperäntie|245|92700:131-131:
+Lievontie|113|71480:21-191:6-118
+Lievoperäntie|245|92700:37-135:44-138
+Lievosenjärventie|245|92620::2-560
+Lievosentie|62|40820:1-9:
+Lievägen|288|01640:1-71:2-74
+Lievägen|100|67900:1-37:4-38
+Lievägen|274|20540:1-9:2-4
+Liewendahlsvägen|17|22710::16-26
+Liewteniemi|267|77600::
+Liflandsholmen|143|07900::,07910::
+Ligustergatan|11|02250:1-3:4-4
+Lihajärven Partiomaja Lakkapetäjä|302|95600::
+Lihalammentie|227|97675:85-85:,97680:23-85:
+Lihalampi|227|97680::
+Lihaniementie|243|29880:77-111:80-108
+Lihasaari|181|17630::4-4
+Lihasaari|221|77700::
+Lihassuontie|234|25230:65-135:50-50
+Lihasula|70|36120::
+Lihavaisen Järvi|31|18300::
+Lihavaisen Lt|139|83100::
+Lihavaisenmutka|139|80400:3-21:4-22,83130:5-5:
+Lihavaisentie|31|18300:23-115:50-50
+Lihavaniementie|228|56210:55-159:36-182,56440:155-155:
+Lihavanpää|166|19430::,19470::
+Lihjamo|91|42700::
+Lihjamontie|91|42700:29-267:2-204
+Lihjamontie|158|42700:305-315:324-328
+Lihtaajantie|307|44150:1-3:2-12
+Lihtakatu|122|15230:1-5:2-14
+Lihtakatu|266|33610:3-3:2-6
+Lihtakuja|19|85800:3-5:4-8
+Lihtakuja|288|01260:3-3:
+Lihtakuja|225|11310:1-5:2-6
+Lihtikuja|241|60550:3-3:
+Lihvintie|250|99555:1-11:2-18,99600::
+Liianmaantie|167|21160:29-215:170-212
+Liiansaarentie|156|52300:55-55:74-512,52420:21-661:56-668
+Liiansaari|156|52300::,52420::
+Liidenojantie|204|07560:43-271:72-222
+Liiikasenvaarantie|117|93900::254-254
+Liikaanniementie|239|58650:75-75:76-76
+Liikaansaari|239|58650:3-3:4-8
+Liikajärventie|115|61730:35-575:120-120
+Liikala Keihäslahti|156|52420::
+Liikalankuja|157|91560:37-37:
+Liikalannokantie|42|95110:69-85:10-92
+Liikalansaari|275|71280:1-1:
+Liikalantie|1|62710:13-13:14-16
+Liikalantie|156|50100:19-19:,50200:3-19:
+Liikalantie|272|41660:27-105:24-86
+Liikalantie|304|34550:325-325:312-370
+Liikamaa|250|99540::
+Liikanen|42|91150::
+Liikanen|233|98995::
+Liikantie|128|53300:21-29:36-36
+Liikaperäntie|115|61730:25-171:20-208
+Liikaportintie|115|61640:167-205:
+Liikapäivänensvägen|201|07220::36-36
+Liikapäiväsentie|201|07220::36-36
+Liikasenniementie|179|90900:9-45:10-10
+Liikasenniementie|203|93100:423-427:314-426
+Liikasentie|179|90540:13-65:6-62
+Liikasentie|203|93220:29-151:8-66
+Liikasenvaarantie|117|93900:1-287:2-258
+Liikasenvarantie|117|93900::90-90
+Liikastentie|199|28610:31-105:28-98
+Liikatie|107|47710::42-42
+Liikekatu|41|13210:1-1:
+Liikekatu|133|37500:1-3:
+Liikekatu|266|33580:3-3:2-2
+Liikekatu|286|65380::
+Liikekeskus E|99|32800::
+Liikekuja|53|14200:1-5:4-8
+Liikekuja|161|40930::4-4
+Liikekuja|173|01800:1-3:2-2
+Liikekuja|227|97510:3-15:
+Liikekuja|286|65380:7-7:2-2
+Liikekulma|167|21140::
+Liikelentotie|288|01530::8-10
+Liikemiehenkuja|48|55120:1-1:4-6
+Liikemiehenpolku|66|21500:1-5:
+Liikemiehentie|137|21450:1-1:2-6
+Liikennekuja|128|55300:1-3:4-4
+Liikennepaikka|227|96100::
+Liikennepaikka|189|95700::
+Liikennepaikka Loukolampi|192|76101::
+Liikennepuisto Kanalinranta|220|26100::
+Liikennöitsijänkatu|165|35800:1-1:,35820:1-1:
+Liikennöitsijäntie|230|21310:1-5:2-8
+Liikepolku|33|00730:1-5:2-2
+Liiketie|33|00730:3-41:8-46
+Liiketie|36|32700:1-1:6-6
+Liiketie|62|40250:1-3:2-2
+Liiketie|67|73600::2-2
+Liiketie|75|64350::6-8
+Liiketie|115|66300:1-17:2-10
+Liiketie|166|52700:1-3:2-4
+Liiketie|210|86800:15-15:2-18
+Liiketie|214|21870:1-1:
+Liiketie|241|60510::2-2
+Liiketie|248|01150::2-2
+Liiketie|252|31400:1-1:
+Liiketie|304|33470::2-2
+Liikholmi|116|23360::40-80
+Liikistöntie|278|28450:3-3:2-6
+Liikiäläntie|262|54920:1-29:30-44
+Liikkalagränden|33|00950:1-1:2-4
+Liikkalankuja|33|00950:1-1:2-4
+Liikkalanpolku|33|00910::2-4
+Liikkalantie|33|00950:1-15:2-26
+Liikkalantie|107|46750:705-825:768-820,46900:41-743:430-768
+Liikkalastigen|33|00910::2-4
+Liikkalavägen|33|00950:1-15:2-26
+Liikkasenkuja|23|49780:13-23:6-30
+Liikkasentie|23|49660:3-375:30-382
+Liikkiö|140|08450::
+Liikkiöntie|99|32810:1-7:2-6
+Liikkujantie|179|90670:1-19:2-26
+Liikkuvankangas|250|99710:781-781:
+Liikkuvankankaantie Pittiöoja|250|99600::
+Liikolantie|181|17470:59-115:2-2,17510:71-71:
+Liikolantie|260|19700:39-175:98-1350,19730::1406-1406,19740:559-1157:518-1162,19770:7-9:
+Liikuntahallin Piha|20|86600::
+Liikuntakaarre|201|06100::2-10
+Liikuntakatu|200|07170::2-2
+Liikuntakatu|307|44120:1-23:2-24
+Liikuntakeskus|96|99130::
+Liikuntatie|27|29200:1-7:2-6
+Liikuntatie|54|82140:1-1:2-4
+Liikuntatie|74|69100::2-2
+Liilimontie|136|81970:21-21:22-22
+Liiltjuvörsvägen|147|68570:35-35:38-38,68580:27-27:30-30
+Liiltjuvörsvägen ntie|147|68570::
+Liimaajankatu|66|20780:1-5:4-6
+Liimaajankatu|122|15520:1-9:2-2
+Liimaajantie|31|18200:3-3:2-6
+Liimamäentie|76|03600:1-21:10-16
+Liimankannantie|289|79480:49-183:24-142
+Liimanniementie|9|58180:149-149:46-46
+Liimanniementie|289|79480:9-65:72-72
+Liimassuontie|295|03300:15-15:70-70
+Liimataisenkatu|106|48600:3-7:2-12
+Liimatanlahdentie|207|52200::14-164,52230::24-24
+Liimatantie|89|90310:53-137:66-210,90450::186-186
+Liimatantie|129|62100:3-9:2-10
+Liimatantie|239|58680:21-211:56-264,58690:211-211:
+Liimatantie|268|95300:7-149:28-136
+Liimatanvaarantie|110|88900:149-211:150-616
+Liimatie|122|15560::4-4
+Liimatta|268|95300::
+Liimattala|207|52200::
+Liimattala|221|77700::
+Liimattala Haapasaari|207|52200::
+Liimattala Kotkatsaari|207|52200::
+Liimattala Syväsaari|207|52200::
+Liimattalankyläntie|307|44150:45-153:
+Liimattalantie|207|52200:271-293:102-102
+Liimattalantie|307|44100:27-27:150-150,44150:27-741:112-520,44400::710-710,44420:575-1407:680-1378
+Liimattalantie Autionsaari|307|44150::
+Liimattalantie Lokkisaari|307|44150::
+Liimattalantie Pukkisaari|307|44420::
+Liimattalantie Vapunsaari|307|44420::
+Liimonperäntie|229|34410:97-99:66-314,34430:191-463:
+Liimontie|229|34410::,34430:191-449:278-352
+Liimunkatu|72|38700::2-2
+Liimuntie|72|38700:39-39:34-106
+Liinahaankatu|274|20320:1-21:4-32
+Liinahamarintie|49|99800:5-5:2-8
+Liinaharjankatu|62|40200:1-19:2-4
+Liinaharjankatu|266|33580:1-11:2-12
+Liinaharjanpolku|142|12750:77-77:10-142
+Liinaharjantie|199|28600::30-30,28610:15-85:32-112
+Liinaharjun Leikkipuisto|233|98900::
+Liinaharjuntie|233|98900:3-31:6-36
+Liinakankaankatu|62|41160:5-9:
+Liinakankurinkatu|216|10600:1-15:2-14
+Liinakatu|62|41160:1-33:2-24
+Liinakatu|122|15680:9-9:2-8
+Liinakkokuja|288|01200:1-19:4-10
+Liinakkopiha|107|45160:1-15:2-14
+Liinakkotie|90|04220:1-19:4-30
+Liinakkotie|179|90310:5-17:4-22
+Liinakkotie|199|28430:1-13:2-24
+Liinakkotie|239|57600:1-9:2-12
+Liinakonkatu|128|53500:1-31:2-30
+Liinakonkatu|241|60320:1-7:2-10
+Liinakonkatu|266|33580:1-11:2-12
+Liinakonkierros|107|45160:1-13:4-12
+Liinakonkuja|259|77600:1-11:2-14
+Liinakonrinne|94|02430:3-5:4-6
+Liinakontie|44|47400::2-20
+Liinaksenkuja|160|65800:5-5:
+Liinakuja|65|04410:1-1:
+Liinakuja|137|20660:3-7:2-6
+Liinala|307|44400::
+Liinalahdentie|93|43940:19-33:6-24
+Liinalahdentie|173|01800:3-5:2-8
+Liinalahdentie|195|44800:7-7:,44860:7-31:
+Liinalammentie|136|81860:13-13:8-8
+Liinalammentie|195|44860:39-39:60-60
+Liinalamminkatu|62|41160:1-13:2-20
+Liinalammintie|40|39130:1-5:2-6
+Liinalammintie|53|14200:1-17:2-36
+Liinalantie|70|36120:33-33:
+Liinalionkuja|238|54950:27-65:
+Liinalionpolku|238|54950::16-32
+Liinaliontie|238|54950:43-169:
+Liinalivonkuja|137|21360::6-16
+Liinaluoto|273|95440:147-191:
+Liinamaankatu|165|35800:11-23:8-20
+Liinamaankuja|299|34800:1-7:2-8
+Liinamaantie|3|63430:29-29:32-32
+Liinamaantie|81|62300:203-203:208-208,62375:9-179:4-190
+Liinamaantie|304|33450:1-3:2-4
+Liinamäenkuja|137|21410:3-3:2-6
+Liinaniementie|46|60800:31-31:12-46
+Liinankijärventie|302|95670:641-641:690-690,95675:93-205:126-162,95690:129-129:
+Liinankivaarantie|302|95675:147-147:146-146
+Liinankuja|179|90800:3-7:2-10
+Liinankulku|108|64300:7-27:
+Liinapellontie|140|09810:31-129:54-56
+Liinarinne|288|01260:1-13:4-22
+Liinasaarenkuja|11|02160:1-7:2-2
+Liinasaarentie|11|02160:1-21:4-16
+Liinasaari|95|82430:1-1:
+Liinasaari|177|35100:5-5:82-118
+Liinasaari|307|44440::
+Liinasiipi|25|77140::14-34
+Liinasranta|49|99800::
+Liinasuontie|122|15580:45-109:
+Liinatie|54|80140:3-19:2-12
+Liinavuorentie|41|14680:11-55:2-6
+Liinnummentie|234|25130:49-125:124-124
+Liinojantie|214|21890:51-79:6-84
+Liinukkakuja|274|20380:1-9:
+Liinuminkatu|35|15860:1-5:
+Liiosmäentie|166|52960:49-59:60-74
+Liipaisin|62|40630:1-1:4-8
+Liipanniementie|259|77600:157-211:10-54
+Liipantönkkä|241|61450::
+Liiparlantie|137|21450:35-241:42-182
+Liipasinkuja|179|90540:1-7:2-8
+Liipasintie|113|70460:3-7:2-12
+Liipintie|270|82350::2-112
+Liipitie|227|96460:1-3:2-4
+Liipitie|250|99600:3-3:2-4
+Liipolankatu|234|24130::4-12
+Liipolantie|105|31300:45-45:,31500:45-59:66-70
+Liipolantie|234|25360:1-157:2-176
+Liiponsaari|239|58220:1-1:
+Liipontie|154|29760:9-35:2-54,29900::4-4
+Liippaantie|179|90840:471-1131:18-18,90900:285-471:456-456
+Liippakuja|19|85800:1-3:6-8
+Liippamäentie|64|42140:15-115:32-78
+Liippamäentie37|64|42140::
+Liippatie|138|91900:1-3:2-8
+Liipperintie|295|03220:7-21:
+Liippilahdentie|48|55400:157-173:
+Liippivaarantie|54|82760:1-19:2-18
+Liippivaarantie|270|82770::30-44
+Liipukkalantie|223|56610::18-22
+Liirantie|128|54100:21-21:20-32
+Liirinkatu|236|38200:3-15:4-4
+Liirinmutka|266|34240::2-18
+Liirinmäentie|185|59130:5-89:32-64
+Liirintie|128|54100:1-1:2-14
+Liirintie|148|54490:15-139:86-184
+Liirintie|208|49270:3-5:
+Liirintie|266|34240:189-265:58-64
+Liiruminmäentie|214|21820:27-65:48-80
+Liisaintie|178|86300:7-7:2-10
+Liisakarhuntie|107|45360::2-6
+Liisala|41|16900:35-41:22-38
+Liisala|191|41930::
+Liisala Ala-Taipale|58|19650::
+Liisalanpolku|41|16900:5-5:2-10
+Liisalantie|134|79130:1-15:2-14
+Liisalantie|191|41920:47-47:,41930:47-509:12-500
+Liisaluodot|239|57230:1-1:
+Liisaluoto|289|79520:25-25:
+Liisan-Karhatsi|231|82335:1-1:
+Liisanaro|41|13210:1-5:2-4
+Liisankalliontie|288|01380:1-15:2-16
+Liisankalliontie|253|74270:7-7:50-50
+Liisankalliontie|273|95420:9-29:34-34,95440:7-29:28-36
+Liisankari|116|23360:1-1:
+Liisankatu|23|49400:1-13:4-14
+Liisankatu|27|29200:1-29:2-20
+Liisankatu|33|00170:1-29:2-20
+Liisankatu|48|55100:1-19:2-26
+Liisankatu|85|94720:1-1:2-2
+Liisankatu|107|45160:1-11:
+Liisankatu|122|15100:3-15:10-14
+Liisankatu|128|53900:3-11:4-12
+Liisankatu|129|62100:3-9:4-6
+Liisankatu|199|28100:3-29:2-26
+Liisankatu|241|60510:1-5:2-6
+Liisankatu|266|33540:5-9:
+Liisankatu|274|20810:1-11:4-12
+Liisankorventie|133|37500:225-301:
+Liisankuja|11|02230:1-3:2-4
+Liisankuja|12|27430:1-53:4-56
+Liisankuja|16|30420:3-3:2-2
+Liisankuja|20|86600:1-7:2-6
+Liisankuja|38|89400:3-3:
+Liisankuja|64|42300:1-11:6-24
+Liisankuja|89|90440:1-11:2-12
+Liisankuja|101|95900:3-3:2-2
+Liisankuja|126|73100:1-1:2-6
+Liisankuja|128|53300:1-21:2-24
+Liisankuja|148|54530:1-3:4-10
+Liisankuja|152|21220:17-21:2-2
+Liisankuja|173|05200:1-1:4-6
+Liisankuja|177|35300:1-1:2-6
+Liisankuja|179|90900:1-3:4-4
+Liisankuja|207|52200:3-3:4-6
+Liisankuja|220|27230:1-3:
+Liisankuja|284|23600:1-3:2-10
+Liisankuja|295|03100:1-5:4-6
+Liisanlehdontie|286|65380:1-3:2-14
+Liisanlehto|286|65380::
+Liisanlenkki|157|91410:1-25:2-18
+Liisanluoto|54|82200:1-1:
+Liisanmutka|64|42100:15-221:160-160
+Liisanmäenkuja|99|32800:1-7:2-6
+Liisanniementie|28|19540:131-131:164-164
+Liisanniementie|239|57230:9-25:
+Liisanniementie|307|44420::206-206
+Liisanniityntie|304|33480:3-9:2-22
+Liisanpolku|25|41500:3-3:2-4
+Liisanpolku|52|61500:1-1:4-4
+Liisanpolku|71|51200:19-45:
+Liisanpolku|74|69100:5-5:2-2
+Liisanpolku|107|46910:3-9:2-8
+Liisanpolku|130|41400:1-1:2-4
+Liisanpolku|135|69440::4-8
+Liisanpolku|160|65610:3-5:
+Liisanpolku|228|56100:1-7:2-4
+Liisanpolku|254|88600:1-3:2-4
+Liisanpolku|236|32730:3-5:2-2
+Liisanpolku|280|91670:3-7:
+Liisanpuistikko|33|00170::
+Liisanpuisto|266|33540:1-1:4-12
+Liisanraitti|241|60200:1-5:2-4
+Liisanrinne|41|14820:3-5:6-6
+Liisansaari|296|44530:1-1:
+Liisansuontie|200|07170:27-119:8-132
+Liisantie|25|41490::30-50
+Liisantie|29|13720:3-31:2-32
+Liisantie|288|01420:1-15:2-14
+Liisantie|35|16800:3-15:
+Liisantie|41|13210:1-11:2-10
+Liisantie|54|81280:1-7:4-10
+Liisantie|62|41800:1-41:
+Liisantie|70|36200:1-3:2-12
+Liisantie|80|61800:1-7:2-6
+Liisantie|122|15560:5-7:2-2
+Liisantie|123|66400:1-15:2-18
+Liisantie|138|91900::2-4
+Liisantie|160|65610:23-39:12-32
+Liisantie|175|16390:9-29:24-24
+Liisantie|179|90560:1-7:2-4
+Liisantie|214|21900:1-15:8-10
+Liisantie|232|43440:1-3:2-2
+Liisantie|246|71800::2-4
+Liisantie|277|91800:3-17:2-12
+Liisantie|278|28400:3-9:8-12
+Liisantie|296|44500:1-9:2-8
+Liisanvaara|148|54500:71-121:102-120
+Liisinkuja|276|05400:1-29:2-16
+Liisintie|46|61330::2-2
+Liistekarintie|179|91300::70-70
+Liistekatu|122|15240:1-19:4-4
+Liistekuja|179|90650:1-13:2-14
+Liistelammentie|294|74160:53-57:,74200:55-145:184-184
+Liistesaarentie|239|58200:61-61:76-86
+Liistesaari|239|58200:1-1:
+Liistetie|179|90650:1-7:2-4
+Liistonkatu|76|03600:5-5:4-6
+Liistonsaarentie|239|57100:281-281:,58610:277-745:174-732,58620::548-582,58700::548-548
+Liistonsaarentie|256|58610:41-55:54-154
+Liistonsaari|207|52200::
+Liistonsaari Hyvälistönsaari|239|57100::
+Liitekankaantie|166|19420:49-477:26-468,19430:75-75:
+Liitenintie|247|95210:5-5:2-46
+Liiterimäentie|97|74640::20-150
+Liiterimäentie|253|74360:13-201:56-148
+Liiterimäki|58|41770::
+Liiterintie|101|95970::2-2
+Liiteripolku|29|13900:1-1:2-4
+Liiteritie|62|41160:35-35:
+Liiteritie|179|90230:13-13:20-20,90240:1-25:2-28
+Liiterivarasto|221|77700::
+Liiterniementie|54|82160::8-162
+Liitesupantie|4|17430::2-4
+Liitinkisaari|179|90900:15-15:
+Liitinkuja|179|90620:1-5:
+Liitintie|179|90620:11-29:8-38
+Liitintie|236|38220:95-95:22-88
+Liitintie|273|94430::2-30
+Liitistentie|29|14620:19-19:18-18
+Liitiänniementie|91|42700::50-50,42800::122-122,42910::50-162
+Liitjoentie|228|56310::40-58
+Liito-oravankaari|128|53850:1-31:4-22
+Liito-oravankatu|113|70820:11-11:,70840:1-25:2-14
+Liito-oravankatu|286|65350:1-19:4-20
+Liito-oravantie|34|52510::2-2
+Liitokuja|33|00760:1-7:2-8
+Liitokuja|295|03100:1-1:2-4
+Liitokurrenkaari|62|40320:5-55:6-70
+Liitonjoentie|195|44800:305-305:,44920:49-911:10-960,44970:1107-1325:1292-1296
+Liitonjoki|195|44920::,44970::
+Liitonjärventie|195|44920::260-260
+Liitonmäentie|195|44970:247-537:6-518
+Liitonpisto|214|21900::1280-1280
+Liitontie|195|44800:7-9:2-48
+Liitoskatu|122|15170:1-1:
+Liitoskatu|234|24260:3-29:2-16
+Liitoskuja|54|82200:1-5:4-6
+Liitoskuja|140|08700:1-7:2-10
+Liitostie|199|28200::92-92,28220:1-125:6-124
+Liitostie|215|92120:7-13:,92140:13-13:
+Liitostie|239|58360:7-39:
+Liitostie|241|60100:1-3:2-2,60200:1-1:
+Liitostie|304|39200:1-1:
+Liitsola|205|31810::
+Liitsolantie|236|38270:11-11:10-216
+Liitteeläntie|43|74160:95-133:98-156
+Liitteenlahdentie|166|52700::4-80
+Liittinen|264|23310::
+Liittistentie|264|23310:89-89:6-20
+Liitto|192|77120::
+Liittokallionkatu|266|33270:5-25:12-12
+Liittokatu|128|53300:3-21:2-22
+Liittokivenselkä Haapasaarenluoto|238|54950::6-6
+Liittokivenselkä Haapasaari|238|54950::20-30
+Liittokivenselkä Mustasaari|238|54950:39-125:64-70
+Liittokivenselkä Pieni-Haapasaari|238|54950::10-10
+Liittokivenselkä mustasaari|238|54950:55-55:
+Liittokuja|11|02770:1-11:2-8
+Liittolampi Javarus|86|98100::
+Liittoperäntie|97|74700:1195-1321:1008-1326,74740:1385-1385:926-1006
+Liittoperäntie|210|86800:9-835:150-750
+Liittoselän poroerotusaita-alue|240|98800::
+Liittotie|271|69300::4-4
+Liitukuja|62|40520::2-4
+Liitulahdentie|106|48200::20-20,48210:1-3:8-10
+Liituritie|35|16710::4-20
+Liitutehtaankatu|106|48200:1-5:2-6
+Liitutie|11|02770:1-5:2-4
+Liivajoki|227|97340::
+Liivajoki A Luoman Palsta|117|93700::
+Liivalahdentie|156|52830:27-43:46-46
+Liivalahti|148|46530:1-11:2-6
+Liivalamminkulmantie|304|34140::
+Liivalammintie|40|34140::160-166
+Liivalammintie|304|34140:21-75:32-92
+Liivalantie|237|21570:43-43:4-112
+Liivantie|4|17150:59-95:82-156
+Liivasenlammentie|238|54770:75-75:
+Liivasentie|166|52850::196-258
+Liivejärventie|111|17800:53-163:96-134
+Liivelahdenrannantie|111|17800::24-36
+Liivelahdentie|111|17800:5-19:
+Liiveriluhdantie|241|61410:39-39:4-38
+Liiverintie|129|62100:1-3:
+Liivesjärventie|64|35400:151-151:170-170
+Liiviläisentie|216|10300::,10320:5-21:10-18
+Liivinpolku|66|20750::6-10
+Liivotunpolku|284|23600:1-29:18-18
+Liivuorentie|41|13500:11-13:16-24
+Likajoentie|258|89680:7-69:
+Likajärventie|207|52270:3-3:8-102
+Likakari|284|23450::4-28
+Likakouransaari|307|44260::
+Likalahdentie|155|49730:31-71:8-8
+Likalahdentie|238|54800::60-62
+Likalanperäntie|153|86220:565-565:,86230:565-565:
+Likalantie|153|86300:565-565:
+Likalantie|178|86300:219-227:186-580
+Likaniementie|107|46110:161-161:46-84
+Likarholm|216|10600::
+Likasaarentie|207|52200:7-145:60-90
+Likasaari|207|52200::
+Likasalmentie|207|52200:3-145:,56310:3-89:
+Likasalmi|207|52200::
+Likasenlahdentie|166|52730:35-35:28-28
+Likasolantie|185|59100:3-125:
+Likastenrannansaari|111|17780:1-1:
+Likastensaaret|260|19700:1-1:
+Likastensalontie|239|58680:45-195:
+Likastentie|299|34800::46-88
+Likastintie|256|58700:77-109:
+Likasuontie|110|88900:67-67:122-122
+Likesholmen|201|06200::4-4
+Likholmen|50|10210::
+Likholmsvägen|112|22830:15-17:20-20
+Likiolahdenpolku|148|54530:23-23:
+Likkainkallio|70|36810:53-59:60-60
+Likojärvenkuja|234|25570:1-1:2-4
+Likojärventie|35|15880:59-59:70-118
+Likojärventie|38|89540::6-16
+Likojärventie|134|79350:73-73:
+Likojärventie|234|25570:7-107:2-16
+Likokallio|210|86810:29-33:
+Likokorventie|180|83500::8-10
+Likokuja|41|14820:1-69:38-64
+Likola|282|41230::
+Likolahdenkatu|307|44150:1-69:2-74,44190::
+Likolahdenpolku|148|54530:11-25:30-30
+Likolahdentie|28|19540:23-23:22-22
+Likolahdentie|31|18300:113-173:44-186
+Likolahdentie|48|55800::40-48
+Likolahdentie|73|43300:55-55:6-40
+Likolahdentie|91|42800:7-43:
+Likolahdentie|95|82460:9-11:4-8
+Likolahdentie|110|88900:89-139:140-168
+Likolahdentie|113|73770:93-387:90-304
+Likolahdentie|126|73230:21-101:
+Likolahdentie|148|54530::4-6
+Likolahdentie|156|51670:5-151:50-50
+Likolahdentie|165|35700::102-104
+Likolahdentie|183|88300:11-11:4-10
+Likolahdentie|185|59130:35-35:14-22
+Likolahdentie|207|52200:99-107:92-92
+Likolahdentie|231|82290:15-15:14-24
+Likolahdentie|239|58810::84-166
+Likolahdentie|246|71800:31-51:28-130,71820:83-83:
+Likolahdentie|254|88620:5-7:
+Likolahdentie|258|89440::2-4,89600:5-5:
+Likolahdentie|275|71260:45-69:
+Likolahdentie|289|78310:5-19:12-22
+Likolahti|258|89920::
+Likolahti|267|72210::
+Likolammenkatu|122|15850:1-19:2-24
+Likolammenkatu|266|33300:3-3:2-6
+Likolammenkuja|122|15850:5-5:4-4
+Likolammentie|33|00860:1-1:2-2
+Likolammentie|41|14300::,14700::4-44
+Likolammentie|62|41160:1-5:2-8
+Likolammentie|95|59800:3-13:10-14
+Likolammentie|107|47810:31-37:20-20
+Likolammentie|113|70460::4-26
+Likolammentie|117|93800:43-43:6-36
+Likolammentie|134|79255:21-111:
+Likolammentie|228|56410:139-139:76-144,56610:139-139:142-142
+Likolammintie|41|14300:1-13:6-6
+Likolammintie|47|81470::4-6
+Likolammintie|70|36200:1-1:76-76
+Likolammintie|128|54410:31-33:8-204
+Likolammintie|298|49860:15-55:10-106
+Likolampi|126|73120::
+Likolampi|185|59100:1-5:2-4
+Likolampi|207|52200::
+Likolampi A Lämsänkylä|117|93700::
+Likolantie|158|43220:327-327:202-202
+Likolantie|232|43220:59-133:28-130
+Likomäentie|81|62220::20-30
+Likomäki|291|72330::
+Likoniementie|3|63600:7-13:
+Likoniementie|70|36880:7-21:2-28
+Likoniementie|110|88760:49-49:22-38
+Likoniementie|117|93700:19-19:
+Likoniementie|134|79255::118-156
+Likoniementie|166|52920::28-28
+Likoniementie|181|17500:3-241:2-2
+Likoniementie|192|77140:111-113:110-160
+Likoniementie|206|89200:5-7:6-6
+Likoniementie|262|53850:35-47:6-22
+Likoniemi|134|79255::
+Likoniemi|181|17500:67-263:80-266
+Likoniemi|192|77110::
+Likoniemi|210|86810:11-55:14-68
+Likopohja|4|17130:23-39:56-84,17200:23-23:
+Likorannantie|57|79600:79-79:
+Likoranta|41|16900:1-13:
+Likorinne|266|33710:1-3:2-6
+Likosaarentie|70|36200::22-28,36270::30-30,36340::24-26
+Likosaarentie|113|73770:5-233:6-238
+Likosaarentie 38 Lehtisaari 2|70|36200::
+Likosaaret|213|14980::
+Likosaari|130|41340::38-38,41360::6-38
+Likosaari|172|75990:1-1:
+Likosaari|210|86850::
+Likosaari|221|77700::
+Likosaari|246|71800::
+Likosaari|259|77800:1-1:
+Likosaari|262|54930:5-5:
+Likosaari (Höljäkkä)|172|75990:1-1:
+Likosentie|218|58900:59-119:92-190
+Likosentie 188 Kivi|218|58900::
+Likosentie 73a vet|218|58900::
+Likosuo|61|51900::
+Likosuontie|28|19620:11-111:2-260
+Likosuontie|280|91600:1-11:8-20
+Likotie|35|16800:41-41:
+Likotie|41|14700:27-27:4-58
+Likotie|122|15460:9-33:8-8
+Likotie|175|16300:21-83:36-94
+Likotie|253|74300:11-11:20-52
+Likovaarantie|43|74140:1-5:22-22
+Likovalkamantie|236|38140::52-110
+Likusterikatu|11|02250:1-3:4-4
+Liliuksenmutka|52|61500:1-9:2-2
+Lilja|62|40520:1-7:2-8
+Liljajärventie|234|25500:99-105:62-64
+Liljakatu|65|04420:1-41:2-44
+Liljakatu|274|20320:1-1:2-6
+Liljakuja|288|01300::2-4
+Liljakuja|81|62200:1-5:2-4
+Liljakuja|147|68570:7-15:14-22
+Liljakuja|201|06100:1-3:2-6
+Liljakuja|217|20320:1-3:6-12
+Liljalaaksonkatu|284|23500:3-27:8-26
+Liljalantie|101|95860:7-7:4-6
+Liljalehdontie|187|68600:1-27:2-14
+Liljankatu|128|53810:1-21:2-24
+Liljankuja|80|61800:5-9:12-30
+Liljankuja|81|62200:5-5:
+Liljankuja|107|46910:1-13:4-24
+Liljankuja|160|66530:1-3:2-8
+Liljankuja|199|28760:1-25:2-26
+Liljankuja|266|33300:3-5:2-6
+Liljankuja|303|84100:1-3:2-4
+Liljanlehdontie|187|68600:13-13:
+Liljanmaantie|181|17500::22-22
+Liljanpolku|66|20780::8-8
+Liljanpolku|305|32100:5-5:2-6
+Liljanraitti|72|38700:1-7:
+Liljansaari|177|35100:1-1:,35300:1-33:
+Liljantie|53|14200:1-7:2-10
+Liljantie|76|03600:3-15:2-2
+Liljantie|113|70870:25-39:16-38
+Liljantie|129|62165:25-25:42-54
+Liljantie|160|66530:1-9:2-12
+Liljantie|179|90860:17-17:8-22
+Liljantie|192|76850:5-27:8-16
+Liljantie|204|07560:3-277:28-192
+Liljantie|227|97280::
+Liljantie|262|54920:3-7:2-8
+Liljapolku|11|02210:1-1:2-6
+Liljapolku|107|45610:3-3:4-4
+Liljapolku|274|20320::
+Liljaraitti|156|50170:1-7:2-2
+Liljasaarentie|33|00340:1-5:2-8
+Liljatie|288|01300:1-47:2-40
+Liljatie|76|03600:3-3:
+Liljatie|88|25700:3-5:2-4
+Liljatie|199|28100:1-21:2-20
+Liljatie|227|97280:467-467:468-470,97290::
+Liljebo|235|22410:23-23:2-12
+Liljedahlinkatu|216|10600:3-3:2-2
+Liljedahlsgatan|216|10600:3-3:2-2
+Liljegatan|274|20320:1-1:2-6
+Liljegrunden|88|25830::
+Liljegränd|160|66530:1-3:2-8
+Liljegränd|201|06100:1-3:2-6
+Liljegränden|288|01300::2-4
+Liljegränden|147|68570:7-15:14-22
+Liljeholmsvägen|33|00340:1-5:2-8
+Liljekonvaljsgränden|140|08500:3-3:4-6
+Liljekonvaljsgränden|248|01150:9-9:
+Liljekullantie|249|02550::192-192,02570:85-205:38-180,02580::38-38
+Liljekullavägen|249|02550::192-192,02570:85-205:38-180,02580::38-38
+Liljelundsvägen|187|68600:1-27:2-14
+Liljendal|143|07880::
+Liljendalgatan|143|07900:3-9:2-14
+Liljendalinkatu|143|07900:3-9:2-14
+Liljendalintie|143|07900:33-33:,07945:33-297:32-132
+Liljendalintie|164|04600:1-9:2-4
+Liljendalsvägen|143|07900:33-33:,07945:33-297:32-132
+Liljeninraitti|160|65710:3-39:12-34
+Liljenstået|160|65710:3-39:12-34
+Liljequistintie|107|45700:5-13:6-30
+Liljeskogsvägen|216|10420:25-25:,10440:9-9:
+Liljestigen|11|02210:1-1:2-6
+Liljestigen|274|20320::
+Liljevik|216|10420::
+Liljevägen|288|01300:1-47:2-40
+Liljevägen|88|25700:3-5:2-4
+Liljevägen|160|66530:1-9:2-12
+Lill Benviksvägen|174|64260::14-88
+Lill Hövö|11|02380::
+Lill Kast-Koivisto|100|67100::
+Lill Lövö|11|02380::
+Lill Svartholm|184|21600::
+Lill-Abborfors|143|07960::
+Lill-Bässkär|216|10600::
+Lill-Gyltö|184|21710::
+Lill-Lomnäsvägen|125|07830:5-5:22-22
+Lill-Lövkoskivägen|201|07110:811-943:882-942
+Lill-Marsholm Odensö|216|10600::
+Lill-Myntsvägen|11|02780:3-9:2-20
+Lill-Nevaksen tie|248|01150::24-30
+Lill-Nevasvägen|248|01150::24-30
+Lill-Nägelsbrinken|94|02420:25-93:84-84
+Lill-Nägelsgränden|94|02420:7-23:16-30
+Lill-Nägelsinkuja|94|02420:7-23:16-30
+Lill-Nägelsinranta|94|02420:93-109:
+Lill-Nägelsinrinne|94|02420:25-93:84-84
+Lill-Nägelsintie|94|02420:29-57:48-48
+Lill-Nägelsstranden|94|02420:93-109:
+Lill-Nägelsvägen|94|02420:29-57:48-48
+Lill-Pellingevägen|201|07370::128-128
+Lill-Pensar|184|21750::
+Lill-Ramsjö|50|10270::
+Lill-Skarpövägen|7|22910:19-19:
+Lill-Snickars|143|07740:9-19:
+Lill-Strömma|216|10710::
+Lill-Tammo|184|21600::
+Lill-Täktarn|143|07900::
+Lill-Tötar|249|08700::
+Lill-ramsjö|50|10270::
+Lill-ramslö|50|10270::
+Lill-Åmysholm|26|10820::,10900::
+Lill-ören|132|22610::
+Lilla Alören|283|66900::
+Lilla Andholmen|143|07750::
+Lilla Bastön|33|00980:253-277:2-254
+Lilla Berggrynnan|147|68555:1-1:
+Lilla Bergholmen|248|01120::2-8
+Lilla Bergskär|132|22160::
+Lilla Bergön|88|25900::
+Lilla Bergören, Revöfjärden|160|65920::
+Lilla Björkarna|160|66540::50-50
+Lilla Björkholmen|33|00930:1-1:
+Lilla Björkholmen|248|01120::36-46
+Lilla Björkholmen|283|66900::
+Lilla Björkholmen|301|66730::
+Lilla Björnholm|50|10270::30-54
+Lilla Björnstigen|33|00740:1-3:2-2
+Lilla Blemsön|147|68560:5-5:
+Lilla Blindsund|11|02230::
+Lilla Bocken|274|20100:1-1:2-2
+Lilla Bockholmen|88|25900::
+Lilla Bockholmen|301|66600:181-181:180-182,66710::182-182,66730::
+Lilla Bodö|201|01180::6-190
+Lilla Bovägen|104|66200:9-17:8-18
+Lilla Bredskär|94|02420::
+Lilla Bredören|160|66540::28-28
+Lilla Brändholmen|201|07370::30-30
+Lilla Brännholmen|50|10210::8-24
+Lilla Bråtaholm|50|10270::4-502
+Lilla Byttholmen|143|07780:5-5:
+Lilla Bärsskäret|88|25950::
+Lilla Bässens gränd|33|00180:1-1:2-2
+Lilla Båtskär|132|22100::
+Lilla Cygnaeusgatan|201|06100:1-3:2-2
+Lilla Domarskär|160|66540::12-12
+Lilla Enbolsholmen|201|07370::2-2
+Lilla Finngrund|160|65970::2-2
+Lilla Fjärdskärs Söderbådan|160|65760::6-6
+Lilla Flakaskäret|160|66540::28-28
+Lilla Furuklobben|149|66100::
+Lilla Furuskäret|160|65760::140-150
+Lilla Furuskäret, Köklot|160|65760::
+Lilla Furuskäret, Storstenshålet|160|65760::
+Lilla Fårholmen|201|01180::10-22
+Lilla Granholmen|88|25830::
+Lilla Granskär|88|25950::
+Lilla Granskär|132|22610::
+Lilla Grisselskäret|301|66800::
+Lilla Grötholmen|11|02380::
+Lilla Halsholmen|201|01180::24-24
+Lilla Halstö|50|10210::18-30
+Lilla Hamngatan|33|00160:3-3:2-6
+Lilla Hamnholmen Hermansö|216|10820::
+Lilla Hanklotintie|160|65760::6-24,66540::24-24
+Lilla Hanklotvägen|160|65760::6-24,66540::24-24
+Lilla Harapois|160|66540::72-72
+Lilla Herrö|11|02380::24-130
+Lilla Herrö|94|02420::86-86
+Lilla Holmen|150|22100::
+Lilla Häraholmen Oxkangar|301|66730::
+Lilla Hässjeholmen|201|06200::4-4
+Lilla Hästbådan|160|65870::36-36
+Lilla Hästskär|88|25900::
+Lilla Hästskär|201|01180::14-14
+Lilla Hästskäret|88|25950::
+Lilla Hästskäret|147|68560:89-89:16-72
+Lilla Högholmen|248|01180:1-1:
+Lilla Högskäret|286|65280::
+Lilla Industrigatan|11|02920:5-9:2-6
+Lilla Jersö Söderby|132|22610::
+Lilla Julholm|11|02230::
+Lilla Jussarö|216|10600::
+Lilla Järsö Söderby|132|22610::
+Lilla Kalholmsvägen|283|66970:117-119:80-118
+Lilla Kalvholmen|11|02230::86-102
+Lilla Kalvholmen|187|68530::
+Lilla Kalvskinnsgrund|286|65410::
+Lilla Knapsholm|50|10160::10-10
+Lilla Korpholmen|248|01150::
+Lilla Krokskär|112|22820::30-30
+Lilla Krokö|208|49240::
+Lilla Kuggskäret|88|25940::
+Lilla Kvastusbådan|160|65870::
+Lilla Kyrkogatan|100|67100:3-3:2-2
+Lilla Kyrkogatan|216|10600:1-3:4-6
+Lilla Källskäret|301|66640::
+Lilla Käringholmen|248|01180::2-18
+Lilla Käxören|301|66640::
+Lilla Köbergsgrynnan|147|68555::6-6
+Lilla Laduholmen|248|01180:1-1:
+Lilla Lankaskär|88|25960::
+Lilla Laxören|187|68530::
+Lilla Lusön|147|68560:37-219:50-182
+Lilla Lökholmen|216|10600::
+Lilla Lövö|11|02380::2-180
+Lilla Marholmen|216|10570::
+Lilla Marsar|234|25630::
+Lilla Munkholmen|248|01120::6-58
+Lilla Murgrund|174|64550::,66295::
+Lilla Märagrundet|109|68500:7-51:2-56
+Lilla Mörviksvägen|194|68600::2-2
+Lilla Mössenholm|11|02100::2-58
+Lilla Notgrundet|100|68550::
+Lilla Nätiholmen|201|07390::10-10
+Lilla Nölestören|160|65800::58-58
+Lilla Opanholmen|248|01120::2-122
+Lilla Ormskär|184|21720::
+Lilla Pentala|11|02380::4-104
+Lilla Piganören|160|65970::
+Lilla Pärandören|100|68550:49-79:
+Lilla Raggrund|160|65930::34-34
+Lilla Robertsgatan|33|00120::10-16,00130:1-13:2-8
+Lilla Rågholmen|94|02420:3-3:
+Lilla Rönnskär|301|66730::
+Lilla Rönnskär Oxkangar|301|66730::
+Lilla Rönnskäret|283|66970::
+Lilla Rövarskär|143|07910::14-72
+Lilla Sandören|301|66640::
+Lilla Skadebådan|286|65410::
+Lilla Skalören|160|65870::10-10
+Lilla Skogsskär|88|25900::
+Lilla Skolstigen|248|04130::4-4
+Lilla Slätgrund|160|65930::56-58
+Lilla Stenisgrunden|160|65870::20-20
+Lilla Storgrund|160|65930::10-10
+Lilla Strömmingsholmen|248|01180::
+Lilla Svartbådan|286|65410::
+Lilla Svartbådan Kalvskinsgrund|286|65410::
+Lilla Svartholmen|201|06200::38-38
+Lilla Svartö|94|02480:7-29:54-198
+Lilla Svedjeholm|248|01120::
+Lilla Svedjeholmen|201|06200::26-40
+Lilla Svedjeholmen|248|01120::2-76
+Lilla Svedjeskär|286|65410::
+Lilla Svedjeören|286|65410::
+Lilla Söljeholm|88|25870::
+Lilla Sömstugan|147|68555:5-5:
+Lilla Talholmen|208|49220::
+Lilla Tallholmen|50|10210:1-1:
+Lilla Tallholmen|88|25940::
+Lilla Tallholmen|208|49220::
+Lilla Tavastgatan|274|20500:1-17:2-16
+Lilla Tippagrund|160|65870::20-20
+Lilla Tjuvholmen|88|25730::
+Lilla Tjuvören|147|68570::,68580::
+Lilla Tjuvörsvägen|147|68580::
+Lilla Trutbulten|160|65870::8-8
+Lilla Trutstenen|174|66295::
+Lilla Trutören, Norra Gloppet|160|65760::
+Lilla Tynnaren|94|02480:63-63:
+Lilla Ullholmen|33|00980:1-1:
+Lilla Ullholmsgränden|33|00960:1-1:2-2
+Lilla Ullholmsvägen|33|00960:1-15:2-8
+Lilla Vetlot|301|66640::
+Lilla Virskäret|201|07370::40-40
+Lilla Vivasten|94|02420:1-1:
+Lilla fagerö|50|10210::
+Lilla grillskäret|100|68550::
+Lilla herrö|11|02380::
+Lilla industrigatan|11|02920:1-9:2-4
+Lilla Ängesö|88|25900::
+Lilla Ängesön|88|25900::,25940::
+Lilla Äskholmen|94|02480::8-8
+Lilla Äskskär|132|22160::
+Lilla Ässjeholmen|50|10210:1-1:
+Lilla Ådholmen|11|02160::,02230::
+Lilla Ådskär|88|25950::
+Lilla Ångestö|50|10210::
+Lilla Öjtået|160|65800:7-25:10-20
+Lilla Östersvartö|33|00190::
+Lillabockspromenaden|274|20100::12-44
+Lillabocksvägen|274|20100:59-89:50-82
+Lillagatan|286|65100:1-1:
+Lillaisarn|11|02380::4-74
+Lillakappen|274|20540:1-3:2-4
+Lillandintie|184|21650:17-877:76-890
+Lillandsundintie|187|68600:9-9:
+Lillandsvägen|184|21650:17-877:76-890
+Lillandsvägen|234|25640:199-263:8-286
+Lillaniementie|229|34410:19-329:14-340,34430:229-319:340-340
+Lillanniementie|229|34430::
+Lillarsgränden|11|02200::2-2
+Lillavägen|15|22330::6-10
+Lillaxön|187|68530:7-53:
+Lillback|160|65970::2-6
+Lillbacka|187|68930::
+Lillbackaleden|187|68820::28-28
+Lillbackankuja|276|04360:15-49:4-20
+Lillbackanreitti|187|68820::28-28
+Lillbackantie|187|68820:1-91:4-110
+Lillbackantie|201|06750:9-15:6-8
+Lillbackavägen|187|68820:1-91:4-110
+Lillbackavägen|201|06750:9-15:6-8
+Lillbackholmen|301|66710::
+Lillbacksgränden|288|01390:1-9:
+Lillbackvägen|160|65450:5-5:,65970:5-5:
+Lillberget|50|10210::4-18
+Lillberget|104|66290::
+Lillbergintie|3|63400:41-59:
+Lillbjörnholminpolku|109|68500::12-58
+Lillbjörnholmintie|109|68500:19-63:58-62
+Lillbjörnholmsstigen|109|68500::12-58
+Lillbjörnholmsvägen|109|68500:19-63:58-62
+Lillbo|88|25830::
+Lillbockholmen|194|68600::
+Lillbolstad|24|22240::10-10
+Lillbolstadvägen|24|22240:25-49:12-40
+Lillby Överpurmo|187|68940::
+Lillbyntie|50|10160:21-111:84-120
+Lillbyntie|143|07750:5-31:16-40
+Lillbyntie|184|21610:17-85:10-126
+Lillbyntie|187|68930::848-848,68940:17-2205:8-858,68970:857-857:
+Lillbyvägen|50|10160:21-111:84-120
+Lillbyvägen|143|07750:5-31:16-40
+Lillbyvägen|140|08800::4-8
+Lillbyvägen|184|21610:17-85:10-126
+Lillbyvägen|187|68930::848-848,68940:17-2205:8-858,68970:857-857:
+Lillbyvägen|208|48100::2-10
+Lillbyvägen|286|65230::12-12,65280:3-49:2-52
+Lillbäckintie|108|64490:85-85:90-100
+Lillbäcksvägen|33|00820:11-11:,00880:1-13:2-8
+Lillbäckvägen|108|64490:85-85:90-100
+Lillbånholmintie|147|68560:31-37:
+Lillbånholmsvägen|147|68560:31-37:
+Lillbörkövägen|132|22160::20-20
+Lillbötesintie|283|66840:187-423:94-340,66950:519-519:
+Lillbötesvägen|283|66840:187-423:94-340,66950:519-519:
+Lilldahlsvägen|8|22270::12-22
+Lilldalen|11|02980:1-1:6-6
+Lilldemasholmen|201|07370::8-8
+Lilldungegränden|201|06750:1-15:4-14
+Lilldungenkuja|201|06750:1-15:4-14
+Lilldungenpolku|201|06750:1-1:
+Lilldungestigen|201|06750:1-1:
+Lillebergintie|268|95355:21-73:18-18
+Lillebovägen|7|22840::12-12
+Lillens stig|274|20610:1-1:
+Lillfaderviksvägen|257|22530:7-127:8-154
+Lillfallan|88|25870::
+Lillfinnhofva|88|25860::
+Lillfjärden Sundarö|143|07750::
+Lillfjärdintie|194|68620:5-23:8-8
+Lillfjärdsvägen|174|66295:5-11:6-6
+Lillfjärdsvägen|194|68620:5-23:8-8
+Lillforsbacken|216|10410:3-17:6-36
+Lillforsinmäki|216|10410:3-17:6-36
+Lillforsintie|216|10410:11-135:46-130
+Lillforsvägen|33|00650:1-27:2-20
+Lillforsvägen|216|10410:11-135:46-130
+Lillgadden Bergögaddarna|149|66220::
+Lillglosholmintie|143|07900:103-121:112-122,07970:119-119:
+Lillglosholmsvägen|143|07900:103-121:112-122,07970:119-119:
+Lillgrindsvägen|301|66840::10-14
+Lillgrund|104|66200::
+Lillgrund|301|66640::
+Lillgrund, Västerö|301|66640::
+Lillgrundet|108|64100:1-3:2-2
+Lillgrundet Söderholmen|147|68570:43-43:
+Lillgrundintie|104|66290:1-41:,66295:1-1:
+Lillgrundracklet|104|66200::
+Lillgrundsvägen|104|66290:1-41:,66295:1-1:
+Lillgrundön|147|68570:5-263:20-252
+Lillgrynnan|104|66200::
+Lillgränd|125|07800:1-3:2-4
+Lillgränd|143|07900:1-5:2-14
+Lillgränd|187|68600:1-1:2-6
+Lillgränden|33|00700:3-3:2-4
+Lillgränden|288|01400:1-3:4-4
+Lillgränden|100|67600:3-3:2-4
+Lillgränden|184|21600:1-3:
+Lillgränden|248|04130:1-3:2-2
+Lillgränden|274|20250:1-1:2-2
+Lillgräsön|187|68530:15-33:
+Lillgyltö|184|21710::
+Lillgärdet|216|10520::
+Lillgård|216|10600::,10710::
+Lillgård Höstnäs|216|10710::
+Lillgård Jomalvik|216|10600::
+Lillgårdintie|88|25700:27-107:
+Lillgårdintie|163|07600:35-35:8-28
+Lillgårdsvägen|88|25700:27-107:
+Lillgårdsvägen|163|07600:35-35:8-12
+Lillgårdsvägen|216|10420:5-15:2-20
+Lillhagagränd|187|68530:3-3:4-4
+Lillhagavägen|187|68530:1-1:6-8
+Lillhagegränd|274|20900:1-3:2-6
+Lillhakankuja|187|68530:3-3:4-4
+Lillhakantie|187|68530::6-8
+Lillhalstöklobben|50|10210:1-1:
+Lillheikkilävägen|274|20700:1-7:,20720::2-2,20810:5-61:40-64
+Lillheljobackvägen|149|66140:71-91:8-88
+Lillhemtgränden|11|02250:3-7:2-12
+Lillhemtinkuja|11|02250:3-7:2-12
+Lillhemtintie|11|02250:1-23:
+Lillhemtvägen|11|02250:1-23:
+Lillholm Finnö|121|22730::
+Lillholmantie|143|07780:3-35:
+Lillholmen|143|07750::10-10
+Lillholmen|216|10600::,10640::
+Lillholmen|248|01120::46-46
+Lillholmsvägen|143|07780:3-35:
+Lillhuhkogatan|274|20540:1-23:2-8
+Lillhökintie|1|62720:7-7:,62730:7-27:
+Lillhöud|184|21750::20-34
+Lilligelkottsgränden|288|01450:3-3:4-6
+Lilligränden|140|08700:1-7:2-6
+Lillikuja|295|03100:1-1:
+Lillinkuja|33|00700:1-5:2-2
+Lillinkuja|140|08700:1-7:2-6
+Lillintie|254|88600:3-41:2-38
+Lillisvägen|160|65650:3-33:24-24
+Lillkalvholmen|187|68530:17-191:
+Lillkanäsintie|283|66970::30-36,66980::28-28
+Lillkanäsvägen|283|66970::30-36,66980::28-28
+Lillkarkmovägen|160|65520:5-39:40-122
+Lillkarvägen|160|66550:75-75:66-96
+Lillkaskis|274|20100:1-1:2-2
+Lillklacken|143|07750:1-1:
+Lillklobben Hettona|112|22820::
+Lillkojavägen|143|07955:219-219:,07960:219-219:,07970:219-233:
+Lillkrokan|216|10600::,10820::
+Lillkroksintie|201|06200:13-35:6-22
+Lillkroksvägen|201|06200:13-35:6-22
+Lillkubban|147|68555:15-15:
+Lillkubbgrundet|283|66900::
+Lillkulkkilavägen|274|20900:3-53:2-14
+Lillkullantie|187|68930:25-99:
+Lillkullsvägen|187|68930:99-99:
+Lillkullvägen|187|68930:25-99:
+Lillkyrogatan|286|65350::4-4
+Lillkyrovägen|160|66520:227-227:160-246
+Lillkyrovägen|286|65380::,66440:365-517:378-620,66500:3-267:4-628
+Lillkyrovägen|301|66600:85-141:112-134
+Lillkyrövägen|33|00610:3-3:2-4
+Lillkärrintie|187|68830::8-8
+Lillkärrvägen|187|68830::8-8
+Lillkållintie|187|68800:1-5:4-10
+Lillkållvägen|187|68800:1-5:4-10
+Lillkålvägen|187|68800:1-1:
+Lillkåtabacken|286|65380:1-9:2-22
+Lillmaarsintie|104|66200:3-43:6-22
+Lillmaarsvägen|104|66200:3-43:6-22
+Lillmalminkuja|276|04360:7-7:6-6
+Lillmalmintie|276|04360:11-15:4-8
+Lillmalmssvängen|50|10210:1-5:2-14
+Lillmalmsvägen|50|10210:1-7:2-26
+Lillmalmsvägen|216|10300:39-43:
+Lillmanintie|107|46800::152-152
+Lillmannintie|107|46800:91-137:142-152,46860:3-11:4-8
+Lillmarantie|184|21600:33-61:6-60
+Lillmaravägen|184|21600:33-61:6-60
+Lillmarjasintie|283|66900:51-51:30-48
+Lillmarjasvägen|283|66900:51-51:30-48
+Lillminnentie|286|65410:1-33:10-10
+Lillminnevägen|286|65410:1-33:10-10
+Lillmossavägen|248|04130::80-80,04150:5-87:6-82
+Lillmossbacken|11|02920:3-3:2-6
+Lillmossegränden|33|00670:3-5:4-4
+Lillmossevägen|33|00670:1-7:2-16
+Lillmossgränden|11|02920:3-3:2-4
+Lillmossvägen|11|02920:5-29:8-28
+Lillmossvägen|174|66270:49-127:14-32
+Lillmälö|184|21600::
+Lillmälö Näset|184|21600:25-25:14-44
+Lillmälö byväg|184|21600:47-61:2-60
+Lillmälön kylätie|184|21600:47-61:2-60
+Lillmånsintie|187|68920:27-81:36-82
+Lillmånsvägen|187|68920:27-81:36-82
+Lillnixgränden|174|64230:1-3:4-4
+Lillnixinkuja|174|64230:1-3:4-4
+Lillnäs|15|22410::
+Lillnäs|26|10900::
+Lillnäs|56|22150:63-79:56-78
+Lillnäs Ytterby|56|22150::
+Lillnäsintie|94|02420:61-61:40-72
+Lillnäsintie|184|21600:133-191:4-40
+Lillnäsintie|216|10570:1-47:46-100
+Lillnäsvägen|56|22150:65-65:
+Lillnäsvägen|94|02420:61-61:40-72
+Lillnäsvägen|184|21600:133-191:4-40
+Lillnäsvägen|201|06950:25-107:18-80
+Lillnäsvägen|216|10570:1-47:46-100
+Lillnäsvägen|257|22530:43-171:
+Lilloivuntie|100|67500:3-19:4-4
+Lillojamogatan|140|08200:1-13:
+Lillomäentie|165|35700:41-283:22-22
+Lillonkarintie|220|26910:3-57:6-86
+Lilloxkangargränd|301|66710:3-3:4-4
+Lilloxkangarinkuja|301|66710:3-3:4-4
+Lilloxkangarintie|301|66710::4-8,66730::4-4
+Lilloxkangarvägen|301|66710::4-8,66730::4-4
+Lillpellingevägen|201|07370:15-135:34-142
+Lillpellingvägen|201|07370:93-93:140-140
+Lillpensar|184|21750:1-683:,21760::
+Lillpensar Antäng|184|21750:39-53:6-36
+Lillpensarintie|184|21750:21-159:2-152
+Lillpensarvägen|184|21750:21-159:2-152
+Lillpigans väg|201|06400:1-7:2-8
+Lillpigsgatan|286|65370:1-17:8-20
+Lillpigsstigen|286|65370:17-23:2-18
+Lillpärnäsinpolku|184|21610:9-35:16-16
+Lillpärnäsintie|184|21610:75-105:20-106
+Lillpärnässtigen|184|21610:9-35:16-16
+Lillpärnäsvägen|184|21610:75-105:20-106
+Lillpåvalsintie|163|07600:21-21:22-22
+Lillpåvalsvägen|163|07600:21-21:
+Lillramsjö|50|10270::
+Lillramsjö Björnholm|50|10270::
+Lillramsjö Ekholm|50|10270::
+Lillramsjö Sälterskär|50|10270::
+Lillrasigatan|274|20540:5-23:2-28
+Lillromsholmsvägen|7|22840::66-70
+Lillrytivägen|100|67400:1-19:2-32
+Lillsanden|149|66100::
+Lillsandintie|283|66950:1-271:8-88
+Lillsandsundintie|187|68600:9-11:4-4
+Lillsandsundsvägen|187|68600:9-11:4-4
+Lillsandsvägen|194|68620:19-263:16-274
+Lillsandsvägen|201|06950:33-33:8-18
+Lillsandsvägen|283|66950:1-271:8-88
+Lillsandvarpsvägen|7|22920::20-20
+Lillsandviken|301|66640::84-126
+Lillsandön|194|68620:21-101:
+Lillsandören|283|66950::
+Lillsannäs|216|10300::
+Lillseljeksentie|109|68410::50-122
+Lillseljesvägen|109|68410::50-122
+Lillsjö|108|64320::
+Lillsjölidenintie|108|64320:87-97:106-108
+Lillsjölidvägen|108|64320:87-97:106-108
+Lillsjöntie|108|64320:17-353:8-352
+Lillsjövägen|108|64320:17-353:8-352
+Lillskoginniitty|11|02980:5-5:2-6
+Lillskoginpolku|94|02400:45-45:,02420:1-45:16-44
+Lillskoginranta|94|02420:9-37:2-36
+Lillskogsstigen|94|02400:45-45:,02420:1-45:16-44
+Lillskogsstranden|94|02420:9-27:2-36
+Lillskogstigen|94|02420::32-32
+Lillskogstranden|94|02420:37-37:
+Lillskogsvägen|184|21600:29-57:
+Lillskogsängen|11|02980:5-5:2-6
+Lillskolvägen|174|64200:3-3:4-8
+Lillskämmö|50|10210::10-54
+Lillskäret|174|66295:39-85:56-82
+Lillskärintie|108|64480:5-51:14-98
+Lillskärsvägen|108|64480:5-51:14-98
+Lillslompvägen|160|65730::66-136
+Lillsocklotintie|283|66900:67-67:,66910:3-97:22-108
+Lillsocklotvägen|283|66900:67-67:,66910:3-97:22-108
+Lillstackvägen|17|22710:55-55:
+Lillsten Norra Geren|149|66220::
+Lillstigen|33|00630:1-3:
+Lillstigen|94|02400:1-1:4-4
+Lillstigen|216|10680:1-3:2-2
+Lillstrand|216|10600::,10660::
+Lillstubackvägen|160|66540:7-23:6-14
+Lillstugan|216|10570::
+Lillstuon|216|10600::
+Lillstuvägen|33|00390:1-11:2-10
+Lillsund|108|64300::
+Lillsundintie|108|64300:7-893:4-836,64460:837-837:
+Lillsundintie|194|68620:83-91:64-64,68630:83-83:
+Lillsundsvägen|7|22940:3-3:12-12
+Lillsundsvägen|108|64300::634-634
+Lillsundsvägen|194|68620:83-91:64-64,68630:83-83:
+Lillsundvägen|108|64300:7-893:4-836,64460:837-837:
+Lillsveden|33|00680:1-11:2-12
+Lillsvedjankuja|276|04360:25-35:26-26
+Lillsvedsintie|94|02420:15-33:50-50
+Lillsvedsväen|94|02420:15-15:
+Lillsvedsvägen|94|02420:15-33:50-50
+Lillsvängen|288|01300:1-3:
+Lillsvängen|50|10210:1-19:4-12
+Lillsvängen|184|21600:5-5:2-6
+Lillsärsintie|187|68840::178-200
+Lillsärsvägen|187|68840::178-200
+Lilltelsar|149|66140::
+Lilltelsarvägen|149|66140:1-203:16-186
+Lilltervo|184|21600::
+Lilltervo mossaväg|184|21600::24-152
+Lilltervon suotie|184|21600::24-152
+Lilltervontie|184|21600:43-297:18-284
+Lilltervovägen|184|21600:43-297:18-284
+Lilltjuvörsvägen|147|68570:7-37:,68580:7-35:4-36,68600:35-35:
+Lilltorp|94|02420:13-13:8-8
+Lilltorpintie|216|10420:79-79:76-78
+Lilltorpsgränden|11|02180:3-7:4-6
+Lilltorpsvägen|11|02180:1-7:2-2
+Lilltorpsvägen|216|10420:79-79:76-78
+Lillträskgränden|288|01680:1-3:4-6
+Lillträskintie|108|64100:253-253:474-474,64440::474-474
+Lillträsksvägen|201|06200:21-21:2-20
+Lillträskvägen|288|01680:1-25:2-36
+Lillträskvägen|94|02880::4-12
+Lillträskvägen|108|64100:253-253:474-474,64440::474-474
+Lillträskvägen|163|07600:29-29:30-30
+Lilltärnavägen|24|22240:37-37:2-36
+Lilltået|160|65630:3-23:12-22
+Lilltötarvägen|140|08700:13-383:24-368
+Lilluddentie|50|10210:1-5:2-6
+Lilluddinpolku|184|21670::14-38
+Lilluddsstigen|184|21670::14-38
+Lilluddsvägen|50|10210:1-5:2-6
+Lilludentie|50|10210::6-6
+Lillukankuja|39|05810:1-3:2-2
+Lillukankuja|127|62600:1-1:
+Lillukanpolku|201|06100:3-3:2-4
+Lillukantie|192|77220:7-41:42-42
+Lillukantie|234|25500:1-13:2-10
+Lillukka|182|21530:1-5:2-4
+Lillukka|227|96190:1-13:2-14
+Lillukka / Oterööri|154|29900:43-43:
+Lillukka Toivola|102|44300::
+Lillukkakatu|122|15610:1-11:4-8
+Lillukkakuja|288|01350:1-7:4-10
+Lillukkakuja|65|04460:1-3:2-4
+Lillukkakuja|71|51200:1-1:2-2
+Lillukkakuja|107|45720:3-9:4-8
+Lillukkakuja|179|90460:1-11:2-12
+Lillukkakuja|199|28220:3-11:2-8
+Lillukkakuja|232|43100:1-5:2-4
+Lillukkakuja|266|33310:1-3:2-10
+Lillukkamäki|58|41710::
+Lillukkapolku|204|07560:1-5:
+Lillukkapolku|215|92160:3-5:4-6
+Lillukkatie|54|80230:1-1:2-20
+Lillukkatie|69|85100:1-1:2-2
+Lillukkatie|179|90580:1-15:2-16
+Lillukkaviita|241|60150:1-13:2-16
+Lillungintie|81|62300:11-31:4-34
+Lillungsintie|50|10140:57-59:28-60
+Lillungsvägen|50|10140:57-59:28-60
+Lillviikintie|88|25760:1-1:
+Lillvik|88|25700::,25760::
+Lillviken|160|66560::
+Lillvikinmäki|216|10520:27-45:40-48
+Lillvikinranta|184|21650::14-46
+Lillvikintie|88|25700:201-201:94-94,25760:137-137:94-198
+Lillvikintie|184|21650:25-59:66-66
+Lillviksbacken|216|10520:27-45:40-48
+Lillviksstranden|184|21650::14-46
+Lillviksvägen|11|02360:3-15:2-22
+Lillviksvägen|100|68230:1-7:2-4
+Lillviksvägen|88|25700::94-94,25760:1-137:94-198
+Lillviksvägen|184|21650:25-59:66-66
+Lillviksvägen|201|07450:31-59:4-62
+Lillvisinkuja|129|62100:1-3:2-4
+Lillvisintie|129|62100:3-19:2-12
+Lillvägen|104|66200:3-13:10-10
+Lillvägen|132|22610::2-18
+Lillynkuja|276|05400:1-1:2-2
+Lillysarholmsvägen|147|68570::38-38,68580:15-39:38-38
+Lillysgränd|33|00700:1-5:2-2
+Lillängen|11|02250::2-4
+Lillängintie|94|02550:9-9:2-36
+Lillängintie|184|21600:1-43:32-78
+Lillängintie|208|49220:1-63:4-42
+Lillängintie|248|04130:3-225:4-120
+Lillängs|235|22320:19-19:14-14
+Lillängsgränden|33|00570:1-3:2-4
+Lillängsvägen|33|00570:1-19:2-22
+Lillängsvägen|94|02550:9-9:2-36
+Lillängsvägen|132|22610::20-20
+Lillängsvägen|184|21600:1-43:32-78
+Lillängsvägen|150|22100:9-9:8-10
+Lillängsvägen|208|49220:1-63:4-42
+Lillängsvägen|201|07370:5-43:6-6
+Lillängsvägen|248|04130:3-225:4-120
+Lillängsvägen|257|22530::150-150
+Lillåivovägen|100|67500:3-19:4-4
+Lillåker|216|10710::
+Lillåker|249|02490::
+Lillåker|300|22550::
+Lillåkerintie|249|02490:65-135:62-110,02580:77-77:
+Lillåkern|11|02730:1-1:
+Lillåkersgränd|24|22240::10-34
+Lillåkerskroken|132|22610::16-30
+Lillåkersvägen|150|22100:1-5:2-10
+Lillåkersvägen|201|07110:39-39:8-10
+Lillåkersvägen|249|02490:65-135:62-110,02580:77-77:
+Lillåntie|108|64460:33-49:20-78
+Lillåvägen|108|64460:33-49:20-78
+Lillåvägen|143|07890:49-309:50-260
+Lillåvägen|163|07890:21-21:22-22
+Lillåvägen|174|64610:31-47:
+Lillåvägen|201|06500:45-93:12-14
+Lillö|50|10270::18-102
+Lillö|216|10600::
+Lillö Boxby|216|10600::
+Lillö Reddviken|160|65760::
+Lillö huvilatie|160|65760:43-221:164-212
+Lillö villaväg|160|65760:43-221:164-212
+Lillön|184|21770::
+Lillön|160|65760::
+Lillöntie|216|10710:17-49:12-62
+Lillören|8|22270::
+Lillören|174|66295:47-63:40-40
+Lillörenintie|147|68560:87-87:,68570:37-97:24-90
+Lillörintie|248|01120:5-17:2-8
+Lillörsvägen|147|68560:87-87:,68570:37-97:24-90
+Lillörsvägen|248|01120:5-17:2-8
+Lillöstrand|160|65760::98-114
+Lillövägen|15|22410:5-167:106-190
+Lillövägen|160|66590:9-51:2-56
+Lillövägen|216|10710:17-49:12-62
+Lilumäentie|260|19700:1-1:
+Limalahdentie|110|88900::40-48
+Limalahdentie|208|49290:23-345:154-296
+Limalahti|246|70900::
+Limalahtivägen|208|49290:23-251:154-296
+Limalammentie|291|72300::124-144
+Limaniementie|67|73670:61-61:80-80
+Limaniementie|251|63800:53-59:30-30
+Limaniementie|275|71200::60-60
+Limanniementie|275|71200::30-60
+Limingan Emäntäkoulu|138|91900::
+Limingankatu|179|90120:5-19:2-30
+Limingankuja|179|90400::2-6
+Liminganraitti|138|91900:5-9:4-10
+Limingantie|33|00560:3-105:2-102
+Limingantie|134|79265:17-19:24-40
+Limingantie|179|90400:5-5:2-8,90410:99-99:
+Limingantie|244|92430:83-873:82-554
+Limingatie|244|92430:751-751:
+Limingoja|209|86100::
+Limingojankylä|209|86100::,86300::
+Limingovägen|33|00560:3-105:2-102
+Liminkajärventie|209|86100::190-210
+Liminkakylä|209|86100::
+Liminkaojantie|209|86100:21-21:
+Limisaumatie|201|07410:23-33:10-10
+Limmuspolku|234|25500:1-3:4-4
+Limnellin aukio|94|02400::6-6
+Limnellinpiha|94|02400:1-9:
+Limnells gård|94|02400:1-9:
+Limnells plats|94|02400::6-6
+Limnologinraitti|33|00790::4-6
+Limnologstråket|33|00790::4-6
+Limo|77|43500::
+Limokorvenkuja|124|23800::20-72
+Limokorventie|124|23800:153-683:40-476
+Limonaadikuja|124|23800::4-4
+Limonadikuja|33|00390:1-3:2-8
+Limontie|12|27510:23-49:
+Limontie|70|36570:3-19:
+Limontie|77|43500:89-189:150-306
+Limontie|245|92530:1-5:10-50
+Limpakantie|297|62800:29-31:14-18
+Limpan|88|25930::
+Limpan|160|65760::30-30
+Limpan|249|02580::
+Limperinkuja|198|29630::2-8
+Limperintie|64|42100:15-33:44-44
+Limpgrunden|50|10270:1-1:
+Limppu|154|29900:11-11:
+Limppukallio|198|29630::
+Limppukari|199|28190:3-3:
+Limppukari / Alaviirre|100|68240::
+Limppusaarentie|91|42520:3-35:,42560:35-35:,42700:21-29:
+Limpputie|149|66100:9-11:8-10
+Limpputie|213|36640:5-29:4-20
+Limpputie|220|26510:1-5:2-6
+Limpsingintie|64|42560:21-21:
+Limpsingintie|91|35800:177-177:,35820:177-177:,42560:257-257:
+Limpsiäntie|69|85120:29-29:28-28
+Limpvägen|149|66100:9-11:8-10
+Limslätt|106|22920::
+Linapelt|301|66600:1-5:4-4
+Linastået|160|65800:5-5:
+Linasvägen|160|65450:43-57:
+Linbackintie|104|66280:5-171:8-158
+Linbackvägen|104|66280:5-171:8-158
+Linbrinken|94|02400:3-5:2-4
+Lincolninaukio|288|01700:1-9:4-4
+Lincolnplatsen|288|01700:1-9:4-4
+Linda Tannerin kuja|11|02250:1-1:2-2
+Linda Tanners gränd|11|02250:1-1:2-2
+Lindagränden|11|02780:1-5:2-4
+Lindagulls gränd|33|00960:1-3:2-4
+Lindalintie|94|02400:5-27:2-22
+Lindalsvägen|94|02400:5-27:2-22
+Lindan|248|04150:21-25:32-80
+Lindankuja|11|02780:1-5:2-4
+Lindankuja|95|82500:1-3:4-4
+Lindarvägen|201|06400:1-13:4-10
+Lindasvägen|160|00000:35-35:,66590:37-61:10-46
+Lindbackantie|216|10570:31-31:38-60
+Lindbackavägen|216|10570:31-31:38-60
+Lindberginkuja|224|85900:1-3:2-10
+Lindbergintie|12|27430:29-35:34-34
+Lindbergintie|108|64140::4-8
+Lindbergsvägen|15|22330:27-27:
+Lindbergsvägen|108|64140::4-8
+Lindbergsvägen|149|66100::56-74
+Lindblomintie|221|77600::56-56
+Lindebo Harfs|249|02570::
+Lindebontie|184|21610:13-51:30-56
+Lindebontie|248|04430::4-90
+Lindebovägen|15|22410:33-41:18-40
+Lindebovägen|184|21610:13-51:30-56
+Lindebovägen|248|04430::4-90
+Lindebäckintie|174|64200:21-21:,64230:21-21:10-10
+Lindebäcksvägen|174|64200:21-21:,64230:21-21:10-10
+Lindellinpolku|304|34110:9-49:4-20
+Lindelänkuja|209|86100:15-15:10-10
+Lindeläntie|215|92240:3-55:2-2
+Lindemaninkatu|64|42100:1-11:4-4
+Lindenin Saari|34|52620::
+Lindeninkari|199|28190::26-32
+Lindeninkuja|116|23360:3-3:2-2
+Lindenintie|241|60510:1-5:2-6
+Lindergatan|140|08100::6-8
+Linderinkatu|140|08100::6-8
+Linderinpolku|39|05720:21-91:24-66
+Linderintie|50|10360:25-29:18-28
+Linderintie|216|10360:45-171:40-140
+Lindersvägen|50|10360:25-29:18-28
+Lindersvägen|216|10360:45-171:40-140
+Lindersvägen|286|65410::
+Lindertintie|143|07890:39-39:
+Lindertsvägen|143|07890:39-39:
+Lindesholmen|216|10600::
+Lindforsinkatu|266|33720:1-23:2-20
+Lindforsintie|187|68810::30-44
+Lindforsvägen|187|68810::30-44
+Lindgrenin Huvila Aulanko|41|13220::
+Lindgreninkari|194|68620:35-35:
+Lindgrensgrundet|194|68620:35-35:
+Lindgrensholmen|216|10600:81-145:116-128
+Lindgränden|288|01360:5-5:2-8
+Lindgärdsvägen|286|65410:7-37:
+Lindgårdsvägen|174|66240::24-24,66270::24-24
+Lindholmarna|88|25900::
+Lindholmen|109|68700:37-37:10-14
+Lindholmen|143|07900:1-9:2-10,07910:9-9:12-12,07920::2-2
+Lindholmen|235|22320::18-18
+Lindholmen Rövik|88|25900::
+Lindholmin Torppa|216|10640::
+Lindholmintie|293|69820:35-35:34-34
+Lindholmintie|304|34130::
+Lindinkuja|70|36120::6-12
+Lindinkuja|292|37470:1-3:
+Lindinmäentie|279|31700:1-9:2-6
+Lindinpolku|40|39200:1-7:4-6
+Lindintie|4|17450:1-9:
+Lindintie|104|66210::
+Lindintie|131|54750::98-98
+Lindintie|160|65800:1-3:2-8
+Lindintie|278|28400:11-11:,28450:1-9:2-8
+Lindkoskentie|125|07800:57-115:56-116,07840:107-495:110-388
+Lindkoskivägen|125|07800:57-115:56-116,07840:107-495:110-388
+Lindkullantie|140|08500:15-15:8-26
+Lindkullantie|184|21600:9-55:4-94
+Lindkullantie|216|10420:31-31:16-50
+Lindkullantie|249|08500:59-241:82-228
+Lindkullavägen|33|00700:1-9:2-2
+Lindkullavägen|140|08500:15-15:8-26
+Lindkullavägen|184|21600:9-55:4-94
+Lindkullavägen|216|10420:31-31:16-50
+Lindkullavägen|249|08500:59-241:82-228
+Lindnäs|26|10960::
+Lindnäsgränden|216|10360:3-3:
+Lindnäsinkuja|216|10360:3-3:
+Lindnäsintie|26|10900:55-55:,10960:21-43:
+Lindnäsintie|201|06200:19-23:10-10
+Lindnäsintie|216|10360:3-9:2-16
+Lindnäsvägen|26|10900:55-55:,10960:21-43:
+Lindnäsvägen|201|06200:19-23:10-10
+Lindnäsvägen|216|10360:3-9:2-16
+Lindosstigen|56|22140::24-24
+Lindosstigen24 Önningeby|56|22140::
+Lindplatsen|274|20720::
+Lindroosinkari|199|28900:9-9:
+Lindroosintie|168|29250:29-29:18-18
+Lindroosintie|286|65280::2-2
+Lindroosvägen|286|65280::2-2
+Lindsby|216|10520::
+Lindsbybacken|216|10520:1-65:2-90
+Lindsbynmäki|216|10520:1-65:2-90
+Lindsbyntie|216|10520:7-43:84-100
+Lindsbyvägen|216|10520:7-43:84-100
+Lindskoginkatu|194|68600:9-13:2-10,68620:3-43:2-42
+Lindskogintie|104|66210:3-3:14-14
+Lindskogintie|109|68410:5-11:2-10
+Lindskogsgatan|194|68600:9-13:2-10,68620:3-43:2-42
+Lindskogsvägen|104|66210:3-3:14-14
+Lindskogsvägen|109|68410:5-11:2-10
+Lindstedtintie|82|02700:1-15:4-4
+Lindstedtintie|249|02580:9-27:6-30
+Lindstedtsvägen|82|02700:1-15:4-4
+Lindstedtsvägen|249|02580:9-27:6-30
+Lindstigen|288|01360:3-3:
+Lindstigen|146|22630::18-40
+Lindstigen|150|22100:3-3:
+Lindströminmutka|273|95420:1-1:
+Lindströminnokantie|295|03400:25-25:26-26
+Lindströminsaari|199|28900:3-19:
+Lindströmintie|61|51900:1-9:2-2
+Lindströmintie|108|64490:5-17:104-104
+Lindströmsvägen|108|64490:5-17:104-104
+Linduddintie|248|06880:31-157:56-148
+Linduddsvägen|248|06880:31-157:56-148
+Lindvallinkatu|16|30100::2-4
+Lindviikintie|237|21590:239-239:
+Lindvik|237|21590::30-30
+Lindvikintie|184|21650:65-143:
+Lindvikintie|237|21590:45-239:2-230
+Lindviksvägen|15|22310:11-11:12-22
+Lindviksvägen|184|21650:65-143:
+Lindvägen|11|02270:5-33:4-28
+Lindvägen|26|10900::14-14,10940:1-17:4-16
+Lindvägen|33|00780:1-19:2-18
+Lindvägen|288|01360:1-27:2-8
+Lindvägen|100|67200:3-43:4-46
+Lindvägen|104|66210::
+Lindvägen|108|64300:1-3:2-4
+Lindvägen|184|21600:3-37:2-42
+Lindvägen|160|65800:1-3:2-8
+Lindvägen|174|64200:1-23:2-22
+Lindvägen|201|06200:11-69:
+Lindvägen|274|20720:1-35:2-38
+Lindvägen|286|65370:1-15:2-22
+Lindö|216|10520:37-37:10-70
+Lindögatan|26|10900:1-3:4-8
+Lindönkatu|26|10900:1-3:4-8
+Linfuxbrinken|94|02430:3-5:4-6
+Linfvikintie|237|21590::192-192
+Lingatan|274|20740:1-9:2-16
+Lingonbacka|94|02430:5-7:2-10
+Lingonbackastigen|94|02430::4-4
+Lingonbacken|140|08700:1-7:2-6
+Lingongatan|216|10300:3-9:4-8
+Lingongränd|104|66200::4-8
+Lingongränd|143|07945:1-7:2-4
+Lingongränd|248|01150:1-9:2-8
+Lingongränd|283|66900:1-11:2-10
+Lingongränden|100|68300:1-5:
+Lingonskäret|108|64100:1-1:2-2
+Lingonstigen|24|22240:3-27:10-12
+Lingonstigen|88|25700:3-3:2-4,25900::4-4
+Lingonstigen|184|21600:1-3:2-10
+Lingonstigen|163|07600:1-5:4-4
+Lingonstigen|187|68810:13-63:
+Lingonstigen|201|06100:1-53:2-42
+Lingontie|172|75500:3-7:6-6,75650:7-7:
+Lingontie|305|32100:61-139:
+Lingonvägen|11|02160:3-11:4-12
+Lingonvägen|15|22410:3-23:4-10
+Lingonvägen|26|10960:5-11:4-16
+Lingonvägen|100|67400:1-13:2-24
+Lingonvägen|108|64100::2-18
+Lingonvägen|88|25900:3-7:2-8
+Lingonvägen|143|07910:1-9:2-2
+Lingonvägen|140|08500:1-9:2-24
+Lingonvägen|194|68620:3-7:4-14
+Lingonvägen|274|20720:1-11:2-12
+Lingonvägen|286|65280::10-10,65320:1-33:2-30
+Lingonåsen|33|00930:1-47:2-50
+Lingonåsgränd|33|00930:1-3:4-4
+Lingonåsgränden|33|00930::2-2
+Lingränd|149|66240:3-3:4-4
+Lingränden|11|02780:1-1:2-2
+Lingränden|140|08500:1-1:2-6
+Lingärdintie|143|07880:33-33:8-8
+Lingärdsvägen|143|07880:33-33:8-8
+Linhagsgatan|274|20320:1-21:4-32
+Linhamari|140|09120::
+Linholm|11|02100::6-32
+Linholmen|50|10160::112-146
+Linholmen|201|01180::2-246
+Linholmen|248|01120::110-110
+Linholms Gräsgrund|11|02100::
+Linholmsgränden|11|02160:1-7:2-2
+Linholmsvägen|11|02160:1-21:4-16
+Linikkala|16|30100::
+Linikkalankatu|16|30100:1-21:2-18
+Linikkalanraitti|16|30100:3-3:2-4
+Lininkuja|149|66240:3-3:4-4
+Linja A 483 Liukko|190|69950::
+Linja Storfallan|88|25870::
+Linja-Autoasema|16|30100::
+Linja-Autoasema|47|82900::
+Linja-ahontie|107|46810::4-4,46910:3-11:4-58
+Linja-autoasema|41|13100::
+Linjahaanpolku|65|04400::4-4
+Linjahaantie|65|04400:1-9:
+Linjakalliontie|113|73500::16-40
+Linjakankaantie|272|41410:37-129:130-130,41440:71-71:,41660:37-37:
+Linjakarinmutka|135|69440:3-9:
+Linjakarinpolku|135|69440:5-7:
+Linjakarintie|135|69440::10-10
+Linjakatu|26|10900:1-43:2-44
+Linjakatu|27|29200:3-7:
+Linjakatu|39|05820:71-71:50-118
+Linjakatu|122|15100:5-11:2-20
+Linjakatu|128|53500:3-9:
+Linjakatu|141|32200:1-1:2-6
+Linjakatu|236|38200::4-24
+Linjakatu|266|33400:3-11:14-16
+Linjakellarinkuja|276|05430:11-41:
+Linjakeppi|33|00680:1-3:2-4
+Linjakuja|42|91100:3-11:12-12
+Linjakuja|43|74120:1-3:2-4
+Linjakuja|54|80140:1-1:2-4
+Linjakuja|64|42220:1-7:8-8
+Linjakuja|70|36120:33-47:
+Linjakuja|107|45150:1-11:2-16
+Linjakuja|88|25900:1-3:
+Linjakuja|122|15560:1-5:2-6
+Linjakuja|143|07955:1-11:2-14
+Linjakuja|173|05620:3-3:4-4
+Linjakuja|177|35320::4-6
+Linjakuja|185|59100:1-3:2-2
+Linjakuja|207|52200:1-1:2-4
+Linjakuja|201|06100:1-3:2-6
+Linjakuja|227|96800:1-3:
+Linjakuja|238|54800:1-3:4-6
+Linjala|282|41230::
+Linjala|291|72350::
+Linjalammentie|232|43170:125-133:16-22
+Linjalankuja|295|03400:3-3:
+Linjalantie|101|95800:1-3:
+Linjalantie|118|43700:1-1:2-4
+Linjalantie|165|35700:33-99:52-136,35800::60-60
+Linjalantie|276|05430:5-23:4-38
+Linjalantie (Vilppula)|165|35700:35-59:116-116
+Linjalantontie|101|95980:1-3:2-4
+Linjaloistonkatu|11|02330:3-11:
+Linjalähteentie|124|23800:27-27:20-20
+Linjamaankatu|43|74120:3-79:4-76
+Linjamaantie|64|42100::14-40
+Linjamajantie|40|39380:55-57:58-62
+Linjamanpolku|161|40950:1-7:2-4
+Linjamäen koulutie|276|05430:1-31:4-62
+Linjamäentie|62|41800:81-291:20-370,41860::38-38
+Linjamäentie|163|07600::72-72
+Linjamäentie|199|28800:1-227:16-256
+Linjamäentie|265|30100::40-108
+Linjamäentie|276|05430:1-169:28-170
+Linjamäki|156|52700::
+Linjamäki|166|52700::
+Linjamäki|276|05430:7-15:6-24
+Linjaniementie|219|97700:3-3:4-4
+Linjaniementie|268|97700:3-3:
+Linjankoukuntie|252|31400:45-189:2-150
+Linjankuja|252|31400:3-15:
+Linjanmutkantie|38|89400:23-23:
+Linjanmutkantie|258|89440:1-1:,89600::10-14
+Linjanmäentie|163|07600::4-4
+Linjansivu|133|37570:3-7:
+Linjantaantie|119|16600:1-7:2-8
+Linjantie|45|39410:7-219:30-178
+Linjantie|179|91300:5-5:8-8
+Linjantie|243|29810:1-3:2-4
+Linjaojantie|277|91800::2-2
+Linjapellontie|100|68230::12-44
+Linjapeltovägen|100|68230::12-44
+Linjapolku|40|39200::6-6
+Linjapolku|227|97320::8-20
+Linjapolku|216|10470:1-3:10-10
+Linjapolku|236|32730:3-3:
+Linjaportintie|122|15680:1-9:2-12
+Linjaraitti|64|42220:1-7:
+Linjatie|4|17220:3-9:10-118
+Linjatie|0|37800::14-52
+Linjatie|9|58160::88-126
+Linjatie|13|29100:3-3:,29180:9-9:16-16
+Linjatie|27|29200:57-57:,29250:57-57:
+Linjatie|288|01260:3-5:2-6
+Linjatie|41|16900:1-7:2-12
+Linjatie|53|14140:59-177:20-162
+Linjatie|54|80140:3-19:2-14
+Linjatie|62|40660::10-26
+Linjatie|64|35820:9-9:16-16
+Linjatie|65|04480::20-26,04500::32-36
+Linjatie|74|69100::6-6,69150::2-6
+Linjatie|80|61850:5-5:10-10
+Linjatie|83|69600::50-50
+Linjatie|89|90440:5-87:32-102
+Linjatie|91|42560::8-20,42700::8-20
+Linjatie|96|99195::14-38
+Linjatie|99|32800:35-79:2-84,32810:253-325:268-290
+Linjatie|100|67100:3-7:2-10
+Linjatie|101|95900::4-12
+Linjatie|107|45610:1-9:2-10
+Linjatie|115|61300:5-423:16-420
+Linjatie|119|16600:3-11:2-28
+Linjatie|122|15540::8-8,15560:7-7:4-6
+Linjatie|126|73200:1-3:2-2
+Linjatie|128|54120:9-11:6-6
+Linjatie|140|09220:1-1:2-2
+Linjatie|149|66240:1-1:
+Linjatie|164|04480:5-23:,04500:27-575:,04600:199-199:
+Linjatie|168|29250:71-87:16-16
+Linjatie|173|05620:1-11:2-8
+Linjatie|199|28430:1-21:2-6
+Linjatie|203|93140:97-117:
+Linjatie|211|92930:3-3:2-4
+Linjatie|201|06100:3-37:4-34
+Linjatie|215|92140:1-13:2-14
+Linjatie|241|61110:85-85:122-122
+Linjatie|246|71800:1-13:2-14
+Linjatie|252|31400:3-7:4-8
+Linjatie|261|27710:31-145:58-166,27730:211-481:226-480
+Linjatie|269|61840::46-76
+Linjatie|189|95700:1-1:2-2
+Linjatie|276|04480::582-582,04500::82-640
+Linjatie|278|28450:19-19:
+Linjatie|280|91600:9-9:56-182
+Linjatie|299|34800:1-5:2-2
+Linjatie|304|33470:1-7:2-6
+Linjatie|306|63700:3-9:4-14
+Linjatienraitti|164|04480:1-5:4-8
+Linjatiensivu|164|04500:1-9:4-8
+Linjavahe|220|26510::2-10
+Linjavainiontie|220|26510::2-6
+Linjegatan|26|10900:1-43:2-44
+Linjegränd|88|25900:1-3:
+Linjegränd|143|07955:1-11:2-14
+Linjegränd|201|06100:1-3:2-6
+Linjekäppen|33|00680:1-3:2-4
+Linjen Storfallan|88|25870::
+Linjestigen|216|10470:1-3:10-10
+Linjevägen|288|01260:3-5:2-6
+Linjevägen|100|67100:3-7:2-10
+Linjevägen|149|66240:1-1:
+Linjevägen|201|06100:3-37:4-34
+Linjurikatu|289|78200:3-15:2-24
+Linjurinkatu|266|33800:1-1:2-2
+Linjärventie|216|10520:9-15:12-150
+Linjärvsvägen|216|10520:9-15:12-150
+Linkamsvägen|33|00660:1-19:2-20
+Linkenintie|281|99980:99-99:
+Linkiläntie|234|25190:7-7:8-16
+Linkinkaari|43|74130:1-13:4-12
+Linkinkatu|43|74130:5-7:2-4
+Linkinkuja|43|74130:3-5:2-6
+Linkinlahdenkatu|43|74130:7-11:2-16
+Linkinmetsätie|111|17970:205-205:14-408
+Linkinniemenkatu|43|74130:3-35:2-26
+Linkinniementie|234|25390:29-103:28-152
+Linkinpohjankaarre|4|17200:1-19:2-8
+Linkintie|67|73670:49-49:8-136
+Linkintie|228|56140:11-11:6-92
+Linkintie|252|31450::18-56
+Linkintie|280|91600:23-23:22-22
+Linkkatie|227|96500:1-5:2-6
+Linkki|193|72400::
+Linkkiasema|49|99800::
+Linkkiasema|96|99100::
+Linkkiasema|103|80510::
+Linkkiasema|181|17500::
+Linkkikatu|62|40640:1-31:2-36
+Linkkikatu|167|21100:1-13:2-14,21110:9-11:
+Linkkikatu|215|92100::
+Linkkikuja|198|29630:1-3:
+Linkkikuja|258|89600:1-1:2-2
+Linkkipolku|113|73460:1-3:2-4
+Linkkipolku|179|90810:1-5:2-6
+Linkkipolku|265|31300:3-3:2-4
+Linkkipolku|277|91950:1-1:
+Linkkitie|37|31640:13-13:2-6
+Linkkitie|68|87800:1-59:20-46
+Linkkitie|69|85100:1-35:2-34
+Linkkitie|179|90810:1-11:4-8
+Linkkitie|250|99600::6-8
+Linkkitie|236|38250:1-39:8-28
+Linkkitorninkatu|274|20540:1-11:2-2
+Linkkitornintie|238|54800:17-69:32-32
+Linkkukatu|241|60200:3-9:2-16
+Linkkukuja|241|60200:1-3:2-4
+Linkkutie|103|80710:1-13:2-14
+Linkokarinkuja|292|37470::2-10
+Linkokarinpolku|292|37470::2-8
+Linkokarintie|292|37470::2-48
+Linkokivenkatu|48|55910:127-127:108-118
+Linkokiventie|140|03850:25-55:8-140
+Linkokuja|33|00750:1-3:2-4
+Linkokuja|288|01740:3-7:6-8
+Linkokuja|90|04230:1-7:4-4
+Linkokuja|117|93600:3-3:
+Linkola|256|58700::
+Linkolankuja|117|93600:1-17:4-8
+Linkolantie|117|93600:3-9:2-8
+Linkomiehentie|140|08800:119-123:120-122
+Linkomäki|11|02630:3-7:2-14
+Linkoojanrinne|94|02460:1-7:2-8
+Linkopolku|11|02610:3-5:
+Linkopolku|36|32700:3-3:4-4,32710::6-6
+Linkorinne|11|02630:3-5:4-6
+Linkosaari|41|14680::
+Linkulla|50|10210::,10360::
+Linkullantie|249|02570::
+Linkullavägen|249|02570::
+Linkuniementie|159|99300:11-11:6-50
+Linkuniemi 39 Ppa I|159|99300::
+Linköpinginkatu|54|80140:3-29:2-16
+Linlontie|94|02480::94-112
+Linlovägen|94|02480::94-112
+Linluggsgränden|288|01200:1-19:4-10
+Linlugsgränden|274|20380:1-9:
+Linna|73|43300::
+Linna|118|43700::
+Linna|158|42600::
+Linna|232|43100::
+Linna|271|69300::
+Linna-Aho|256|58700::
+Linna-Pukkilan metsätie|241|61460:369-369:18-18
+Linnabergsvägen|288|01730:3-25:4-18
+Linnahaankatu|266|33560:1-15:2-16
+Linnahovintie|128|53400:67-131:118-152
+Linnainen|0|37800::
+Linnainmaan puistokatu|266|33580:7-7:
+Linnainmaankatu|266|33580:1-23:4-12
+Linnainmaanraitti|266|33580::10-18
+Linnaintie|13|27100:1-7:2-16
+Linnainvirrantie|35|15820:137-165:162-164
+Linnaisgatan|140|08100:3-11:6-20
+Linnaisgränden|288|01640:3-11:
+Linnaistenkatu|140|08100:3-11:6-20
+Linnaistenkatu|273|95420:3-17:4-8
+Linnaistenkuja|288|01640:3-11:
+Linnaistenkuja|65|04400:3-5:2-6,04420::4-4
+Linnaistenpolku|65|04420::
+Linnaistentie|20|86600:1-37:2-32
+Linnaistentie|288|01640:1-75:6-72
+Linnaistentie|122|15150:179-251:2-320
+Linnaistentie|164|04770:71-85:72-114
+Linnaistentie|236|38100::52-100,38210::50-50
+Linnaistie|199|28800:93-117:84-102
+Linnaisvägen|288|01640:1-75:6-72
+Linnajoenpolku|133|37560::16-30
+Linnajärventie|70|36520:5-277:34-162
+Linnajärventie|111|17800:45-45:
+Linnajärventie|133|37560:1-347:2-336
+Linnajärventie|156|50100::4-4,50700:1-9:2-8
+Linnakaarto|89|90450::6-20
+Linnakalliontie|99|32800:61-107:
+Linnakalliontie|122|15560:3-3:8-46
+Linnakalliontie|196|33950:1-1:,33960:5-5:
+Linnakalliontie|292|37470:17-17:18-18
+Linnakangas|23|49660:15-57:
+Linnakankaantie|215|92140:19-35:4-8
+Linnakatu|64|42100:1-1:2-6
+Linnakekatu|23|49400:1-3:2-10
+Linnakekatu|170|37120:1-11:2-12
+Linnakekuja|11|02160:3-5:4-4
+Linnakekuja|179|90230:53-55:54-64
+Linnakepolku|11|02160:1-1:
+Linnaketie|4|17320:17-17:12-22
+Linnakiventie|196|33960:1-53:2-36
+Linnakkeenkatu|26|10900::4-4,10940::4-4
+Linnaksentie|88|25700::60-76,25710::64-78
+Linnaksentie|165|42850:11-29:12-24
+Linnakuja|66|21500:3-5:
+Linnakuja|102|44300:1-1:4-4
+Linnakuja|138|91900:3-11:4-10
+Linnakummuntie|173|01860:3-13:6-16
+Linnalahdenkuja|33|00950:1-17:2-18
+Linnalahdentie|33|00950:1-13:2-20
+Linnalahdentie|156|50670:3-7:10-12
+Linnalahdentie|262|53950::36-36
+Linnalahdentie|295|03220:15-107:64-88
+Linnalammentie|47|82900:5-5:6-6
+Linnalammentie|89|90450:1-9:2-8
+Linnalankatu|39|05830:1-9:4-6
+Linnalankatu|48|55120:3-5:
+Linnalankuja|48|55120:1-3:
+Linnalankuja|148|54500::2-4
+Linnalantie|2|85210:13-49:10-24
+Linnalantie|110|88760:91-91:4-190,88900:91-91:
+Linnalantie|136|81820:5-5:2-6
+Linnalantie|142|12600:31-149:
+Linnalantie|148|54500:1-87:2-78
+Linnalantie|166|52980::44-44
+Linnalantie|208|49270::2-28
+Linnalantie|215|92140:27-27:,92240:23-137:30-142
+Linnaleirinpolku|100|67100::6-6
+Linnaleirintie|100|67100:1-31:2-32
+Linnaluoto|264|23310:17-217:4-24
+Linnamaa|13|27100::
+Linnamaankuja|13|27100::8-16
+Linnamaantie|13|27100:27-651:6-774
+Linnamaantie|244|92400:65-65:10-108
+Linnamaantie|292|37370:5-43:
+Linnamäenkatu|156|50100:5-7:
+Linnamäenkuja|284|23600:13-37:24-38
+Linnamäentie|41|16900:41-71:24-140
+Linnamäentie|31|18300::258-258,47710::258-258
+Linnamäentie|64|42300:1-31:2-50
+Linnamäentie|107|47710:49-369:200-400
+Linnamäentie|128|55100:39-39:6-126
+Linnamäentie|140|09120:23-35:4-50
+Linnamäentie|164|04600:1-1:
+Linnamäentie|171|21270:1-33:2-32
+Linnamäentie|181|17470::24-84
+Linnamäentie|228|56550:47-47:46-46
+Linnamäentie|234|24910:1-7:2-22
+Linnamäki|23|49400:7-15:10-10
+Linnamäki|142|12600::,12700::
+Linnan kasarmin sotilaskoti|41|13100::
+Linnan yritystie|232|43100:3-3:2-4
+Linnanbrinken|248|04130:9-29:12-26
+Linnanbäcksvägen|201|06100::86-146,07280:147-451:22-394
+Linnanen|41|13210:77-77:,13900:77-77:
+Linnangränden|248|04130:3-15:10-16
+Linnanharjuntie|304|34530:21-21:14-76
+Linnanherrankatu|36|32700:5-11:
+Linnanherrankuja|33|00950:1-9:2-18
+Linnanherrantie|33|00940:41-41:28-28,00950:1-37:4-26
+Linnaniemenkatu|41|13100:1-3:6-8
+Linnaniementie|136|83960::2-22
+Linnaniementie|140|08100:87-155:20-204
+Linnaniementie|156|52300:3-17:2-60
+Linnaniementie|239|58550:129-355:16-416,58570::360-360
+Linnaniityntie|13|27100:5-43:6-108
+Linnankaari|295|03100:1-11:4-8
+Linnankalliontie|288|01730:3-25:4-18
+Linnankankaantie|74|69100::100-120
+Linnankatu|33|00160:1-13:2-12
+Linnankatu|41|13100:1-13:4-18
+Linnankatu|68|87100:1-21:2-18
+Linnankatu|72|38700:1-1:2-2
+Linnankatu|156|50100:1-11:4-8
+Linnankatu|179|90100:1-33:4-32
+Linnankatu|201|06100:3-9:6-18
+Linnankatu|216|10600:1-13:2-10
+Linnankatu|239|57130:7-33:2-34
+Linnankatu|266|33560:1-15:2-14
+Linnankatu|274|20100:1-93:2-90
+Linnankiventie|227|96100::44-44,96800::68-68,97220:7-105:
+Linnankorkeantie|107|45610:65-65:
+Linnankoskenkatu|33|00250:1-25:2-24
+Linnankoskenkatu|48|55100:13-27:2-28
+Linnankoskenkatu|201|06100:3-71:2-48
+Linnankoskentie|5|07500:27-27:,07510:9-61:48-54
+Linnankoskentie|234|24800:5-5:2-2
+Linnankoskigatan|33|00250:1-25:2-24
+Linnankoskigatan|201|06100:3-71:2-48
+Linnankuja|33|00160:1-3:2-2
+Linnankuja|62|40800:1-5:2-4
+Linnankuja|201|06100:1-1:4-4
+Linnankuja|248|04130:3-15:10-16
+Linnankuja|266|33560:1-5:4-4
+Linnankulmantie|72|38650::406-406,38700:207-213:210-288
+Linnankylä|92|39820::
+Linnankylä|186|39700::
+Linnankylä kansakoulu|186|39700::
+Linnankyläntie|43|74160:7-25:
+Linnanlahdentie|232|43100::24-30
+Linnanmaantie|141|32210:19-19:,32260:19-29:36-58
+Linnanmaantie|179|90590::12-12
+Linnanmäenkatu|156|50100:9-9:2-2
+Linnanmäenkuja|234|25130:3-15:30-36
+Linnanmäentie|1|62900:175-205:66-66
+Linnanmäentie|39|05810:1-33:2-20
+Linnanmäentie|81|62310:3-41:2-42
+Linnanmäentie|156|52830:41-113:44-206
+Linnanmäentie|158|42600:25-573:54-84
+Linnanmäentie|214|21930:23-23:12-202
+Linnanmäentie|201|06100:1-11:4-4
+Linnanmäentie|252|31400:1-21:48-48
+Linnanmäentie|262|54920:9-21:34-48
+Linnanmäentie|275|71200:23-51:
+Linnanmäki|1|62900::
+Linnanmäki|216|10600::6-14
+Linnanneidonkuja|33|00950:1-3:2-2
+Linnanniemenkuja|304|34530::4-68
+Linnanniementie|102|44350::230-296
+Linnanniementie|126|73100:9-9:2-14
+Linnanniementie|304|34530::36-54
+Linnanniementie 1-5-a|126|73100::
+Linnanniementie 1-5-b|126|73100::
+Linnanniementie 1-5-c|126|73100::
+Linnanniitunpolku|295|03100:3-11:8-18
+Linnanniituntie|295|03100:13-39:6-52
+Linnannokantie|295|03430:271-295:
+Linnanokantie|292|37470::34-42
+Linnanpajankuja|33|00950:1-1:
+Linnanpajantie|33|00950:1-11:2-26
+Linnanpekintie|201|06100::86-146,07280:147-451:22-394
+Linnanpellonkatu|113|70300:29-43:38-52,70500:5-37:8-44
+Linnanpellonkuja|33|00950:1-13:2-12
+Linnanpellontie|54|82710:1-3:
+Linnanpellontie|140|08700:3-19:2-16
+Linnanpellontie|201|07130:389-569:390-602
+Linnanpellontie|248|04130:15-227:22-316
+Linnanpelto|33|00950::
+Linnanpelto|248|04130::
+Linnanperäntie|63|38800:1-107:2-118
+Linnanperäntie|195|44800:41-197:2-166
+Linnanperäntie|229|34450:5-477:88-314,34600::264-388
+Linnanpolku|68|87200:1-9:2-10
+Linnanpolku|100|67300:3-9:2-8
+Linnanpuistontie|54|82200:1-1:
+Linnanpuronkatu|48|55100:5-11:4-16
+Linnanraitti|276|05430:1-17:2-2
+Linnanrakentajainkuja|11|02600:3-3:
+Linnanrakentajankatu|239|57130:3-9:6-10
+Linnanrakentajantie|33|00810:1-13:10-16,00880::2-8
+Linnanrannantie|136|81720:3-3:2-2
+Linnanrannantie|193|72400::96-96,72550:15-115:78-94
+Linnanrannantie|258|89800:9-59:
+Linnanrannatie|136|81720:3-3:
+Linnanranta|282|41240:13-13:14-14
+Linnanraunionte|66|21620:9-9:
+Linnanrauniontie|66|21620:11-555:4-634
+Linnanrinne|248|04130:9-29:12-26
+Linnanrouvanpolku|33|00950:1-5:2-8
+Linnansaarentie|227|97140:1-23:4-22
+Linnansaari|45|39410:45-67:46-96
+Linnansaari|179|90100:1-1:
+Linnansaari|218|58900::
+Linnansaari|221|77700:325-471:200-382,77770:145-471:166-262
+Linnansaari|232|43100:1-145:
+Linnansalmenkatu|128|53300:1-11:2-12
+Linnansalmenkatu|239|57200:1-11:4-20
+Linnansalmenkuja|239|57200:1-3:
+Linnansalmentie|126|73100:1-85:2-36
+Linnansillankatu|36|32700:3-3:
+Linnansillanpolku|33|00950:1-1:2-2
+Linnansola|33|00950::
+Linnansuontie|48|55100:1-89:4-92
+Linnansuontie|54|82710:7-7:14-32
+Linnantanhua|304|33470:1-7:2-10
+Linnantaustantie|124|23800::28-76
+Linnantaustantie|213|36720::6-6
+Linnantaustie|68|87200:19-37:,87250:31-55:34-34
+Linnantie|1|62720:7-7:,62730:7-33:,62830:11-11:
+Linnantie|3|63350:1-483:10-464
+Linnantie|5|07500:11-19:18-20
+Linnantie|14|62500:31-81:46-98
+Linnantie|40|39200:1-13:2-10
+Linnantie|53|12380:1-1:2-22
+Linnantie|57|79600:81-195:106-106
+Linnantie|62|40800:3-7:2-14
+Linnantie|98|43800:1-1:2-2
+Linnantie|156|52300:1-3:2-8
+Linnantie|173|05200:3-11:4-14
+Linnantie|218|58900::10-54
+Linnantie|232|43100:7-355:54-362
+Linnantie|241|61410:45-255:20-58
+Linnantie|248|04130:3-41:4-38
+Linnantie|285|92810:63-113:42-118
+Linnantie|236|32740:17-219:34-218
+Linnantie|271|69300::18-40
+Linnantie|279|31760:23-23:
+Linnanviksvägen|50|10270::
+Linnanvoudintie|216|10710:1-45:50-50
+Linnanvuorentie|256|58700::250-302
+Linnanväenkuja|33|00950:1-11:4-12
+Linnanväenpolku|33|00950:1-5:2-8
+Linnanvägen|248|04130:3-41:4-38
+Linnapellonkuja|234|24910:1-3:
+Linnapellontie|234|24910::4-18
+Linnapolku|64|42100:3-3:
+Linnaportintie|89|90450:1-9:
+Linnarannantie|156|51520::4-4,51720::2-6
+Linnarinteentie|220|26510::4-22
+Linnarnäs|88|25700::
+Linnarnäsintie|88|25700:39-263:34-148
+Linnarnäsvägen|88|25700:39-263:34-148
+Linnasaarenkuja|289|78300:1-5:2-6
+Linnasaarentie|58|19650:15-15:30-30
+Linnasaarentie|113|73770:1-101:20-20
+Linnasaarentie|181|17500:81-81:76-78
+Linnasaari|58|19650::
+Linnasaari|180|83500::
+Linnasaari|130|41330::32-46
+Linnasaari|172|75500::2-2
+Linnasaari|181|17500::220-460
+Linnasaari|262|54920::
+Linnasalmentie|181|17500:23-59:50-50
+Linnasalontie|105|31500::46-120
+Linnasenmäentie|156|51720::2-8
+Linnasentaipale|156|50100:21-21:,51720:1-21:2-20
+Linnasmäenkatu|217|21260:1-3:2-6
+Linnastenkankaantie|215|86400:19-19:170-170
+Linnasuontie|137|21420:41-45:42-42
+Linnasuontie|287|37770:9-9:50-66
+Linnasvägen|88|25700::60-76,25710::64-78
+Linnasvägen|248|01180::
+Linnasåkersvägen|140|08700:3-19:2-16
+Linnataival|70|36200:169-169:,36520:169-171:
+Linnatie|89|90440:15-15:,90450:1-15:2-18
+Linnatie|96|99100:11-15:2-10
+Linnatie|113|71310:1-5:2-4
+Linnatie|164|04600:1-5:2-6
+Linnatie|192|76850:1-25:8-10
+Linnatullinkatu|11|02600:1-3:
+Linnava|136|81820:5-15:2-14
+Linnavallintie|89|90450:1-23:2-16
+Linnavirrantie|256|58700::100-100
+Linnavoudintie|89|90450:1-23:2-20
+Linnavuoren yhdystie|167|21100:1-3:
+Linnavuorenkatu|167|21100:1-11:2-22
+Linnavuorenkuja|35|16500:11-21:12-14
+Linnavuorentie|33|00950:1-21:2-30
+Linnavuorentie|64|42100:1-9:8-8
+Linnavuorentie|111|17800:57-203:56-238
+Linnavuorentie|124|23800:15-47:16-74
+Linnavuorentie|128|54100:9-33:6-6
+Linnavuorentie|156|52340:83-83:8-86,52420:33-33:
+Linnavuorentie|162|23100:27-33:
+Linnavuorentie|170|37240:7-29:10-34
+Linnavuorentie|220|27230::2-6
+Linnavuorentie|223|56640::226-226
+Linnavuorentie|239|57230:51-371:40-320
+Linnavuorentie|256|58700:65-137:80-302
+Linnavuorentie|262|53950:11-63:4-70
+Linnavuorentie|279|31140::
+Linnavuorentie|287|37600::10-10,37700:1-13:2-14
+Linnavuorentie|306|63900:9-15:6-12
+Linnavuori|152|21250::
+Linnavuori|256|58720::
+Linnaåkersvägen|140|08700:3-7:4-12
+Linneagatan|140|08150:1-15:2-14
+Linneagränden|288|01350:1-3:
+Linneagränden|248|01150:1-5:2-4
+Linneankuja|295|03100:15-15:6-12
+Linneantie|237|21590:23-41:
+Linneantie|304|39310:101-101:76-134
+Linneastigen|100|67400:1-3:2-6
+Linneastigen|286|65280::2-2
+Linneavägen|33|00930:1-15:2-20
+Linneavägen|288|01350:3-13:4-6
+Linneavägen|88|25700:5-5:4-8
+Linneavägen|160|66530:1-9:2-8
+Linneavägen|194|68600:3-37:2-16
+Linneavägen|216|10600:1-7:2-8,10650:9-21:8-16
+Linnebrinken|288|01260:1-13:4-22
+Linnikantie|72|38950:1-7:2-14
+Linnikantie 10 Hopeasiipi|72|38950::
+Linnikkamäentie|81|62200:135-135:
+Linnilänlahdentie|166|19430::68-116
+Linniläntie|122|16100:43-233:
+Linniläntie|175|16100:245-245:240-240,16280::240-240
+Linninpuisto|19|85800::
+Linninsuontie|239|58200:23-135:64-134
+Linnintie|19|85800:1-11:
+Linnintie|61|51780::146-182
+Linnintie|204|07560:1-19:6-8
+Linnnanokantie|295|03430:271-271:
+Linnnanperäntie|229|34450:5-5:
+Linno|180|83500:3-7:,83550::4-4,83660:3-3:
+Linnoittajanpolku|288|01280:1-3:
+Linnoittajantie|33|00940:1-11:4-6
+Linnoituksenkatu|266|33330:5-5:2-10
+Linnoituksentie|33|00940::2-10
+Linnoituskuja|288|01280:1-1:
+Linnoitussilta|11|02600:3-3:
+Linnoitustie|11|02600:3-15:2-10
+Linnoitustie|249|02580:1-1:2-2
+Linnonniementie|47|81420:7-7:6-6
+Linnonniementie|218|58900:5-73:20-82
+Linnonniementie 61C Paakinsaari|218|58900::
+Linnonniementie 61D Sällinsaari|218|58900::
+Linnonsaari|267|77600::
+Linnonsaari Korpela Ppa|267|77600::
+Linnonsalmi Ppa 1|267|77600::
+Linnosaarentie|239|58300:3-89:2-146
+Linnosaari|239|57100:1-3:6-6,57810::6-6
+Linnukkatie|89|90450:1-19:2-8
+Linnukkatie|138|91900:1-35:2-32
+Linnuksentie|217|21220:23-89:
+Linnuksentie|236|38420:65-217:10-246
+Linnunherne|200|07190:7-15:2-10
+Linnunkuja|287|37630:1-5:
+Linnunlahdentie|54|80100:1-5:,80110:1-7:2-20
+Linnunlahti|54|80100::,80110::
+Linnunlaulu|72|38840:1-25:4-4
+Linnunlaulu|179|90820:1-7:4-10
+Linnunlaulu|201|06830:1-1:4-10
+Linnunlaulu|216|10650:1-11:4-22
+Linnunlaulu|292|37420:21-21:38-38
+Linnunlaulunkuja|70|36110:1-9:2-10
+Linnunlauluntie|33|00530:7-17:4-4
+Linnunlauluntie|126|73230::18-24
+Linnunlauluntie|163|07600::20-20
+Linnunlauluntie|200|07170:1-11:2-14
+Linnunlauluntie|219|97700::2-2
+Linnunlaulutie|219|97700::2-4
+Linnunniementie|54|80110::4-4
+Linnunniemi|54|80110::
+Linnunnoukantie|156|52100:15-1509:44-44
+Linnunpellonkatu|234|24100:1-5:2-16
+Linnunpurontie|1|62900:25-129:68-78
+Linnunpäänpolku|274|20880:1-3:
+Linnunpääntie|66|21500:7-139:8-132
+Linnunpääntie|156|52100::34-34,52150:17-93:34-34
+Linnunpääntie|182|21530:41-43:40-50
+Linnunpääntie|217|21200:3-65:
+Linnunpääntie|274|20810::2-6,20880:1-57:18-52
+Linnunradankatu|170|37140:11-17:2-4
+Linnunradankatu|225|11130:5-29:
+Linnunradankuja|33|00740:1-1:2-4
+Linnunradankuja|288|01450::2-4
+Linnunradantie|33|00740:1-7:2-8
+Linnunradantie|261|27820:5-11:
+Linnunradantie|304|34300:59-59:,34530:51-51:,34550:49-49:
+Linnunrata|288|01450:1-15:
+Linnunrata|41|13100:1-11:2-10
+Linnunrata|89|90440:21-27:2-30,90450:3-19:6-30
+Linnunrata|122|15680:3-7:10-10
+Linnunrata|128|53850:1-7:4-10
+Linnunrata|143|07900:5-19:4-48
+Linnunrata|140|09430:11-11:44-44
+Linnunrata|287|37600:39-39:56-56,37630:1-57:2-62
+Linnuntie|11|02660:1-13:2-10
+Linnuntie|26|10960::2-4
+Linnuntie|29|14430:7-41:
+Linnuntie|53|12400::34-34
+Linnuntie|62|40270::8-8
+Linnuntie|80|61800:9-9:28-28
+Linnuntie|87|94500:7-9:6-20
+Linnuntie|107|45610:1-13:2-16
+Linnuntie|113|70870::10-10
+Linnuntie|88|25700:15-15:4-4,25710::32-32
+Linnuntie|134|79100:1-1:
+Linnuntie|137|21420:19-19:40-40
+Linnuntie|177|35100:9-13:2-14
+Linnuntie|178|86300:1-9:4-8
+Linnuntie|199|28100:17-17:,29700:3-23:24-24
+Linnuntie|215|92220::18-32
+Linnuntie|227|96400:41-65:12-36,96440:11-75:2-76,96460:37-45:76-76
+Linnuntie|246|71800:1-3:
+Linnuntie|287|37600:3-3:,37630:1-7:2-8
+Linnuntie|304|33450:21-21:38-38
+Linnuntie|307|44120:1-23:2-22
+Linnunuitonkatu|76|03620::2-34
+Linnus|100|67100::,67600::
+Linnus|236|38420::
+Linnuskorventie|41|14690::26-72
+Linnuslammenpolku|41|14690:53-55:54-62
+Linnuslammentie|41|14690::
+Linnusperä|100|67600:5-5:
+Linnusperäntie|100|67500:15-15:,67600:5-123:4-90
+Linnusperävägen|100|67500:15-15:,67600:5-123:4-90
+Linnussaari|70|36570::44-76
+Linnussuontie|5|07500::20-20,07680:17-183:2-202
+Linnustajankatu|266|33580:1-11:2-10
+Linnustajankuja|11|02940:1-3:2-2
+Linnustajankuja|288|01450:1-1:2-16
+Linnustajankuja|124|23800:1-5:4-12
+Linnustajanpolku|225|11130:1-5:2-6
+Linnustajantie|11|02940:1-17:2-6
+Linnustajantie|169|85500:11-11:
+Linnustajantie|179|90540:1-15:2-22
+Linnustajantie|295|03100:1-15:2-8
+Linnustajantie|306|63700:1-43:2-48
+Linnustenmaantie|236|38360:13-13:,38420:11-13:2-42
+Linnustie|41|14690::42-84,14700::70-70
+Linnustontie|175|16300:3-5:4-10
+Linnäs bastubacka|50|10210::
+Linnäsintie|248|01180:3-45:6-40
+Linnäsvägen|248|01180:3-45:6-40
+Linpottsvägen|33|00860:1-1:2-2
+Linrepevägen|288|01300:1-23:4-24
+Linskeri|154|29760:35-35:16-48
+Linskäktsgränden|288|01260:3-3:
+Linskäret|88|25940::
+Linsor|184|21600::
+Linssikuja|54|80160:7-7:2-4,80170:3-7:2-8
+Linstigen|288|01370:1-3:2-8
+Linstigen|201|06450:1-3:4-4
+Linsveden|11|02340:1-23:2-34
+Linsvedintie|248|04170::26-308
+Linsvedsbacken|11|02340:1-13:6-12
+Linsvedsgränden|11|02340:3-3:4-4
+Linsvedsvägen|11|02340:1-3:4-18
+Linsvedsvägen|33|00650::10-10
+Linsvedsvägen|248|04170::26-308
+Linsvedvägen|33|00650:1-17:2-18
+Lintalan rantatie|99|32920:49-49:
+Lintalantie|241|61450:57-57:4-102
+Lintanmäentie|31|19210:19-19:
+Lintantie|215|86400:23-23:14-42
+Lintavaarantie|59|83950:37-37:
+Lintavaarantie|136|83960:75-109:76-76
+Linteeninmäentie|12|27600:11-45:10-42
+Linteeninmäki|12|27600::
+Linterinkuja|107|46910:1-5:6-24
+Linterintie|99|32800:7-11:2-2
+Lintikantie|167|21100:5-71:46-72
+Lintikonkatu|259|77600:1-15:8-26
+Lintilänkulma|106|49300:9-23:10-24
+Lintiläntie|140|03870:37-127:110-136
+Lintiläntie|234|25500:7-343:10-142
+Lintiläntie|271|69330:141-143:
+Lintinkuja|276|05430:29-29:26-30
+Lintinmutka|86|98100:19-37:
+Lintintie|86|98100:33-91:
+Lintintie|234|25520:19-19:32-170
+Lintniementie|156|51600::24-24
+Lintojantie|107|45370:17-73:54-54
+Lintu Sininen|33|00960:1-7:
+Lintu-Aholantie|4|17240:23-23:28-28
+Lintu-Antintie|49|99800::
+Lintuaavantie|227|97170::12-78
+Lintuaidantie|54|80140:3-35:2-16
+Lintuhaara|232|43250:13-95:
+Lintuharjunkylätie|156|51520:1-31:8-36
+Lintuharjuntie|40|39200:45-45:46-130
+Lintuharjuntie|70|36810::86-90
+Lintuharjuntie|71|51200:35-51:70-70,51360:225-225:70-70
+Lintuharjuntie|156|52300:61-63:32-32
+Lintuharjuntie|251|63800:1-7:4-4
+Lintuharjuntie|304|39200:99-99:2-2,39360:545-679:544-560
+Lintuharjuntie 1A|251|63800::
+Lintuharjuntie 1B|251|63800::
+Lintuhytinkatu|266|33720:1-21:8-24
+Lintuinlahdentie|262|54920:25-25:,54930:13-69:
+Lintujensaari|28|19600::
+Lintujärventie|49|99800:105-671:382-650,99870:303-303:
+Lintukaari|216|10640:1-23:2-2
+Lintukaari|248|01150:31-51:4-54
+Lintukallio|182|21510:39-39:,21530::68-68
+Lintukallionkatu|66|20660:1-11:2-18
+Lintukallionkuja|288|01620:1-9:2-6
+Lintukallionkuja|266|33680:3-3:2-8
+Lintukallionperä|266|33680:1-31:40-42
+Lintukallionpolku|288|01620::10-10
+Lintukallionrinne|288|01620:1-7:
+Lintukalliontausta|266|33680:15-15:46-46
+Lintukalliontie|3|63600:3-291:2-248
+Lintukalliontie|288|01620:1-17:2-14
+Lintukalliontie|62|40820:1-1:
+Lintukalliontie|70|36200::68-68
+Lintukalliontie|164|04500:45-79:38-118,04660:55-55:
+Lintukalliontie|166|19430:111-119:
+Lintukalliontie|177|35300:17-43:
+Lintukalliontie|266|33680:13-189:2-152
+Lintukangas|31|19210::26-76
+Lintukangasvägen|100|68300::200-928
+Lintukankaantie|36|32700:3-263:,32770:3-3:330-330
+Lintukankaantie|55|31600:3-9:2-6
+Lintukankaantie|62|40270:5-469:2-348
+Lintukankaantie|100|68300::200-928
+Lintukankaantie|129|62290:11-45:
+Lintukankaantie|205|31860:95-115:220-220
+Lintukankaantie|279|31860:155-155:210-210
+Lintukari|100|68320:5-5:
+Lintukari/Leipäkarit|154|29900::2-2
+Lintukarintie|167|21195:191-219:62-166
+Lintukiiman metsätie|140|09810:65-65:
+Lintukkatie|247|95200:5-7:,95210:3-11:
+Lintukodontie|239|58360:15-15:28-28
+Lintukorpi|11|02660:1-13:2-26
+Lintukorvenkuja|11|02660:1-3:4-6
+Lintukorventie|58|19920:71-71:34-34
+Lintukorventie|113|73810::4-48
+Lintukorventie|126|73100:35-79:48-48,73120:1-35:60-60
+Lintukorventie|156|51520:7-7:4-10
+Lintukorventie|307|44150::
+Lintukoto|227|96460:33-37:
+Lintukoto|248|01150:1-17:4-46
+Lintukuja|288|01450:3-7:4-4
+Lintukuja|90|04230:1-7:2-8
+Lintukuja|107|45610:3-5:4-4
+Lintukuja|122|15540:1-7:2-6
+Lintukuja|140|09810:1-5:4-8
+Lintukuja|187|68600:1-7:2-6
+Lintukukkulantie|223|56610:33-33:
+Lintukulma|11|02660::2-10
+Lintukulmantie|72|38700:289-289:,38910:19-19:198-198
+Lintukumpu|285|92810::
+Lintukyläntie|285|91700::44-56
+Lintukymentie|107|45910:3-3:4-16
+Lintula|35|15700:21-21:22-30
+Lintula|74|69100::
+Lintula|96|99100::,99250::
+Lintula|108|64100::
+Lintula|118|43700::
+Lintula|199|28900::2-2
+Lintula|222|73900::
+Lintulaaksontie|122|15540:1-17:2-20
+Lintulahdenaukio|33|00500::4-16
+Lintulahdenkatu|33|00500::2-10,00530:1-5:
+Lintulahdenkatu|113|70840:1-1:2-12
+Lintulahdenkuja|33|00500::10-10,00530::2-6
+Lintulahdenraitti|70|36110:33-33:,36200:17-95:56-58
+Lintulahdentie|110|88930:41-159:
+Lintulahdentie|113|72100::8-50
+Lintulahdentie|118|43700:1-5:
+Lintulahdentie|210|86800::12-28
+Lintulahti|118|43700::
+Lintulahti|207|52200::
+Lintulahti|307|44440::
+Lintulammenkatu|90|04250:5-15:2-18
+Lintulammentie|138|91900:5-5:30-30,91910:5-45:6-44
+Lintulammentie|179|90150:7-15:
+Lintulammentie|251|63800:17-29:
+Lintulamminkatu|266|33400:1-33:2-38
+Lintulamminrinne|266|33400:3-3:2-8
+Lintulammintie|133|37500:9-9:20-26
+Lintulan Luostari|32|79830::
+Lintulanharjuntie|113|72100::2-90
+Lintulankuja|76|03620:29-35:28-34
+Lintulankuja|122|15820:5-5:
+Lintulankuja|167|21100:1-5:2-4
+Lintulankuja|229|35750:55-55:30-54
+Lintulanlahti|113|71650:29-29:2-56
+Lintulanlampi|166|52970::118-118
+Lintulanlinja|166|52740:11-177:26-26
+Lintulanmäentie|134|70100:141-141:,79100::150-150,79150:141-141:46-150
+Lintulanniementie|57|78880:67-85:12-86
+Lintulanpolku|55|31600:3-3:4-4
+Lintulanpolku|140|08100::8-48
+Lintulantie|4|17440:71-71:
+Lintulantie|13|27100::12-68
+Lintulantie|25|41520:1-1:8-120
+Lintulantie|29|13900:73-97:86-98
+Lintulantie|36|32700:19-23:26-26
+Lintulantie|41|16900:25-293:2-242
+Lintulantie|55|31600:1-9:6-16
+Lintulantie|91|42700:27-121:,63900::70-70
+Lintulantie|96|99250:9-599:360-404
+Lintulantie|115|61270:137-301:88-282
+Lintulantie|86|98450:13-13:
+Lintulantie|122|15700::46-46,15820:179-317:46-364
+Lintulantie|142|12540:23-23:
+Lintulantie|144|19910:5-145:
+Lintulantie|148|54500:1-119:46-280
+Lintulantie|166|19410:143-143:76-138
+Lintulantie|175|16300::12-12
+Lintulantie|177|35220:7-51:10-26
+Lintulantie|192|77330:63-85:
+Lintulantie|214|21840::34-44
+Lintulantie|229|35750:49-75:70-70
+Lintulantie|232|41270:23-37:98-156
+Lintulantie|234|24280:1-7:2-6
+Lintulantie|241|61470:1-9:2-12
+Lintulantie|252|31470:1-387:12-364
+Lintulantie|260|19370:49-49:18-22
+Lintulantie|236|32730:23-23:18-28
+Lintulantie|265|31340::4-4
+Lintulantie|279|31140:13-353:2-234,31700:235-235:
+Lintulantie|287|37630:1-15:2-6
+Lintulantie|289|78870::38-40
+Lintulantie|295|03250:11-105:
+Lintulantie|304|34300::222-344
+Lintulantie|305|32100:11-27:,32140:9-27:14-26
+Lintulantie|306|42700::118-118
+Lintulantie|307|44400:5-5:,44440:5-33:26-40
+Lintulehdonkuja|220|26510:1-1:4-4
+Lintulehdonkuja|276|04500:43-57:18-18
+Lintulehdontie|113|73500:99-99:26-152
+Lintulehdontie|220|26510:3-3:2-10
+Lintulehto|267|72210:15-59:28-28
+Lintulenkintie|62|40800:1-11:2-10
+Lintulenkintie|103|80710:1-15:2-10
+Lintulenkki|179|90650:1-17:2-8
+Lintuluoto|113|70840:5-5:2-6
+Lintuluoto|284|23930:15-329:28-316
+Lintumaa|41|14500::,37800::
+Lintumaa|49|99800::
+Lintumaanpolku|179|90820:5-61:4-70
+Lintumaansuontie|179|90820:15-57:6-74
+Lintumaantie|0|37800:757-885:770-890
+Lintumaantie|41|14500:741-741:286-354,37800:23-781:28-724
+Lintumaantie|49|99800:1-9:2-12
+Lintumaantie|265|31350:31-483:2-336
+Lintumaantie|268|94500:1183-1183:814-814
+Lintumalahdentie|31|18300::116-116
+Lintumalahti|31|18300:247-247:116-258
+Lintumetsänkuja|137|21360:1-1:
+Lintumetsänpiha|11|02660:7-19:2-22
+Lintumetsäntie|11|02660:1-13:4-12
+Lintumetsäntie|156|51600::62-62
+Lintumetsäntie|234|25260:19-71:68-70
+Lintumetsäntie|248|04170:21-35:,04430:87-127:62-98
+Lintumiehentie|219|97780:1-1:
+Lintumäenkatu|130|41310:1-1:14-14
+Lintumäenkuja|99|32920:15-21:
+Lintumäenrinne|113|71520:111-243:8-74
+Lintumäentie|12|27430:3-11:4-10
+Lintumäentie|14|62500::16-22,62540:3-21:4-4
+Lintumäentie|28|19610:47-47:24-24
+Lintumäentie|35|17110:43-181:26-214,17120:119-119:
+Lintumäentie|41|14300::54-54
+Lintumäentie|53|14240:23-123:50-50
+Lintumäentie|76|03620:3-55:18-40
+Lintumäentie|113|73320:151-159:
+Lintumäentie|122|15540:9-9:4-14
+Lintumäentie|126|73200:77-105:
+Lintumäentie|141|32560:9-99:4-4
+Lintumäentie|140|08500::82-124
+Lintumäentie|156|51520:1-13:4-4
+Lintumäentie|166|19430:53-53:8-110
+Lintumäentie|173|01860:35-53:128-142
+Lintumäentie|196|33980:3-47:10-46
+Lintumäentie|210|86800:37-53:40-40
+Lintumäentie|213|36910:41-71:
+Lintumäentie|229|34450:115-127:128-130
+Lintumäentie|216|10410:5-23:
+Lintumäentie|261|27710:29-41:10-34
+Lintumäentie|295|08500:13-21:4-44
+Lintunevantie|72|38700::38-42
+Lintuniemennokka|266|33680:3-37:24-44
+Lintuniementie|53|11120::10-10,12540::10-54
+Lintuniementie|98|43800:29-29:20-40
+Lintuniementie|110|88930::70-100
+Lintuniementie|113|73300:35-35:,73350:45-77:
+Lintuniementie|140|09220:73-83:16-16
+Lintuniementie|156|50100::276-276,52420:15-451:54-446
+Lintuniementie|210|86800:73-207:2-202
+Lintuniementie|232|43250:83-97:4-722
+Lintuniementie|266|33680:75-81:28-170
+Lintuniementie 88 Silansaari|266|33680::2-2
+Lintuniemi|113|71760::
+Lintuniemi|156|52420::
+Lintuojantie|250|99600:1-43:2-36
+Lintuojantie Rauhala|250|99600::
+Lintupajuntie|55|31610:49-117:116-116
+Lintuparvenkuja|11|02660:1-7:2-6
+Lintuparvenpuisto|11|02660:1-5:2-8
+Lintuparventie|11|02660:5-5:4-12
+Lintuparventie|36|32700:9-17:26-26
+Lintuparventie|173|01800:35-39:2-16
+Lintupellontie|280|91600:47-53:
+Lintupelto|118|43700::
+Lintuperäntie|97|74740:739-739:470-760,74770:191-261:2-372
+Lintuperäntie|145|91980:93-93:
+Lintuperäntie|203|93225:31-373:80-80
+Lintupiha|11|02660::2-12
+Lintupirtti|96|99100::
+Lintupolku|288|01450:3-13:4-12
+Lintupolku|213|36880:17-29:20-28,36930::16-16
+Lintupuoliselkä Angeli|49|99980::
+Lintupuro|118|43700::
+Lintupurontie|3|63400:15-81:
+Lintupurontie|118|43700:3-3:2-4
+Lintupurontie|193|74640:187-187:84-162
+Lintupääntie|99|32800:23-23:
+Linturaitti|91|42700:1-23:2-20
+Linturaitti|113|71520:17-113:10-10
+Linturannantie|65|04400:5-15:8-14
+Linturannantie|73|43300::22-40
+Linturannantie|96|99135:1-7:
+Linturannantie|280|91660:81-81:78-78
+Linturaumantie|284|23930:71-93:
+Linturinteenkatu|254|88610:1-1:6-6
+Linturinteentie|110|88900:19-201:18-210
+Linturämäkäntie|115|61360:5-5:44-44
+Lintusaarentie|29|13500:95-95:104-104,13880::,14450:85-127:24-104
+Lintusaarentie|45|39430:115-135:
+Lintusaarentie|195|44910::50-74
+Lintusaarentie|207|52200::790-790
+Lintusaarentie|241|60640:3-13:8-42
+Lintusaarentie|266|34240:19-21:14-22
+Lintusaaret|64|42100::32-32
+Lintusaari|29|14450::
+Lintusaari|32|79700::,79940::
+Lintusaari|35|16730:1-1:
+Lintusaari|62|41450:1-1:
+Lintusaari|111|17710:1-1:
+Lintusaari|165|35700:1-1:
+Lintusaari|207|52200::
+Lintusaari|223|56610:57-57:2-110,56730:7-9:
+Lintusaari|296|44500::164-164,44590::164-164
+Lintusaari (Saarva)|166|52740::
+Lintusalmi|31|18300:21-361:24-542
+Lintusalmi 226 Karjusaar|31|18300::
+Lintusalo|207|52200::
+Lintusalo Heinäsensaari|207|52200::
+Lintusalo Var|207|52200::
+Lintusalontie|207|52200:15-1991:64-1908
+Lintuselkosentie|258|89600::2-12,89800::2-76
+Lintusenahteentie|236|38460:107-153:126-126
+Lintusenkuja|287|37630:1-9:2-8
+Lintusentie|140|03850:53-171:66-132
+Lintustennokka|304|33470:15-15:
+Lintusuontie|69|85100::6-16
+Lintusuontie|71|51200::100-100
+Lintusuontie|164|04660:15-33:
+Lintusuontie|248|04130::270-270,04170:99-149:2-144,04430:209-313:242-314
+Lintusuontie|279|31700:3-73:36-66
+Lintusyrjäntie|70|36810:111-111:138-144
+Lintusyrjäntie|91|42700:159-159:4-128
+Lintutie|41|14500:5-7:2-14
+Lintutie|113|73770:1-5:4-4
+Lintutie|136|81750:5-5:
+Lintutie|227|97170::30-30
+Lintutie|303|84100:1-51:16-32
+Lintutornintie|145|91980::
+Lintutornintie|160|65450:9-11:16-24
+Lintuvaarantie|11|02650:19-33:2-28,02660:55-55:46-46
+Lintuviidankatu|266|33340:1-35:2-22
+Lintuviidantie|95|82380::4-4
+Lintuviita|241|60150:1-7:2-2
+Lintuvuorenpolku|53|14200:13-13:2-14
+Lintuvuorentie|53|14200::2-14
+Lintuvuorentie|107|45700::2-20
+Lintuvuorentie|108|64350:113-131:78-80
+Lintågestigen|33|00650:3-3:2-6
+Linus Sundellin tie|11|02780::2-2
+Linus Sundells väg|11|02780::2-2
+Linvägen|248|04130:3-5:10-10
+Linvägen|286|65300:3-11:2-12
+Linvävaregatan|216|10600:1-15:2-14
+Linvävsgränden|33|00950:1-3:2-6
+Linåkersvägen|33|00650:1-9:2-12
+Lionpohjantie|260|19310:57-95:70-90,19700:69-69:
+Lionsaari|148|54510::
+Lionsaari Haimilankangas|148|54510::40-40
+Liontie|148|54510::12-12
+Lipakko|289|79480:31-91:46-46
+Lipantie|134|79230:161-245:36-240
+Lipantie|156|52300::2-6
+Liparintie|105|31500:65-121:22-96
+Lipaskuja|80|61800:3-3:4-4
+Lipaskuja|248|04130:5-7:
+Lipaspolku|139|80400:1-3:2-4
+Lipassaari|67|73620:1-1:
+Lipassaari|134|79350:1-1:
+Lipastinkuja|46|61330:5-25:4-20
+Lipastintie|80|61800::16-16
+Lipastintie|115|61300:3-153:2-148
+Lipasvaara|197|83700::
+Lipasvaarantie|59|83870::426-426
+Lipasvaarantie|197|83700:9-93:14-86
+Lipatie|192|76850:1-1:2-2
+Lipeistentie|213|36760:11-17:22-34
+Lipeistentie 30 Kellarisaari 3|213|36760::
+Lipenpurontie|113|71160::28-28,71310::90-90,71360::28-90
+Liperikatu|66|20780:3-9:2-8
+Liperinkuja|236|38460:1-3:
+Liperinsalo|139|83100::
+Liperintie|99|32800:113-189:96-280,32830::272-272
+Liperintie|139|80400:5-35:8-32,83100:81-125:88-126,83130:45-61:46-54
+Liperintie|236|38460:3-11:8-14,38470::14-14
+Liperomäki|192|76100::
+Liperonmäki|192|76100::
+Lipetinkuja|166|52890::78-110
+Lipetintie|61|51900:23-23:,51930:15-15:
+Lipetintie|166|52890::220-232
+Lipetti|61|51930::
+Lipeäniementie|253|74360::44-44
+Lipikantie|303|84100:3-27:
+Lipinkatu|215|92100:1-1:
+Lipinkuja|36|32700:1-5:2-4
+Lipinlahdentie|172|75500:1-29:2-24
+Lipinlahti|172|75500::
+Lipinnenä|137|21410:3-7:4-6
+Lipinnokka|69|68100::
+Lipinojantie|69|85100::36-252
+Lipinsaarentie|172|75500:15-25:2-24,75970:1-1:10-26
+Lipintie|209|86100:1-53:22-52
+Lipinvaarantie|136|81650::2-8,81700:57-57:
+Lipiäisenmäki|128|54310:5-21:20-42
+Lipiäkoskentie|155|49660:227-279:
+Lipiälänkuja|107|46140:3-11:8-10
+Lipiäläntie|107|46140:71-71:4-26
+Lipiäläntie|128|54100:39-843:54-774
+Lipon Saari|220|26200::,26410::
+Liponkatu|156|50100:5-7:8-8
+Liponkuja|107|45120:5-15:4-18
+Liponkuja|164|04600:1-5:4-8
+Liponkuja|178|86300:1-13:2-14
+Liponkuja|217|21260:1-15:4-14
+Liponkuja|266|33700::2-6
+Liponkuja|274|20540:1-13:2-12
+Liponniementie|299|34710::56-74
+Liponpolku|107|45120:3-3:2-2
+Liponsaari|126|71920::,73100::
+Lipontie|85|94700:3-5:
+Lipontie|125|07820:17-333:20-302
+Lipontie|133|37500:97-747:68-828,37850:799-799:800-800
+Lipontie|192|76120:1-25:2-12
+Lipontie|220|26410:1-7:2-2
+Lipontie|258|89660:9-9:2-2
+Lipontie|280|91630:13-39:2-60
+Lipontie|287|37850:889-1073:900-974
+Lippaalantie|307|44280::36-54
+Lippaanniementie|64|42100:109-109:,42140:27-113:6-120
+Lippaanniementie|70|36270:11-11:12-12,36570:647-647:14-32
+Lippaanniemi|64|42140::6-6
+Lippahivo|246|71800::
+Lippahivontie|103|81100:7-7:,81120:3-25:10-10
+Lippahivontie|291|72310:25-25:26-26
+Lippajärventie|11|02940:29-29:2-44
+Lippajärventie|82|02700:1-1:
+Lippakatu|62|40270:1-5:2-6
+Lippalantie|129|62100:1-9:2-12
+Lippamonniementie|263|93590:29-29:20-28
+Lippaniementie|97|74680:21-23:36-84,74700:33-63:22-90
+Lipparinne|11|02720:1-7:4-20
+Lippatie|54|80170:1-9:2-12
+Lippatie|304|33450:1-13:4-16
+Lippaudentie|41|14690::6-46
+Lippikuja|35|15270:7-7:
+Lippikuja|48|55610:3-3:8-8
+Lippipolku|45|39500::2-4
+Lippitie|54|82140:1-1:2-2
+Lippitie|62|40530:3-5:2-4
+Lippitie|89|90440:3-31:4-16
+Lippitie|117|93600:1-7:2-14
+Lippitie|138|91900:1-3:
+Lippo|220|26100::8-8,26410::60-60
+Lippo|258|89670::
+Lippokatu|122|15240:1-1:
+Lippokatu|170|37120:1-11:2-6
+Lippokuja|4|17200:1-3:2-4
+Lippokuja|137|21410:1-7:4-6
+Lippokuja|152|21250:3-3:
+Lippokuja|179|90550:1-11:4-4
+Lippokuja|227|96400::4-4,96440:1-1:4-10
+Lippola|193|72430::
+Lippolanniementie|289|79480:107-107:84-248
+Lippolantie|66|20660::14-14
+Lippolantie|113|71310:51-51:,71360:13-165:50-124,71380:141-141:
+Lippolantie|172|75700:1-9:
+Lippolantie|277|91800:3-11:6-6
+Lippomiehentie|179|90830:1-21:4-30
+Lippoonahde|252|31400:7-85:10-102
+Lipporannantie|179|90500:3-13:2-16
+Lipposenpolku|218|58900:1-1:2-2
+Lipposenpolku 2 Rinteelä|218|58900::
+Lipposentie|19|85820:17-49:2-60
+Lipposrinteentie|113|73320::30-30
+Lippotie|69|85100:5-15:
+Lippotie|179|90550:3-3:2-4
+Lippotie|295|03400:1-3:4-10
+Lippujunkkarinkuja|179|90630:1-5:2-6
+Lippukalliontie|201|06200:47-53:12-28
+Lippukankaantie|239|58200::136-136,58320:137-137:4-22
+Lippukari|198|29630::
+Lippukarintie|304|34140::18-18
+Lippukatu|113|70820:1-7:4-8
+Lippukuja|288|01700:1-3:2-2
+Lippukuja|274|20360:1-7:
+Lippuleuantie|5|07680::20-120
+Lippumäenkatu|113|70820:1-13:2-28
+Lippumäki|65|04400::
+Lippuniemenkatu|43|74130:3-9:2-6
+Lippuniementie|43|74120:27-27:,74130:7-23:
+Lippuniemi|126|73230::
+Lippurinne|11|02770:3-3:2-2
+Lippusaari|11|02230::
+Lipputie|288|01700::8-14
+Lipputie|135|69450:47-47:
+Lipsalantie|61|51900:21-77:
+Lipsingintie|91|42700::
+Lipstikkakuja|288|01400:1-7:2-14
+Lipsuntinkuja|118|43700:1-27:20-30
+Lipukalliontie|162|23100:19-19:30-30
+Lipukkajärventie|110|88760:145-145:130-144
+Lipunkantajankatu|274|20360:1-9:4-22
+Lipunkantajankuja|288|01700:5-15:2-12
+Lipunkantajantie|179|90670:1-21:2-38
+Lipurinniementie|48|55800::60-60
+Lirohaara|86|98530::4-8
+Lirokuja|33|00940:1-3:2-6
+Lironkuja|62|40520::2-2
+Lironkuja|250|99690:9-9:6-6
+Lironpolku|89|90440:1-3:
+Lirontie|54|82200:1-9:6-8
+Lirontie|69|85100::4-8
+Lirontie|106|48300:5-9:10-12
+Lirontie|217|21210:5-7:
+Lirppalantie|16|31110:57-63:
+Lirvukuja|286|66500:1-3:2-2
+Lisa Bom|301|66800::
+Lisa-Morantie|108|64320:13-19:10-28
+Lisa-Moravägen|108|64320:13-19:10-28
+Lisafastersgränd|257|22530:1-9:2-12
+Lisagatan|274|20810:1-11:4-12
+Lisarholmen|143|07930::140-140
+Lisas Väg|132|22610:5-11:8-8
+Lisas väg|132|22610:11-11:
+Lisasgrynnintie|104|66200::42-122
+Lisasgrynnvägen|104|66200::42-122
+Lisasgränden|11|02230:1-3:2-4
+Lisastigen|160|65610:3-5:
+Lisasvägen|149|66140:9-17:10-20
+Lisavägen|288|01420:1-15:2-14
+Lisavägen|160|65610:23-39:12-32
+Lisebergintie|248|01180:11-59:38-46
+Lisebergsvägen|8|22270::14-18
+Lisebergsvägen|248|01180:11-59:38-46
+Lisebergvägen|8|22270::6-6
+Liselund|286|65380::
+Liselundintie|225|11120:9-21:14-18
+Liselundsvägen|286|65380:1-3:2-14
+Lisensiaatintie|179|90570:1-5:2-8
+Lisenssikatu|167|21100:1-15:2-8
+Liskintie|13|29100:3-3:
+Liskintie|299|34800:3-5:
+Lisko|70|36120::
+Lisko|244|92400::
+Liskonnokantie|70|36120:11-13:22-22
+Liskontie|70|36120:11-99:22-58
+Liskontie|156|50100::2-4,51540::2-4
+Lisma|49|99870::
+Lisma|86|98450::
+Lismanaapa|250|99540::
+Lismanaavantie|250|99540:85-693:160-692,99600:189-189:
+Lismaniementie|227|96900:55-153:110-128
+Lismankuja|227|96900:23-33:36-36
+Lismanlahti|302|95660::44-56
+Lismanpisto|227|96900:19-31:
+Lismanpolku|227|96900:15-45:
+Lismanselkä|86|98100::,98360::
+Lismantie|49|99800:2031-2045:1968-2020,99870:2031-2055:2020-2064
+Lismantie|86|98450:751-751:646-652
+Lisolantie|41|13210:3-5:
+Lispundsstigen|33|00440::4-4
+Lispundsvägen|11|02780:3-3:4-4
+Lispundsvägen|33|00440:1-13:2-4
+Lissmossvägen|149|66270:13-71:20-38
+Lisström|18|22340::
+Lisströmsvägen|17|22710:53-53:62-62
+Lissundintie|100|67100:7-7:,67400:7-9:
+Lissundsvägen|100|67100:7-7:,67400:7-9:
+Lissunsaarentie|241|61100:9-19:18-18,61180::30-30
+Lissuntie|136|81860::12-12
+Listakatu|266|33400:1-15:2-14
+Listakuja|65|04440:1-11:2-12
+Listatie|179|90800:13-29:10-30
+Listekuja|70|36200:3-7:2-6
+Listemaantie|87|94500:7-7:10-10
+Listerby|300|22550::
+Listerbyholmen|300|22550::
+Listerbyntie|216|10520:3-17:2-16
+Listerbyvägen|216|10520:3-17:2-16
+Listersby|300|22550::
+Listesaari|299|34710:1-1:
+Listijänkuja|234|24100:3-5:4-10
+Listimäjärventie|86|97645::256-256
+Listimävaarantie|86|97635:21-125:138-152
+Listimävaararantie|86|97635:65-65:
+Listinki|128|54100:255-621:
+Listonniementie|102|44370:125-125:
+Listonniementie|307|44370:195-195:160-630
+Lisuksentie|201|06950:5-283:58-278
+Lisunrannantie|209|86170:5-5:
+Lisuntie|209|86100:1-13:
+Lisusvägen|201|06950:5-283:58-278
+Lisutie|304|33450:1-3:
+Lisvapurontie|294|74160::58-58,74200:109-235:58-292
+Lisä-Aatula|73|43300::
+Lisä-Kotiranta|73|43300::
+Lisä-Myllypelto|282|41230::
+Lisä-Niskala|267|71640::
+Lisä-Peltola|267|72530::
+Lisä-Rauhala|73|43300::
+Lisä-Suviranta|282|41230::
+Lisä-Tuparanta|282|41210::
+Lisä-Vedenottamo|77|43500::
+Lisä-Virtala|267|72210::
+Lisäainesyöttö asema|215|92160::
+Lisäkuja|169|85500:1-1:2-6
+Lisäkuja|173|05200:3-3:2-4
+Lisäkummunpolku|219|97760:1-1:
+Lisälä|222|73900::
+Lisäläntie|153|86220:33-79:22-80
+Lisäläntie|157|91500::70-70
+Lisäpikkuahontie|219|97700::2-8,97720::2-8
+Lisäpurontie|225|11710::14-32
+Lisätie|107|45370:1-9:2-8
+Lisätie|136|81720:1-1:
+Litensintie|147|68570:31-143:6-60
+Litensvägen|147|68570:31-143:6-60
+Lithoviuksenlaita|138|91900::2-26
+Litjalantie|76|03600::56-56,03620::34-56
+Litjojärven kämppä|219|97700::
+Litjutie|113|73830:11-83:58-58
+Litkakuja|289|78500:1-7:2-2
+Litmakaarre|113|71310:29-37:,71360:35-97:70-70
+Litmalahden Lehto-Kuivanen|113|71310::60-84
+Litmalahden Pyöreä-Kuivanen|113|71310::6-6
+Litmalahdentie|113|71310:51-51:74-74
+Litmalammentie|134|79100:159-343:278-344
+Litmaniemen Einesalo|113|71360:3-3:34-414
+Litmaniemen Heinäsaari|113|71360:1-1:
+Litmaniemen Hiissaari|113|71360:1-1:
+Litmaniemen Kortesaari|113|71360:1-1:
+Litmaniemen Lammassaari|113|71360::2-118
+Litmaniemen Mäntysalo|113|71360:91-763:96-844
+Litmaniemen Pieni-Sammalinen|113|71360:1-1:
+Litmaniemen Simonsaari|113|71360::2-40
+Litmaniemen Tervonsaari|113|71360:1-1:
+Litmaniementie|113|71310:245-991:24-1732,71330:877-877:,71360:877-1825:844-1750
+Litmaniementie|134|79230:41-41:54-94
+Litmaniementie|275|71260:123-231:226-248,71360:415-499:
+Litmantie|218|58900:17-223:160-226
+Litmantie 107 Linnonsaari|218|58900::
+Litmasenkaari|113|70820:1-9:6-8
+Litmasenkuja|113|70820:1-3:2-4
+Litmasentie|95|59800:3-7:2-8
+Litmasentie|259|77600:25-147:60-60
+Litmassaari|134|78480::6-40
+Litmontie|136|81650:11-11:
+Litolahdentie|256|58700:21-21:20-20
+Litovaarantie|54|82120:179-331:242-310
+Litsellintie|129|62100:1-15:2-8
+Littoistenjärventie|66|20540::312-312,20660:25-299:2-322
+Littoistentie|66|20660:353-525:,21500:163-297:20-268
+Littoistentie|274|20610:81-81:80-110
+Littoisvägen|274|20610:81-81:80-110
+Littuskiventie|292|37420:107-243:76-234
+Litukan rantatie|304|39310::58-98
+Litukankatu|170|37120:1-11:4-12
+Litukankatu|266|33500:11-13:2-12
+Litukanrinne|304|39200:13-23:2-18
+Litukantie|304|39310::10-14
+Litukka|304|39310::
+Litukkakuja|170|37310:5-37:
+Liu'unniementie|107|47760:77-165:10-30
+Liuhakarintie|197|83700:7-11:14-14
+Liuhala|236|38210::
+Liuhalammintie|195|44800:3-65:12-274
+Liuhalantie|236|38210:161-521:8-540
+Liuhankaarre|133|37500:29-29:
+Liuhanniementie|172|75710:1-411:260-420
+Liuhantie|133|37500::34-34
+Liuhantie|254|88600:5-41:4-8
+Liuharannantie|185|59100:15-29:16-98
+Liuhtarinkatu|241|60320:3-3:2-4
+Liuhtarinkuja|115|61310:3-3:2-2
+Liuhtarintie|129|62100:1-27:2-28
+Liuhtolantie|4|17220::68-86
+Liukantie|228|56120:79-79:32-32
+Liukarontie|212|27320:3-9:8-8
+Liukaskalliontie|199|38600:9-37:
+Liukaskyläntie|199|38600:45-55:44-44
+Liukkaaantie|279|31700::90-90
+Liukkaankuja|295|03400:1-5:2-2
+Liukkaanranta|76|03600::10-40
+Liukkaantie|36|32700:3-5:8-14
+Liukkaantie|137|21420:23-57:28-32
+Liukkaantie|279|31700:125-125:42-188
+Liukko|190|69980::
+Liukko Var|113|70800::
+Liukkola|262|54920::
+Liukkolan Palonen|262|54920:93-93:
+Liukkolantie|156|50670:1-9:2-16
+Liukkonen|58|19650::
+Liukkosenkuja|71|51200:1-9:2-4
+Liukkosentie|19|85820:35-43:44-46
+Liukkosentie|39|05800:3-3:,05810:1-31:2-12
+Liukkosentie|58|19650:121-121:188-286
+Liukkosentie|62|41800:29-65:
+Liukkosentie|256|58700::80-80
+Liukkosentie|287|37600::18-100
+Liukogränden|286|66510:3-3:10-10
+Liukolantie|230|21290:27-335:22-334
+Liukonkuja|39|05810:1-3:
+Liukonkuja|286|66510:3-3:10-10
+Liukonlahdentie|34|52550:43-101:14-60
+Liukonlahdentie (Iso Pihlajasaari)|34|52550:95-95:
+Liukonlahdentie 101a Iso Pihlajasaari|34|52550::
+Liukonniementie|134|79350:43-181:
+Liukonniemi|67|73670::
+Liukonpellontie|134|79350:175-207:6-140
+Liukonpellontie|275|71200:11-293:12-262,71240:447-1093:736-1176
+Liukonpelto|275|71240::
+Liukonpuisto|87|94450:11-11:
+Liukonraitti|64|35610:95-95:
+Liukonrannantie|64|35610:5-5:
+Liukonrantatie|64|35610:5-95:
+Liukonsaari|58|19650::
+Liukonsaari|134|78310::1180-1540,79410::958-1010
+Liukonsaari Haminanmäki|58|19650::
+Liukonsuontie|275|71240:65-65:28-196
+Liukontie|91|42560:37-91:50-132,42700:37-91:50-92
+Liukontie|113|70800:25-145:20-36
+Liukontie|134|79100:1-1:2-6
+Liukontie|190|69980:1-87:48-106
+Liukontie|252|31400:117-117:,31470:41-133:
+Liukosaari|58|19650::
+Liuksiala|70|36200::
+Liuksialan kartano|70|36200::
+Liuksialankuja|70|36200:23-23:108-166
+Liuksialantie|35|15230:43-43:
+Liuksialantie|236|38140:95-95:104-104
+Liukulaakerinkuja|33|00520:1-3:2-4
+Liukulahdentie|140|09220:7-9:6-6
+Liukulantie|156|50300:1-3:2-4
+Liukumäentie|33|00640:1-15:2-4
+Liukuslahdentie|170|37120:1-7:2-4
+Liukusranta|170|37120:1-9:2-12
+Liukuuskalliontie|41|13500::26-26
+Liulastontie|269|64700:87-87:
+Liunantie|57|79600:15-79:12-64
+Liuroniemi|34|52550::
+Liurunmäentie|185|59100:37-131:72-220
+Liuskakivenkuja|48|55910:1-7:2-10
+Liuskallio|162|23100::
+Liuskalliontie|162|23100::38-40
+Liuskaluoto|33|00140::2-2
+Liuskasaari|33|00140:1-1:
+Liuskatie|304|39150:11-29:10-46
+Liuskekatu|70|33580:5-5:
+Liuskekatu|156|50130:1-1:2-6
+Liuskekatu|241|60320:1-17:2-20
+Liuskekatu|266|33580:1-3:4-4
+Liuskekivenkatu|286|65300:1-21:2-18
+Liuskekuja|33|00710:1-1:2-12
+Liuskekuja|41|13210:1-3:2-6,13270:1-1:
+Liuskekuja|64|42100:1-7:2-6
+Liuskekuja|70|36240:7-21:4-10
+Liuskekuja|147|68570::2-4
+Liuskekuja|179|90620:3-9:4-6
+Liuskekuja|236|38200:1-5:2-6
+Liuskekuja|274|20460:1-7:2-8
+Liuskepolku|33|00710:1-3:2-6
+Liuskepolku|35|15270::2-2
+Liusketie|33|00710:1-19:2-30
+Liusketie|288|01700:1-15:2-18
+Liusketie|35|15270:1-3:2-2
+Liusketie|46|60720:1-5:2-4
+Liusketie|103|80710:1-7:2-4
+Liusketie|147|68570:3-9:6-12
+Liusketie|173|01840:1-5:2-12
+Liusketie|179|90540::,90620:1-31:2-32
+Liusketie|304|33480:1-13:2-12
+Liuskinkatu|85|94600:1-21:2-14
+Liuskontie|226|88400:11-11:2-14
+Liustin-Metsolantie|141|32560:121-163:272-432
+Liustin-Metsolantie|176|32560:199-389:
+Liustintie|162|23100:31-37:42-88
+Liustit|208|48310:3-3:,49200:29-29:44-44
+Liusviikintie|198|29630::10-36
+Liuttusentie|133|37500:7-57:4-58
+Liutulantie|241|61450:29-119:26-132
+Liutunkuja|70|36240:1-7:2-8
+Liutuntie|13|27100::148-148,27110:13-147:16-148
+Liutuntie|70|36240:13-17:2-2
+Liutuntie|142|12520:33-47:18-18
+Liutustentie|173|05620:1-33:4-12
+Liuvunniemi|207|52200::
+Livanpohja|62|41800:47-49:
+Livansaaret|62|41800:105-215:190-200
+Livantie|62|41800:55-151:22-30
+Livanvuorentie|133|37570:31-31:10-18
+Livertäjänkuja|276|05430:3-9:6-8
+Livikuja|107|45410:21-21:52-76
+Livinkyläntie|39|05720:5-291:22-266
+Livipolku|107|45410:1-11:26-26
+Livländarvägen|216|10300::,10320:5-21:10-18
+Livohkantie|253|74380::62-62
+Livohkantie|291|72300::102-110
+Livojoki|203|93250::
+Livojoki Kouva|203|93250::
+Livojoki Raakunkoski|203|93250::
+Livojärvi|202|97900::
+Livonkuja|140|09810:15-25:8-8
+Livonmäentie|1|63500:165-275:210-294,63540:7-17:16-50
+Livonniskantie|202|97900:43-63:34-92,97950::4-4
+Livonsaaren Isoluoto|167|21180::28-150
+Livonsaaren Pirttikari|167|21180::2-2
+Livonsaaren Puhka|167|21180::4-42
+Livonsaari|148|46530:47-69:
+Livontie|148|46530:151-277:122-312,54530::308-308
+Livontie|203|93220:35-213:70-156
+Livontie|262|54920:317-317:250-294,54960:1-1:8-20
+Livornogatan|33|00220:1-7:2-12
+Livornonkatu|33|00220:1-7:2-12
+Livunmäentie|228|56140:221-221:144-208
+Livunniemi|207|52200::
+Livunraitti|228|56140:75-113:112-112
+Livuntie|162|23100:67-79:6-6
+Lizeliuksenkatu|236|38200:5-11:4-20
+linnintie|204|07560::6-6

@@ -1,0 +1,2783 @@
+RUISAUMANTIE|246|71800::14-32
+RUSKONTIE|171|21270:91-91:166-166
+RUUKINPOLKU|246|70910:3-3:
+Ruaksuantie|220|27220:5-45:4-54,27230:5-5:
+Rubiinikehä|288|01700:1-33:2-24
+Rubiinikuja|288|01700:1-1:
+Rubingränden|288|01700:1-1:
+Rubinringen|288|01700:1-33:2-24
+Rubrikvägen|288|01770:1-1:
+Ruckusvägen|283|66850:11-49:10-22
+Rudangontie|292|37350:41-41:12-30
+Rudbackakroken|283|66900::
+Rudbackankoukku|283|66900::
+Rudbackantie|283|66900:5-419:128-442
+Rudbackavägen|283|66900:5-419:128-442
+Ruddammsvägen|257|22520:1-5:2-2
+Rudgränd|33|00640:7-15:2-10
+Rudgränden|288|01480::4-4
+Rudintie|201|06100::8-104
+Rudisvägen|201|06100::8-104
+Rudmalmintie|216|10620:3-7:2-8
+Rudmalmsvägen|216|10620:3-7:2-8
+Rudnäsintie|109|68500:5-61:
+Rudnäsvägen|109|68500:5-61:
+Rudolf Elvingin tie|107|47900:25-109:80-80
+Rudolf Koivun tie|236|38200::20-20,38250:51-205:4-190
+Rudolfinkuja|33|00840:1-15:2-8
+Rudolfinkuja|160|65610:1-3:
+Rudolfinkuja|287|37630:7-7:10-10
+Rudolfinpolku|107|47900:37-47:
+Rudolfintie|33|00870:13-21:8-14
+Rudolfsgränd|160|65610:1-3:
+Rudolfsgränden|33|00840:1-15:2-8
+Rudolfsvägen|33|00870:13-21:8-14
+Rudom|125|07800::,07810::
+Rudomvägen|125|07810:57-105:8-140
+Rudontie|123|33400::32-32,66400:15-243:12-360,66420:461-631:428-642
+Rudträskvägen|160|65870:3-11:6-6
+Rudvägen|33|00640::2-4
+Rudören|149|66100::
+Rugnola|88|25700::
+Ruha|175|16450::
+Ruhade|168|29250::
+Ruhadentie|168|29250:111-111:26-44
+Ruhala|229|34600::
+Ruhalaisen metsätie|20|86690:159-159:,86710:159-159:258-412
+Ruhalankuja|156|50670::2-6
+Ruhalanniementie|156|50600:5-47:2-46,50670::40-40
+Ruhalansivu|229|34600:7-21:
+Ruhalantie|19|85730:11-357:12-410
+Ruhalantie|34|50670::,52550:17-47:80-80
+Ruhalantie|120|85730::344-344
+Ruhalantie|156|50670:7-33:2-22
+Ruhalantie|229|34600:411-443:384-444
+Ruhan kartano|175|16450::
+Ruhanaisentie|128|54100:25-35:46-60
+Ruhankankaantie|120|86710:49-197:46-256
+Ruhankatu|72|38710:1-7:2-8
+Ruhanmäentie|107|45610::86-86,47200::224-224
+Ruhanniementie|258|89660:3-9:2-2
+Ruhanniitty|125|07820:1-9:
+Ruhanperäntie|129|62190:13-23:
+Ruhanpolku|106|48710:3-21:4-24
+Ruhanraitti|129|62190:13-13:14-16
+Ruhansaari|20|86600::
+Ruhansaari, Vattukylä|20|86600::
+Ruhansillantie|181|17740:125-339:190-244
+Ruhantie|288|01760:5-13:
+Ruhantie|53|12400:41-279:68-282
+Ruhantie|125|07820:7-11:2-12
+Ruhantie|129|62100:53-53:,62190:9-385:8-372
+Ruhantie|175|16450:33-139:28-122
+Ruhantie|204|07565:7-43:22-66
+Ruhantie|241|60550:1-3:2-4
+Ruhasenrantatie|58|19650:13-203:
+Ruhavägen|288|01760:5-13:
+Ruhkalantie|69|85140:23-25:
+Ruhkalantie|210|86870:1-1:4-26
+Ruhkantie|270|82600:33-35:2-60
+Ruhkarannantie|47|82900:3-21:14-14
+Ruhkatie|72|38750:1-387:16-450
+Ruhkolahdentie|95|58350::2-4
+Ruhlantie|94|02480:17-89:62-102
+Ruhlavägen|94|02480:17-89:62-102
+Ruhmaniementie|95|58350:5-11:8-10
+Ruhnunkuja|33|00980:1-1:2-2
+Ruhnuntie|94|02480:3-11:2-12
+Ruhossalo|64|35820::
+Ruhtinaankatu|199|28100:1-7:2-8
+Ruhtinaantie|67|73670::2-46
+Ruhvananjärventie|239|58570::80-108
+Ruhvananmäentie|239|58550:113-113:146-146
+Ruihtuäytsi|49|99800::
+Ruijalaisentie|273|95460:7-251:8-174
+Ruijankeino|250|99830:1-3:2-2
+Ruijankeinontie|250|99830:9-9:
+Ruijankävijänkuja|117|93600:1-7:2-8
+Ruijanpolku|274|20740:1-3:
+Ruijantie|10|99400:5-2729:140-200,99440:1795-2901:1580-3610
+Ruijantie|117|93600:1-29:2-12
+Ruijantie|156|52320:5-31:2-32
+Ruijantie|199|28360:5-19:6-18
+Ruijantie 2591 Palojärvi|10|99440::
+Ruikanmäentie|9|58175::10-66
+Ruikantie|42|95100:15-15:18-18
+Ruikantie|215|92160:9-25:6-12
+Ruikka|227|97140::
+Ruikkalantie|247|95230:1-11:2-14
+Ruikosuontie|198|29630::
+Ruikusentie|304|33480::94-94,34140:21-21:80-94
+Ruikussuontie|198|29630::
+Ruikusuontie|198|29630:37-51:40-40
+Ruinunpurontie|91|42700::24-374
+Ruiponniemi|107|46110::30-50
+Ruipontie|238|54750:25-111:8-170
+Ruisaho|222|73900::
+Ruisahontie|113|73500:61-75:68-68
+Ruisahontie|135|69440:151-289:
+Ruisaumantie|246|71800:3-19:2-30
+Ruishalmeentie|64|42440::28-44
+Ruiskallionkatu|241|60320:1-13:2-6
+Ruiskangas|241|61100:7-39:12-12
+Ruiskaski|11|02340:1-1:2-6
+Ruiskatu|39|05880:1-5:4-8
+Ruiskatu|122|15840:1-7:2-10
+Ruiskatu|217|21200:11-15:2-2
+Ruiskatu|227|96460:1-13:2-12
+Ruiskatu|274|20720::2-8,20740:1-29:12-24
+Ruiskaunokinkatu|241|60200:1-21:2-26
+Ruiskaunokintie|0|37830:7-7:4-14
+Ruiskaunokki|161|40950:5-5:4-4
+Ruiskuja|11|02940::2-8
+Ruiskuja|30|12240:1-7:2-16
+Ruiskuja|46|60800::4-4,61330:1-3:2-6
+Ruiskuja|48|55100:1-3:
+Ruiskuja|89|90440:3-5:4-6
+Ruiskuja|107|45150:1-9:2-8
+Ruiskuja|113|73310:1-1:2-2
+Ruiskuja|137|21360:1-7:2-8
+Ruiskuja|138|91910:1-9:4-4
+Ruiskuja|140|08100:1-11:2-12
+Ruiskuja|157|91500:1-11:2-14
+Ruiskuja|165|35800:1-11:2-6
+Ruiskuja|175|16300:1-1:2-4
+Ruiskuja|179|90460:3-3:2-6
+Ruiskuja|192|76150:1-9:2-10
+Ruiskukankuja|288|01300:1-7:2-6
+Ruiskukantie|33|00950:1-7:2-10
+Ruiskukantie|31|19120:117-117:116-130
+Ruiskukantie|140|09430::10-24
+Ruiskukantie|160|66530:3-3:
+Ruiskukantie|276|04300:1-13:6-8
+Ruiskukkatie|179|90580:3-19:2-12
+Ruiskumestarinkatu|201|06100:1-1:2-8
+Ruiskuntie|169|85500::18-26,85620:11-19:4-294
+Ruiskutehtaankuja|274|20300:1-1:2-2
+Ruiskutie|53|14200:3-5:
+Ruiskuvajantie|201|06830::14-28
+Ruislahdenkatu|239|57130:7-9:
+Ruislammentie|113|73500::4-58
+Ruisluodontie|265|30100:19-19:,31300:7-105:10-94
+Ruisluoto Pentinlahdentie|238|54950:1-1:
+Ruismäenkatu|266|33340:3-27:2-18
+Ruismäenkuja|266|33340::2-8
+Ruismäentie|114|63130:35-145:24-58
+Ruismäentie|129|62170::4-36
+Ruismäki|140|08500:23-107:8-52
+Ruisnevantie|286|65280:1-21:2-20
+Ruisniementie|4|17220:103-103:58-102
+Ruisniementie|78|39990::40-40
+Ruisniementie|107|46430::18-30
+Ruisniementie|113|71650:47-47:
+Ruisniementie|177|35100:37-53:
+Ruisniementie|222|73900::102-102,73990::102-130
+Ruisniementie|304|34140::28-28
+Ruisniemi|4|17130:1-29:2-16
+Ruisniemi|262|54960:25-41:26-44
+Ruisojantie|128|54100:31-43:2-96
+Ruispellontie|11|02920:1-7:4-12
+Ruispellontie|62|41800:1-3:2-4
+Ruispellontie|77|43520:3-39:,43560::
+Ruispellontie|113|73320:59-71:48-48
+Ruispellontie|140|08700:1-15:2-14
+Ruispellontie|160|65610:1-1:6-6
+Ruispellontie|173|01900:1-3:
+Ruispellontie|199|28610:1-13:2-14
+Ruispellontie|278|28450:1-3:
+Ruispolku|288|01370:5-7:2-12
+Ruispolku|53|14200:3-9:4-10
+Ruispolku|62|40270:1-7:2-4
+Ruispolku|105|31500::6-14
+Ruispolku|139|80400:1-7:2-2
+Ruispolku|173|01840:1-7:2-2
+Ruispolku|192|76940:3-3:2-8
+Ruispolku|210|86800:1-7:2-10
+Ruispolku|245|92600:1-11:2-8
+Ruispolku|277|91800:1-3:2-6
+Ruispolku|278|28450:1-5:2-4
+Ruisraitti|269|64700:3-9:2-8
+Ruisraitti|289|78200:3-5:4-4
+Ruisrinne|156|50500::2-2
+Ruisrääkänkuja|274|20610:1-7:2-6
+Ruisrääkäntie|11|02660:1-23:2-20
+Ruisrääkäntie|70|36200:1-7:2-8
+Ruissaaren Leppäkari|284|23450:1-1:
+Ruissaaren Rajakari|284|23450:1-1:
+Ruissaarentie|140|08700:3-15:34-44
+Ruissaarentie|284|23450:19-309:32-452
+Ruissaarentie|287|37600:15-15:,37860:27-27:28-30
+Ruissaaret|31|18300::
+Ruissaaret|134|79160:1-1:
+Ruissaari|31|17150::,18300::
+Ruissaari|113|71360::210-324
+Ruissaari|180|83500::,83550::
+Ruissaari|126|73100::
+Ruissaari|140|08700::
+Ruissaari|185|59100::
+Ruissaari|218|58900::
+Ruissaari|239|57100::2-2,57310:3-5:2-4
+Ruissaari|273|95500::12-28
+Ruissaari|284|23450::
+Ruissaari|287|37720:1-1:20-20
+Ruissaari|298|49860::
+Ruissaari (Kyyvesi)|71|51460::76-100
+Ruissalo|23|49410::,49420::
+Ruissalo|274|20100:1-127:8-128
+Ruissalon puistotie|274|20100:55-641:130-640
+Ruissalon puistotie 585/25|274|20100::
+Ruissalon puistotie 585/26|274|20100::
+Ruissalon puistotie 585/27|274|20100::
+Ruissalon puistotie 585/28|274|20100::
+Ruissalon puistotie 585/29|274|20100::
+Ruissalon puistotie 585/30|274|20100::
+Ruissalon puistotie 585/31|274|20100::
+Ruissalon puistotie 585/32|274|20100::
+Ruissalon puistotie 585/33|274|20100::
+Ruissalon puistotie 585/34|274|20100::
+Ruissalon puistotie 585/35|274|20100::
+Ruissalon puistotie 585/36|274|20100::
+Ruissalon puistotie 585/37|274|20100::
+Ruissalon puistotie 585/38|274|20100::
+Ruissalon puistotie 585/39|274|20100::
+Ruissalon puistotie 585/40|274|20100::
+Ruissalon puistotie 585/41|274|20100::
+Ruissalon puistotie 585/42|274|20100::
+Ruissalon puistotie 585/43|274|20100::
+Ruissalon puistotie 585/44|274|20100::
+Ruissalon puistotie 585/45|274|20100::
+Ruissalon puistotie 585/46|274|20100::
+Ruissalon puistotie 585/47|274|20100::
+Ruissalon puistotie 585/48|274|20100::
+Ruissalon puistotie 585/49|274|20100::
+Ruissalon puistotie 585/50|274|20100::
+Ruissalon puistotie 585/51|274|20100::
+Ruissalon puistotie 585/52|274|20100::
+Ruissalon puistotie 585/53|274|20100::
+Ruissalon puistotie 585/56|274|20100::
+Ruissalon puistotie 585/57|274|20100::
+Ruissalon puistotie 585/58|274|20100::
+Ruissalon puistotie 585/63|274|20100::
+Ruissalon puistotie 585/64|274|20100::
+Ruissalonpolku|304|34140:13-15:
+Ruissalontie|23|49410::4-10,49420::12-12
+Ruissalontie|55|31630:85-85:40-72
+Ruissalontie|70|36810::12-20
+Ruissalontie|170|37200:3-9:8-8
+Ruissalontie|274|20200:11-37:2-12
+Ruissalontie|304|34140:9-97:
+Ruissuonpolku|122|15460:55-69:,15560:49-85:
+Ruissuontie|113|71775:51-199:62-160
+Ruissupantie|35|15880:5-5:2-4
+Ruistie|0|37800:5-5:4-12
+Ruistie|41|13130:1-11:2-22
+Ruistie|65|04410:1-15:4-10
+Ruistie|89|90440:5-11:4-10
+Ruistie|95|82500:1-19:4-6
+Ruistie|100|67100:25-25:,67600:1-39:2-54
+Ruistie|107|45740:1-11:2-8
+Ruistie|122|15560:1-5:2-8
+Ruistie|123|66400:1-1:
+Ruistie|128|54100:39-45:54-54
+Ruistie|241|60320:1-1:
+Ruistie|248|04130:1-7:2-8
+Ruistie|261|27800:1-1:2-4
+Ruistie|304|33470:3-3:4-4
+Ruisvainio|276|04500:1-19:2-22
+Ruisvainiontie|0|37800:1-15:2-20
+Ruisvainiontie|266|34240:7-25:
+Ruisvainiontie|292|37470::22-40
+Ruittukuja|179|90520::4-4
+Rujola|97|74680::
+Rukagränden|33|00970:1-1:2-6
+Rukajarventie|117|93830:31-31:
+Rukajoenpolku|99|32920::10-16
+Rukajoenranta|99|32920:9-17:8-8
+Rukajoentie|99|32920::42-86
+Rukajärven koulu|117|93830::
+Rukajärven kylän Pikku Pyhävaara|117|93830:23-23:
+Rukajärventie|117|93830:9-83:16-84
+Rukajärventie|199|38600:131-187:16-136
+Rukajärvi|117|93600::,93830::
+Rukakoskentie|199|38600::12-34
+Rukan Rantatie|152|21240:69-69:
+Rukaniementie|99|32920:123-135:2-92
+Rukaniementie|117|93830:3-7:2-6
+Rukankouluntie|117|93830:3-13:2-30
+Rukankuja|33|00970:1-1:2-6
+Rukankyläntie|117|93830:1-17:2-8
+Rukanlaki|33|00970:1-7:2-10
+Rukanniementie|256|58720:25-25:
+Rukanpolku|227|96500:1-11:2-10
+Rukanriutta|117|93830:5-15:
+Rukansuuntie|99|32920:41-55:76-84
+Rukantie|54|81200:35-35:,81260:27-35:38-38
+Rukantie|152|21230:23-23:,21240:1-81:24-78
+Rukantie|203|93100:1-1:2-2
+Rukarinne|117|93830:1-1:
+Rukarinteentie|117|93830:1-29:
+Rukatoppen|33|00970:1-7:2-10
+Rukatunturi|117|93830::
+Rukatunturi A|117|93830::
+Rukatunturi B|117|93830::
+Rukatunturibrinken|33|00970:1-21:2-14
+Rukatunturinrinne|33|00970:1-21:2-14
+Rukatunturintie|33|00970:1-15:4-14
+Rukatunturintie|117|93830:1-13:2-14
+Rukatunturivägen|33|00970:1-15:4-14
+Rukavaaran metsätie|120|86710::
+Rukaveden Oravisaari|54|81290:153-153:
+Rukaveden Pieni Rukasaari|54|81260:55-55:
+Rukavedentie|54|81290:1-37:4-40
+Rukiinkatu|128|53500:1-21:2-12
+Rukiinkuja|147|68580:1-1:2-6
+Rukiintie|129|62100:1-3:2-4
+Rukiintie|147|68580:1-9:4-12
+Rukinkatu|234|24100:1-5:2-40
+Rukintie|304|34300::250-250
+Rukkamäentie|266|33840:7-11:8-20
+Rukkastie|250|99830:35-35:
+Rukkijoentie|182|21350::10-10,21530:5-151:10-160
+Rukkikatu|45|39500:1-17:2-22
+Rukkikatu|66|20660:1-13:4-16
+Rukkikatu|122|15230:1-5:2-6
+Rukkikuja|12|27510::2-4
+Rukkikuja|192|76130:1-9:2-10
+Rukkikuja|225|11310:3-5:4-6
+Rukkikuja|241|60550:1-5:2-6
+Rukkilabrinken|33|00410:1-7:2-8
+Rukkilanpolku|33|00410::2-10
+Rukkilanrinne|33|00410:1-7:2-8
+Rukkilantie|33|00410:1-9:2-8
+Rukkilastigen|33|00410::2-10
+Rukkilavägen|33|00410:1-9:2-8
+Rukkimaankari|284|23500::34-34
+Rukkimaantie|284|23500:41-125:12-48
+Rukkiojantie|156|51420:3-27:2-34
+Rukkipolku|284|23500::10-30
+Rukkiranta|284|23500:5-21:
+Rukkisentie|245|92500::30-30
+Rukkitie|288|01260:3-25:2-16
+Rukkitie|54|80260:1-19:2-26
+Rukkitie|197|83700:1-7:2-16
+Rukkitie|201|06450:1-9:2-8
+Rukkitie|236|38300:1-37:14-14
+Rukkoila|41|14700::
+Rukkoilantie|41|14700:21-265:10-264
+Rukkojärventie|197|83700:9-15:6-6,83750:7-15:,83760:7-7:
+Rukkoniva|197|83700::
+Rukkosalontie|197|83700::14-14,83750:19-19:,83760:7-7:4-12
+Rukkuneentie|134|78610:259-297:212-396
+Rukkuneentie|156|51670:11-235:190-190
+Rukkuneentie|289|78610:25-49:30-142
+Rukkustie|283|66850:11-49:10-22
+Rukoilantie|191|41900:1-43:2-12
+Rukojenpohjantie|260|19700:85-85:22-52
+Rukola Pl|203|93160::
+Rukoperäntie|203|93160:95-111:96-132
+Rukosenlammentie|270|82600:51-73:36-90
+Rukotie|33|00760:1-13:2-8
+Rukotie|161|40950:3-9:2-10
+Rukotiivantie|110|88900::144-144
+Rukoushuone|49|99930::
+Rukoushuone|96|99340::
+Rukoushuone|142|12700::
+Rukoushuone|281|99950::,99990::
+Rukoushuoneenpolku|143|07780::10-12
+Rukoushuoneentie|4|17130:5-5:
+Rukoushuoneentie|33|00730:1-5:2-8
+Rukoushuoneentie|40|39150:51-97:4-100
+Rukoushuoneentie|143|07700:1-7:10-18
+Rukoushuoneentie|187|68530:9-11:
+Rukoushuoneentie|299|34770::8-18
+Rukoushuoneentie|301|66640:13-25:24-24
+Ruktajärven Autiotupa|281|99950::
+Ruktajärvi|281|99950::
+Rukugränd|143|07700:3-3:2-6
+Rukuhällintie|143|07930:77-129:10-132
+Rukuhällsvägen|143|07930:77-129:10-132
+Rukukuja|143|07700:3-3:2-6
+Rulja-Sarkasentie|213|36910:15-185:72-110
+Rulja-Sarkasentie 21 Syynisaar|213|36910::
+Rulja-Sarkasentie 21 Viitasaar|213|36910::
+Ruljanssi|28|19510::
+Ruljantie|213|36910:31-163:
+Ruljantie 151 Lehtisaaari 1|213|36910::
+Ruljantie 151 Lehtisaar1 6|213|36910::
+Ruljantie 151 Lehtisaari 8|213|36910::
+Ruljantie 89 Aaponsaari 1|213|36910::
+Rullaajankuja|137|20660:1-9:4-8
+Rullaajantie|68|88200::4-4
+Rullagergränden|33|00520:1-1:2-2
+Rullakatu|62|40100:1-1:
+Rullakatu|66|20660:1-5:4-6
+Rullakatu|113|70100:1-1:,70620:3-5:
+Rullakatu|122|15900::2-20
+Rullakkokatu|33|00240:1-3:2-4
+Rullakkokuja|33|00240:1-15:12-16
+Rullakkotie|54|80230:9-9:8-8
+Rullakkotori|33|00240:1-3:
+Rullakuja|48|55800:1-3:2-8
+Rullakuja|62|40100:3-3:
+Rullakuja|276|01450:3-13:2-14
+Rullalaakerinkuja|33|00520:1-1:2-2
+Rullamestarinkatu|66|20780:7-9:4-12
+Rullamiehenkatu|165|35800:3-11:4-14
+Rullamiehentie|62|40250::2-10
+Rullamiehentie|68|87830:1-27:8-34
+Rullamiehentie|107|46800:1-7:4-8
+Rullaniementie|9|58175::400-410
+Rullaniementie|11|02260:3-15:4-6
+Rullantie|31|18100::6-6,18130:3-7:2-12
+Rullantie|178|86300:97-141:
+Rullantie|209|86300:207-207:
+Rullari|199|29700::26-26
+Rullarsböle|216|10710::
+Rullatehtaankatu|307|44200:3-3:
+Rullatehtaantie|113|71570::40-40,72100::36-40
+Rullatehtaantie|128|53200:11-13:12-40
+Rullatie|4|17200:1-7:2-4
+Rullatie|128|53200:7-9:8-26
+Rullatie|241|60510:1-1:2-6
+Rullintie|103|81100::38-38,81160:47-61:12-54
+Rullogränden|286|66440::14-24
+Rullonkuja|286|66440:1-41:4-38
+Rullontie|52|66440:1-3:4-4
+Rullpallsgatan|33|00240:1-3:2-4
+Rullpallsgränden|33|00240:1-15:12-16
+Rullpallstorget|33|00240:1-3:
+Rullstensvägen|286|65380:1-1:2-12
+Rulltobaksgatan|194|68600:1-3:6-6
+Rulluddsvägen|11|02260:3-15:4-6
+Ruma|290|23260::
+Rumalantie|186|39660:21-21:8-90
+Rumamäentie|3|63300:27-27:
+Ruman saari|290|23260::22-36
+Rumaniementie|70|36270::14-30
+Rumansaarentie|241|61450:117-117:
+Rumar|184|21710::,21720::
+Rumar Kait|184|21710::
+Rumar Österstrandsväg|184|21710:5-119:2-18
+Rumarin Itärannantie|184|21710:5-119:2-18
+Rumarintie|184|21710:19-691:220-694
+Rumarnäsintie|184|21710:1-21:6-216
+Rumarnäsvägen|184|21710:1-21:6-216
+Rumarvägen|184|21710:19-691:220-694
+Rumavaarantie|254|88690:17-25:
+Rumavuorentie|162|23140:25-25:54-54
+Rumbanaukio|33|00180::2-2
+Rumbaplatsen|33|00180::2-2
+Rumlentie|283|66900::
+Rumlevägen|283|66900::
+Rummakkomäentie|161|40950::44-76
+Rummakonlahdentie|207|52200:29-83:50-76
+Rummakontie|113|73810::8-18
+Rummakontie|139|80400:1-15:4-16
+Rummakontie|210|86850::530-530
+Rummelbacka skogsväg|109|68500::
+Rummelbackan metsätie|109|68500::
+Rummelgrundet|194|68600:33-33:
+Rummelgrundet Korsgrundet|147|68555:5-5:
+Rummelholmen|301|66640::
+Rummelintie|41|14500:1-5:2-4
+Rummelitie|278|28400:1-5:4-6
+Rummelören|301|66800::
+Rummelören Karvat|301|66800::
+Rummelörintie|100|67200::34-56
+Rummelörsvägen|100|67200::34-56
+Rumminsuontie WTG|203|93390:13-13:14-14
+Rummintie|13|27100::76-76,27150:37-243:56-226
+Rummintie|111|17870:57-77:
+Rummintie|156|52300:15-15:182-188
+Rummukantie|192|77430:345-921:180-864,77570:13-45:150-590
+Rummukka|192|77430::
+Rummukkajärventie|115|61760:55-471:34-526
+Rummukkala|32|79700::
+Rummukkalankaari|180|83500:1-23:2-26
+Rummukkalanmäentie|180|83500::
+Rummukkalanpolku|180|83500:1-1:4-4
+Rummukkalantie|32|79700:11-11:4-8
+Rummukkamäentie|192|77430:23-171:10-170
+Rummukkaperäntie|78|39965:41-337:40-344
+Rummunkuja|128|54410:7-21:8-8
+Rummunlyöjänkatu|11|02600:1-11:2-8
+Rummunlyöjänkatu|234|24100:1-37:2-32
+Rummuntie|128|54410:7-759:16-776
+Rummuntie|185|59100:77-83:
+Rumoniementie|172|75700::200-200,75770:71-71:8-66
+Rumontie|172|75770:21-21:10-10,75790:151-525:100-460
+Rumootanhaara|266|33680:51-55:42-58
+Rumootantie|266|33680:19-127:114-132
+Rumpaalantie|143|07900:1-17:2-20
+Rumpali|289|78850:1-1:2-2
+Rumpalinkatu|122|15810:3-5:4-8
+Rumpalinkuja|179|90670:1-7:2-12
+Rumpalinpolku|238|54750:75-75:64-64
+Rumpalintie|288|01390::4-4
+Rumpalintie|64|35600:9-363:120-210
+Rumpalintie|111|17800:105-193:50-134
+Rumpalintie|238|54750:13-13:40-44
+Rumparinkuja|89|90440:1-5:
+Rumpilantie|143|07720:683-835:572-824,07880:1-509:180-510
+Rumpinkuja|181|17500:3-5:4-4
+Rumpukalliontie|231|82335:13-69:82-82
+Rumpukatu|122|15340:1-5:2-8
+Rumpukuja|288|01390:1-5:2-4
+Rumpukuja|107|45130:1-5:4-6
+Rumpumarssi|179|90670:1-31:6-10
+Rumpuniementie|14|62500:41-63:30-30,62540:41-61:
+Rumpupolku|33|00420:3-7:2-8
+Rumpusaaret|239|57310:1-1:
+Rumpuska|202|97900::2-6
+Rumpuskansaaret|202|97900::10-10
+Rumputie|128|54120:1-15:2-36
+Runar Schildtintie|143|07920:5-21:2-30
+Runar Schildtvägen|143|07920:5-21:2-30
+Runarsvägen|160|65610:3-5:2-6
+Rundakärrsgatan|274|20400:3-11:2-18
+Rundbackantie|187|68820:1-33:2-2
+Rundbackavägen|187|68820:1-33:2-2
+Rundellintie|187|68820:1-71:12-70
+Rundellsvägen|187|68820:1-71:12-70
+Rundholmen|201|07370::4-4
+Rundkullantie|88|25700:1-101:146-186
+Rundkullavägen|88|25700:1-101:146-186
+Rundmalmintie|50|10120:15-225:78-78
+Rundmalmsvägen|50|10120:15-225:78-78
+Rundören|149|66100::
+Runeberginaukio|156|50100:3-5:2-6
+Runeberginkatu|33|00100:1-43:2-32,00260:47-69:34-60
+Runeberginkatu|39|05800:11-15:2-12
+Runeberginkatu|100|67100:9-45:4-62
+Runeberginkatu|106|48200:1-25:2-24
+Runeberginkatu|140|08100:1-5:2-10
+Runeberginkatu|184|21600:1-15:10-52
+Runeberginkatu|194|68600:1-11:2-12
+Runeberginkatu|201|06100:5-33:4-36
+Runeberginkatu|266|33710:3-5:4-4
+Runeberginkatu|286|65380:1-9:4-8
+Runeberginkatu|307|44100:3-15:4-14
+Runeberginkuja|248|04130:5-5:
+Runeberginpolku|100|67100::4-4
+Runeberginranta|184|21600::2-6
+Runebergsgatan|33|00100:1-43:2-32,00260:47-69:34-60
+Runebergsgatan|100|67100:9-45:4-62
+Runebergsgatan|140|08100:1-5:2-10
+Runebergsgatan|184|21600:1-15:10-52
+Runebergsgatan|194|68600:1-11:2-12
+Runebergsgatan|201|06100:5-33:4-36
+Runebergsgatan|286|65380:1-9:4-8
+Runebergsgränden|248|04130:5-5:
+Runebergsstigen|100|67100::4-4
+Runebergsstranden|184|21600::2-6
+Runegård|184|21760:31-47:8-46
+Rungonmäki|66|21500:7-13:
+Rungonpolku|66|21500:19-19:12-14
+Rungonsalmentie|88|25700:3-143:10-130
+Rungontie|66|21500:29-113:36-100
+Rungonvirrantie|88|25700:1-1:18-30
+Rungoströmsvägen|88|25700:1-1:18-52
+Rungränden|288|01200:3-13:2-8
+Runholmantie|184|21600:121-189:104-188
+Runholmsvägen|184|21600:121-189:104-188
+Runiementie|111|17800:191-191:
+Runkantie|0|37910:5-5:14-146
+Runkanvuorentie|170|37310:65-95:,37370:65-65:
+Runkkoosintie|283|66850::
+Runkokatu|128|53400:1-7:2-8
+Runkokatu|266|33340:1-69:2-48
+Runkokuja|288|01730:1-13:2-20
+Runkokuja|175|16300:1-5:2-6
+Runkomäentie|265|31310::30-30
+Runkomäki|161|40530::
+Runkopolku|246|71800:3-3:2-8,71850:1-7:2-14
+Runkotie|0|37800:3-27:2-14
+Runkotie|11|02720:7-23:8-16,02730:1-5:2-6
+Runkotie|13|27100:1-3:2-6
+Runkotie|288|01730:1-43:4-38
+Runkotie|31|18120:3-27:8-48
+Runkotie|62|40320:3-23:2-30
+Runkotie|91|42700:5-5:2-4
+Runkotie|107|45120:1-63:2-56,45150::14-14
+Runkotie|128|54120:1-39:2-28
+Runkotie|141|32210:1-11:2-12
+Runkotie|179|90460:1-5:
+Runkotie|224|85940:449-449:
+Runkotie|241|60100:17-43:2-40
+Runkotie|304|39160:1-5:2-2
+Runkåsvägen|283|66850::
+Runnarinkuja|3|63300:1-7:2-6
+Runnarinkuja|46|60800:3-3:2-2
+Runnasinniementie|1|62710:41-79:36-62
+Runnilantie|54|82200:5-7:6-6
+Runnilantie|166|52960::72-72
+Runniletonpolku|179|90580:11-11:
+Runninkatu|215|92100:1-17:4-10,92130:13-27:
+Runnintie|43|74595:7-951:14-892
+Runnintie|97|74595:969-1029:,74630:1207-1207:1088-1308
+Runnintie|209|86100:1-9:2-10
+Runnintie|201|06530:3-3:4-6
+Runnivägen|201|06530:3-3:4-6
+Runnonlaulajanpolku|61|51900:5-5:
+Runo|287|37770:1-35:10-10
+Runobygatan|33|00920:3-3:2-2
+Runogatan|140|08100:1-1:
+Runoilijanpolku|33|00650:3-3:2-6
+Runoilijantie|32|79700:3-13:2-12
+Runoilijantie|57|78880:1-1:2-8
+Runoilijantie|62|40270:1-5:2-8
+Runoilijantie|91|42700::60-60
+Runoilijantie|163|07690::98-98
+Runoilijantie|173|01900:1-5:2-12
+Runoilijantie|177|35100:7-41:36-36
+Runoilijantie|249|02580::2-14
+Runokatu|140|08100:1-1:
+Runokuja|35|15870:1-1:
+Runokylänkatu|33|00920:3-3:2-2
+Runolasaari|64|42100::24-24
+Runolaulajankuja|201|06150:1-3:2-4
+Runonkuja|64|42100::40-40,42330::40-58
+Runonlaulajanpolku|33|00420:1-5:2-4
+Runonlaulajanpolku|61|51900:5-11:
+Runonlaulajantie|33|00420:3-79:40-80
+Runonlaulajantie|39|05830:1-19:6-12
+Runonlaulajantie|61|51900:39-123:
+Runonniementie|95|58350::6-6,82460::2-6
+Runonniementie|231|82300::32-96
+Runonnokantie|236|38100:43-43:,38120::22-22,38200:33-43:20-38
+Runonvirrantie|64|42100:85-105:40-110
+Runopolku|33|00420:1-7:2-10
+Runopolku|287|37600:1-11:14-14,37630::12-12
+Runoratsunkatu|11|02600:1-17:2-4
+Runosenlammentie|95|59800::2-2
+Runosentie|95|59800:5-9:2-6
+Runosepontie|70|36110:1-7:6-6
+Runosmäenkatu|274|20360:5-19:2-4
+Runosmäkigatan|274|20360:5-19:2-4
+Runostigen|33|00420:1-7:2-10
+Runosångargränd|201|06150:1-3:2-4
+Runosångarstigen|33|00420:1-5:2-4
+Runosångarvägen|33|00420:3-79:40-80
+Runotie|288|01390:1-33:6-16
+Runovirrantie|64|42100:89-89:76-76
+Runsaantie|304|34130:15-35:16-64
+Runsala|274|20100:1-127:8-128
+Runsala parkväg|274|20100:55-641:130-640
+Runsalan poikkitie|269|64700:9-9:2-2
+Runsalantie|216|10570:39-199:56-154
+Runsalantie|269|64700:9-173:24-156
+Runsalavägen|216|10570:39-199:56-154
+Runsalavägen|274|20200:11-37:2-12
+Runsas|304|33480::
+Runsikontie|254|88620:13-13:
+Runsor|286|65380::
+Runsorin puistokatu|286|65380::6-6
+Runsorintie|286|65370:1-1:,65380:1-285:2-290
+Runsorparkgatan|286|65380::6-6
+Runsorvägen|286|65370:1-1:,65380:1-285:2-290
+Runstavsvägen|33|00740:1-35:2-6
+Runstenintie|173|05200::
+Runsävägen|88|25830::100-100
+Runsö|88|25830::
+Runsöntie|88|25830:51-431:40-360
+Runsövägen|88|25830:51-431:40-360
+Runtinniementie|113|71650:91-113:
+Runtintie|179|90860:3-3:
+Runtintie|258|89760::2-6
+Runtisaarentie|47|82900:7-7:8-8
+Runtisentie|213|36600:39-39:
+Runtti Kotirinne|258|89760::
+Runttikoskentie|179|91300:15-21:30-40
+Runttilantie|144|19950::36-54
+Runttilantie|179|90900:55-95:2-80
+Runttimäentie|64|35800::218-218,35820:145-235:180-236
+Runttimäentie|165|35800::8-8,35820::22-132
+Runttimäki|64|35820::
+Runttiniemi|92|39820::
+Runtujärventie|100|67100::226-226,67500::204-204,68300:83-83:24-70,68320::52-52
+Runtujärvivägen|100|67100::226-226,67500::204-204,68300:83-83:24-70,68320::52-52
+Runtukuja|274|20400:1-1:2-10
+Runögränden|33|00980:1-1:2-2
+Runövägen|94|02480:3-11:2-12
+Ruo-ojantie|203|93225:7-25:20-42
+Ruodasjärventie|133|37560:11-181:22-172
+Ruodemäentie|91|42520:135-259:100-250,42700::100-100
+Ruohantteentie|162|23100:61-141:
+Ruohiala|131|54710::,54820::
+Ruohiantie|128|54270::1178-1214,54310:139-659:6-702,54330::840-840
+Ruohikkolahdentie|259|77600:57-57:58-58
+Ruohikkopolku|201|06400:1-9:4-8
+Ruohikkosaarentie|239|58300:27-233:224-224
+Ruohikontie|221|77700:91-151:30-100
+Ruohinlahdentie|239|58680:41-49:
+Ruohistontie|239|57810:13-15:28-30
+Ruoho-oja|281|99950::
+Ruohoisenmaa|152|21230::
+Ruohoisenmaantie|152|21230::
+Ruohoisnummentie|295|03400:5-21:2-42
+Ruohojärventie|102|44300:101-125:8-260
+Ruohojärventie|164|04840:415-515:290-580,04940:5-43:40-40
+Ruohokaarre|207|52200::130-130,58620:139-139:44-180
+Ruohokannantie|256|58720::124-124
+Ruohokari|100|68240::
+Ruohokari|154|29760:1-1:
+Ruohokari|167|21140::,21150::
+Ruohokari|199|28900::
+Ruohokari|215|92100::10-10
+Ruohokarin saari|100|68240::
+Ruohokarintie|21|90480:21-21:2-22
+Ruohokarintie|199|28660:117-173:174-176
+Ruohokarintie|273|95420:117-145:30-176,95470:7-315:6-304
+Ruohokatu|122|15700:1-7:
+Ruohokatu|199|28120::4-4,28130:1-11:4-4
+Ruohokorventie|57|79680::60-98
+Ruohokorventie|59|83900:211-403:48-274,83940:375-403:422-422
+Ruohokorventie|197|83900::142-142
+Ruohokuja|26|10820:1-3:2-2
+Ruohokuja|201|06100:1-3:2-6
+Ruohokuja|266|33580:3-3:2-6
+Ruoholahden metroasema|33|00180::
+Ruoholahdenkatu|33|00180:3-23:2-26
+Ruoholahdenranta|33|00180:1-7:8-8
+Ruoholahdentie|25|41520:33-45:12-12
+Ruoholahdentie|54|82200:3-3:78-100
+Ruoholahdentie|102|44350:151-203:150-222
+Ruoholahdentie|103|81100:1-9:4-6
+Ruoholahdentie|130|41400:45-141:66-298
+Ruoholahdentie|275|71200:51-51:66-96
+Ruoholahdentori|33|00180::2-6
+Ruoholahti|49|99860:39-39:70-70
+Ruoholammen Metsätie|295|03300::
+Ruoholammentie|54|81200:289-289:48-48,81260:99-99:
+Ruoholankuja|42|95160:11-11:2-18
+Ruoholanrinne|276|04380::20-36
+Ruoholantie|13|27100:39-39:4-4
+Ruoholantie|28|19540:13-17:14-26
+Ruoholantie|30|12100:27-301:26-244
+Ruoholantie|42|95160:43-43:
+Ruoholantie|62|41710:135-135:
+Ruoholantie|166|19420:25-93:
+Ruoholantie|220|26740:29-33:20-20
+Ruoholantie|261|27820:11-11:6-10
+Ruoholantie|236|38210:13-43:10-10
+Ruoholantie|292|37350::16-20
+Ruoholaukankatu|220|26100:1-13:2-32
+Ruoholaukka|62|40520:1-7:2-10
+Ruoholetontie|179|90830:27-41:6-6
+Ruohomaantie|99|32920:17-17:110-110
+Ruohomaantie|220|26410:3-15:
+Ruohomäenkuja|27|29200::20-40
+Ruohomäenkulmantie|12|27430:9-281:12-282
+Ruohomäenpolku|274|20320::4-4
+Ruohomäentie|80|61800:9-9:12-42
+Ruohomäentie|113|73830:63-175:2-102
+Ruohomäentie|137|21420:13-15:10-40
+Ruohomäentie|172|75740::30-34
+Ruohomäentie|279|31720::58-58,31860:57-57:10-102
+Ruohomäentie|299|34770:15-29:14-52
+Ruohomäki|113|73830::
+Ruohomäki|259|77600::
+Ruohomäkistigen|274|20320::4-4
+Ruohonevantie|154|29700:85-221:88-88,29740:69-93:106-106,29750:163-163:
+Ruohoniemen metsäautotie|246|71840::
+Ruohoniementie|59|83900:5-225:2-230
+Ruohoniementie|101|95900::8-18
+Ruohoniementie|130|41340:21-197:4-178
+Ruohoniementie|172|75500:1-3:8-8
+Ruohoniementie|221|77700:41-73:80-100
+Ruohoniementie|241|60420:1-165:4-180
+Ruohoniementie|296|44640:21-31:10-10
+Ruohonkuja|173|01900:3-3:4-4
+Ruohonpäägatan|274|20300:7-19:4-22
+Ruohonpäänkatu|274|20300:7-19:4-22
+Ruohonpääntie|274|20250:67-67:62-64,20300:21-65:24-60,20320::58-58
+Ruohonpäävägen|274|20250:67-67:62-64,20300:21-65:24-60,20320::58-58
+Ruohontie|154|29900::14-28
+Ruohontie|278|29350:213-213:
+Ruohopellontie|275|71380::88-100
+Ruohoperäntie|32|79700::10-10
+Ruohopolku|0|37800:1-3:4-4
+Ruohopolku|23|49400:1-5:2-10
+Ruohopolku|33|00700:3-3:4-4
+Ruohopolku|227|96910:1-17:4-16
+Ruohopolku|273|95410:1-7:2-8
+Ruohorannantie|62|40420:1-5:4-4
+Ruohorannantie|65|04400:1-19:2-20
+Ruohorannantie|275|71200:5-21:2-22
+Ruohoräveli|199|28900::
+Ruohosaarentie|77|43520:87-87:64-156
+Ruohosaarentie|140|03850:7-25:
+Ruohosaarentie|194|68620:91-91:
+Ruohosaari|128|53100:3-909:
+Ruohosaari|134|79140::180-190
+Ruohoseläntie|156|52360::68-80
+Ruohosenkatu|122|15610:11-15:4-12
+Ruohosenkuja|12|27430::2-8
+Ruohosenmaa|152|21240::
+Ruohosenmaantie|152|21230:281-397:292-422,21240:5-485:16-486,21250::486-486
+Ruohosentanhua|304|33470:1-5:2-10
+Ruohosentie|41|14450:125-125:20-20
+Ruohosentie|168|29280:17-17:10-18
+Ruohosentie|269|64770:31-59:2-56
+Ruohostenkuja|142|12600:9-9:10-26,12630:9-9:
+Ruohostenlammi|142|12750::
+Ruohostenraitti|142|12630:69-69:4-20
+Ruohostontie|236|38460:19-295:98-236
+Ruohostontie|299|34950::24-138
+Ruohosuo|54|81200::
+Ruohosuonkuja|249|02580:5-7:2-6
+Ruohosuonmäki|249|02580:3-9:2-10
+Ruohosuontie|50|02580:25-25:
+Ruohosuontie|54|81200:77-237:232-280,81210:119-119:
+Ruohosuontie|59|83900:99-173:6-6
+Ruohosuontie|103|80510:3-9:2-4
+Ruohosuontie|173|05200:3-99:30-94
+Ruohosuontie|197|83780:3-27:2-6
+Ruohosuontie|276|04360:1-27:18-26
+Ruohotie|30|12100:1-11:4-12
+Ruohotie|33|00700:1-21:2-28,00730:23-25:30-30
+Ruohotie|54|81200:1-17:2-16
+Ruohotie|99|32800::6-38
+Ruohotie|106|48800:1-19:2-20
+Ruohotie|107|45360:3-11:2-10
+Ruohotie|113|70700:1-9:4-16
+Ruohotie|175|16300:3-3:4-4
+Ruohotie|199|28600::30-80
+Ruohotie|238|54800:11-11:
+Ruohotie|241|60560:3-7:2-4
+Ruohovaara Inarijärvi|49|99860::140-140
+Ruohtinperä|169|85560:5-45:
+Ruohtula|144|19910::
+Ruojankoskentie|107|46810:91-91:
+Ruojantie|169|85500:1-45:2-58
+Ruojärventie|186|39700:1-61:20-154
+Ruojärventie|199|38600:89-205:46-130
+Ruojärventie|229|34600:21-147:,34640:119-261:132-256
+Ruokaismäentie|241|60550::316-316,60640::120-436
+Ruokala|215|92160::
+Ruokaluoto|262|54960:5-13:
+Ruokamonniemi|202|97890:11-25:2-22,97900::12-12
+Ruokaniementie|62|41800:55-55:18-42
+Ruokapuistontie|258|89600:13-27:2-28
+Ruokasenkatu|227|96100:5-15:2-2,96200::2-18
+Ruokejärventie|198|29630:199-757:2-658
+Ruokejärvi|198|29630::
+Ruokennontie|164|04820::34-36
+Ruokesjärventie|299|34730:121-175:,34770:147-147:
+Ruokijärvensaari|200|07170:1-1:
+Ruokijärventie|200|07150:1-421:2-378,07170:263-415:
+Ruokijärvi|200|07150::
+Ruokijärvi Isosaari|200|07150::
+Ruokinkuja|23|49400:3-3:2-2
+Ruokintie|54|80160:1-15:2-8
+Ruokistontie|13|29100:41-41:32-36
+Ruokjoentie|234|25380:41-83:18-18
+Ruokjärvenpolku|76|03600:7-9:6-14
+Ruokjärventie|76|03600:39-39:
+Ruokjärvi|76|03600:37-39:2-40
+Ruokkari|284|23500::40-56
+Ruokkeenkuja|23|49660:29-153:56-56
+Ruokkeenniementie|95|59810::48-48
+Ruokkeenranta|62|40660:1-11:
+Ruokkeensaarentie|272|41660:71-95:2-96
+Ruokkeentie|62|40270:309-809:298-766,40660:7-323:6-316
+Ruokkeentie|95|59810:7-63:6-74
+Ruokkeentie|299|34730:5-209:196-196
+Ruokkitie|288|01450:1-13:2-14
+Ruokkolammentie|96|99130::54-84
+Ruokkosaarentie|42|95100::,95110:11-11:
+Ruokluodonkatu|220|26100:1-1:2-2
+Ruoko|262|54920::22-22
+Ruokoapajatie|122|15560:1-1:2-16
+Ruokoharjuntie|25|41560::8-10
+Ruokoharjuntie|113|71520:41-63:22-64
+Ruokoharjuntie|207|52200::74-216
+Ruokoharjuntie|228|56440::40-66
+Ruokoila|41|14700::
+Ruokoisentie|113|73320:15-73:
+Ruokojantie|100|68300:21-21:20-22
+Ruokojantie|175|16200:33-33:,16270:7-7:18-20
+Ruokojoentie|41|14300:9-89:60-100
+Ruokojärven Mustasaari|107|47710:1-1:54-54
+Ruokojärvenkatu|72|38700:3-23:2-28
+Ruokojärvenpolku|41|14300::118-118
+Ruokojärventie|28|19540:181-197:34-34
+Ruokojärventie|41|14300:127-129:100-100
+Ruokojärventie|61|51900:199-223:154-224,52270:223-223:
+Ruokojärventie|70|36840::110-110
+Ruokojärventie|207|52200:85-85:
+Ruokojärventie|213|36840:23-63:
+Ruokojärventie|228|56440:17-47:
+Ruokojärventie|239|58200:391-391:,58220:553-597:538-550,58410:3-393:8-452
+Ruokojärventie|292|37380:11-101:112-142
+Ruokojärvi|101|95800::
+Ruokojärvi|192|77430::
+Ruokojärvi|200|07150::
+Ruokojärvi|227|97670::
+Ruokojärvi|289|78900::
+Ruokokankaantie|239|58520:77-213:120-306
+Ruokokarinpolku|212|23960:21-21:8-52
+Ruokokartantie|13|27100:29-29:20-32
+Ruokokatu|66|20780:5-13:6-10
+Ruokokatu|113|70820:1-29:2-28
+Ruokokerttusenkatu|48|55120:3-11:10-10
+Ruokokoskenpolku|39|05840::6-8
+Ruokokoski|289|78900::
+Ruokokuja|288|01300::2-6
+Ruokokuja|41|13210:1-5:2-2
+Ruokokuja|65|04400:3-5:4-6
+Ruokokuja|99|32810:3-3:6-6
+Ruokokuja|113|73310::2-6
+Ruokokuja|122|15820:21-29:
+Ruokokuja|184|21600:1-1:2-4
+Ruokokuja|167|21100:5-5:2-2,21110:1-7:4-6
+Ruokokuja|179|90460::4-6
+Ruokokuja|260|19700:3-7:2-10
+Ruokokuja|265|30100:1-3:2-4
+Ruokola|41|14930::
+Ruokola|139|83100::
+Ruokola|156|52100::
+Ruokolahden Huutsaaret Ko|195|44860:81-81:
+Ruokolahden Huutsaaret Lo|195|44860:37-37:
+Ruokolahden Tanssilava|244|92430::
+Ruokolahdenkuja|181|17630::10-30
+Ruokolahdentie|4|17150:91-91:14-128
+Ruokolahdentie|34|52550::92-130
+Ruokolahdentie|48|55800:5-27:4-26
+Ruokolahdentie|71|51200::46-140
+Ruokolahdentie|77|43500:95-169:48-48
+Ruokolahdentie|113|70100:361-361:,71740:15-361:26-354
+Ruokolahdentie|130|41400::296-296
+Ruokolahdentie|134|79160:259-605:74-590
+Ruokolahdentie|156|50100::16-16,51450:1-1:20-20
+Ruokolahdentie|181|17630:111-183:174-1092
+Ruokolahdentie|182|21530::2-2
+Ruokolahdentie|192|77580:15-143:174-174
+Ruokolahdentie|194|68660::4-8
+Ruokolahdentie|195|44800:99-99:
+Ruokolahdentie|232|43270:1-23:14-66
+Ruokolahdentie|238|54770:65-65:74-74
+Ruokolahdentie|239|58200:73-637:100-686,58430:825-1119:878-1104
+Ruokolahdentie|267|72210:55-135:20-140
+Ruokolahdentie|282|41220:169-169:160-226
+Ruokolahdentie 81B Vihtasaari|192|77580::
+Ruokolahti|71|51430::
+Ruokolahti|237|21570::
+Ruokolahti|239|58200::
+Ruokolahti|267|72100::
+Ruokolahti-Talo|228|56100::
+Ruokolammentie|43|74170:21-129:26-164
+Ruokolammentie|152|21250::2-2
+Ruokolammentie|223|56610:41-61:10-68
+Ruokolammentie|227|96100:1-17:2-22
+Ruokolammentie|246|71800::10-10,71870::10-36
+Ruokolammintie|25|41500:21-21:70-70
+Ruokolansaari|144|19950::
+Ruokolantie|63|38800::22-56
+Ruokolantie|66|21500:1-7:2-8
+Ruokolantie|113|71310::30-40
+Ruokolantie|128|54230:13-165:12-140
+Ruokolantie|131|54710:111-217:12-100
+Ruokolantie|166|52730:107-107:58-58
+Ruokolantie|175|16300:275-275:346-346,16350:47-351:34-346,16390:339-339:
+Ruokolantie|252|31520:33-337:64-264
+Ruokolantie|279|31760:3-5:16-56
+Ruokolantie|284|23500:3-11:2-10
+Ruokolantie|292|37380:17-67:24-56
+Ruokolanvaarantie|59|83870:45-107:124-124
+Ruokolehdontie|254|88670:3-7:6-6
+Ruokolinnantie|182|21540:67-465:28-402
+Ruokomoisiontie|165|35700:1-99:
+Ruokomäenkatu|266|33840:3-53:4-64
+Ruokomäenkouluntie|71|51260:41-111:88-110
+Ruokomäentie|61|51820::144-182,51900::236-236
+Ruokomäentie|62|40530:69-69:2-94
+Ruokomäentie|71|41580:709-1079:132-1080,51200::342-342,51260:75-883:24-680
+Ruokomäentie|126|73100:15-137:70-100
+Ruokomäentie|161|40530:95-317:132-374,40950:317-317:
+Ruokomäentie|254|88600:17-17:12-16
+Ruokomäki|71|41580::
+Ruokomäki|126|73100::
+Ruokomäki|161|40530::
+Ruokonen|70|35240:71-71:
+Ruokonen|113|73460:23-45:42-188
+Ruokonen|177|35240:141-141:
+Ruokoniemenie|246|71800::110-110
+Ruokoniementie|25|41520::2-8
+Ruokoniementie|34|52550::232-232,52610:37-421:250-420
+Ruokoniementie|43|74100::200-200,74150:13-137:18-200
+Ruokoniementie|57|79620:21-223:22-224
+Ruokoniementie|107|47710:49-527:12-458,47850:469-661:
+Ruokoniementie|111|17850::80-114
+Ruokoniementie|113|72100:187-199:220-220
+Ruokoniementie|156|52300::22-428,52340::574-574,52360:193-269:232-750
+Ruokoniementie|166|52700:29-29:20-20
+Ruokoniementie|192|76130::368-368,77320:13-13:48-544,77330:13-13:
+Ruokoniementie|221|77600::46-90
+Ruokoniementie|238|54950:105-105:
+Ruokoniementie|239|58200:163-713:28-824
+Ruokoniementie|246|71800:111-111:30-142,71890:55-55:30-30
+Ruokoniementie|254|88600:31-41:14-22
+Ruokoniementie|236|38210:5-83:70-82
+Ruokoniementie (Kalhosaari)|34|52550::252-252
+Ruokoniementie 252c Jänissaari|34|52610::
+Ruokoniementie 252d Kalhosaari|34|52610::
+Ruokoniementie 420a Ruokosaari|34|52610::
+Ruokoniementie 420b Ruokosaari|34|52610::
+Ruokoniementie 420c Kalhosaari|34|52610::
+Ruokoniemi|221|77600::
+Ruokoniemi|239|58200::
+Ruokoniemi|256|58700::
+Ruokoniemi Kesärinne|221|77600::
+Ruokoniemi Marjosaari|256|58700::
+Ruokoniemi Vänkälänsaari|256|58700::
+Ruokoniityntie|70|36200:3-145:62-178
+Ruokoniityntie|301|66800::2-2
+Ruokonniemi|221|77600::
+Ruokontie|91|42560:311-311:
+Ruokoparmantie|140|09220:85-125:122-124
+Ruokoperä|203|93160::
+Ruokopolku|288|01300::4-4
+Ruokopolku|64|42100:3-5:4-12
+Ruokopolku|69|85100:3-3:4-4
+Ruokopuolosentie|4|17150:75-75:60-62
+Ruokopurontie|210|86800::42-160
+Ruokoraitti|122|15550:3-5:
+Ruokoraitti|156|50170:1-3:
+Ruokorannankatu|217|21120:1-13:2-8
+Ruokorannantie|58|19650:7-631:22-616
+Ruokorannantie|61|51900:51-51:22-52
+Ruokorannantie|62|40800:29-45:10-42
+Ruokorannantie|167|21130::18-74
+Ruokorannantie|239|58430:39-39:20-40
+Ruokorannantie|254|88600:1-7:
+Ruokorannantie|260|19700:57-83:12-12
+Ruokorannantie|264|23310:47-87:
+Ruokorannantie|274|20900:3-17:14-14
+Ruokoranta|58|19650::,19670::
+Ruokoranta|148|46530::54-84
+Ruokorantavägen|274|20900:3-17:14-14
+Ruokorauma|167|21130::
+Ruokoraumantie|167|21130:9-409:4-404
+Ruokorusantie|143|07990:35-35:
+Ruokorusavägen|143|07990:35-35:
+Ruokosaarentie|62|40800:117-191:6-190
+Ruokosaarentie|156|52360:39-93:74-74
+Ruokosaaret|107|47810:1-25:
+Ruokosaaret|111|17870:1-95:144-150
+Ruokosaari|62|40800::
+Ruokosaari|260|19700:1-1:
+Ruokosaari Junninniemi|148|54530:33-33:
+Ruokosalmentie|4|17150::34-72
+Ruokosalmentie|238|54770:165-191:102-168
+Ruokoseläntie|25|41500:9-25:26-44
+Ruokosen Leirintäalue|272|41440::
+Ruokosenlammentie|111|17800:1-23:
+Ruokosenniementie|165|35990:15-45:20-20
+Ruokosenpolku|165|35990:3-75:40-46
+Ruokosenraitti|266|33680:1-15:
+Ruokosentie|1|63500:21-127:16-170
+Ruokosentie|91|42700:3-3:8-74
+Ruokosentie|111|17870:89-151:152-152
+Ruokosentie|229|35700:43-43:50-114,35750::
+Ruokosentie|275|71200:1-91:36-180
+Ruokosentie Sotkansaari|229|35700::220-220
+Ruokosjärventie|299|42870::90-106
+Ruokoskentie|72|38720:13-13:32-98
+Ruokosmetsänkatu|133|37570:3-21:8-12
+Ruokostentie|31|19210:5-41:18-50,19230::18-18
+Ruokostentie|205|31900:9-9:24-24
+Ruokostentie|260|19210:83-249:82-274,19230:159-251:
+Ruokostinniemi|262|56350::
+Ruokosuo|23|49520::
+Ruokosuonkatu|48|55100:5-23:2-20
+Ruokosuonkuja|107|47200:67-67:62-62
+Ruokosuonkuja|276|04350:3-17:12-12
+Ruokosuontie|23|49480:27-27:,49520::
+Ruokosuontie|28|19600:115-237:192-214
+Ruokosuontie|30|12130:37-97:98-160
+Ruokosuontie|45|39590:11-117:118-134
+Ruokosuontie|47|82915:15-19:8-18
+Ruokosuontie|54|82200:61-115:68-140
+Ruokosuontie|55|31600:1-73:4-74
+Ruokosuontie|95|82380:5-5:6-8
+Ruokosuontie|106|46930:25-27:40-40
+Ruokosuontie|107|46910:1-31:2-30
+Ruokosuontie|122|15810:21-33:30-46
+Ruokosuontie|141|32200::490-490
+Ruokosuontie|152|21250:1-35:2-36
+Ruokosuontie|192|77330:37-37:
+Ruokosuontie|234|25130:33-33:
+Ruokosuontie|265|31250::
+Ruokosuontie|305|32100:87-503:84-474
+Ruokotaipale|207|52200::,52230::
+Ruokotaipale Hurissalo|207|52230::
+Ruokotaipale Kiljula|207|52230::
+Ruokotaipale Mustikkasaari|207|52230::
+Ruokotaipale Summala|207|52230::
+Ruokotaipaleentie|207|52230:41-1731:40-1770
+Ruokotie|23|49400:25-33:16-44
+Ruokotie|288|01300:3-7:4-4
+Ruokotie|62|40250:1-29:4-8
+Ruokotie|91|42700:1-3:
+Ruokotie|122|15550:1-1:2-8
+Ruokotie|188|98530:1-7:2-10
+Ruokotie|201|06830:1-141:44-138
+Ruokotie|304|34130:13-13:6-6
+Ruokovaarantie|54|82750:3-25:2-34,82760:51-51:40-40
+Ruokovaarantie|95|82590:1-17:6-24
+Ruokovaarantie|136|81720:5-23:4-4
+Ruokoveden Murtosaari|113|71740::118-118
+Ruokoveden Pirttisaari|113|71740::54-54
+Ruokoveden Reposaari|113|71650::26-38
+Ruokoveden Rokkasaari|113|71650::10-10
+Ruokoveden Tenhu|113|71650::138-138
+Ruokoveden Vuohisaari|113|71740::134-218
+Ruokovedenrantatie|32|79910:7-15:14-16
+Ruokovesi|32|79910::
+Ruokovirta|113|71720::
+Ruoksiontie|140|03850::136-136,09630::110-110
+Ruokslammintie|234|25410::238-250
+Ruoksmäentie|234|24260:1-3:2-12
+Ruoksuontie|234|25410:1-13:2-6
+Ruoksvuorenkatu|217|20320:5-13:8-10
+Ruoksvuorenkuja|217|20320:3-11:2-10
+Ruolahdenpolku|140|08450:5-25:
+Ruolahdentie|111|17800:9-653:182-624,17870:787-923:786-956
+Ruolahdentie|140|08450:37-49:2-2
+Ruolahdentie|167|21130:19-35:2-40,21140::14-14
+Ruolahdentie|170|37180:37-37:46-46
+Ruolahti|170|37180::
+Ruolanjärventie|116|23360:23-47:100-106
+Ruolankatu|122|15150::6-28
+Ruolankatu|140|08680:7-11:4-6
+Ruolähteentie|0|37800:167-169:84-186
+Ruomannintie|259|77600:221-221:46-116,77690::530-530
+Ruomantie|95|59800:1-7:4-16
+Ruomasianpuisto|258|89600::
+Ruomelanraitti|11|02210:9-9:2-2
+Ruomelantie|11|02210:1-7:4-18
+Ruomi|131|54710::
+Ruomi Kuhasensaari|131|54710::
+Ruominite|131|54710:135-135:
+Ruominrantatie|131|54710::32-76
+Ruomintie|131|54710:37-1299:22-1092
+RuomintieNTIE|131|54710:135-135:
+Ruomintienite|131|54710::22-22
+Ruomintientie|131|54710:37-621:22-864
+Ruomuahontie|254|88600::10-10
+Ruomusniemi|177|35300:115-127:
+Ruona|137|21360:1-1:
+Ruona|220|27220::,27230::,27260::
+Ruona|237|21570::
+Ruonaantie|23|49840::48-58
+Ruonaantie|298|49900:3-19:14-14
+Ruonajärventie|101|95800:35-89:12-84
+Ruonajärventie|220|26200:3-39:2-38
+Ruonajärventie|273|95450:53-185:,95470:53-53:120-172
+Ruonakarintie|42|91100:7-59:2-50
+Ruonala|106|48300::
+Ruonala|247|95200::
+Ruonalagatan|274|20900:11-25:2-26
+Ruonalammentie|140|25420::80-80
+Ruonalammentie|203|93170:355-393:406-406
+Ruonalampi|219|97760::
+Ruonalankatu|85|94700:9-37:8-32
+Ruonalankatu|274|20900:11-25:2-26
+Ruonalanraitti|106|48300:1-73:26-74
+Ruonalantie|42|95100:87-87:94-94
+Ruonalantie|179|91200:5-79:
+Ruonan kouluntie|219|97715:1-5:2-4
+Ruonan yhdystie|167|21100::6-6,21110::70-70
+Ruonanen|135|69450::
+Ruonanhaka|140|10360::2-66
+Ruonaniementie|219|97700:1-3:2-2
+Ruonaniementie|268|97700:1-1:
+Ruonaniemi|219|97700::
+Ruonankatu|167|21100:1-9:2-8
+Ruonankatu|215|92100:1-1:4-4,92101:1-1:
+Ruonankatu|220|26200:1-17:2-14
+Ruonankorventie|234|25460:17-373:120-400
+Ruonankuja|106|48300:3-3:8-18
+Ruonankuja|114|63150:1-35:12-42
+Ruonanlahdentie|64|42140::36-76
+Ruonanmaantie|96|99120:25-35:6-12
+Ruonanojankatu|215|92100:1-5:
+Ruonanperä|284|23500::
+Ruonanperäntie|284|23500:15-83:4-140,23600:123-353:132-350
+Ruonanpiha|114|63150:25-33:18-32
+Ruonanpirtintie|219|97715:3-7:4-6
+Ruonanpolku|167|21100::2-4
+Ruonanpää|99|32800:1-9:2-10
+Ruonanrinki|87|94450::2-8
+Ruonantie|2|85200:15-53:
+Ruonantie|62|41800:47-47:50-70
+Ruonantie|72|38700::12-52,38720::12-12
+Ruonantie|85|94830:1-5:2-8
+Ruonantie|105|31500:161-421:54-670
+Ruonantie|114|63150:7-251:4-366,63160:621-645:482-646
+Ruonantie|133|37500:41-41:14-26
+Ruonantie|141|31500::
+Ruonantie|140|09220:23-29:
+Ruonantie|154|29790:21-517:20-20,29810:327-327:,29900::,29940:41-41:
+Ruonantie|209|86100:215-215:
+Ruonantie|220|27230:229-641:352-558,27260:141-935:210-586
+Ruonantie|234|25640:51-99:24-88
+Ruonantie|237|21570:83-629:86-668
+Ruonantie|252|31520:79-101:92-108
+Ruonantie|261|27800:1-7:2-6
+Ruonantie|268|95330:1-9:
+Ruonantie|273|95440:5-33:16-34
+Ruonantie|284|23450::24-42
+Ruonantie|305|32100:135-135:202-230
+Ruonaoja|101|95980::
+Ruonapolku|33|00830:1-5:2-4
+Ruonasaari|221|77770::
+Ruonasalmentie|33|00830:1-23:4-22
+Ruonavägen|234|25640:51-99:24-88
+Ruoni|116|23360::
+Ruoniementie|111|17800:45-45:38-58,17870:43-365:4-270
+Ruonin Isokari|116|23360::8-18
+Ruoninluodontie|116|23360:7-253:8-256
+Ruonintie|116|23360:1-135:44-102
+Ruonintie|166|19430:25-77:4-106,19470:383-599:266-458
+Ruonintie|167|21150:9-295:22-312
+Ruonkalliontie|162|23120:11-11:10-20
+Ruonlahdentie|237|21570:3-145:16-132
+Ruonlahti|237|21570::10-26
+Ruonlampi|203|93170::
+Ruopankatu|122|15100:1-3:2-2
+Ruopankatu|274|20360:3-5:4-8
+Ruopankuja|155|54490:75-75:20-30
+Ruopanlähteentie|35|15880:1-29:2-18
+Ruopansaari|197|83825::
+Ruopantie|12|27600:53-435:10-436
+Ruopantie|141|32200:73-133:12-110,32210:121-121:
+Ruopantie|162|23100::40-40
+Ruopantie|197|83825:5-5:6-6
+Ruopasoja|96|99110::
+Ruopingintie|23|49490:21-27:
+Ruopionkatu|266|33800:1-11:4-10
+Ruopiontie|223|56800::24-26
+Ruoppaantie|156|52300::134-134,52320:53-131:56-166
+Ruoppaantie|191|33330::108-108,41900:25-475:12-164
+Ruoppalahdentie|199|38600::120-136
+Ruoppanevantie|199|29680:35-47:82-92,38680::82-82
+Ruoppasillantie|236|38460:67-81:
+Ruoppatie|261|27820:1-7:
+Ruoppijärventie|117|93800:11-11:12-12
+Ruoppiontie|167|21150:27-57:50-50
+Ruoppitie|54|80100:1-1:2-2
+Ruoppivaarantie|117|93800:29-29:
+Ruopsa|86|98100::
+Ruopsa Pattaslampi|86|98100::
+Ruopsanniementie|86|98100:247-339:
+Ruopsanperä|117|93800::
+Ruopsantie|86|98100:45-89:46-92
+Ruorasmäki|58|19650::
+Ruorasmäki|166|19460::
+Ruori|289|78310:3-7:2-10
+Ruorikatu|66|20660:1-9:4-10
+Ruorikatu|274|20200:1-1:
+Ruorikuja|11|02320:1-1:2-4
+Ruorikuja|62|40820:1-3:2-6
+Ruorikuja|179|90810:1-13:2-14
+Ruorikuja|217|21120:1-1:2-4
+Ruorikuja|248|01150:1-17:2-18
+Ruorimiehenkatu|11|02320:1-7:4-6
+Ruorimiehentie|33|00850:1-21:2-18
+Ruoriniemenkatu|122|15140:1-25:2-32
+Ruorinkuja|187|68600:5-11:2-12
+Ruoripolku|220|26200:1-1:
+Ruoripolku|284|23500::2-2
+Ruoriranta|54|81200:1-1:
+Ruoritie|4|17200:1-5:2-14
+Ruoritie|33|00870:1-5:2-8
+Ruoritie|54|80160:1-5:2-4
+Ruoritie|62|40900:5-19:4-14
+Ruoritie|95|82500:1-15:2-6
+Ruoritie|106|48310:1-11:
+Ruoritie|113|70460:5-5:4-4
+Ruoritie|179|90520::4-4
+Ruoritie|207|52200:1-25:26-26
+Ruoritie|201|06150:1-1:2-4
+Ruosaari|260|19700::44-200
+Ruosilankuja|33|00390:1-3:2-14
+Ruosilantie|33|00390:1-15:2-18
+Ruoska-ahde|266|34260:1-17:
+Ruoskakiventie|236|32730:125-131:,32740:137-137:,38300:101-123:
+Ruosmajantie|185|59410:91-91:
+Ruosmanjoki|136|81860:1-25:2-26
+Ruosmanjärven Riihiniemi|136|81700:1-1:
+Ruosmantie|136|81700:13-57:4-54
+Ruosniemenkatu|199|28200:1-1:
+Ruosniementie|140|08800:11-313:24-314,09120:213-213:
+Ruosniementie|199|28200:7-23:64-152,28220:67-211:70-230
+Ruosniementori|199|28220:1-5:6-6
+Ruosnummentie|237|21570:17-23:
+Ruosteahaontie|126|71920::212-212
+Ruosteahontie|126|71920:221-237:176-230
+Ruosteahontie|275|71170:75-75:
+Ruosteenniemi|43|74595:11-21:
+Ruosteenojantie|12|27510:49-133:22-160
+Ruosteenrannantie|43|74100::208-534,74595:89-433:8-656
+Ruosteentie|43|74150:113-181:4-4
+Ruosteentie|157|91500:387-431:150-680
+Ruosteentie|243|29810::12-12
+Ruosteikontie|258|89600:1-7:2-6
+Ruostejoentie|265|31300::52-60,31380:53-55:52-64
+Ruostejärvi|101|95840::
+Ruostekalliontie|59|83950::2-84
+Ruostekankaantie|64|42440:37-315:144-144
+Ruostekonelo|240|98800::
+Ruostekorvenlahti|148|54500:51-51:68-68
+Ruostekuja|288|01610:1-3:
+Ruostekuja|227|97340:59-59:
+Ruostekummuntie|227|97340:1-27:102-102
+Ruostelahdenraitti|228|56310::50-62
+Ruosteniementie|58|19650::
+Ruosteniementie|245|92600:7-39:38-38
+Ruosteojantie|203|93220:13-15:32-32
+Ruosteojantie|227|97340::18-62
+Ruostepurontie|113|73460:29-677:310-414,73470:9-677:10-604
+Ruostepurontie|275|71170:767-855:870-870
+Ruosteseläntie|239|58320::10-62
+Ruostesuontie|117|93600:1-25:2-36,93800::36-36
+Ruostesuontie|155|54490::10-10
+Ruostetie|227|97340:29-29:152-152
+Ruostetluomantie|80|61850:9-135:
+Ruostetniementie|269|64740:9-209:8-160
+Ruosuontie|41|16900:3-193:2-160
+Ruotaanjärventie|43|74100:207-207:74-136,74120::136-136,74550:83-255:94-136
+Ruotajärventie|102|44300:23-29:6-6
+Ruotajärvi|102|44300::
+Ruotala|291|72350::
+Ruotalammentie|47|81460:5-5:
+Ruotaniementie|47|81430::16-16,81460:13-15:4-18
+Ruotasenlammintie|95|59800::6-10,59820::6-6
+Ruotasentie|210|86900:1-5:2-12
+Ruotepuolisentie|181|17610::210-210
+Ruotikuja|199|28800:3-9:4-4
+Ruotilankuja|107|46730:11-145:2-136
+Ruotilantie|13|29100:39-39:26-32
+Ruotilantie|23|49570:11-11:
+Ruotilantie|107|46710:47-303:2-418,46730:495-871:516-832,46750:895-895:
+Ruotimaantie|273|95410::8-10
+Ruotimo|156|50100::
+Ruotimonkoskentie|166|52700:13-547:26-492
+Ruotimonkuja|30|12100:1-5:4-4
+Ruotimonsaari|289|79520:661-661:22-788
+Ruotimontie|156|52510:49-49:8-8
+Ruotinkalliontie|116|23360:1-29:32-68
+Ruotinkylä|307|44100::,44200::,44220::
+Ruotinkylä Halmevalkama|307|44100::
+Ruotinkylä Suolahti|307|44220::
+Ruotinmäentie|162|23100:1-19:6-18
+Ruotinniementie|47|81430:9-43:12-42
+Ruotinniementie|231|82290:25-25:22-60
+Ruotinsaari|172|75710:19-169:84-176
+Ruotintie|110|88900:3-793:164-164
+Ruotintie|307|44200:21-701:20-694,44220:17-799:138-758
+Ruotitie|11|02610:1-1:
+Ruotjoentie|107|47200:21-69:
+Ruotolahdentie|102|44300:21-21:28-58
+Ruotomäentie|102|44320:49-113:
+Ruotoniementie|102|44300::48-124
+Ruotsalainen|167|21140::,21150::
+Ruotsalaisenraitti|128|53850:1-7:2-4
+Ruotsalaistentie|233|98900:1-7:2-12
+Ruotsalankuja|234|25130:15-21:8-8
+Ruotsalantie|81|62200:1-521:10-258,62280:999-999:
+Ruotsalantie|96|99170:15-25:
+Ruotsalantie|100|69100:63-65:10-24
+Ruotsalantie|234|25130:35-43:32-124
+Ruotsalantie|274|20900:17-17:20-26
+Ruotsalavägen|274|20900:17-17:20-26
+Ruotsalo byaväg|100|68320:9-105:114-114
+Ruotsalo byväg|100|68320:9-119:14-114
+Ruotsalo kyrkväg|100|68300:5-161:,68320:283-551:298-550
+Ruotsalon Kirkkotie|100|68300:5-161:,68320:283-551:298-550
+Ruotsalon kylätie|100|68320:9-119:14-114
+Ruotsalontie|100|67100::16-16,68300:17-803:34-34,68320:3-563:16-850
+Ruotsalovägen|100|67100::16-16,68300:17-803:34-34,68320:3-563:16-850
+Ruotsilankyläntie|236|38300:3-129:118-290
+Ruotsilantie|236|38300:3-11:
+Ruotsinkatu|79|64260:1-11:2-20
+Ruotsinkatu|113|70600:11-35:16-56,70620:3-9:2-14
+Ruotsinkatu|122|15210:1-53:4-66
+Ruotsinkatu|225|11120:1-45:4-46
+Ruotsinkatu|274|20740:1-15:4-20
+Ruotsinkatu|289|78850:1-17:2-16
+Ruotsinkorventie|64|42100:107-173:2-216
+Ruotsinkyläntie|143|07990:5-261:28-182
+Ruotsinkyläntie|276|04360:35-181:66-180
+Ruotsinluodontie|284|23930:15-133:2-166
+Ruotsinmäki|162|23100::
+Ruotsinniementie|185|59210:49-49:24-56
+Ruotsinojantie|138|91900:1-17:6-10
+Ruotsinojantie|248|04240:25-25:4-38
+Ruotsinpellontie|162|23100:9-9:4-4
+Ruotsinpiha|288|01520:1-1:2-2
+Ruotsinpyhtääntie|33|00950:1-5:4-8
+Ruotsinraitti|133|37500:15-17:4-6
+Ruotsinrinne|113|70820:1-19:2-20
+Ruotsinsalmenkatu|106|48100:1-21:2-24
+Ruotsinsalmenkatu|274|20240:1-1:2-10
+Ruotsinsalmenkuja|33|00950:3-7:2-6
+Ruotsinsalmenpolku|274|20240:1-1:2-4
+Ruotsinsalmenrinne|33|00950:1-3:4-4
+Ruotsinsalmentie|33|00910::2-2,00950:1-17:4-16
+Ruotsinsalo|41|17610:191-191:
+Ruotsinsalo|181|17610:59-71:28-124
+Ruotsinsalontie|181|17610::102-102
+Ruotsinsuontie|64|42100:105-105:98-100
+Ruotsintie|10|99470:49-49:50-50
+Ruotsintie|288|01520:3-5:
+Ruotsintie|81|62200:1-17:2-12
+Ruotsintie|85|94700:3-51:4-56
+Ruotsintie|99|32800::2-4,32810:3-17:10-10
+Ruotsintie|148|54500:5-9:4-14
+Ruotsula|107|45610::
+Ruotsulantie|64|42100::14-42
+Ruotsulantie|107|45100:3-39:,45130:1-27:2-28
+Ruottala|273|94400::,94460::
+Ruottala Hornankallio|215|92100::
+Ruottala Ppa 1|273|94460::
+Ruottalantie|49|99800:3-3:4-10
+Ruottalantie|87|95310:5-5:
+Ruottalantie|86|98440:11-15:2-22
+Ruottalantie|273|94460:39-775:22-650,95400::266-266,95460:741-775:
+Ruottalo|215|92100::
+Ruottalonlahdenkatu|215|92130:9-23:
+Ruottalonlahdenkuja|215|92130:1-3:
+Ruottalonlahdenrinne|215|92130:5-9:6-12
+Ruottalonlahti|215|92100::6-28,92130::4-30
+Ruottalontie|215|92100:7-25:6-32,92130:1-25:2-32
+Ruotteentie|113|72100:25-133:22-126
+Ruottila|256|58700::
+Ruottilansaarentie|59|83900:49-401:218-392
+Ruottilantie|43|74140:51-51:18-46
+Ruottilantie|256|58700:271-431:126-400
+Ruottinkoskentie|3|63300::90-90,63330:69-87:40-90
+Ruottinperä|115|61630::70-106
+Ruottinpuoli|115|66350:43-429:44-554
+Ruottisenahonkatu|103|80710:1-53:2-22
+Ruottisenharju|203|93100::
+Ruottisenharju Isokoski|203|93100::
+Ruottisenharjuntie|203|93100:105-1837:10-1970
+Ruottisenkatu|97|74700:1-3:2-4
+Ruottisentie|179|91300:15-47:6-30
+Ruottisentie|203|93100::32-50
+Ruottismäki|97|74720:3-3:16-30
+Ruotukatu|122|15300:1-17:2-10
+Ruotukuja|3|63300:1-1:4-6
+Ruotukuja|44|47400:3-3:2-6
+Ruotukuja|117|93600:1-3:4-6
+Ruotukuja|140|08350:3-3:
+Ruotukuja|179|90630:1-1:2-8
+Ruotukuja|196|33920:3-9:2-12
+Ruotukuja|244|92350:3-9:,92400:3-3:
+Ruotumaankuja|302|95600::4-4
+Ruotumestarinkatu|33|00720:1-9:4-20
+Ruotumestarintie|167|21110:1-1:4-4
+Ruotumiehenkatu|274|20360:1-7:2-8
+Ruotumiehentie|46|60800:5-5:10-14
+Ruotumiehentie|115|61310:3-29:4-14
+Ruotumiehentie|167|21110:1-7:
+Ruotupiha|167|21110::2-2
+Ruotusotamiehentie|239|58200:3-13:
+Ruotutie|11|02610:1-9:4-22
+Ruotutie|35|16800:1-3:2-8
+Ruotutie|44|47400:3-3:2-18
+Ruotutie|103|80710:1-11:2-22
+Ruotutie|151|21450::2-2,21490::2-6
+Ruotutie|179|90630:3-3:10-12
+Ruotutie|196|33920:1-55:2-48
+Ruotutie|273|95500:21-21:18-20
+Ruotutorpankuja|33|00700:13-13:,00720:1-15:2-20
+Ruotutorpantie|4|17320::38-60
+Ruotutorpantie|33|00720:3-19:2-28
+Ruotutorppa|11|02610:1-1:2-8
+Ruovedenkatu|266|33720:1-19:6-20
+Ruovedenkuja|177|35300:1-7:
+Ruovedenlahdentie|266|34270::26-42
+Ruovedentie|165|35700:61-891:18-758
+Ruovedentie|177|35300:1-17:6-14
+Ruovedentie|229|34600:1-57:2-100
+Ruovedentie|304|34300:3-3:
+Ruovesi|229|34430::,34600::
+Ruovikkokuja|274|20900:1-3:4-8
+Ruovilantie|181|17610:75-383:
+Ruovistontie|252|31460:25-411:12-66
+Rupakontie|130|41370::42-100
+Rupakonvirrantie|156|52100:259-539:38-554,52150:539-539:542-542
+Rupalantie|54|82710:7-7:2-6,82815:7-15:
+Rupanlahdentie|62|41160:7-71:
+Rupanpolku|97|74700::4-6
+Rupantie|228|56800:21-21:52-52
+Rupelontie|95|82490:11-23:2-22
+Rupijärvi|10|99430::
+Rupikiventie|172|75650:13-13:6-16
+Ruponkuja|195|44800::2-2
+Ruponlahden Huutsaari|195|44800:13-13:30-30
+Ruponlahdentie|195|44800:215-221:96-220
+Ruponmetsätie|234|21480:59-59:
+Rupontie|195|44800:3-19:2-114
+Rupontie|260|19230:61-61:154-170
+Ruppasaari|62|41870:53-53:10-76
+Ruppovaaransalontie|95|82380:41-41:,82395:5-19:10-10,82500:13-41:
+Ruppovaarantie|95|82395:43-67:46-52,82500:19-41:4-34
+Rupsantie|210|86800:49-49:,86850:139-215:176-176
+Rupukankuja|145|91980:51-51:40-60
+Rupukkavaarantie|68|87950:15-15:
+Rupukkavaarantie|254|87950:115-115:
+Rupulivuorenkatu|241|60320:1-9:2-12
+Rusakkokuja|33|00740:1-1:
+Rusakkopolku|113|71750:3-9:2-8
+Rusakkopolku|143|07980:5-23:
+Rusakkotie|13|27100:1-5:2-2
+Rusakkotie|227|96900:1-21:2-42
+Rusakkovahe|220|26200:1-7:2-8
+Rusakonkatu|43|74130:1-7:2-20
+Rusakonkuja|80|61800:1-7:2-10
+Rusakonkuja|130|41310:3-7:2-6,41340:3-3:
+Rusakonpolku|122|15340:1-23:
+Rusakonpolku|178|86300:5-25:2-16
+Rusakonraitti|70|36200:3-3:
+Rusakontie|1|62900:3-3:2-6
+Rusakontie|62|40900:15-37:26-30
+Rusakontie|173|01800:3-5:6-8
+Rusakontie|181|17610::16-18
+Rusakontie|260|19700:1-1:
+Rusakontie|274|20900:5-77:4-92
+Rusalantie|192|76150:3-5:2-4
+Rusasenkuja|179|90410:1-5:2-4
+Ruschen|33|00730:1-1:2-2
+Rusettipolku|33|00900::4-4
+Rusettirannantie|152|21250:41-41:
+Rusi|28|19650::
+Rusila|285|88340::
+Rusilanite|58|19650::14-14
+Rusilantie|25|41490:5-155:98-118
+Rusilantie|58|19650:13-25:14-54
+Rusilantie|167|21160:79-79:80-84,21240::56-56
+Rusilantie|185|59410:59-77:32-52
+Rusilantie|285|88340::34-52
+Rusinankuja|48|55800:1-7:2-8
+Rusinapuunkatu|217|21260:3-3:
+Rusiniementie|116|23360:49-85:52-90
+Rusinkatu|122|15680:7-7:8-8
+Rusinlahdenkatu|165|35800:1-9:2-10
+Rusinniementie|113|72100:37-37:14-80
+Rusinniementie|116|23360:45-45:
+Rusinniementie|165|35800:3-21:2-32
+Rusinniemi|148|54500:55-207:10-10
+Rusinpelto|41|13430:1-5:2-12
+Rusinpolku|152|21250:1-1:
+Rusinrannantie|256|58620:41-45:56-56
+Rusintie|28|19600:145-151:120-120,19650:9-175:36-140
+Rusintie|107|45700:3-17:2-12,45720:19-19:
+Rusintie|192|77430:117-117:
+Rusinvirrantie|32|79700::36-36,79810:35-61:36-60
+Rusinvirta|32|79810::
+Rusisaari|9|58175:1-1:
+Ruskabrinken|288|01730:1-1:2-10
+Ruskakatu|39|05810:1-5:2-4
+Ruskakuja|87|94500:3-9:4-8
+Ruskakuja|227|96500::4-4
+Ruskaniementie|71|51200::50-110,51310:23-23:94-110
+Ruskaniitty|11|02970:3-3:2-4
+Ruskankulma|118|43700::
+Ruskanniityntie|234|25240:87-345:30-256
+Ruskantie|220|26560:1-37:34-34
+Ruskapolku|228|56440:39-63:20-28
+Ruskaranta|232|41270::
+Ruskareitti|117|93600:1-7:2-24
+Ruskarinne|288|01730:1-1:2-10
+Ruskarintie|152|21230:85-85:78-100
+Ruskatie|11|02970:1-1:2-2
+Ruskatie|49|99800:1-19:2-20
+Ruskatie|66|20780:1-5:4-6
+Ruskatie|177|35100:1-35:2-24
+Ruskatie|215|92140:1-3:2-12
+Ruskeakoskentie|54|82160:699-699:,82170:645-1085:916-1078,82180:3-399:2-392
+Ruskeakoski|54|82180::
+Ruskeala|28|19600::
+Ruskealahti|31|18600:85-103:94-94
+Ruskealammentie|156|52300::212-212
+Ruskealammintie|156|52300:135-183:36-212
+Ruskealankatu|54|80200:1-13:2-14
+Ruskealanlammentie|28|19600:7-7:
+Ruskealantie|28|19600:29-57:2-58
+Ruskeamäki|246|70910::
+Ruskeansuontie|204|07560:225-225:66-66
+Ruskeapääntie|170|37310:5-109:62-116
+Ruskeapääntie|196|33980:33-33:20-36
+Ruskearannantie|156|52420:51-51:50-52
+Ruskeasannantie|288|01390:1-7:2-2
+Ruskeasuonkatu|107|45100:3-3:2-2
+Ruskeasuontie|124|23800:7-7:4-4
+Ruskeasuontie|204|07560:179-179:2-66
+Ruskeavuorentie|279|31860:9-43:4-90
+Ruskeeahteentie|133|37550:1-21:2-18
+Ruskeekalliontie|304|34180::140-140
+Ruskeekari / Muurkrunni|154|29900::12-12
+Ruskeemäentie|40|39100:151-151:,39180:25-25:
+Ruskeenmullantie|41|14700:17-41:72-72
+Ruskeenpäänkatu|170|37120:63-63:
+Ruskeentie|29|13720:23-359:164-370,13800:77-77:
+Ruskeentie|40|39110:13-341:8-346,39130:231-283:
+Ruskeentie|236|38470:5-35:8-8
+Ruskeepäänkatu|170|37120:7-61:2-72
+Ruskeepääntie|170|37310::76-96
+Ruskeepääntie|292|37470:57-67:70-80
+Ruskeevuorentie|266|34270:61-61:34-46
+Ruskeintie|107|45100:7-11:10-10
+Ruskeisentie|246|70900:3-37:2-52
+Ruskela|295|03300::
+Ruskela Hurtinmäentie|295|03300::
+Ruskepääntie|236|38100:3-23:4-22
+Ruskialuoto|167|21195::
+Ruskialuoto|185|59410::
+Ruskiamäenkuja|295|03100:1-11:6-8
+Ruskiamäentie|295|03100:37-67:8-68
+Ruskianokantie|234|25500:29-59:60-60
+Ruskiansaari|156|52830::
+Ruskiantie|238|52830:211-339:14-400
+Ruskiarannantie|156|52420:51-51:
+Ruskiaranta|166|52700::64-84
+Ruskiauddsvägen|234|25500:29-59:60-60
+Ruskiavuorentie|228|56410:65-65:86-86
+Ruskila|168|29250::
+Ruskila|275|71280::
+Ruskilankatu|168|29250:9-23:10-30
+Ruskilantie|168|29250:11-55:6-58
+Ruskintie|12|27650::8-10
+Ruskintie|104|66200:1-19:
+Ruskio|284|23930::70-70
+Ruskiontie|156|52100:19-47:42-42
+Ruskiskari|116|23360::10-34
+Ruskisrovan Kämppä|96|99100::
+Ruskisrovan Sauna|96|99100::
+Ruskisrovan Talli|96|99100::
+Ruskisrovan Varasto|96|99100::
+Ruskobäcksvägen|274|20460:111-111:34-96
+Ruskokatu|66|20780:1-5:2-6
+Ruskokatu|122|15320:1-5:2-6
+Ruskokuja|4|17200:1-15:2-14
+Ruskokuja|288|01620:1-11:2-10
+Ruskola|237|21590::
+Ruskolainen|151|21560::
+Ruskolaistentei|151|21560:75-75:
+Ruskolaistentie|151|21490:191-427:,21560:3-701:12-346
+Ruskolammentie|61|51890:131-131:30-180
+Ruskolammintie|287|37600:51-141:66-128
+Ruskolampi|61|51890::
+Ruskolanpolku|254|88600::2-2,88610:5-5:2-12
+Ruskolevänkatu|66|20780:3-7:
+Ruskoliljatie|179|90310:1-17:2-14
+Ruskon kirkkotie|230|21290:5-45:34-34
+Ruskoniementie|61|51900::4-48
+Ruskonlahdenkatu|128|53850:7-15:10-10
+Ruskonniementie|289|78710::68-82
+Ruskonniityntie|179|90540::10-10,90620:19-19:4-10,90630:19-19:
+Ruskonntie|171|21270::166-166
+Ruskonojantie|274|20460:111-111:34-96
+Ruskonseläntie|179|90620:1-1:2-34,90630::14-14
+Ruskontie|33|00280:1-1:2-2
+Ruskontie|70|33710:69-69:
+Ruskontie|115|61300:1-7:2-8
+Ruskontie|152|21250:45-143:2-188,21251:53-53:
+Ruskontie|166|52920:17-49:62-62
+Ruskontie|171|21270:21-141:6-170
+Ruskontie|179|90550:41-41:,90620:31-31:
+Ruskontie|215|92120:1-5:4-18
+Ruskontie|234|25110:5-59:48-48
+Ruskontie|266|33710:5-55:2-40,33720::40-48,33880:189-191:
+Ruskopolku|65|04410::2-30
+Ruskopolku|140|08500:33-33:4-54
+Ruskorannanpolku|289|78710:25-59:
+Ruskorannantie|61|51890:95-95:34-124,51900::34-34
+Ruskorannantie|289|78710::48-62
+Ruskorinne|41|13300:1-3:2-4
+Ruskorinteentie|70|36200:37-37:36-38
+Ruskosalontie|28|19600:3-45:20-20
+Ruskosillantie|47|82900:3-35:8-22
+Ruskotunturintie|179|90620::10-10
+Ruskovaarantie|59|83940:1-47:52-52
+Ruskovägen|33|00280:1-1:2-2
+Ruskvägen|104|66200:1-19:
+Rusnarinkatu|286|65230:5-19:2-36,65300::34-34
+Rusojuurenkuja|288|01300:3-5:2-6
+Rusojuurentie|288|01300:1-11:2-12
+Rusokallionpolku|288|01370:7-7:
+Rusokastie|234|24280:1-9:2-8
+Rusokasvahe|220|26100:1-5:2-6
+Rusokinkatu|62|40100:1-13:4-14
+Rusokkikuja|33|00180:1-1:2-2
+Rusokkitie|41|13300:1-5:2-8
+Rusokuusamanpolku|276|04330:1-3:2-4
+Rusolammentie|228|56100:137-137:,56140:133-163:128-170
+Rusopilvi|179|90830:3-5:2-6
+Russagrundet|100|68550:5-5:
+Russarö|26|10900::
+Russellahdentie|275|71200:1-7:2-14
+Russnargatan|286|65230:5-19:2-36,65300::34-34
+Rustarintie|92|39820:31-111:32-140
+Rustarintie|115|61280:41-523:60-224,61600:225-225:568-568
+Rustgränden|288|01280:1-1:2-2
+Rusthollarinkatu|11|02270:3-15:2-8
+Rusthollarinkatu|170|37120:1-5:2-6
+Rusthollarinkuja|33|00910:1-9:2-8
+Rusthollarinmäki|143|07740:3-215:26-142
+Rusthollarintie|33|00910:1-17:2-10
+Rusthollinhaara|166|19480:55-105:14-82
+Rusthollinharju|216|10570:1-21:2-40
+Rusthollinkatu|39|05830::4-12
+Rusthollinkatu|128|54100:9-9:6-16
+Rusthollinkatu|141|32200:1-3:2-8
+Rusthollinkatu|140|08200:1-9:2-8
+Rusthollinkatu|156|50100:1-23:2-8
+Rusthollinkatu|266|33610:5-29:8-14
+Rusthollinkatu|274|20880:5-11:2-6
+Rusthollinkuja|94|02430::4-4
+Rusthollinkuja|167|21110:1-7:2-6
+Rusthollinkuja|216|10620:5-5:2-6
+Rusthollinkuja|238|54800:21-21:
+Rusthollinkuja|236|38460::10-10
+Rusthollinpolku|33|00910:1-5:2-6
+Rusthollinpolku|94|02430:3-5:
+Rusthollinpolku|199|28430::4-4
+Rusthollinraitti|31|18100:3-13:
+Rusthollinrinne|266|33610:1-1:2-10
+Rusthollinrinne|274|20880:1-1:
+Rusthollintie|4|17200:1-5:2-10
+Rusthollintie|27|29200:5-5:
+Rusthollintie|41|13500:1-5:2-6
+Rusthollintie|94|02430:1-9:2-2
+Rusthollintie|122|15460:5-5:
+Rusthollintie|166|19480:113-193:6-216,52740:253-397:258-338
+Rusthollintie|167|21110:7-15:2-16
+Rusthollintie|173|05100:15-119:20-116
+Rusthollintie|176|32500:1-7:2-6
+Rusthollintie|192|77520:171-211:
+Rusthollintie|199|28430::2-6
+Rusthollintie|220|26560:5-9:
+Rusthollintie|216|10620:1-49:4-36
+Rusthollintie|234|25640:5-17:8-18
+Rusthollintie|259|77600::38-40
+Rusthållarbacken|143|07740:3-215:26-142
+Rusthållargatan|11|02270:3-15:2-8
+Rusthållargränden|33|00910:1-9:2-8
+Rusthållarvägen|33|00910:1-17:2-10
+Rusthållet|216|10570::
+Rusthållinpolku|94|02430::6-6
+Rusthållsbrinken|274|20880:1-1:
+Rusthållsgatan|140|08200:1-9:2-8
+Rusthållsgatan|274|20880:5-11:2-6
+Rusthållsgränden|94|02430::4-4
+Rusthållsgränden|216|10620:5-5:2-6
+Rusthållsstigen|33|00910:1-5:2-6
+Rusthållsstigen|94|02430:3-5:6-6
+Rusthållsvägen|94|02430:1-9:2-2
+Rusthållsvägen|88|25700:5-15:
+Rusthållsvägen|140|08350:5-23:6-18
+Rusthållsvägen|216|10620:1-49:4-36
+Rusthållsvägen|234|25640:5-17:8-18
+Rusthållsåsen|216|10570:1-21:2-40
+Rustilantie|220|26740:21-21:28-28
+Rustinki|178|86300:3-43:106-106
+Rustmästarevägen|274|20360:1-35:6-30
+Rustmästarvägen|274|20360:25-29:
+Rustningsvägen|33|00940:1-11:2-14
+Rustonkuja|212|23950:1-3:4-4
+Rusulankatu|64|42100:7-7:
+Rusulankuja|64|42100:3-3:6-6
+Rusulansaari|64|42100::14-66
+Rusulantie|191|42440:11-23:2-2
+Rususaari|64|42300::14-14
+Rusutjärventie|276|04300:39-39:20-24,04370:77-319:80-354
+Rutahontie|131|54710::58-286,54820::550-586
+Rutajoki-Saarikiekki|202|97815::98-98,97840:17-85:64-98
+Rutajoki-saarikiekki|202|97840:17-85:
+Rutajärventie|30|12100:335-557:296-492,12130:39-173:50-190
+Rutajärventie|70|37600:225-227:
+Rutajärventie|133|37500:51-197:
+Rutajärventie|177|35300:843-843:,35320:111-813:48-328
+Rutajärvi|279|31760::
+Rutakankaantie|202|97840:9-13:
+Rutakko|253|74300::
+Rutakontie|253|74300:3-147:16-94
+Rutakoskentie|25|41500:1485-2211:1736-2060
+Rutakoskentie|71|41500:511-511:1816-1816,51200:607-1635:340-1200,51360:5-1493:228-1450,51380:11-71:
+Rutakoski|71|51200::
+Rutakuja|62|40270:1-3:
+Rutalahden Paloasema|58|41710::
+Rutalahdenkuja|276|04500:67-71:22-22
+Rutalahdentie|4|17150:205-1449:206-1356
+Rutalahdentie|31|17150:1385-1453:
+Rutalahdentie|71|51360:57-129:
+Rutalahdentie|272|41660:19-471:22-474
+Rutalahdentie|276|04500:13-107:22-22
+Rutalahti|95|59800:3-3:,59820:3-5:
+Rutalantie|62|40270:3-3:2-2
+Rutamylly|58|41710::4-4
+Rutaniementie|62|41710:123-453:190-510
+Rutankoski|23|49640::24-38,49660::28-30
+Rutaperänkuja|133|37560:1-3:2-4
+Rutaperänpolku|133|37560:1-3:6-6
+Rutaperänraitti|133|37560:3-3:
+Rutaperäntie|133|37560:17-25:2-28
+Rutapohjantie|119|16610:1-63:4-66
+Rutaraitti|58|41710:3-3:6-6
+Rutaranta|30|12100:31-31:20-36
+Rutarsinpolku|288|01510:3-7:
+Rutarsstigen|288|01510:3-7:
+Rutasaarenkärki|70|36810:7-141:22-106
+Rutasaarentie|93|43900:83-83:240-240,43960::300-300
+Rutasaarentie|98|43800:375-419:,43960::460-460
+Rutasalmentie|62|41710:31-133:
+Rutasentie|25|41540:43-43:32-32
+Rutasentie|271|69300:3-9:4-8
+Rutasillantie|213|36640:9-9:2-60
+Rutavaarintie|58|41770:1-1:2-6
+Rutavantie|36|31610:61-61:,32610:1-185:40-204,32620:273-309:206-400
+Ruthgatan|33|00240:1-3:2-4
+Ruthinpolku|225|11130:1-19:2-30
+Ruths gården|301|66830::
+Rutikantie|30|05800:73-73:
+Rutilantie|44|47540:1-29:66-88
+Rutintie|164|04600:3-3:4-8
+Rutisteini|154|29900:13-41:28-28
+Rutisteinin saari|154|29900::
+Rutjantie|270|82600::48-48,82670:249-289:34-306
+Rutkantie|256|58720:17-17:34-34
+Rutkikkaniemi|54|82140::
+Rutkolantie|291|72350:25-245:216-216
+Rutkonmäentie|61|51860:187-187:,51900:187-187:156-160
+Rutkonvuorentie|291|72350:149-163:18-170
+Rutkuntie|169|85580:1-9:6-6
+Rutnikkaniementie|47|81430::18-28
+Rutnikkaniementie|54|82140:85-85:24-72,82180::104-104,82200:85-85:
+Rutnikkaniementie|259|77600::46-64
+Rutnikkaniemi|54|82140::
+Rutnikkarannantie|47|82900:11-11:
+Rutojärventie|250|97390:169-169:10-70
+Rutolantie|128|53830:13-13:,53850:1-67:52-68
+Rutosaari|273|95500::
+Ruttenstensvägen|248|04170:13-149:6-108
+Rutulid|301|66800::
+Rutulidintie|283|66950:291-291:,66980:347-347:
+Rutulidintie|301|66830:207-207:94-144
+Rutulidvägen|283|66950:291-291:,66980:347-347:
+Rutulidvägen|301|66830:207-207:94-144
+Rutumi|125|07800::,07810::
+Rutumintie|125|07810:57-105:8-140
+Rutunantie|99|32910:5-361:14-330,32920:3-345:
+Rututie|23|49480:3-5:6-18
+Rutvenpolku|133|37500:3-3:4-4
+Ruuastinlahti|256|58700::
+Ruudkrunni|154|29900:3-3:26-36
+Ruudkrunni (saari)|154|29900::
+Ruudunpellontie|54|82730:3-5:2-4
+Ruuhantie|128|54100:1-25:4-4
+Ruuhelantie|3|63410:23-29:36-36
+Ruuhenkankaantie|233|98900::4-4
+Ruuhenkatu|186|39700:1-1:2-8
+Ruuhenraitti|199|28800::
+Ruuhensuo|203|93240::
+Ruuhensuontie|203|93240:15-577:,93250:155-1531:646-1648
+Ruuhensuu|186|39700:3-3:2-4
+Ruuhentie|233|98900:3-21:2-20
+Ruuhijoentie|233|98900:7-15:2-2
+Ruuhijoki|233|98900::
+Ruuhijokivarsi|233|98900::
+Ruuhijärven Uimaranta|233|98900::
+Ruuhijärventie|11|02820:1-45:6-22
+Ruuhijärventie|41|16900::650-650,16970::30-390
+Ruuhijärventie|64|42100:1-225:50-240
+Ruuhijärventie|68|87900:661-831:16-832
+Ruuhijärventie|122|15560:1-351:18-644,15580:493-993:576-978,15880::938-938
+Ruuhijärventie|181|16970:571-571:
+Ruuhijärventie|203|93100:57-57:126-126,93270::126-126
+Ruuhijärventie|272|41440:165-301:96-460,41660::250-250
+Ruuhijärventie|189|97335:5-15:6-16
+Ruuhijärventie|295|02820::
+Ruuhijärventie|296|44500:161-161:,44530::160-160
+Ruuhijärvi|122|15580::
+Ruuhijärvivägen|11|02820:1-45:6-22
+Ruuhikaari|107|45160:1-25:2-18
+Ruuhikankaantie|211|92920::36-90
+Ruuhikankaantie|219|97665:3-3:
+Ruuhikatu|122|15160:1-7:2-6
+Ruuhikorventie|81|62200:35-45:50-50
+Ruuhikoskenkatu|234|24240:5-17:2-18
+Ruuhikoskentie|234|25260:9-349:14-270
+Ruuhikuja|94|02880::2-4
+Ruuhikuja|141|32440::2-2
+Ruuhikuja|274|20900:1-5:2-6
+Ruuhilammenpolku|76|03600:1-1:2-6
+Ruuhilammenpolku|113|71490:215-215:
+Ruuhilammentie|76|03220::82-82
+Ruuhilammentie|86|98400:141-141:
+Ruuhilammentie|192|77570:31-1747:102-1702
+Ruuhilammentie|219|97700:5-5:2-2
+Ruuhilammentie|259|77570::1748-1748
+Ruuhilammentie|282|41230:33-33:10-10
+Ruuhilammentie|295|02860:211-211:,03220:41-189:220-220
+Ruuhilammentie|296|44790:199-199:86-86
+Ruuhilammentie 1549 Makeissaari|192|77570::
+Ruuhilammentie 1777A Huhtisaaret|192|77570::
+Ruuhilammintie|3|63355::220-304
+Ruuhilammintie|190|69980:43-71:
+Ruuhilehdonkuja|158|43430:65-81:94-94
+Ruuhilehdontie|189|97335:29-29:4-6
+Ruuhimäentie|35|16800::10-10
+Ruuhimäentie|130|41400:1-3:20-156
+Ruuhimäentie|272|41400:601-611:550-670,41410::250-670,41440:25-301:26-670,41660::444-652
+Ruuhimäentie 1 Motelli 1|130|41400::
+Ruuhimäki|102|44320::
+Ruuhimäki|130|41400:3-3:
+Ruuhimäki|272|41440::
+Ruuhiniementie|38|89400::2-20
+Ruuhiniementie|92|39810::78-78
+Ruuhiniementie|93|43900:11-11:12-26
+Ruuhiniementie|86|98400:151-515:10-434
+Ruuhiniemi|92|39810::
+Ruuhinimentie|86|98400::406-406
+Ruuhiojantie|227|96100:11-11:,96800:1-11:4-10
+Ruuhiperä|86|98100::,98400::
+Ruuhipirtintie|272|41440:49-131:12-106,41660:81-81:
+Ruuhipirtti|272|41440::
+Ruuhipolku|41|13300:1-1:4-6
+Ruuhipolku|91|42700:1-9:4-6
+Ruuhipolku|106|48310:1-9:2-10
+Ruuhipolku|86|98400:25-25:
+Ruuhipolku|233|98900::2-6
+Ruuhirannantie|156|50100::,51720:9-9:10-12
+Ruuhirannantie|177|35300:1-113:114-114
+Ruuhirannantie|252|31470::56-110
+Ruuhiranta|38|89540:3-11:2-2
+Ruuhiranta|227|96800:1-15:2-4
+Ruuhirinne|227|96800:3-5:2-6
+Ruuhirinne|241|60220:1-17:2-18
+Ruuhisalmentie|86|98400::40-40
+Ruuhisalmi|86|98400::
+Ruuhisalontie|72|38770:11-19:
+Ruuhisentie|14|62500:19-45:32-32
+Ruuhisuvannontie|227|97540::12-44
+Ruuhitie|35|16800:3-7:4-12
+Ruuhitie|54|80160:17-49:44-56
+Ruuhitie|64|42300:3-11:2-6
+Ruuhitie|94|02880:1-15:2-12
+Ruuhitie|122|15560::38-54,15580::40-40
+Ruuhitie|126|73100::12-12
+Ruuhitie|167|21100:1-23:2-36
+Ruuhitie|179|90560:1-15:2-2
+Ruuhitie|201|06100:1-9:2-10,06400:5-7:
+Ruuhitie|282|41230:1-27:2-14
+Ruuhitunturi|233|98900::
+Ruuhivaarantie|203|93270:33-133:94-108
+Ruuhivuorentie|192|77330::30-98
+Ruuhveltintie|126|73100:1-33:2-30
+Ruukin Tehtaat|244|92400::
+Ruukinaukio|274|20540:1-5:2-8
+Ruukinjärvi|71|51430::
+Ruukinkatu|50|10250:17-17:
+Ruukinkatu|72|38700:1-1:2-6
+Ruukinkatu|106|48100:1-15:12-16
+Ruukinkatu|194|68600:1-19:6-12,68660:5-7:4-4
+Ruukinkatu|216|10330::
+Ruukinkatu|258|89600:3-5:
+Ruukinkatu|274|20540:1-15:4-26
+Ruukinkatu|278|29320:1-7:
+Ruukinkatu|301|66800:415-415:,66810:3-275:2-300,66820:359-391:384-388
+Ruukinkoskentie|67|73620:39-265:94-210
+Ruukinkuja|11|02330:1-11:2-4
+Ruukinkuja|35|15880::4-4,16710:5-7:4-6
+Ruukinkuja|107|46810:1-1:12-12
+Ruukinkuja|125|07830:15-31:
+Ruukinkuja|179|90250:1-1:2-4
+Ruukinkuja|244|92400:3-5:4-8
+Ruukinkuja|276|04500::2-4
+Ruukinkuja|295|03400:3-41:
+Ruukinlahdentie|33|00200:1-9:2-6
+Ruukinlahdentie|42|91140:61-61:58-76
+Ruukinmestarintie|11|02330:7-13:2-12
+Ruukinmäentie|128|53550:5-17:2-16
+Ruukinniementie|239|58130:41-67:
+Ruukinpaikantie|113|73770:9-9:2-14
+Ruukinpirtintie|227|96400:29-29:,96460:27-27:2-28
+Ruukinpolku|126|73200::42-72
+Ruukinpolku|246|70910:1-9:2-10
+Ruukinpolku|276|04500:1-5:2-2
+Ruukinpuisto|12|27500::
+Ruukinpuisto|278|29320:3-3:
+Ruukinpuiston Aitta|12|27500::
+Ruukinpuiston Kellotapuli|12|27500::
+Ruukinpuiston Kuivuri|12|27500::
+Ruukinraitti|107|45700:1-9:4-8
+Ruukinrannantie|11|02600:1-29:2-28
+Ruukinrannantie|143|07750:31-75:4-4
+Ruukinrannantie|234|25660::4-8
+Ruukinranta|31|18100:3-21:8-16
+Ruukinranta|113|70210:5-11:
+Ruukinrinne|274|20540:1-13:2-20
+Ruukinsaarentie|201|06200:9-59:2-56
+Ruukinsaari|231|82290:1-1:
+Ruukinsalontie|113|73830:37-285:26-160
+Ruukinsilta|11|02330:1-3:
+Ruukintie|11|02320::4-4,02330:3-13:2-18
+Ruukintie|23|49400:37-123:14-80
+Ruukintie|26|10900:1-9:2-6
+Ruukintie|29|13800:5-5:4-6
+Ruukintie|35|16710:7-23:14-24
+Ruukintie|31|18100:5-41:4-36
+Ruukintie|54|81280:3-3:2-2
+Ruukintie|57|79620:45-59:22-174
+Ruukintie|62|41160:1-23:2-26
+Ruukintie|66|21500:11-11:12-12
+Ruukintie|67|73620::76-76
+Ruukintie|77|43520:265-579:234-578
+Ruukintie|110|88900:5-25:2-10
+Ruukintie|113|73500:5-11:2-8
+Ruukintie|119|16600:1-1:6-6
+Ruukintie|126|73200:7-455:6-518
+Ruukintie|128|53500:1-9:2-16
+Ruukintie|133|37500:3-3:2-2
+Ruukintie|134|79100:1-5:6-8
+Ruukintie|136|81750:3-3:2-2
+Ruukintie|143|07970:5-17:10-12
+Ruukintie|158|42600::2-2
+Ruukintie|174|66270::
+Ruukintie|181|17500:7-69:
+Ruukintie|191|41920:11-39:24-24
+Ruukintie|192|77330:67-143:18-174,77350:67-323:400-460,77380::160-160
+Ruukintie|195|44800:1-155:2-18
+Ruukintie|209|86100:1-35:8-42
+Ruukintie|214|21900:45-155:2-140
+Ruukintie|216|10330:5-29:4-24
+Ruukintie|239|58300:1-5:2-6
+Ruukintie|241|60100:3-111:2-102,60200:99-177:120-166
+Ruukintie|244|92350:775-975:712-976,92400:21-525:136-662
+Ruukintie|253|74380:3-31:6-12
+Ruukintie|245|92430:1433-1443:1298-1566,92500:25-805:78-858
+Ruukintie|278|29320:375-385:256-400,29340:65-241:86-206
+Ruukintie|296|44500::4-4
+Ruukintie|304|34300:33-383:48-340
+Ruukintie|306|63910::8-8
+Ruukki|195|44800::
+Ruukki|244|92400::
+Ruukki Lode|244|92400::
+Ruukkijärventie|216|10360:13-37:30-30
+Ruukkikuja|137|21420:1-11:4-12
+Ruukkilantie|130|41310:1-9:4-12
+Ruukkimaanpolku|106|48310:1-1:2-2
+Ruukkimestarinkuja|187|68800:13-13:2-10
+Ruukkimestarintie|187|68800:13-13:4-10
+Ruukkisuontie|62|40420::2-2,40800:1-3:2-8
+Ruukkisuontie|107|47150::20-52
+Ruukkitie|270|82600:1-3:2-6
+Ruukkivaarantie|172|75710:71-71:60-90
+Ruukkukatu|65|04460:1-17:2-22
+Ruukkukatu|122|15300:1-7:2-2
+Ruukkukuja|11|02770:1-9:2-22
+Ruukkukuja|288|01600:1-11:2-4
+Ruukkukuja|100|67100:1-7:4-4
+Ruukkukuja|137|21410::4-8
+Ruukkukuja|266|33530:1-5:2-6
+Ruukkumaakarintie|276|04310:1-11:2-16
+Ruukkumestarinkuja|187|68800:9-9:4-4
+Ruukkupiha|288|01600::2-2
+Ruukkupolku|288|01600:9-9:6-14
+Ruukkupolku|65|04460:3-3:4-4
+Ruukkupolku|137|21410:3-3:
+Ruukkupolku|236|38210:3-51:20-24
+Ruukkutie|157|91500:1-19:4-12
+Ruukkutie|178|86300:5-5:
+Ruukkutori|288|01600:1-1:
+Ruukuntekijänkuja|274|20540:9-17:2-22
+Ruukuntekijäntie|288|01600:1-13:2-12
+Ruukuntekijäntie|109|68500:1-13:2-14
+Ruulahdentie|62|40520:3-9:4-16
+Ruulintie|28|19540::24-34
+Ruulintie|234|25130:11-55:14-34
+Ruumen|89|90440:1-15:8-22
+Ruumenpolku|232|43100:3-5:2-4
+Ruumentie|245|92600:1-15:
+Ruumentie|277|91800:3-3:2-4
+Ruumissaari|287|37600:3-3:
+Ruumissaari Kelloniemi|202|97900::120-120
+Ruumissaari Yli-Suolijärvi|202|97840::10-10
+Ruumissärkkä|306|63660::16-16
+Ruumyllynkatu|287|37600:5-5:,37630:1-5:
+Ruuna-ahontie|226|88400:1-9:
+Ruunaa|136|81750::
+Ruunaan Retkeilyalue|136|81750::
+Ruunaan Vartio Rak|136|81750:1-1:
+Ruunaanjärven Kanavanranta|136|81750:17-127:114-114
+Ruunaanjärven Lemiaho|136|81650:1-1:
+Ruunaanjärven Suusaari|136|81650:205-205:
+Ruunaanjärven Tiaisensaari|136|81650::36-36
+Ruunaanjärven Uittokanava|136|81750:1-3:2-4
+Ruunaankoski|136|81750::
+Ruunaanniementie|296|44500:177-177:
+Ruunaantie|136|81750:23-209:16-208
+Ruunaharjuntie|156|51420:1-23:2-2
+Ruunahetteentie|226|88400:1-11:8-8
+Ruunajoentie|207|52200:149-149:
+Ruunajoentie|307|44150:5-31:2-16
+Ruunakankaankuja|179|90900::14-14
+Ruunakankaantie|113|71330::70-150
+Ruunakankaantie|179|90900:5-29:6-16
+Ruunakankaantie|190|69950::22-22
+Ruunakankaantie|203|93350:379-413:
+Ruunakiventie|180|83500:3-9:14-14,83630::8-8,83660:11-13:
+Ruunakonkatu|266|33580:1-17:2-24
+Ruunakorventie|207|52200:93-109:
+Ruunakorventie|211|92930:29-29:
+Ruunakova|69|68100::
+Ruunakuja|38|89400:5-19:8-16
+Ruunakuruntie|178|86300::80-220
+Ruunalahdentie|156|51670:31-77:
+Ruunalahdentie|192|77140:267-267:
+Ruunalahdentie|239|58260:103-103:40-40,58320:103-103:40-104
+Ruunalahdentie|256|58720:41-41:12-40
+Ruunalahti|156|52100::
+Ruunalammentie|117|93600::4-12,93800::8-8
+Ruunalammentie|275|71260:79-79:24-90
+Ruunalammintie|221|77700:225-253:
+Ruunalampi|219|97760::
+Ruunalantie|210|86800::316-316
+Ruunalantie|252|31400:5-5:4-4
+Ruunalehdontie|192|76100::72-86
+Ruunalehto|32|79860::
+Ruunaluoto|231|82310:1-1:
+Ruunaluoto|270|82360:1-1:
+Ruunamaantie|256|58700:19-131:24-34
+Ruunamäentie|32|79700:1-7:2-8
+Ruunamäentie|113|71330::50-50
+Ruunamäentie|239|58390::16-40
+Ruunaniementie|68|87100::54-54,87800:61-63:24-54
+Ruunaniementie|107|46110::48-58
+Ruunaniementie|113|73460:79-83:76-76
+Ruunaniementie|117|93800::4-8
+Ruunaniementie|134|79150::24-236
+Ruunaniementie|156|52300:63-63:
+Ruunaniementie|228|56140:123-123:72-150
+Ruunaniementie|232|43270:75-143:38-142
+Ruunaniemi|9|58180:45-105:14-14
+Ruunankatu|234|24100:1-5:2-10
+Ruunanniementie|296|44500:11-191:172-172
+Ruunantie|36|32700:15-27:8-28
+Ruunantie|142|12600:1-19:2-18
+Ruunantie|254|88600:5-17:20-20
+Ruunantie|304|34300:53-65:
+Ruunapalonlaita|179|90310:29-29:2-102
+Ruunapolku|41|13500:3-3:4-4
+Ruunapolku|107|45360:1-1:4-4
+Ruunapolku|228|56140:45-45:30-42
+Ruunapolku|254|88610::2-14
+Ruunarinkuja|14|62500::4-16,62520:43-43:16-16
+Ruunarintie|74|69100:1-5:2-4
+Ruunarintie|160|65610:3-5:2-6
+Ruunasaarentie|275|71280::36-80
+Ruunasaari|134|79350:1-1:
+Ruunasaari/Tuohisaari|239|58620:1-1:
+Ruunasuontie|59|83950:143-417:270-336
+Ruunasuontie|128|54260:3-23:18-20
+Ruunasuontie|239|58810::18-46
+Ruunasuontie|253|74300:129-129:32-32
+Ruunatie|179|91200:1-3:2-16
+Ruunatie|199|28430:1-25:12-24
+Ruunavaara|54|82200::
+Ruunavuopio|10|99470::
+Ruunavuorentie|239|57600:3-29:2-60,57810:149-403:156-280
+Ruuniemi|148|54500:7-25:30-54
+Ruuniemi|239|57230:39-91:
+Ruunikkokatu|274|20380:1-13:2-12
+Ruunikkokuja|288|01200::2-2
+Ruunikonkatu|259|77600:1-5:6-14
+Ruunintie|12|27640:105-131:24-198
+Ruunlahdentie|228|56210:55-55:48-48
+Ruunulantie|58|19650:145-145:
+Ruunulantie|59|83880:15-15:8-112,83900:293-293:260-260
+Ruunulantie|144|19910:21-21:4-4
+Ruununkaskenkuja|106|48720::10-14
+Ruununluodon itäinen nimetön saari (Puula)|71|51200::2-2
+Ruununmaankatu|106|48200:1-49:2-22
+Ruununmyllyntie|41|13210:13-17:6-32,13270:31-45:26-32
+Ruununmäentie|239|58500:63-113:
+Ruununtie|91|42910:43-43:,42930:43-165:54-64
+Ruununtörmä|285|91760::
+Ruununtörmän satama|285|91760::
+Ruununtörmäntie|285|91760:1-7:
+Ruupanperä|45|38800::
+Ruupanperäntie|63|38800:137-525:120-300
+Ruupenssintie|265|30100::20-52,31300::50-50
+Ruupentie|70|36420:39-69:2-22
+Ruupenvainio|215|92140::20-36
+Ruupenvainionkuja|215|92140:23-23:26-26
+Ruupenvainionperä|215|92140:31-31:8-30
+Ruuponlahdentie|296|44640:47-47:20-46
+Ruuponsaarentie|296|44500:9-63:4-298
+Ruupontie|296|44530:97-105:86-106
+Ruuppa|267|72210::
+Ruupuujärventie|111|17930:85-85:
+Ruurantie|105|31500:1-1:2-4
+Ruurantie|142|12700:1-3:2-6
+Ruurinmäki|241|61470:1-19:2-6
+Ruusalantie|62|40270:1-25:2-20
+Ruusalantie|108|64450:173-173:94-464,64900:363-443:442-442
+Ruusalantie|154|64450:43-45:10-10
+Ruusalavägen|108|64450:173-173:94-464,64900:363-443:442-442
+Ruusankatu|33|00250:1-5:2-8
+Ruusankuja|12|27510:1-9:2-6
+Ruusankuja|20|86600:1-1:
+Ruusankuja|80|61940:17-17:2-22
+Ruusanpolku|62|41800:3-5:4-10
+Ruusanpolku|236|38220:11-25:
+Ruusanraitti|115|66300:1-5:4-4
+Ruusantie|58|19650:1-17:
+Ruusantie|62|40270::2-24
+Ruusasholmankaarre|194|68600:11-11:2-2,68660:1-15:2-20
+Ruusasholmantie|194|68660:5-71:12-110
+Ruusasmäki|194|68600::12-12,68660:1-19:2-20
+Ruuselantie|36|32700:17-17:90-90
+Ruusendaalintie|177|35100::34-34,35300::34-34
+Ruusilantie|72|38740:3-79:4-58
+Ruusin Turasalo|262|54915:341-341:2-2,54920:341-341:66-90
+Ruusinahontie|234|25390:133-307:110-276
+Ruusinmäentie|228|56610::18-62
+Ruusintie|45|39590:33-33:24-24
+Ruusintie|278|28400:23-61:2-84
+Ruusintie|304|39160:1-27:2-20
+Ruuskalanmäki|113|73350:21-21:32-32
+Ruuskalantie|113|71750:7-7:6-8
+Ruuskalantie|166|52740:25-129:136-138
+Ruuskalantie|241|61400:55-101:8-80
+Ruuskalantie|246|71800:1-139:2-132
+Ruuskanen|275|71160:1-1:
+Ruuskankuja|118|43700::4-4
+Ruuskankyläntie|19|85660:403-403:332-332
+Ruuskankyläntie|102|44300:41-463:10-450
+Ruuskankyläntie|169|85660:19-311:30-374
+Ruuskanmutka|139|83100:1-21:2-14
+Ruuskanpolku|228|56310:83-93:26-26
+Ruuskanpääntie|169|85660:75-231:36-170
+Ruuskanranta|62|40270:43-177:2-184
+Ruuskantie|98|43800:51-79:68-68
+Ruuskantie|118|43700:17-21:2-18
+Ruuskantie|135|69440::
+Ruuskantie|198|29630:13-301:130-308
+Ruuskantie|265|30100:1-13:2-32
+Ruuskasenraitti|262|54920:1-9:6-8
+Ruuskasentie|140|08480::10-48,09220::48-48
+Ruuskopintie|262|54920:45-85:56-122
+Ruustholmantie|237|21590:43-201:170-202
+Ruustinna-koti Rauhalantie|305|32100:1-1:
+Ruustinnankatu|36|32700:3-5:18-20
+Ruustinnankuja|54|80230:1-5:2-6
+Ruustinnankuja|71|51200:3-3:
+Ruustinnankuja|80|61800:3-3:2-2
+Ruustinnankuja|100|68300:3-3:4-4
+Ruustinnankuja|113|70300:1-11:2-8
+Ruustinnankuja|276|05400:3-7:4-10
+Ruustinnanpolku|43|74120::2-6
+Ruustinnanpolku|234|24800:3-5:2-8
+Ruustinnanpolku|241|60200:1-5:2-6
+Ruustinnantie|41|14820:1-5:2-4
+Ruustinnantie|77|43500:5-11:6-10
+Ruustinnantie|127|62600:1-9:
+Ruustinnantie|179|90460:1-15:2-14
+Ruustinnantie|192|76130:1-3:10-10,76150:7-7:10-10
+Ruustinnantie|262|54920:1-5:2-2
+Ruustinnantie|265|31300:1-1:2-2
+Ruustinnantie|295|03400:3-11:2-10
+Ruusuhaka|216|10360:11-11:24-24
+Ruusuhelmenkatu|33|00960:1-1:
+Ruusukaalipolku|100|67800::2-48
+Ruusukaari|113|73300:1-5:2-8
+Ruusukalliontie|304|39310::6-16
+Ruusukatu|65|04430:1-15:4-10
+Ruusukatu|241|60200:3-27:6-22,60320::14-14
+Ruusukatu|273|95410:15-15:4-14
+Ruusukesammal|208|49200:1-13:2-12
+Ruusukorttelinkuja|274|20100:1-3:
+Ruusukuja|11|02270:1-1:4-4
+Ruusukuja|26|10900:3-5:2-10,10960:5-7:6-8
+Ruusukuja|81|62300:1-3:2-6
+Ruusukuja|147|68570:3-3:2-2
+Ruusukuja|140|08800::10-38,09120::16-16
+Ruusukuja|177|35300:1-1:2-2
+Ruusukuja|266|33840::2-4
+Ruusukuja|276|05400:1-3:
+Ruusula|166|19430::
+Ruusulanite|28|19850::58-58
+Ruusulankatu|33|00250:17-21:14-20,00260:1-15:2-10
+Ruusulankuja|276|05400:5-19:22-36
+Ruusulanrantatie|166|19430:57-63:28-64
+Ruusulantie|4|17410::52-52
+Ruusulantie|28|19850:27-27:58-102
+Ruusulantie|58|19650::6-16
+Ruusulantie|122|15540:7-243:10-238
+Ruusulantie|199|28330:1-5:4-6
+Ruusulantie|295|03100:1-7:
+Ruusulehdon koulu|194|68600::
+Ruusulehdontie|234|25130:7-23:2-24
+Ruusulehdontie|272|41660:3-19:50-110
+Ruusumarjapolku|201|06100:1-5:4-12
+Ruusumarjatie|199|28660:1-19:4-26
+Ruusumäenkuja|288|01730:1-1:2-6
+Ruusumäenkuja|31|18300:3-3:
+Ruusumäentie|9|58175:7-9:6-14
+Ruusumäentie|288|01730:1-17:12-16
+Ruusumäki|140|08680:25-29:14-78
+Ruusuniemenaukio|33|00980::2-6
+Ruusuniementie|33|00980::2-4
+Ruusunmarjakuja|179|90800:1-9:2-10
+Ruusunmarjankuja|194|68620:3-9:4-6
+Ruusunmarjantie|194|68600:3-3:,68620:1-17:2-4
+Ruusunmarjatie|147|68570:1-9:2-8
+Ruusunmarjatie|179|90800:1-13:2-14
+Ruusunoksa|133|37550:3-3:2-4
+Ruusunpunantie|41|13430:1-19:10-18
+Ruusuntie|64|42100:25-25:16-36
+Ruusuoksantie|194|68600:1-15:2-16
+Ruusupolku|11|02210:1-7:2-10
+Ruusupolku|44|47400:11-17:2-16
+Ruusupolku|54|80110:1-7:2-10
+Ruusupolku|65|04430::2-2
+Ruusupolku|256|58700:5-15:2-8
+Ruusupolku|292|37470::10-20
+Ruusuportintie|213|36720:7-13:6-14
+Ruusupurontie|52|61500:5-861:2-766
+Ruusupuunpiha|288|01700::4-4
+Ruusurinne|133|37550:1-7:2-12
+Ruususenkuja|156|50970:1-7:2-14
+Ruususenkuja|164|04600::2-8
+Ruususenrinne|33|00820::2-6
+Ruususentie|0|37830:1-9:2-10
+Ruususentie|23|49460:7-17:8-20
+Ruususentie|94|02400:1-1:2-8
+Ruususentie|122|15550:1-9:2-6
+Ruususentie|164|04600:1-11:2-24
+Ruususentie|234|25470:1-3:4-6
+Ruususuklaankuja|274|20360:1-11:4-14
+Ruusutarhankatu|0|37830:3-41:2-28
+Ruusutarhankuja|94|02420:15-19:14-14
+Ruusutarhantie|33|00300:1-7:2-4
+Ruusutie|288|01300:7-9:4-10
+Ruusutie|41|13210:1-5:4-8
+Ruusutie|62|40520:55-117:54-116
+Ruusutie|95|82500:1-1:2-2
+Ruusutie|106|48810:27-67:32-32,49300:29-29:
+Ruusutie|133|37550:1-31:2-30
+Ruusutie|181|17470:1-1:2-4
+Ruusutie|199|28660:1-11:2-12
+Ruusutie|201|06200:5-45:10-44
+Ruusutie|216|10600:1-29:4-28
+Ruusutie|232|43100:3-5:2-10
+Ruusutie|239|58810:11-17:24-24
+Ruusutie|242|85410:7-7:10-10
+Ruusutie|266|33800:169-181:168-182
+Ruusutie|274|20900:1-3:2-4
+Ruusutorpankuja|11|02600:5-5:2-6
+Ruusutorpanluola|11|02600::2-2
+Ruusutorpanmäki|11|02600:3-5:4-8
+Ruusutorpanpolku|11|02600:1-17:
+Ruusutorpanpuisto|11|02600:1-1:2-4
+Ruusutorpantie|11|02600:1-3:2-10
+Ruusuvaarantie|140|09220:3-59:20-70
+Ruusuvahe|220|26660:1-7:2-6
+Ruusuvuorenkuja|288|01450:3-3:2-4
+Ruutana|134|79130::2-2
+Ruutanakorventie|196|33960:1-7:2-4
+Ruutanakuja|33|00640:7-15:2-10
+Ruutanakuja|288|01480::4-4
+Ruutanakuja|239|57600:1-3:
+Ruutanakuja|241|61100::14-14
+Ruutanalammentie|134|79100:1-11:2-16
+Ruutanankatu|170|37200:1-17:2-16
+Ruutananlammentie|239|58140:35-35:36-80
+Ruutananpolku|133|37550:1-7:2-2
+Ruutanantie|70|36110:619-1049:650-940,36200:3-353:6-368
+Ruutanantie|179|90900:13-13:50-50
+Ruutanapolku|166|52700:3-5:
+Ruutanatie|33|00640::2-4
+Ruutanatie|122|15460:39-39:
+Ruutanatie|262|54915:1-37:2-42
+Ruutihaantie|303|84100:1-19:2-16
+Ruutikankaantie|138|91900:15-15:
+Ruutikatu|11|02650:3-9:4-10
+Ruutikellarinkatu|113|70340:1-5:6-24
+Ruutikellarinkatu|201|06100:1-17:2-16
+Ruutikellarinkuja|11|02650:3-3:4-8
+Ruutikellarinpolku|216|10330::2-2
+Ruutikellarintie|11|02650:1-11:2-8
+Ruutikellarintie|41|13210:1-51:2-56,13220:61-67:58-80
+Ruutikellarintie|113|73500:1-17:6-10
+Ruutikellarintie|191|41900:1-13:2-20
+Ruutikellarintie|199|28600:1-9:2-6
+Ruutikellarintie|239|57310:11-211:
+Ruutikellarintie|278|29320::64-64
+Ruutikellarintie|286|65100::2-6,65350::2-2
+Ruutikuja|11|02650:1-5:2-2
+Ruutikuja|33|00940:1-5:2-8
+Ruutikuja|113|70340::2-2
+Ruutikuja|130|41330::4-4
+Ruutikuja|179|90540:1-7:4-8
+Ruutikuja|236|38200:1-7:2-8
+Ruutikuja|276|04500:1-3:2-4
+Ruutikuja|292|37470:3-5:4-6
+Ruutila|162|23100::
+Ruutimestari|241|60200:1-3:2-2
+Ruutimäentie|166|52700:3-3:
+Ruutin puistotie|13|29100::18-26
+Ruutinkankaantie|219|97720:13-13:
+Ruutinkari|85|94300:115-139:
+Ruutinkatu|33|00240:1-3:2-4
+Ruutinkatu|85|94100:1-13:2-16
+Ruutinkuja|48|55420:1-3:2-4
+Ruutinlammentie|140|03850:29-33:22-50
+Ruutinmäentie|166|52700:3-19:4-22
+Ruutinrannanpolku|85|94100:3-3:
+Ruutintie|288|01690:1-1:2-4
+Ruutintie|123|66400:1-5:2-14
+Ruutintie|199|29600:1-7:6-6
+Ruutintie|276|04330:17-17:18-52
+Ruutipellontie|5|07500:1-7:4-14,07510::12-12
+Ruutipelto|5|07500::
+Ruutipuistontie|241|60200:7-7:
+Ruutisarventie|295|03100:1-23:2-18
+Ruutisarvi|11|02680:1-1:4-10
+Ruutisarvi|62|40630:1-31:2-24
+Ruutitehtaankatu (Rak 80)|130|41330::80-80
+Ruutitehtaantei (Rak 357.1/A)|130|41330::80-80
+Ruutitehtaantie|130|41330::68-80
+Ruutitehtaantie (378)|130|41330::80-80
+Ruutitehtaantie (Rak 1.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 101)|130|41330::80-80
+Ruutitehtaantie (Rak 101.7/G)|130|41330::80-80
+Ruutitehtaantie (Rak 102)|130|41330::80-80
+Ruutitehtaantie (Rak 103)|130|41330::80-80
+Ruutitehtaantie (Rak 104)|130|41330::80-80
+Ruutitehtaantie (Rak 14)|130|41330::80-80
+Ruutitehtaantie (Rak 15)|130|41330::80-80
+Ruutitehtaantie (Rak 190)|130|41330::80-80
+Ruutitehtaantie (Rak 192)|130|41330::80-80
+Ruutitehtaantie (Rak 193)|130|41330::80-80
+Ruutitehtaantie (Rak 194)|130|41330::80-80
+Ruutitehtaantie (Rak 195)|130|41330::80-80
+Ruutitehtaantie (Rak 196)|130|41330::80-80
+Ruutitehtaantie (Rak 197)|130|41330::80-80
+Ruutitehtaantie (Rak 198)|130|41330::80-80
+Ruutitehtaantie (Rak 199)|130|41330::80-80
+Ruutitehtaantie (Rak 2)|130|41330::80-80
+Ruutitehtaantie (Rak 2.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 201)|130|41330::80-80
+Ruutitehtaantie (Rak 202)|130|41330::80-80
+Ruutitehtaantie (Rak 203)|130|41330::80-80
+Ruutitehtaantie (Rak 204)|130|41330::80-80
+Ruutitehtaantie (Rak 205)|130|41330::80-80
+Ruutitehtaantie (Rak 206)|130|41330::80-80
+Ruutitehtaantie (Rak 207)|130|41330::80-80
+Ruutitehtaantie (Rak 207.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 208)|130|41330::80-80
+Ruutitehtaantie (Rak 209)|130|41330::80-80
+Ruutitehtaantie (Rak 210)|130|41330::80-80
+Ruutitehtaantie (Rak 211)|130|41330::80-80
+Ruutitehtaantie (Rak 211.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 212)|130|41330::80-80
+Ruutitehtaantie (Rak 213)|130|41330::80-80
+Ruutitehtaantie (Rak 214)|130|41330::80-80
+Ruutitehtaantie (Rak 215)|130|41330::80-80
+Ruutitehtaantie (Rak 215.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 217)|130|41330::80-80
+Ruutitehtaantie (Rak 217.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 218)|130|41330::80-80
+Ruutitehtaantie (Rak 219)|130|41330::80-80
+Ruutitehtaantie (Rak 220)|130|41330::80-80
+Ruutitehtaantie (Rak 225)|130|41330::80-80
+Ruutitehtaantie (Rak 226)|130|41330::80-80
+Ruutitehtaantie (Rak 227)|130|41330::80-80
+Ruutitehtaantie (Rak 228)|130|41330::80-80
+Ruutitehtaantie (Rak 229)|130|41330::80-80
+Ruutitehtaantie (Rak 23)|130|41330::80-80
+Ruutitehtaantie (Rak 231)|130|41330::80-80
+Ruutitehtaantie (Rak 232)|130|41330::80-80
+Ruutitehtaantie (Rak 233)|130|41330::80-80
+Ruutitehtaantie (Rak 234)|130|41330::80-80
+Ruutitehtaantie (Rak 235)|130|41330::80-80
+Ruutitehtaantie (Rak 236)|130|41330::80-80
+Ruutitehtaantie (Rak 237)|130|41330::80-80
+Ruutitehtaantie (Rak 239)|130|41330::80-80
+Ruutitehtaantie (Rak 24)|130|41340::80-80
+Ruutitehtaantie (Rak 240)|130|41330::80-80
+Ruutitehtaantie (Rak 241)|130|41330::80-80
+Ruutitehtaantie (Rak 243)|130|41330::80-80
+Ruutitehtaantie (Rak 243.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 243.3/C)|130|41330::80-80
+Ruutitehtaantie (Rak 246)|130|41330::80-80
+Ruutitehtaantie (Rak 247)|130|41330::80-80
+Ruutitehtaantie (Rak 248)|130|41330::80-80
+Ruutitehtaantie (Rak 248.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 249)|130|41330::80-80
+Ruutitehtaantie (Rak 25.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 250)|130|41330::80-80
+Ruutitehtaantie (Rak 251)|130|41330::80-80
+Ruutitehtaantie (Rak 252)|130|41330::80-80
+Ruutitehtaantie (Rak 253)|130|41330::80-80
+Ruutitehtaantie (Rak 254)|130|41330::80-80
+Ruutitehtaantie (Rak 255)|130|41330::80-80
+Ruutitehtaantie (Rak 256)|130|41330::80-80
+Ruutitehtaantie (Rak 257)|130|41330::80-80
+Ruutitehtaantie (Rak 258)|130|41330::80-80
+Ruutitehtaantie (Rak 259)|130|41330::80-80
+Ruutitehtaantie (Rak 26)|130|41330::80-80
+Ruutitehtaantie (Rak 260)|130|41330::80-80
+Ruutitehtaantie (Rak 261)|130|41330::80-80
+Ruutitehtaantie (Rak 262)|130|41330::80-80
+Ruutitehtaantie (Rak 263)|130|41330::80-80
+Ruutitehtaantie (Rak 263.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 263.3/C)|130|41330::80-80
+Ruutitehtaantie (Rak 263.4/D)|130|41330::80-80
+Ruutitehtaantie (Rak 264)|130|41330::80-80
+Ruutitehtaantie (Rak 265)|130|41330::80-80
+Ruutitehtaantie (Rak 265.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 266)|130|41330::80-80
+Ruutitehtaantie (Rak 267)|130|41330::80-80
+Ruutitehtaantie (Rak 268)|130|41330::80-80
+Ruutitehtaantie (Rak 269)|130|41330::80-80
+Ruutitehtaantie (Rak 27)|130|41330::80-80
+Ruutitehtaantie (Rak 270)|130|41330::80-80
+Ruutitehtaantie (Rak 271)|130|41330::80-80
+Ruutitehtaantie (Rak 272)|130|41330::80-80
+Ruutitehtaantie (Rak 273)|130|41330::80-80
+Ruutitehtaantie (Rak 274)|130|41330::80-80
+Ruutitehtaantie (Rak 275)|130|41330::80-80
+Ruutitehtaantie (Rak 276)|130|41330::80-80
+Ruutitehtaantie (Rak 277)|130|41330::80-80
+Ruutitehtaantie (Rak 278)|130|41330::80-80
+Ruutitehtaantie (Rak 279)|130|41330::80-80
+Ruutitehtaantie (Rak 28)|130|41330::80-80
+Ruutitehtaantie (Rak 280)|130|41330::80-80
+Ruutitehtaantie (Rak 281)|130|41330::80-80
+Ruutitehtaantie (Rak 289)|130|41330::80-80
+Ruutitehtaantie (Rak 29)|130|41330::80-80
+Ruutitehtaantie (Rak 290)|130|41330::80-80
+Ruutitehtaantie (Rak 291)|130|41330::80-80
+Ruutitehtaantie (Rak 292)|130|41330::80-80
+Ruutitehtaantie (Rak 293)|130|41330::80-80
+Ruutitehtaantie (Rak 294)|130|41330::80-80
+Ruutitehtaantie (Rak 295)|130|41330::80-80
+Ruutitehtaantie (Rak 296)|130|41330::80-80
+Ruutitehtaantie (Rak 297)|130|41330::80-80
+Ruutitehtaantie (Rak 297.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 298)|130|41330::80-80
+Ruutitehtaantie (Rak 298.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 299)|130|41330::80-80
+Ruutitehtaantie (Rak 299.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 299.3/C)|130|41330::80-80
+Ruutitehtaantie (Rak 3.3/C)|130|41330::80-80
+Ruutitehtaantie (Rak 3.4/D)|130|41330::80-80
+Ruutitehtaantie (Rak 30)|130|41330::80-80
+Ruutitehtaantie (Rak 300)|130|41330::80-80
+Ruutitehtaantie (Rak 301)|130|41330::80-80
+Ruutitehtaantie (Rak 302)|130|41330::80-80
+Ruutitehtaantie (Rak 303)|130|41330::80-80
+Ruutitehtaantie (Rak 304)|130|41330::80-80
+Ruutitehtaantie (Rak 305)|130|41330::80-80
+Ruutitehtaantie (Rak 306)|130|41330::80-80
+Ruutitehtaantie (Rak 307)|130|41330::80-80
+Ruutitehtaantie (Rak 308)|130|41330::80-80
+Ruutitehtaantie (Rak 309)|130|41330::80-80
+Ruutitehtaantie (Rak 31)|130|41330::80-80
+Ruutitehtaantie (Rak 310)|130|41330::80-80
+Ruutitehtaantie (Rak 312.3/B)|130|41330::80-80
+Ruutitehtaantie (Rak 313)|130|41330::80-80
+Ruutitehtaantie (Rak 313.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 313.3/C)|130|41330::80-80
+Ruutitehtaantie (Rak 314)|130|41330::80-80
+Ruutitehtaantie (Rak 315)|130|41330::80-80
+Ruutitehtaantie (Rak 316)|130|41330::80-80
+Ruutitehtaantie (Rak 317)|130|41330::80-80
+Ruutitehtaantie (Rak 317.1/A)|130|41330::80-80
+Ruutitehtaantie (Rak 317.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 317.3/C)|130|41330::80-80
+Ruutitehtaantie (Rak 317.4/D)|130|41330::80-80
+Ruutitehtaantie (Rak 318)|130|41330::80-80
+Ruutitehtaantie (Rak 319)|130|41330::80-80
+Ruutitehtaantie (Rak 319.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 320.1/A)|130|41330::80-80
+Ruutitehtaantie (Rak 320.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 321)|130|41330::80-80
+Ruutitehtaantie (Rak 322)|130|41330::80-80
+Ruutitehtaantie (Rak 323)|130|41330::80-80
+Ruutitehtaantie (Rak 324)|130|41330::80-80
+Ruutitehtaantie (Rak 325)|130|41330::80-80
+Ruutitehtaantie (Rak 326)|130|41330::80-80
+Ruutitehtaantie (Rak 327)|130|41330::80-80
+Ruutitehtaantie (Rak 328)|130|41330::80-80
+Ruutitehtaantie (Rak 329)|130|41330::80-80
+Ruutitehtaantie (Rak 330)|130|41330::80-80
+Ruutitehtaantie (Rak 330.1/A)|130|41330::80-80
+Ruutitehtaantie (Rak 330.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 331)|130|41330::80-80
+Ruutitehtaantie (Rak 332)|130|41330::80-80
+Ruutitehtaantie (Rak 335)|130|41330::80-80
+Ruutitehtaantie (Rak 34)|130|41330::80-80
+Ruutitehtaantie (Rak 340)|130|41330::80-80
+Ruutitehtaantie (Rak 350)|130|41330::80-80
+Ruutitehtaantie (Rak 355)|130|41330::80-80
+Ruutitehtaantie (Rak 355.1/A)|130|41330::80-80
+Ruutitehtaantie (Rak 356)|130|41330::80-80
+Ruutitehtaantie (Rak 356.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 358)|130|41330::80-80
+Ruutitehtaantie (Rak 36)|130|41330::80-80
+Ruutitehtaantie (Rak 360)|130|41330::80-80
+Ruutitehtaantie (Rak 361)|130|41330::80-80
+Ruutitehtaantie (Rak 362)|130|41330::80-80
+Ruutitehtaantie (Rak 364)|130|41330::80-80
+Ruutitehtaantie (Rak 365)|130|41330::80-80
+Ruutitehtaantie (Rak 367)|130|41330::80-80
+Ruutitehtaantie (Rak 368)|130|41330::80-80
+Ruutitehtaantie (Rak 369)|130|41330::80-80
+Ruutitehtaantie (Rak 37)|130|41330::80-80
+Ruutitehtaantie (Rak 372)|130|41330::80-80
+Ruutitehtaantie (Rak 375)|130|41330::80-80
+Ruutitehtaantie (Rak 376)|130|41330::80-80
+Ruutitehtaantie (Rak 379)|130|41330::80-80
+Ruutitehtaantie (Rak 380)|130|41330::80-80
+Ruutitehtaantie (Rak 381)|130|41330::80-80
+Ruutitehtaantie (Rak 382)|130|41330::80-80
+Ruutitehtaantie (Rak 384)|130|41330::80-80
+Ruutitehtaantie (Rak 385)|130|41330::80-80
+Ruutitehtaantie (Rak 386)|130|41330::80-80
+Ruutitehtaantie (Rak 387)|130|41330::80-80
+Ruutitehtaantie (Rak 388)|130|41330::80-80
+Ruutitehtaantie (Rak 389)|130|41330::80-80
+Ruutitehtaantie (Rak 39)|130|41330::80-80
+Ruutitehtaantie (Rak 391)|130|41330::80-80
+Ruutitehtaantie (Rak 392)|130|41330::80-80
+Ruutitehtaantie (Rak 393)|130|41330::80-80
+Ruutitehtaantie (Rak 395)|130|41330::80-80
+Ruutitehtaantie (Rak 396.1/A)|130|41330::80-80
+Ruutitehtaantie (Rak 397)|130|41330::80-80
+Ruutitehtaantie (Rak 398)|130|41330::80-80
+Ruutitehtaantie (Rak 399)|130|41330::80-80
+Ruutitehtaantie (Rak 4)|130|41330::80-80
+Ruutitehtaantie (Rak 40)|130|41330::80-80
+Ruutitehtaantie (Rak 400)|130|41330::80-80
+Ruutitehtaantie (Rak 41)|130|41330::80-80
+Ruutitehtaantie (Rak 42)|130|41330::80-80
+Ruutitehtaantie (Rak 43)|130|41330::80-80
+Ruutitehtaantie (Rak 44)|130|41330::80-80
+Ruutitehtaantie (Rak 45)|130|41330::80-80
+Ruutitehtaantie (Rak 46)|130|41330::80-80
+Ruutitehtaantie (Rak 47)|130|41330::80-80
+Ruutitehtaantie (Rak 47.1/A)|130|41330::80-80
+Ruutitehtaantie (Rak 48)|130|41330::80-80
+Ruutitehtaantie (Rak 49)|130|41330::80-80
+Ruutitehtaantie (Rak 5)|130|41330::80-80
+Ruutitehtaantie (Rak 54)|130|41330::80-80
+Ruutitehtaantie (Rak 55)|130|41340::80-80
+Ruutitehtaantie (Rak 56)|130|41330::80-80
+Ruutitehtaantie (Rak 57)|130|41330::80-80
+Ruutitehtaantie (Rak 58)|130|41330::80-80
+Ruutitehtaantie (Rak 58.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 6)|130|41330::80-80
+Ruutitehtaantie (Rak 60)|130|41330::80-80
+Ruutitehtaantie (Rak 61)|130|41330::80-80
+Ruutitehtaantie (Rak 62)|130|41330::80-80
+Ruutitehtaantie (Rak 63)|130|41330::80-80
+Ruutitehtaantie (Rak 64)|130|41330::80-80
+Ruutitehtaantie (Rak 65)|130|41330::80-80
+Ruutitehtaantie (Rak 65.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 66)|130|41330::80-80
+Ruutitehtaantie (Rak 67)|130|41330::80-80
+Ruutitehtaantie (Rak 68)|130|41330::80-80
+Ruutitehtaantie (Rak 69)|130|41330::80-80
+Ruutitehtaantie (Rak 69.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 7)|130|41330::80-80
+Ruutitehtaantie (Rak 70)|130|41330::80-80
+Ruutitehtaantie (Rak 72)|130|41330::80-80
+Ruutitehtaantie (Rak 74)|130|41330::80-80
+Ruutitehtaantie (Rak 75)|130|41330::80-80
+Ruutitehtaantie (Rak 76)|130|41330::80-80
+Ruutitehtaantie (Rak 77)|130|41330::80-80
+Ruutitehtaantie (Rak 78)|130|41330::80-80
+Ruutitehtaantie (Rak 79)|130|41330::80-80
+Ruutitehtaantie (Rak 81)|130|41330::80-80
+Ruutitehtaantie (Rak 82.1/A)|130|41330::80-80
+Ruutitehtaantie (Rak 82.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 84.1/A)|130|41330::80-80
+Ruutitehtaantie (Rak 84.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 85)|130|41330::80-80
+Ruutitehtaantie (Rak 85.2/B)|130|41330::80-80
+Ruutitehtaantie (Rak 85.3/C)|130|41330::80-80
+Ruutitehtaantie (Rak 85.4/D)|130|41330::80-80
+Ruutitehtaantie (Rak 85.5/E)|130|41330::80-80
+Ruutitehtaantie (Rak 88)|130|41330::80-80
+Ruutitehtaantie (Rak 89)|130|41330::80-80
+Ruutitehtaantie (Rak 90)|130|41330::80-80
+Ruutitehtaantie (Rak 91)|130|41330::80-80
+Ruutitehtaantie (Rak 93)|130|41330::80-80
+Ruutitehtaantie (Rak 94)|130|41330::80-80
+Ruutitehtaantie (Rak 96)|130|41330::80-80
+Ruutitehtaantie (Rak 98)|130|41330::80-80
+Ruutitehtaantie (Rak. 370)|130|41330::80-80
+Ruutitehtaantie (Rak1)|130|41330::80-80
+Ruutitehtaantie (Rak8)|130|41330::80-80
+Ruutitehtaantie(Rak 357.2/B)|130|41330::80-80
+Ruutitehtaantie(Rak 359)|130|41330::80-80
+Ruutitehtaantie(Rak 363)|130|41330::80-80
+Ruutitehtaantie(Rak 366)|130|41330::80-80
+Ruutitehtaantie(Rak 4.2/B)|130|41330::80-80
+Ruutitehtaantie(Rak 83)|130|41330::80-80
+Ruutitehtaantie(Rak 86)|130|41330::80-80
+Ruutitehtaantie(Rak 99)|130|41330::80-80
+Ruutitie|295|03100:1-17:2-18
+Ruutitynnyrinkuja|295|03100:1-1:
+Ruutitynnyrintie|295|03100:1-7:4-6
+Ruutivuorentie|170|37120::78-78
+Ruutlahdentie|62|41880:11-53:66-66
+Ruutlammenkatu|122|15320::58-58
+Ruutniemenkatu|128|53850:1-21:2-40
+Ruutonkatu|122|15680:1-5:4-8
+Ruutonkuja|234|25360:1-3:2-2
+Ruutontie|152|21250:1-17:2-10
+Ruutontie|175|16320:1-3:2-6
+Ruutontie|234|25360:1-9:6-8
+Ruutosuonpolku|173|05100:1-9:2-10
+Ruuttikatu|101|95900:1-3:4-6
+Ruuttilankatu|186|39700:1-1:2-4
+Ruuttilantie|61|51760:121-181:42-180
+Ruuttilantie|166|52740::12-54
+Ruuttilantie|242|85320:143-143:146-174,85340:17-181:12-180,85430::4-96
+Ruuttulantie|19|85710:3-41:24-52
+Ruuttulantie|57|79600:45-145:46-140,79660:149-149:
+Ruuttulantie|307|44400:201-331:,44440:25-319:154-154
+Ruutukatu|225|11130:1-7:2-8
+Ruutulipunkuja|288|01700:3-3:
+Ruutuniementie|32|79700:9-9:,79860:9-27:
+Ruutuniementie|34|52550:43-45:
+Ruutunkangas|180|83500::
+Ruutuntie|180|83500:1-15:12-16
+Ruutuperhosenkatu|199|28220:1-3:2-8
+Ruututie|120|86710:1-9:2-14
+Ruututie|179|90650:1-13:2-14
+Ruuvaoja|240|98830::,99830::
+Ruuvaoja Var|240|98830::
+Ruuvastinkuja|256|58700:15-15:8-14
+Ruuvastintie|256|58700::50-150
+Ruuvikatu|106|48770:1-7:4-12
+Ruuvikkolahdentie|239|58200::44-44,58420::34-50
+Ruuvikuja|288|01650:1-17:2-12
+Ruuvipolku|288|01650:1-3:
+Ruuvisentie|218|58900::126-126
+Ruuvitie|288|01650:1-5:2-8
+Ruvaslahdentie|197|83700:11-199:6-190,83835:97-199:84-190,83855::182-188
+Ruvaslahti|197|83835::
+Ruvasniementie|197|83835:11-15:2-2
+rukmakaregränden|286|65320:9-9:

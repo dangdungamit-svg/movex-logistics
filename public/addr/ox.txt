@@ -1,0 +1,61 @@
+Oxbacka|274|20250:3-3:2-2
+Oxbackavägen|248|01120:13-33:8-34
+Oxbergsvägen|15|22310:1-9:20-20
+Oxbergsvägen|288|01260:3-15:2-8
+Oxbådan|160|65970::6-6
+Oxdrivarestigen|274|20210:1-5:
+Oxelgränd|150|22100:1-5:2-8
+Oxelstigen|56|22140:25-29:
+Oxeludden|150|22100:23-23:
+Oxelvikintie|216|10570:115-141:70-140
+Oxelviksvägen|216|10570:115-141:70-140
+Oxens väg|33|00740:1-13:2-12
+Oxfotgränden|11|02330:1-1:2-10
+Oxfotinkuja|11|02330:1-1:2-10
+Oxfotintie|11|02330:1-5:4-8
+Oxfotvägen|11|02330:1-5:4-8
+Oxhagavägen|50|10210::6-38
+Oxhagen|184|21600:57-79:48-50
+Oxhagsgränden|288|01730:1-9:2-14
+Oxhagsvägen|216|10520:1-1:2-2
+Oxhalsintie|50|10160:29-195:4-220
+Oxhalsvägen|50|10160:29-195:4-220
+Oxhamnsgatan|194|68600::30-30,68620:11-35:6-38
+Oxholmarna|50|10270::
+Oxholmen|184|21600::
+Oxholmen|248|01120::4-48
+Oxkangar|301|66710:623-623:524-524,66730::,66800::
+Oxkangar Kuljun|301|66730::
+Oxkangar Vanktlakt|301|66710::
+Oxkangarkuljun|301|66730::
+Oxkangarkuljviken|301|66710::
+Oxkistan|187|68530::4-10
+Oxklobbarna|88|25900::
+Oxkärrintie|88|25700:15-15:66-104
+Oxkärrsvägen|88|25700:15-15:66-104
+Oxlänken|288|01730:3-13:2-2
+Oxmossvägen|132|22610:41-41:48-66
+Oxnäs Torrholmen|201|07370::2-2
+Oxnäs Ånholmen|201|07370::2-2
+Oxnäsin Torrholmen|201|07370::2-2
+Oxnäsin Ånholmen|201|07370::2-2
+Oxnäsvägen|18|22340:57-57:48-70
+Oxnäsvägen|201|07370:21-297:20-296
+Oxskostigen|274|20210:1-9:4-8
+Oxspannsgränden|33|00750:3-9:2-6
+Oxspannsvägen|33|00750:1-31:2-30
+Oxsundintie|184|21650::50-124
+Oxsundsvägen|184|21650::50-124
+Oxträsk|50|10270:1-1:
+Oxuddenintie|26|10900:3-65:54-54
+Oxuddsvägen|26|10900:3-65:54-54
+Oxvagnsgränden|288|01200:1-27:2-8
+Oxvikintie|88|25960:53-53:16-64
+Oxviksgränden|33|00850:1-13:2-16
+Oxviksvägen|88|25960:53-53:16-64
+Oxvägen|33|00890::4-34
+Oxåkersgränden|274|20900:1-7:2-6
+Oxöga|187|68530:11-11:
+Oxönsaari|273|95470::
+Oxöntie|273|95470:31-195:20-196
+Oxörsvägen|160|65800:3-21:

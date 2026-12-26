@@ -1,0 +1,71 @@
+Agantie|225|11120:1-3:2-2
+Agatgränden|288|01700::2-2
+Aggnisundintie|100|68550::174-200
+Aggnisundsvägen|100|68550::174-200
+Agneksenkuja|201|06650:3-3:4-4
+Agneksentie|80|61800:1-31:4-30
+Agnes Sjöbergin katu|33|00790:1-1:2-2
+Agnes Sjöbergs gata|33|00790:1-1:2-2
+Agnesbäckvägen|301|66820:71-71:
+Agnesgränden|160|65610:1-1:2-2
+Agnesgränden|201|06650:3-3:4-4
+Agnesinkuja|152|21250:7-11:4-14
+Agnesinkuja|160|65610:1-1:2-2
+Agnesintie|160|65610:1-25:4-8
+Agnesvägen|288|01420:3-3:2-4
+Agnesvägen|160|65610:1-25:4-8
+Agnetagränden|33|00810::4-4
+Agnetankuja|33|00810::4-4
+Agnfiskvägen|288|01490:5-5:14-16
+Agnisbäckvägen|301|66680:235-259:,66820:71-75:126-160
+Agnisbäkintie|301|66820:71-75:126-160
+Agnstigen|288|01370::2-2
+Agricolagatan|33|00500:1-1:,00530:5-15:2-10
+Agricolagatan|140|08100:5-5:2-6
+Agricolagatan|274|20500:1-5:2-6
+Agricolagränden|33|00500:1-9:,00530::2-10
+Agricolanaukio|33|00500:1-1:
+Agricolankatu|33|00500:1-1:,00530:5-15:2-10
+Agricolankatu|140|08100:5-5:2-6
+Agricolankatu|274|20500:1-5:2-6
+Agricolankuja|33|00500:1-9:,00530::2-10
+Agricolantie|143|07930:3-129:4-120
+Agricolaplatsen|33|00500:1-1:
+Agricolavägen|143|07930:3-129:4-120
+Agritie|126|73100::
+Agronomgatan|33|00790:1-7:2-26
+Agronominkatu|33|00790:1-7:2-26
+Agronominkuja|266|33820:1-11:
+Agronominraitti|33|00790:1-29:2-28
+Agronomintie|39|05820:1-17:2-10
+Agronomstråket|33|00790:1-29:2-28
+Agustankuja|276|04310:1-5:2-4
+Agö|194|68600:13-13:
+Äggrund|174|64210::,64510::
+Äggrunds norra|174|64510:7-39:
+Äggrunds södra|174|64510:7-45:534-534
+Äggrundsvägen|174|64510:397-441:210-538
+Äggskalet|160|66540::
+Äggskäret|283|66950::
+Äggörarna|143|07780::10-10
+Ägirsholmen|283|66900::
+Ägovägen|100|67600:1-3:2-4,67700::4-4
+Ägovägen|208|49220:1-1:8-16
+Ägovägen|201|07110::2-26
+Ågatan|143|07900:1-7:2-8
+Ågatan|201|06100:1-69:2-36
+Ågatan|274|20500::8-12
+Åggelby station|33|00650::
+Åggelby torg|33|00640:1-5:2-4
+Åggelbyvägen|33|00600:1-29:2-18,00640::30-32
+Ågreninmäki|241|61100:25-73:2-64
+Ågrensbrinken|288|01600::4-4
+Ågrensgränden|288|01600::4-4
+Ågrenvägen|174|66295::14-28
+Ågränd|33|00780:3-7:2-12
+Ågränd|56|22120:25-43:14-14
+Ågränd|187|68820:3-7:2-2
+Ågränden|108|64300:5-5:12-12
+Ågränden|249|02580:1-3:
+Ågärdintie|283|66910:5-77:26-70
+Ågärdsvägen|283|66910:5-77:26-70

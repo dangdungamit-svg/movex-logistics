@@ -1,0 +1,1750 @@
+ROJOLANTIE|66|21500:35-73:38-50
+ROKKAPOHJANTIE|102|44370:215-215:
+ROVANIEMENTIE|87|95315::1546-1546
+ROVISUVANTO|281|99950::
+Roantie|273|95410:3-25:2-18
+Roavvesavu|281|99950::
+Robert Hermansonin tie|33|00320:1-7:2-10
+Robert Hermansons väg|33|00320:1-7:2-10
+Robert Huberin tie|288|01510:3-7:2-16
+Robert Hubers väg|288|01510:3-7:2-16
+Robertsgatan|79|64260:1-85:54-82
+Robertsvik|132|22610::26-26
+Robertsvägen|235|22320:1-15:20-20
+Robintie|234|25130::10-30
+Rockabacken|288|01480:1-9:4-10
+Rockabrinken|288|01480:1-15:2-16
+Rockagränden|288|01480:7-7:
+Rockavägen|288|01480:1-15:2-12
+Rockelholm|184|21650::,21660::
+Rockskäret|174|64260::
+Roclankuja|65|04440:1-1:
+Rodasvägen|160|65520:31-67:
+Roddargränden|33|00570:1-5:2-2
+Roddarvägen|201|06150:1-7:2-6
+Roddgränden|33|00980:1-7:2-10
+Roddstadion|33|00260::
+Rodengårdsgränden|94|02420::14-14
+Rodenkiri|160|66540::156-186
+Rodergatan|274|20200:1-1:
+Rodergränd|187|68600:5-11:2-12
+Rodergränden|11|02320:1-1:2-4
+Rodergränden|248|01150:1-17:2-18
+Rodervägen|33|00870:1-5:2-8
+Rodervägen|201|06150:1-1:2-4
+Rodnadsstigen|140|08500:33-33:4-54
+Roeringintie|199|28240:7-13:
+Rogerinrinne|166|52700::8-14
+Rohdainen|212|23950::
+Rohdaistentie|220|27230:25-53:2-50
+Rohdinkuja|33|00950:1-5:2-10
+Rohdinkuja|128|54110:1-5:2-4
+Rohdinkuja|201|06450:1-9:2-8
+Rohdinkuja|266|33100::2-2
+Rohdintie|66|20660:1-17:18-26
+Rohdintie|108|64480:9-211:20-184,64490:9-9:
+Rohdintie|307|44150:1-15:2-14
+Rohijärvenkuja|124|23800:39-39:26-50
+Rohijärventie|284|23600:21-209:10-204
+Rohkatie|33|00660:1-19:2-20
+Rohkatie|41|16900:1-5:2-12
+Rohkatie|199|28360:31-31:,28600:1-33:2-22,28610::18-18,28660::14-14
+Rohkeantie|199|28220:7-15:6-12
+Rohkolantie|185|59310::6-22
+Rohmoivanpahta|233|98900:11-13:10-12
+Roholantie|213|36600:85-177:96-180
+Roholanvuorentie|213|36600:31-49:
+Roholmintie|94|02420:43-107:90-118
+Roholmsvägen|94|02420:43-107:90-118
+Rohtmäenkuja|264|23310::2-2
+Rohtokalliontie|107|45160::2-2
+Rohtokuja|126|73100:3-3:6-6
+Rohtokuja|178|86300:1-15:8-8
+Rohtokuja|196|33960::6-6
+Rohtokuja|217|21200:9-15:4-4,21220:3-17:6-14
+Rohtolankuja|12|27510:1-5:
+Rohtopolku|217|21200:3-3:2-4,21220:1-1:6-6
+Rohtotie|95|82500::2-2
+Rohtotie|251|63800:3-19:2-2
+Rohulantie|191|41900:7-133:16-136
+Roihankatu|223|56800:1-23:4-22
+Roihankuja|81|62200:3-15:4-16
+Roihankyläntie|223|56710:57-85:52-202
+Roihanraitti|186|39700::4-4
+Roihantie|61|51900:5-53:10-10
+Roihantie|130|41400::218-224
+Roihupalonkuja|199|28220::2-12
+Roihutie|39|05440:3-5:2-6
+Roihutie|199|28220:1-15:2-10
+Roihutie|230|21310:1-9:2-8
+Roihuvuorentie|33|00820:1-37:2-42,00880::48-48
+Roikankuja|113|71360::16-42
+Roikanniemen Kytösensaari|113|71310::84-84,71360::56-84
+Roikanniementie|113|71310::382-1120,71360:91-1179:22-1180
+Roikanpurontie|1|62900:45-145:86-136
+Roikantie|81|62200:63-265:
+Roikanveden Jumppasaari|113|71310:1-1:
+Roikanveden Lipposaari|113|71310:1-1:
+Roikanveden Lyytikkä|113|71310:1-1:
+Roikanveden Teeriluoto|113|71360:1-1:
+Roikanveden Tytönsaari|113|71360:1-1:
+Roikanveden Vehka|113|71310::72-72
+Roikkakorventie|186|39620:21-77:
+Roikkalagränden|286|66510:1-1:
+Roikkalankuja|286|66510:1-3:2-2
+Roikkapolku|227|96460:1-5:2-6
+Roikolankoskentie|232|43100:1-9:2-8
+Roikolantie|19|85800:1-23:4-20
+Roikolantie|100|68230:11-39:12-38
+Roikolantie|232|43100:1-13:20-118
+Roikontie|69|68100:3-3:2-6
+Roikontie|231|82300:67-67:130-130,82335::172-172
+Roimaanniemi|159|99300::8-8
+Roimaantie|159|99300:1-11:4-14
+Roimalankuja|3|63300:3-3:
+Roimalanpolku|55|31600:3-3:2-4
+Roimalantie|3|63300:1-7:2-6
+Roimalantie|55|31600:1-11:2-12
+Roimankuja|269|64700:5-5:2-8
+Roin Puh Piiri|240|99640::
+Roin Puh Piiri|281|99950::,99980::
+Roin Telepiiri|281|99980::
+Roineenkatu|287|37600:13-43:8-24
+Roineenpohjantie|70|36200::78-78
+Roineenranta|70|36570:35-37:10-36
+Roineentie|33|00510:1-11:
+Roineentöyrynkuja|41|14700:3-5:4-4
+Roinela|193|72710::
+Roinetie|41|14690:1-1:2-2
+Roinevägen|33|00510:1-11:
+Roinilankaari|164|04500:5-11:6-8
+Roinilankuja|89|90440:3-11:2-10
+Roinilankuja|157|91410:79-79:84-84
+Roinilanmäki|222|73900::
+Roinilanpolku|175|16300:1-7:2-6
+Roinilantie|59|83900:75-115:36-36
+Roinilantie|89|90440:1-11:2-10
+Roinilantie|113|70870:3-163:12-222
+Roinilantie|130|41340:1-15:12-14
+Roinilantie|164|04500:1-65:42-50
+Roinilantie|254|88600:5-7:2-6
+Roinilantie|258|89920::18-18
+Roinilantie|280|91600:33-33:6-38
+Roininkankaantie|203|93250::
+Roinisenlahdentie|193|72840:967-1061:1042-1062
+Roinisenpolku|214|21890::6-6,32500:17-21:6-28
+Roinisentie|170|37200:65-65:
+Roinmäentie|61|51890::88-166
+Roionniementie|207|52200::30-30,52230:61-61:12-12
+Roipakanlahdentie|266|34260:53-53:2-56
+Roipakantie|197|83825:13-25:6-24
+Roipantie|304|33480:1-9:4-8
+Roisionkalliontie|306|63770::104-112
+Roisionpolku|306|63770::18-24
+Roiskolanniementie|131|54710:11-47:50-50
+Roiskolantie|128|54100:7-77:6-56
+Roiskonraitti|156|52340:3-117:
+Roiskontie|124|23800:1-23:184-408
+Roiskontie|156|52300:3-117:228-228
+Roiskontie|287|37600:3-3:2-10
+Roisma skogsväg|283|62310::32-32,66850::60-60
+Roismalankatu|236|38200:1-27:2-24
+Roisman metsätie|283|62310::32-32,66850::60-60
+Roisontie|128|54100::318-434,55100::88-168
+Roitikontie|28|19540:29-35:
+Roitmäentie|234|25610:9-183:12-166
+Roitonlammentie|156|51720::4-14
+Roitontie|40|39360::18-54
+Roitontie|156|51520:7-57:2-56,51540:15-15:
+Roittolantie|254|88600::2-10
+Roittonpolku|107|52920:21-41:
+Roittoviikintie|208|49270::66-152
+Roittoviksvägen|208|49270::66-152
+Roivaalantie|253|74300:25-51:
+Roivaanpolku|47|82900:3-23:6-22
+Roivainen|250|99690::
+Roivalantie|54|82850::4-14
+Roivas|103|81120::,81160::
+Roivas Pj|103|81120::
+Rojola|20|86600::
+Rojola|203|93270::
+Rojolantie|66|21500:5-103:48-118
+Rojolantie|203|93270::54-624,93277::1172-1214
+Rojolantie|274|20380:15-71:12-86
+Rojolavägen|274|20380:15-71:12-86
+Rojottilammentie|227|97540:5-25:
+Rojula|233|98660::
+Rojula Ruuhenlatvat|233|98660::
+Rokainen|290|23200::
+Rokaistentie|290|23200::,23210:111-111:6-32
+Rokalankuja|1|62710:79-79:6-32
+Rokalintie|184|21660::10-10
+Rokalvägen|184|21660::10-10
+Rokamovaaran Lammit|233|98600::
+Rokanlahdentie|253|74490::18-54
+Rokanniementie|256|58720:25-267:222-222
+Rokanranta|23|49400:7-9:6-6
+Rokanrinne|156|50150:5-11:6-20
+Rokansaari|207|52200::
+Rokansalo|207|52200:1891-1891:
+Rokansalo Hansasensaari|207|52200::
+Rokansalo Hietniemi|207|52200::
+Rokansalo Kiviniementie|207|52200::
+Rokansalo Lietsalmi|207|52200::
+Rokansalo Rokansaari|207|52200::
+Rokansalo Selkäsaaret|207|52200::
+Rokansalo Selkäsaari|207|52200::
+Rokansalontie|207|52200:213-1891:12-1892
+Rokantie|29|13700:1-5:2-10,13720::10-10
+Rokantie|131|54710::54-158,54720:7-7:
+Rokantie|236|38140:7-267:70-70,38200:247-247:
+Rokinkatu|220|26100:3-13:2-14
+Rokintie|220|26200:31-247:30-260
+Rokintie|246|71800::10-14
+Rokkakankaantie|130|41340:15-15:18-18,41350:1-27:10-18
+Rokkakatu|48|55100:1-11:2-12
+Rokkakoskentie|40|39100:187-371:128-392,39130:67-139:36-110
+Rokkakuja|130|41350:1-5:6-6
+Rokkala|156|50100::
+Rokkala|221|77930::
+Rokkala|291|72300::
+Rokkalahdentie|229|34870:5-57:
+Rokkalantie|66|21500:1-25:2-24
+Rokkalantie|95|82580:9-63:2-64
+Rokkalantie|241|60550::4-36
+Rokkamäenkuja|130|41350:5-7:4-14
+Rokkamäentie|130|41340::14-20,41350:1-1:2-20
+Rokkamäentie|238|54800::50-50
+Rokkamäentie|239|58390::26-348
+Rokkamäentie|282|41240:161-161:10-130
+Rokkaniementie|166|52920:23-79:40-66
+Rokkaniemi|139|83100:13-15:2-12
+Rokkapohjantie|102|44300:441-463:,44370:51-465:40-370
+Rokkapohjantie|307|44370:311-447:586-586,44400:447-447:,44460::
+Rokkapohjantie 311 Salonpää|307|44370::
+Rokkapolku|139|80400:1-3:2-4
+Rokkapolku|232|43100:5-5:134-146
+Rokkarannantie|179|91300:9-77:10-38
+Rokkasaari|229|35750::
+Rokkasenlahdentie|34|52550:13-49:48-48
+Rokkasuontie|130|41350:51-51:50-124
+Rokki|220|26200::
+Rokkilanpiha|53|14200:1-7:2-8
+Rokkolanniementie|136|81810::12-26
+Rokosinantie|304|33450:1-3:2-4
+Rokovantie|117|93830::2-4
+Rokua|157|91660::
+Rokua|285|92810::
+Rokuanhovintie|280|91670:43-57:2-52
+Rokuanjärventie|285|91780:151-151:,92810:111-555:48-48
+Rokuanjärvi|285|91780::,92810::
+Rokuanrivintie|280|91670:3-49:24-52
+Rokuantie|113|71330:43-43:68-68
+Rokuantie|126|73100:175-251:88-174,73230:519-699:14-640
+Rokuantie|157|91500::330-342,91670::330-362
+Rokuantie|285|91790::212-212,92810::96-96
+Rokuantie|280|91660:59-59:40-40,91670:729-729:422-422
+Rokula|294|74250::
+Rokulinmäentie|20|86600:17-17:8-8
+Rokulintie|28|19600:3-13:
+Rolfinkuja|273|95450:1-3:
+Rolinintie|143|07720:63-63:66-66
+Rolinsvägen|143|07720:63-63:66-66
+Rollikankatu|266|33900:3-3:2-2
+Romakkajärventie|189|95790:3-31:18-18,97250:15-15:
+Romanianraitti|113|70820:3-7:6-8
+Romantie|44|47490:9-45:2-18
+Romarintie|283|66900:63-91:92-92,66950:63-91:30-92
+Romarvägen|283|66900:63-91:92-92,66950:63-91:30-92
+Rombyntie|216|10520:21-59:6-34
+Rombyvägen|216|10520:21-59:6-34
+Romeikontie|113|73360:9-135:2-26
+Romekalliontie|69|85100::28-28
+Romekievarintie|203|93277:3-3:,93280:1-3:2-6
+Romekuja|203|93280:1-1:2-2
+Romens bygata|11|02210:9-9:2-2
+Romensvägen|11|02210:1-7:4-18
+Romeojantie|203|93280:11-11:
+Romesuvanto|203|93277::
+Rometie|203|93280:1-1:2-14
+Romgatan|33|00560:5-5:6-10
+Romgränden|33|00560:1-5:2-2
+Romholmen|201|06200::16-16
+Romikintie|47|82900:1-5:
+Rominloukontie|269|61840:45-261:114-226
+Romintie|283|66950:89-89:74-92
+Romiontie|140|25420::30-30
+Rommakkokatu|179|90120:5-37:4-30
+Rommakontie|110|88900:113-341:190-356
+Rommakontie|254|88620:17-33:36-36
+Rommankuja|227|97110:9-9:8-56
+Rommanpolku|227|97110:23-33:22-42
+Rommantie|227|97110:7-87:10-64,97140::56-56
+Rommeekonraitti|113|73300::12-12,73320::10-84
+Rommeikkonmäentie|126|73100:13-13:
+Rommeikonmäentie|126|73100:3-31:4-20
+Rommelin Kenttä|227|96400::
+Rommelinmäentie|46|61310:133-223:,61330:17-255:6-220
+Rommikalliontie|239|58300::50-90
+Rommilantie|130|41340::46-46,41370::32-308
+Romminkuja|106|48600:3-17:8-8
+Romminokka|215|92210:21-21:20-20,92220::20-20
+Rommontie|304|33400:7-7:8-26
+Romo|103|81100::
+Romo Hauniementie|181|17500::
+Romojärventie|49|99800::48-72
+Romojärvi|49|99800:43-111:32-150
+Romokalliontie|228|55800:9-41:
+Romolantie|95|82500:11-39:6-12
+Romonhovintie|71|51430:23-29:12-12
+Romoniementie|49|99800:721-721:
+Romontie|103|81100:5-67:6-56,81220:61-123:60-130
+Romontie|181|17500:11-587:20-608
+Romovaarantie|49|99800:177-177:96-296
+Rompaanvuomantie|302|95690::90-90
+Rompaksentie|299|34710:111-117:84-158
+Rompiksenpolku|88|25830::70-70
+Rompintie|106|48310:21-197:42-182
+Rompisstigen|88|25830::70-70
+Rompolitie|274|20730:55-55:
+Romponpolku|184|21600:13-23:4-26
+Rompontie|184|21600:17-183:98-196
+Rompoolitie|140|09430:3-39:10-10
+Rompostigen|184|21600:13-23:4-26
+Rompotinkuja|107|46810::4-4
+Rompovägen|184|21600:17-183:98-196
+Romppaalantie|38|89540:3-5:4-4
+Romppaisenrasintie|226|88460:57-57:
+Romppaisentie|114|63120:25-67:
+Romppaisentie|157|91500:15-19:10-40
+Romppalantie|54|81200:389-691:,81260:21-699:50-850
+Romppalantie|103|81160:1-69:2-82
+Romppilammintie|304|34330:53-55:60-90
+Rompsunlahdentie|158|42600::16-42
+Rompunraitti|236|38280:5-5:8-34
+Rompuntie|107|46230:39-91:134-134
+Rompvikintie|184|21600:7-45:
+Rompviksvägen|184|21600:7-45:
+Romsarby|216|10300::
+Romsarby Bergkulla|216|10300::
+Romsarby Smeds|216|10300::
+Romsarbyntie|216|10300:99-499:190-562,10360:79-425:38-306
+Romsarbyvägen|216|10300:99-499:190-562,10360:79-425:38-306
+Romsentie|109|68410:25-35:2-2
+Romsevägen|109|68410:25-35:2-2
+Romsilantie|234|25130:745-765:760-836,25180:311-725:298-726,25190:1-255:48-272
+Romsinkuja|266|33180:1-7:4-4
+Romsinpolku|266|33180::6-6
+Romsintie|268|95300:3-7:4-8
+Romsinvaara|268|95300:3-51:38-50
+Romsiontie|287|37700:27-27:34-34
+Romsivaara|268|95300:51-51:
+Romukiventie|129|62190:49-49:10-42
+Romukorkee|229|34420::
+Romulahdentie|67|73670:109-109:
+Romulahdentie|156|52100:39-47:40-40
+Romulantie|60|35500::2-14
+Romulantie|64|42440:139-139:134-148
+Romulantie|113|71490:75-75:
+Romumäentie|61|51900:37-37:114-114
+Romunkärki|31|18600:29-37:2-38
+Romunokankuja|304|34300::20-46
+Romunokantie|304|34300:123-123:66-204
+Romunperäntie|215|92260::104-104
+Romuperäntie|215|92260:53-193:6-172
+Romussaari|31|18300::
+Romutie|199|28500::74-74
+Romuvaarantie|254|88640:1-11:2-2
+Romvägen|283|66950:89-89:74-92
+Ronaksentie|248|01180:5-59:2-6
+Ronantie|166|52980:303-363:376-376
+Ronasvägen|248|01180:5-59:2-6
+Rondellvägen|286|65230:1-33:2-28
+Rongankatu|266|33100:1-15:2-14
+Rongantie|305|32200:101-101:130-130
+Rongistontie|64|42330:7-59:108-108
+Rongonsalmi|207|58620::
+Rongontie|64|42300:3-3:2-74
+Rongontie|207|52200:113-115:14-120
+Roni|31|18300:105-315:6-254
+Ronijoentie|25|41540::32-32
+Ronikiven Saari|215|92100::
+Ronikontie|91|42800:13-13:42-170
+Ronilantie|272|41630::56-60,41660:41-41:60-60
+Roninkangas|206|89200:1-43:22-46
+Roninkankaantie|203|93250:27-65:70-70
+Roninkärjentie|70|36340:33-33:34-34
+Roninmaa|177|35300::2-10
+Roninmaankuja|70|36200:23-23:26-28,36340::22-24
+Roninmäentie|43|74100:37-37:,74590:59-161:
+Roninmäentie|62|40500:1-15:2-20
+Roninmäentie|130|41180:171-213:
+Roninniementie|110|88900:125-139:180-200
+Roninpurontie|113|73320:9-57:42-42
+Roninrinne|62|40500:1-5:2-4
+Ronintie|184|21750::2-20
+Ronintie|172|75500:9-33:,75930:9-21:26-26
+Ronintie|254|88600:11-13:22-22
+Ronintie|260|19320:41-83:28-62
+Ronintie|287|37600:9-63:26-26
+Ronka|36|32700::
+Ronkaalankuja|19|85800:3-3:4-6
+Ronkaalantie|172|75700:11-11:90-110
+Ronkaalantie|253|74380::56-458
+Ronkaantie|131|54710:49-205:4-202
+Ronkaisenniementie|117|93600:1-1:,93700:1-45:2-46,93800:29-29:
+Ronkaisenrannantie|117|93800:7-35:2-24
+Ronkaisentie|271|69300:1-9:2-12
+Ronkajärvi|49|99870::
+Ronkala|61|51940::
+Ronkalanmäentie|218|58940:115-115:138-254
+Ronkalantie|61|51940:37-153:66-66
+Ronkalantie|218|51940::100-122
+Ronkansuontie|36|32700:101-161:338-338
+Ronkansuontie|99|32700:63-63:2-28
+Ronkantie|40|38510::150-150,39290:27-27:88-110
+Ronkantie|99|32800:747-963:710-710,32830:1-493:2-584
+Ronkantie|279|31830::18-90
+Ronkasalo Lietsalmi|207|52200::
+Ronkasentie|239|57220:5-23:2-20
+Ronkavuorentie|91|42700:1-9:2-8
+Ronkelintie|172|75500:7-9:2-30
+Ronkiontie|133|37500:13-13:4-4
+Ronkka|36|32700::
+Ronko|262|54920:25-149:4-172
+Ronkolanmäentie|228|56210:187-589:368-612
+Ronkolantie|158|42600:71-71:
+Ronkon rantatie|191|41920:11-119:
+Ronkopakka|100|68320::14-14
+Ronkosaari|228|56310::
+Ronkosaari|262|54940:9-9:
+Ronkoteuksentie|277|91800:1-9:2-12
+Ronnalantie|46|60800:1-3:10-30
+Ronnilankuja|122|15680:3-3:4-6
+Ronnilantie|44|47400:5-21:16-26
+Ronninkuja|70|36200:1-7:2-2
+Ronninkuja|156|50600:3-9:2-2
+Ronninojantie|107|47150::44-100
+Ronnintie|41|16800:1095-1095:,16900:21-913:38-1110
+Ronnintie|53|14200::2-32
+Ronnintie|130|41325:41-53:14-66,41330:61-61:,41340::52-52
+Ronnintie Ronninsaari|130|41325::68-68
+Ronnuntie|41|14530:23-47:20-50
+Ronnuntie|107|47650:59-59:44-274
+Ronsilta|31|19210:1-69:8-12
+Ronstatti (Puula)|71|51200::30-30
+Ronsuntaipaleentie|62|40500:279-757:204-756,40640:181-181:
+Ronsuntaipaleentie|161|40500:773-859:776-858,40950:873-919:872-920
+Ronsuntie|161|40500:19-125:2-78,40950:25-215:14-186
+Ronsuntio|161|40950::
+Rontikontie|213|36930:5-5:12-22
+Rontinsaari|42|91100::
+Rontinvaarantie|117|93900:21-27:8-38
+Rontsan rautatie|59|83900:77-77:244-244
+Rontsantie|59|83900:713-915:210-952
+Rontti|42|91100::
+Rontti|117|93900::
+Rontti Htp|117|93900::
+Rontti-saari|42|91100::
+Ronttivaarantie|117|93900::26-26
+Ronttoo|243|29880:1-1:
+Ronturanta|77|43500::
+Ronvägen|184|21750::2-20
+Rooholmantie|199|29700:11-25:2-34
+Rookinkaari|106|48810:1-9:2-14
+Rookinkuja|106|48810::2-16
+Rookinreuna|106|48810:1-1:
+Rookinsalmi|177|35480:95-129:76-76
+Roolipolku|179|90810:1-5:2-10
+Roomankatu|33|00560:5-5:6-10
+Roomankuja|33|00560:1-5:2-2
+Roomarintie|280|91600:11-11:2-14
+Roominkorpi|91|42700:103-103:
+Roominnotkontie|299|42870::28-202
+Roominsaarentie|219|97700::50-50,97720:1-1:2-2
+Roominsaari|219|97700::,97720::
+Roomintie|72|38910::192-212
+Roomion metsätie|129|62290::
+Roomionkalliontie|241|61460:7-21:18-18
+Roomupolku|161|40950:3-3:4-4
+Roomutie|210|86900:5-23:2-26
+Roonesinrannantie|208|49270::58-80
+Roonesintie|208|49270:91-157:32-232
+Roopekintie|237|21570:119-319:126-180
+Roopelintie|237|21570:319-319:
+Roopenkatu|31|18150:3-29:4-24
+Roopenkatu|122|15300:1-3:
+Roopenkatu|287|37600:1-5:2-6
+Roopenkuja|41|14680::2-2
+Roopenkuja|122|15300:1-1:2-4
+Roopenkuja|126|73100:1-7:2-14
+Roopenkuja|163|07690:1-11:18-20
+Roopenkuja|276|05400:3-5:2-6
+Roopenmutka|41|14680:1-7:8-8
+Roopenpolku|64|42300:5-9:
+Roopenrinne|41|14680:5-5:
+Roopensuontie|161|40530:15-65:30-82
+Roopentie|4|17240:13-69:28-28
+Roopentie|35|16500:1-21:4-22
+Roopentie|122|15550:1-5:2-6
+Roopentie|133|37560:3-9:2-4
+Roopentie|197|83700:1-11:4-16
+Roopentie|227|96300:3-3:
+Roopentie|239|58200:19-37:22-50
+Roopentie|307|44280:1-9:6-10
+Rooperintie|304|33470:3-43:18-24
+Roopertinkatu|23|49400:1-11:2-2
+Roopertinkatu|79|64260:1-85:54-82
+Roopesgränden|163|07690:1-11:18-20
+Roopintie|211|92930:1-11:4-14
+Roopintie|227|97340:11-49:
+Rooppi|233|98760::
+Rooppilantie|304|34150:151-151:
+Roosankuja|6|21380:1-5:2-6
+Roosankuja|157|91410:1-15:2-20
+Roosankuja|173|01800:1-17:2-4
+Roosanpolku|30|12100:1-3:
+Roosantie|288|01400:1-25:2-12
+Roosatie|106|48230:49-55:48-58
+Roosavägen|288|01400:1-25:2-12
+Roosgatan|100|67100:1-5:2-20
+Roosgatan|194|68600:1-5:
+Roosinkatu|100|67100:1-5:2-20
+Roosinkatu|194|68600:1-5:
+Roosinkuja|74|69150:3-3:4-4
+Roosinpohja|91|42700::
+Roosinpohjantie|64|42440:23-985:16-1256,42700:1237-1269:1336-1336
+Roosinpohjantie|91|42560:229-1257:8-1178,42700:377-829:8-896
+Roottorikatu|286|65320:5-5:
+Roottoritie|247|95200::2-10
+Ropa|124|23950::
+Ropa|212|23950::
+Ropakkojärventie|117|93600::32-32
+Ropakkokuja|173|01800:3-23:2-16
+Ropakkomäentie|181|17500::60-74
+Ropakkotie|173|01800:1-19:6-10
+Ropakkovuorentie|298|49980::98-136
+Ropakonkuja|298|49900:17-21:18-18
+Ropakonmäentie|35|17110:39-69:6-84
+Ropakonnokantie|140|09120:1-71:
+Ropakonsuontie|107|45740:17-25:
+Ropakontie|41|16900:7-19:6-14
+Ropakontie|117|93800:3-3:14-22
+Ropakontie|207|58620:65-85:30-94
+Ropakontie|214|21820:87-207:60-206
+Ropakontie|260|19740:153-155:54-130
+Ropan Ilves|134|79350::128-190
+Ropanjärventie|124|23800:11-29:
+Ropantie|134|79350::26-286
+Ropantie|177|35270:23-93:,35300:63-63:
+Ropantie|212|23950:107-439:2-430
+Roparbacken|132|22610:19-19:12-12
+Roparnäsbacksvägen|286|65320:1-1:
+Roparnäsvägen|286|65320:21-63:4-14
+Roparsandintie|283|66950:17-215:4-4
+Roparsandsvägen|283|66950:17-215:4-4
+Roparudden|94|02480:5-5:
+Roparuddinpolku|184|21600:1-13:4-10
+Roparuddintie|184|21600:19-51:8-48
+Roparuddsstigen|184|21600:1-13:4-10
+Roparuddsvägen|184|21600:19-51:8-48
+Roparuddsvägen|234|25640::32-58
+Ropeenlammentie|239|58200:1-33:8-38
+Ropekuja|122|15160:1-5:2-6
+Ropellitie|199|28580:69-121:28-200
+Ropin Pirtti|10|99470::
+Ropinakuja|179|90420:1-5:2-6
+Ropinsalmen Partiomaja|10|99490::
+Ropinsalmen Teleasema|10|99470::
+Ropio|61|51900::
+Ropioissaari|4|17240::
+Ropoinkuja|76|03620:3-15:6-6
+Ropola|221|77700::
+Ropolankyläntie|156|51540:21-71:20-66,51600:21-65:28-28
+Ropolanraitti|156|52510::12-46
+Ropolantie|156|51600::50-734
+Ropolantie|221|77700:5-35:20-110
+Ropomäentie|274|20460:23-23:4-4
+Ropomäkivägen|274|20460:23-23:4-4
+Ropontie|274|20460:1-11:2-14
+Ropontie|292|37370::2-2
+Roporaiviontie|239|57810:157-163:164-166
+Roporannantie|12|27670:31-77:
+Roposentie|1|63500:55-131:28-120
+Ropotie|282|41290:1-5:2-6
+Roppakappelintie|252|31530:13-121:98-116
+Roppakuja|277|91800:1-3:2-4
+Roppaneentie|227|96900::104-152
+Roppeenlahdentie|239|57230:7-61:40-120
+Roppilanrantatie|64|42440:29-75:
+Roppilantie|252|31470:39-45:34-46
+Roppola|244|92430::
+Roppolanperä|244|92470::
+Roppolanperäntie|244|92430:99-99:4-4,92470:383-817:186-802
+Roppolantie|113|73300:19-19:,73350:19-29:
+Roppolantie|192|77320:51-51:24-144
+Roppolantie|215|92140:1-1:
+Ropposentie|179|90850::2-2
+Ropposentie|244|92400:35-83:34-34,92430:35-35:
+Roppostie|179|90630:1-9:2-18
+Ropsajokivarsi|227|97170::
+Ropsavaarantie|227|97140:185-209:220-238
+Ropsilantie|122|16160:21-75:
+Ropsitie|113|70150:3-9:2-10
+Ropsitie|250|99600:1-1:2-4
+Ropsulantie|107|45610:35-341:92-286
+Ropsunmäentie|185|59310:9-23:20-20
+Ropulantie|71|51200:7-11:
+Ropviksvägen|201|06200:3-29:
+Rorgängarvägen|33|00850:1-21:2-18
+Rorkulten|216|10660::2-4
+Rorsmansgatan|11|02320:1-7:4-6
+Rosa|249|02580::
+Rosagatan|33|00250:1-5:2-8
+Rosala|88|25870::,25950::
+Rosala Bölentie|88|25950:75-277:100-202
+Rosala Bölevägen|88|25950:75-277:100-202
+Rosala byväg|88|25950:11-19:6-10
+Rosalagränden|33|00590:1-5:2-8
+Rosalan kylätie|88|25950:11-19:6-10
+Rosalankuja|33|00590:1-5:2-8
+Rosalantie|88|25950:1-63:2-58
+Rosalavägen|88|25950:1-63:2-58
+Rosamundatie|142|12700:1-13:2-14
+Rosantie|295|03150:17-17:4-18
+Rosasgränden|33|00390:1-3:2-14
+Rosasholmssvängen|194|68600:11-11:2-2,68660:1-15:2-20
+Rosasholmsvägen|194|68660:5-71:12-110
+Rosashöjden|194|68600::12-12,68660:1-19:2-20
+Rosasvägen|33|00390:1-15:2-18
+Rosasvägen|125|07800:15-15:,07870:15-15:16-26
+Rosasvägen|132|22610:11-11:2-38
+Rosatorpsbacken|11|02600:3-5:4-8
+Rosatorpsgrottan|11|02600::2-2
+Rosatorpsgränden|11|02600:5-5:2-6
+Rosatorpsparken|11|02600:1-1:2-4
+Rosatorpsstigen|11|02600:1-17:
+Rosatorpsvägen|11|02600:1-3:2-10
+Rosavillagatan|33|00250:17-21:14-20,00260:1-15:2-10
+Rosbacka|140|08680:25-29:14-78
+Rosbackagränden|288|01730:1-1:2-6
+Rosbackantie|11|01750:3-3:
+Rosbackavägen|11|01750:3-3:
+Rosbackavägen|288|01730:1-17:12-16
+Rosbergavägen|132|22610:9-19:20-20
+Rosellintie|111|17780:3-39:36-36
+Rosenbackintie|174|64200:3-3:
+Rosenbackvägen|174|64200:1-3:2-4
+Rosenbergsgränden|288|01450:3-3:2-4
+Rosenchokladsgränden|274|20360:1-11:4-14
+Rosendahlintie|107|46710::12-26
+Rosendal|88|25860::,25870::
+Rosendal itäinen|88|25860:25-101:26-108,25870::78-78
+Rosendal läntinen|88|25860:39-75:2-70
+Rosendal västra|88|25860:39-75:2-70
+Rosendal östra|88|25860:25-101:26-108,25870::78-78
+Rosendalinkuja|288|01520:1-7:2-6
+Rosendalinrinki|288|01520:1-3:
+Rosendalintie|88|25860:9-49:10-180
+Rosendals handelsväg|288|01510:7-37:6-26
+Rosendalsgränden|288|01520:1-7:2-6
+Rosendalsringen|288|01520:1-3:
+Rosendalsvägen|88|25860:47-47:
+Rosendalvägen|88|25860:9-49:10-180
+Rosenfinksgränden|11|02660:3-3:
+Rosenfinkstigen|11|02660:1-3:2-4
+Rosenfinksvägen|11|02260:27-27:,02660:1-31:2-30
+Rosengrensvägen|194|68600:1-15:2-16
+Rosengränd|26|10900:3-5:2-10,10960:5-7:6-8
+Rosengränden|174|64200:1-3:4-4
+Rosengårdsgränden|94|02420:15-19:14-14
+Rosengårdsvägen|33|00300:1-7:2-4
+Rosenhagen|216|10360:11-11:24-24
+Rosenholm|50|10210::
+Rosenkvartersgränden|274|20100:1-3:
+Rosenkålsstigen|100|67800::2-48
+Rosenlewin Huvila-Alue|199|28800::
+Rosenlewin rantatie|304|34140::10-38
+Rosenlewinkatu|186|39700:3-7:4-14
+Rosenlundinkatu|194|68600:1-3:2-6,68620::6-6
+Rosenlundintie|288|01360:1-3:2-2
+Rosenlundintie|216|10710:23-83:24-24
+Rosenlunds skola|194|68600::
+Rosenlundsgatan|194|68600:1-3:2-6,68620::6-6
+Rosenlundsvägen|288|01360:1-3:2-2
+Rosenlundsvägen|216|10710:23-83:24-24
+Rosenpärlegatan|33|00960:1-1:
+Rosenstigen|8|22270:3-37:10-10
+Rosenuddsplatsen|33|00980::2-6
+Rosenuddsvägen|33|00980::2-4
+Rosenvägen|201|06200:5-45:10-44
+Rosenvägen|216|10600:1-29:4-28
+Rosenvägen|274|20900:1-3:2-4
+Rosettstigen|33|00900::4-4
+Rosgränden|11|02270:1-1:4-4
+Rosgränden|147|68570:3-3:2-2
+Rosholmantie|199|29700:5-55:26-44
+Rosi|291|72360::
+Rosinankaari|276|04310:1-15:2-12
+Rosinankuja|276|04310:1-3:2-4
+Rosinantie|66|21500:1-11:2-2
+Rosinkankaantie|218|58900::22-132
+Rosinlammentie|57|79680:119-119:94-94,79690::94-102
+Rosinmäentie|126|73230:27-235:64-160
+Rosintie|236|38510:1-7:2-10
+Rosintie|291|72360::24-50
+Rosiontie|253|74300:1023-1023:,74490:73-1097:2-14
+Roskakukkonen|87|95590::102-198
+Roskankatu|215|92100:1-7:4-4
+Roskarlestigen|286|65280:1-3:2-4
+Roskarlsvägen|150|22100:3-17:2-8
+Roskildenkatu|54|80140:1-11:2-6
+Roskje|184|21770:53-59:46-48
+Rosklax|184|21710::,21720::
+Rosklaxintie|184|21710:17-273:6-296
+Rosklaxvägen|184|21710:17-273:6-296
+Roskollavägen|187|68810::130-130
+Roskullantie|187|68810:9-161:4-144
+Roskullavägen|187|68810:9-161:4-144
+Rosla Bölevägen|88|25950:189-189:
+Roslax|184|21760::
+Roslax Antkil|184|21760::12-30
+Roslax Gloskär|184|21760::
+Roslax Grankulla|184|21760:27-27:2-28
+Roslaxintie|184|21760:15-91:10-42
+Roslaxnäs|184|21760:105-333:16-268
+Roslaxvägen|184|21760:15-91:10-42
+Roslinsgränd|56|22150:1-7:2-8
+Roslogränden|201|06500::18-48
+Roslonkuja|201|06500::18-48
+Rosmalankatu|217|21120:3-13:2-14
+Rosmariinikuja|31|18100:1-13:2-4
+Rosmariinikuja|137|21410:1-5:2-4
+Rosmariininkatu|266|33710:1-5:2-10
+Rosmariinintie|258|89600:1-1:
+Rosmotaipaleentie|156|52300::112-112,52340::118-118,52420:187-217:30-264
+Rosnäs Mölandet|248|01120::
+Roso|140|03850::
+Rosokatu|106|48600:21-21:,48770:1-19:2-34
+Rosokuja|81|62300:1-3:2-2
+Rosokuja|113|70150:1-3:2-2
+Rosola|84|72950::
+Rosotie|179|90800::4-8
+Ross-stigen|274|20380:1-1:2-2
+Rossgatan|274|20380:1-1:2-2
+Rossgatan|286|65380:1-5:2-10
+Rossihaantie|175|16200:55-139:48-184
+Rossikuja|35|16710:5-5:2-4
+Rossila|222|73900::20-20
+Rossilankuja|48|55100:1-13:2-6
+Rossilanlahdentie|239|57230:3-5:
+Rossilantie|156|50300:5-5:6-6
+Rossinkatu|54|80230:1-5:2-4
+Rossinkatu|274|20380:1-1:2-2
+Rossinkatu|286|65380:1-5:2-10
+Rossinkylä|102|44300::
+Rossinkyläntie|102|44300:123-835:106-834
+Rossinmäki|262|53850:43-59:
+Rossinniementie|221|77700:17-51:,77770:23-67:74-74
+Rossinpolku|274|20380:1-1:2-2
+Rossinsaarentie|239|58300:325-325:,58360:155-325:102-230
+Rossinsaari|23|49490::
+Rossinsivu|177|35300:7-7:2-92
+Rossintie|38|89400::6-6,89430:1-1:4-4
+Rossintie|58|19650::4-38
+Rossintie|61|51900:11-17:2-8
+Rossintie|62|40250:1-1:
+Rossintie|287|37600:15-21:2-16
+Rossinvuorentie|165|42830::162-162,42850:77-77:134-184
+Rossit|106|48100::4-4
+Rosstigen|11|02210:1-7:2-10
+Rossvikintie|88|25870:81-81:26-70
+Rossviksvägen|88|25870:81-81:24-70
+Rostargränden|33|00990:1-1:2-4
+Rostarplatsen|33|00980:3-5:,00990::2-6
+Rosteninkatu|286|65100:1-1:4-8
+Rostensgatan|286|65100:1-1:4-8
+Rosterigränden|100|67100:3-5:
+Rostgodsgränden|100|67900:15-19:
+Rostgränden|288|01610:1-3:
+Rostholm|17|22710::
+Rostilantie|54|82210::50-68
+Rostinmäentie|64|35400:5-7:
+Rostintie|287|37600:13-13:12-76,37700:13-13:
+Rostipolku|106|48310:1-17:2-8
+Rostockgatan|274|20250:1-15:2-16,20520:3-3:
+Rostockinkatu|274|20250:1-15:2-16,20520:3-3:
+Rostuantie|59|83900:399-399:754-754
+Rostverksvägen|100|67900:11-11:40-40
+Rosuddintie|248|01150::8-18
+Rosuddsvägen|248|01150::8-18
+Rosundsgränden|100|67700::4-4
+Rosundsvägen|100|67700:1-35:4-32
+Rosunpolku|99|32920:29-35:
+Rosvokuja|50|10210:5-5:
+Rosvolahdentie|47|81430:7-7:6-6,82900::6-6
+Rosvägen|288|01300:7-9:4-10
+Rosvägen|235|22410:5-5:8-8
+Rotanlahdentie|292|37380:35-35:
+Rotdal|184|21710:19-149:
+Rotegränden|140|08350:3-3:
+Rotemästargatan|33|00720:1-9:4-20
+Rotesoldatgatan|274|20360:1-7:2-8
+Rotetorpet|11|02610:1-1:2-8
+Rotetorpsgränden|33|00700:13-13:,00720:1-15:2-20
+Rotetorpsvägen|33|00720:3-19:2-28
+Rotevägen|11|02610:1-9:4-22
+Rothagavägen|149|66100:13-13:4-42
+Rotholmsgrundintie|194|68620:135-161:106-162
+Rotholmsgrundsvägen|194|68620:135-161:106-162
+Rothoviuksenkatu|274|20500::2-2
+Rothoviusgatan|274|20500::2-2
+Rotikantie|280|91640:27-27:
+Rotikko|23|49540:9-183:
+Rotikonkatu|72|38700::4-4,38710::2-2
+Rotikonperä|133|33880:3-5:6-20
+Rotikonpolku|304|33470:1-3:2-4
+Rotikontanhua|304|33470:1-29:2-28
+Rotikontie|45|39500::2-4,39530:3-9:6-6
+Rotikontie|304|33470:1-23:6-14,33480::10-10
+Rotila Turkistarha|139|83100::
+Rotilantie|47|82900:1-1:4-4
+Rotilantie|139|83100:3-25:2-16
+Rotimojoentie|294|74230:41-281:24-280,74240:281-601:336-516
+Rotimojoki|294|74240::
+Rotimojoki Var|294|74240::
+Rotinapolku|113|73300:3-17:4-8
+Rotinenbacken|143|07910:1-9:2-12
+Rotinenvägen|143|07910:1-5:
+Rotinpää|106|48300:1-25:4-24
+Rotintie|164|04680:3-29:4-56
+Rotintie|265|31300:9-91:6-6
+Rotiojantie|107|47850::108-108
+Rotisenmäki|143|07910:1-9:2-12
+Rotisentie|143|07910:1-5:
+Rotkola|64|42100::
+Rotkola|307|44100::
+Rotkolantie|64|42100:337-341:460-460
+Rotkolantie|307|44100:1-9:2-8
+Rotkonraitti|266|33720:5-5:6-6
+Rotkontie|69|85120:7-7:6-52
+Rotkontie|96|99110:5-27:
+Rotkontie|227|97520:27-27:26-26
+Rotkotie|70|36120:1-5:6-6
+Rotkotie|248|01150::60-60
+Rotkovuorentie|266|34270::204-204
+Rotkrunni|154|29900:3-3:
+Rotmossan metsätie|187|68820:81-81:
+Rotmossens skogsväg|187|68820:81-81:
+Rotnäsinpolku|201|06200:35-35:22-22
+Rotnäsintie|201|06200:11-199:20-54
+Rotnässtigen|201|06200:35-35:22-22
+Rotnäsvägen|201|06200:11-199:20-54
+Rotonskäret|88|25950::
+Rotorgatan|286|65320:5-5:
+Rotosenpolku|203|93100:1-3:
+Rotstocksgränden|288|01510:1-1:4-4
+Rotstocksvägen|288|01510:3-5:6-6
+Rottakoskentie|107|47710:107-107:22-134
+Rottapäkintie|199|28220:57-197:200-214
+Rottapäkintie|278|28260::240-240
+Rottweilerintie|105|31500:47-49:
+Rotulantie|72|38750:179-179:156-302
+Rotulantie|198|38750:133-133:142-142
+Rotvägen|11|02720:1-11:2-14
+Rotvägen|288|01730:7-17:4-42
+Rotängenintie|174|64230::10-10
+Rotängsvägen|174|64230::6-10
+Rotörskatan|160|65970::
+Roudantie|4|17200:1-9:8-14
+Rouhantie|100|67100:3-11:2-10
+Rouhavägen|100|67100:3-11:2-10
+Rouhekatu|128|53500:3-3:4-4
+Rouhelantie|214|21890:75-75:46-68
+Rouhiaisentie|261|27800:3-13:4-4
+Rouhiala|156|50100::
+Rouhialankatu|156|50100:1-85:2-52
+Rouhialantie|48|55100:17-17:36-36
+Rouhijärvi|233|98970::
+Rouhu|264|23310::
+Rouhu|304|34140:5-21:
+Rouhunlahdentie|304|34140::4-8
+Rouhunrannantie|304|34140::24-28
+Rouhuntie|264|23310:45-151:46-156
+Roukajärventie|38|89400:1-87:6-78
+Roukajärventie|226|89400:105-105:
+Roukalahden Koulutie|139|83150:1-7:2-8
+Roukalahdentie|139|83100::48-54,83140:45-63:48-66,83150:17-53:12-40
+Roukalahdentie 33b|139|83150::
+Roukalahti|139|83150::
+Roukanmaa|205|31900::
+Roukanmaantie|205|31900:29-559:32-526
+Roukapurontie|25|41490::76-76,41530:53-115:76-100,41560::100-100
+Roukapurontie|130|41530:125-125:
+Roukapurontie 125 Tuomarinsaari 10|130|41530::
+Roukapurontie 125 Tuomarinsaari 12|130|41530::
+Roukapurontie 125 Tuomarinsaari 13|130|41530::
+Roukapurontie 125 Tuomarinsaari 15|130|41530::
+Roukapurontie 125 Tuomarinsaari 16|130|41530::
+Roukapurontie 125 Tuomarinsaari 18|130|41530::
+Roukapurontie 125 Tuomarinsaari 20|130|41530::
+Roukapurontie 125 Tuomarinsaari 21|130|41530::
+Roukapurontie 125 Tuomarinsaari 23|130|41530::
+Roukapurontie 125 Tuomarinsaari 25|130|41530::
+Roukapurontie 125 Tuomarinsaari 27|130|41530::
+Roukejärventie|34|52620:97-97:34-34
+Roukkajanjärventie|172|75500:3-13:26-26
+Roukkajantie|172|75790:91-681:90-590
+Roukkosaarentie|42|95110:23-33:
+Roukkulintie|162|23100:1-3:2-10
+Roukkusaari|213|36760:1-3:
+Roukoniementie|58|19650::116-152
+Roukonniementie|302|97250:51-51:10-10
+Roukonpurontie|110|88900::38-38
+Roukontie|91|42560:151-331:12-14,42700::12-12
+Roukontie|287|37600:11-11:,37630:9-29:2-24
+Roumion metsätie|269|64700::100-100
+Rounajalahti|302|95690::26-40
+Rounakoski|151|21490:23-23:48-48
+Rounankoski|151|21490:21-69:6-48
+Rounio-Höyskerinsaari|154|29900::
+Rounio-höyskeri|154|29750::142-142,29900:153-163:10-136
+Rouniokari|199|28900::2-2
+Rounionkatu|170|37100:15-63:20-108,37130::62-66,37140:1-1:14-16,37150:77-113:94-140
+Rouniontie|199|29700:21-39:52-52,29720:39-39:,29750::
+Rounistontie|78|39960:9-17:
+Rourajoen Kämppä|96|99100::
+Rourajoen Kämpän Sauna|96|99100::
+Rourajoki|96|99250::
+Rouravaara|96|99100::,99250::396-396
+Rousamo|219|97665::
+Rousku|33|00760:1-9:2-2
+Rouskukatu|170|37130:1-19:2-16
+Rouskukuja|43|74130:3-5:2-6
+Rouskukuja|90|04260:1-7:2-10
+Rouskukuja|167|21110:1-7:2-8
+Rouskukuja|289|78850::8-8,78870:1-9:2-6
+Rouskunkatu|48|55510:1-19:2-24
+Rouskunkatu|266|33580:1-15:4-8
+Rouskuntie|62|40640:3-3:4-4
+Rouskupolku|246|70910:1-3:2-8
+Rouskupolku|284|23500:1-13:2-22
+Rouskupolku|304|34300:1-5:2-2
+Rouskurinne|113|70800:1-33:2-26
+Rouskurinne|140|08700:1-7:2-8
+Rouskutie|41|13270:7-17:10-14
+Rouskutie|68|87500:1-1:2-6
+Rouskutie|113|73300::4-20
+Rouskutie|122|15550:1-7:4-12
+Rouskutie|140|09120:1-1:
+Rouskutie|173|01940:11-47:10-10
+Rouskutie|179|90650:7-11:20-20
+Rouskutie|234|24280:1-9:2-10
+Rouskuvahe|220|26100:1-11:2-14,26200::16-16
+Roustintie|277|91800::2-4
+Routajärvi Kella|102|44300::
+Routakalliontie|241|60200:293-293:244-244,60550::166-166
+Routakatu|48|55700:1-17:2-24
+Routakatu|266|33710:7-19:2-18
+Routakuja|11|02970:1-3:2-6
+Routakuja|156|50190:3-3:4-6
+Routakuja|196|33960:1-3:2-4
+Routamaankatu|266|33710:1-5:6-8
+Routatie|166|52700:3-11:4-10
+Routatie|199|28200:1-9:2-18,28220:5-5:
+Routelantie|140|08350:21-45:20-20
+Routelavägen|140|08350:21-45:20-20
+Routiontie|142|12600:1-37:26-42
+Routiontie|140|08350:1-261:16-262
+Routiontie|192|76850:3-15:2-6
+Routiontie|265|30100:7-35:2-32,31300:33-33:
+Routiovägen|140|08350:1-261:16-262
+Routjoentie|140|08350:13-13:4-6
+Routjokivägen|140|08350:13-13:4-6
+Routkalliontie|220|27220:1-1:2-2
+Routkari|284|23930:1-1:2-102
+Routkarinkuja|284|23930:3-29:18-18
+Routkarintie|116|23360:21-21:24-52
+Routtokankaantie|55|30100::128-128,31630::12-116
+Routtokorventie|36|32700:29-47:
+Routunpuisto|179|90140::
+Routuntie|62|41870:67-75:134-134
+Routuntie|64|42140:35-45:12-52
+Routuntie|179|90140:1-25:4-26
+Routusvaarantie|250|99560::
+Rouvaarantie|250|99560::,99610::132-484,99620:113-113:
+Rouvalankuja|46|60800:1-3:4-4
+Rouvalantie|260|19700:1-71:6-76
+Rouvanlehto|167|21160:1-1:
+Rouvanmäentie|298|49900::26-26,49930:3-121:8-120
+Rouvanmäki|130|40800::30-140
+Rouvansaarentie|55|31600:15-21:
+Rouvansaari|307|44400::,44460::
+Rouvaskuja|122|15300:1-1:2-2
+Rouvienpolku|33|00810:1-11:2-20
+Rouvilantie|181|17610:39-391:6-126
+Rouvinperä|41|14770:15-15:2-14
+Rouvintie|14|62500:209-209:,62540:113-231:20-196
+Rouvintie|35|15880:5-195:84-194
+Rouvintie|41|14770:87-87:40-46
+Rouvintie|107|47710:29-135:88-108
+Rouvintie|193|72550:35-79:80-126
+Rouvisenmutka|47|82915::8-10
+Rov Puh Piiri|281|99990::
+Rovajärventie|49|99870:761-761:
+Rovajärvi|86|98100::
+Rovajärvi|227|97290::,97320::
+Rovakaira Lukkarintie|96|99100::30-30
+Rovakaltiontie|233|98960::2-4
+Rovakatu|227|96100:1-17:4-16,96200:19-31:18-40
+Rovala|86|98100::
+Rovala|227|96100:1-5:
+Rovala|240|98830::
+Rovala|258|89770::
+Rovalaentie|250|99655:15-15:6-16
+Rovalammintie|117|93800:3-7:
+Rovalan Pl|240|98830::
+Rovalanlenkki|240|98830::18-18,98840::4-22
+Rovanementie|96|97470::4340-4340
+Rovaniemen Lentoasema|227|96100::,96910::,96930::
+Rovaniemen Lentokenttä|227|96100::
+Rovaniementie|49|99800:305-1851:14-2384,99830:2827-2827:3222-3814
+Rovaniementie|87|94400:1-815:10-994,94450:1-1:,94500::1090-1090,95310:577-1181:552-1116,95315:1123-1581:1126-1574,95365:1045-1045:1274-1274,95370:1801-2289:1666-2332
+Rovaniementie|96|97420:4061-5531:3882-5360,97470:2647-4089:3096-4410,99100:501-699:22-376,99110:1745-2475:1370-2474
+Rovaniementie|117|93600::8-8,93800:1-253:4-248,93830::20-20
+Rovaniementie|86|98100:331-3473:2-3472,98120:333-487:6-396
+Rovaniementie|159|99300:131-2469:270-2500
+Rovaniementie|202|97810:411-473:464-482,97815:251-329:248-308,97820:135-243:150-238,97900:15-125:2-114
+Rovaniementie|219|97680:351-351:334-354,97700:17-123:24-354,97720:207-267:234-300
+Rovaniementie|250|99510:3487-5577:3508-5432,99530:4089-4093:3914-4010,99540:2099-3137:2290-3318,99550:1231-2099:1362-1634,99600:1-839:142-928
+Rovaniementie|268|95300::1984-1984,95325::1984-1984
+Rovaniementie|189|95700:1-139:48-58,95770:173-193:184-194,95790:285-343:286-328,97330:335-335:
+Rovaniementie|302|97250:55-953:40-1318
+Rovaniementie 1277 Koskimaa|250|99550::
+Rovaniementie 3045 Lehtovaara|250|99540::
+Rovaniementie 3055 Lehtovaara|250|99540::
+Rovaniementie 3137 A A727 Liikamaa|250|99540::
+Rovaniementie 3137 B A727 Liikamaa|250|99540::
+Rovaniementie 3332 A727 Liikamaa|250|99540::
+Rovaniementie 4001 Paloselkä|96|97470::
+Rovaniementie 4045 Paloselkä|96|97420::
+Rovaniementie 4067 Paloselkä|96|97470::
+Rovaniementie 4350 Tuuliharju|96|97420::
+Rovaniementie 4764 Palokumpu|250|99510::
+Rovaniementie 4968 Veittivuoma|96|97420::
+Rovaniementie 5082|96|97420::
+Rovaniementie 5107 Veittivuoma|96|97420::
+Rovaniementie 513 A727 Petäjämaa|250|99600::
+Rovaniementie 5280 Mustakumpu|96|97420::
+Rovaniementie 5308 Veittivuoma|96|97420::
+Rovaniementie 5369 Veittivuoma|96|97420::
+Rovaniementie Torvisen Aut Keskus|250|99540::
+Rovaniementie Ylisaukkojärvi|219|97700::
+Rovaniemntie 5391 Tuuliharju|96|97420::
+Rovankatu|85|94600::18-26,94700:1-21:12-24
+Rovanpalontie|188|98530:11-11:
+Rovanpysäkkitie|157|91510:61-73:
+Rovanpään yksityistie|96|99280:545-545:
+Rovanpääntie|96|99280:5-801:4-706
+Rovanpääntie|189|95700::32-34,95760:1-59:56-58
+Rovantie|10|99450:13-37:4-4
+Rovantie|101|95800:3-3:4-4
+Rovantie|157|91500:29-125:,91510:29-271:18-164
+Rovantie|227|97310::86-86,97340::56-86
+Rovantie|250|97390:41-41:28-28
+Rovantie|280|91600:9-17:
+Rovapääntie|96|99280::
+Rovapääntie|250|99645::
+Rovarinne|281|99980::
+Rovaselkä|188|98500::
+Rovaseläntie|247|95255::6-6
+Rovasenpalo|96|99190::
+Rovastilantie|127|62600:29-99:10-38
+Rovastinaho|219|97700::,97715::
+Rovastinkatu|36|32700:7-7:6-10
+Rovastinkatu|43|74120:3-13:2-16
+Rovastinkatu|54|80230:7-27:6-12
+Rovastinkatu|113|70600:7-13:6-24
+Rovastinkatu|140|08100:1-11:
+Rovastinkatu|259|77600::2-6
+Rovastinkatu|274|20900:1-21:2-12
+Rovastinkuja|6|21370:5-27:8-18
+Rovastinkuja|50|10210:3-7:
+Rovastinkuja|64|42300:1-3:2-4
+Rovastinkuja|71|51200:1-3:2-4
+Rovastinkuja|77|43500::2-4
+Rovastinkuja|100|68300:3-3:4-4
+Rovastinkuja|175|16200:1-1:2-4
+Rovastinkuja|177|35100:1-3:2-4
+Rovastinkuja|217|21200:1-7:4-6
+Rovastinojan taukopaikka|238|54800::
+Rovastinojantie|157|91500:1-5:2-20
+Rovastinpolku|23|49410:1-11:2-12
+Rovastinpolku|62|40270:3-3:
+Rovastinpolku|230|21310:3-5:2-6
+Rovastinpolku|241|60200:1-9:2-8
+Rovastinpolku|286|65380:3-23:2-30
+Rovastinsaari|275|71200:1-1:
+Rovastintaival|239|57600:1-1:4-4
+Rovastintie|32|79700:1-9:2-20
+Rovastintie|41|14820:1-5:2-10
+Rovastintie|62|40270:11-13:6-8
+Rovastintie|77|43500::16-24
+Rovastintie|80|61800:7-11:6-6
+Rovastintie|81|62300:3-5:2-12
+Rovastintie|126|73200:5-31:2-30
+Rovastintie|133|37500:3-11:
+Rovastintie|152|21230:1-13:2-18
+Rovastintie|169|85500:1-15:4-4
+Rovastintie|177|35100:1-55:2-42,35300:31-31:
+Rovastintie|197|83700:3-3:4-6
+Rovastintie|208|49270:5-31:2-2
+Rovastintie|201|06100:1-15:2-22
+Rovastintie|221|77700:5-9:2-10
+Rovastintie|234|24800:1-5:
+Rovastintie|262|54920:3-11:2-10
+Rovastintie|265|31300:3-5:4-10
+Rovastintie|276|05400:5-21:2-24
+Rovastintie|295|03400:1-9:2-2
+Rovastintie 7 as 1|295|03400::
+Rovastinvuorentie|166|52700:63-101:
+Rovasuvannon Aut Keskus|281|99950::
+Rovatie|96|99130:1-3:2-2
+Rovatie|86|98450:17-17:18-18
+Rovatie|189|95640:7-7:2-4
+Rovatie|302|95620:23-33:16-32
+Rovatsaari|4|17150::
+Rovavaaran metsätie|227|97320::
+Rovavaarantie|87|94500:5-5:
+Rovavaarantie|117|93800::10-28
+Rovavaarantie|227|97290:145-145:,97320:231-231:
+Rovbacken|11|02340:3-15:4-12
+Roveikko|285|91750::
+Roveksentie|241|60100:7-15:8-18
+Rovekuja|48|55610:3-7:2-6
+Roveniementie|49|99800::646-646
+Rovesaari|270|82360:1-3:2-2
+Rovetie|179|90630:1-7:2-8
+Rovevaara|67|73460::,73640::
+Rovgränden|33|00660:1-3:2-4
+Rovgränden|286|65280:1-3:2-4
+Roviokuja|234|24100:3-3:
+Roviomaa|1|62950:131-133:128-178
+Roviomäenkatu|234|24100:1-13:4-16
+Roviontie|3|63600:81-111:
+Roviorannantie|193|72810:75-493:54-610
+Roviosaarentie|14|62500:165-443:122-384,68840:433-433:
+Roviovuorenkatu|201|06100:1-23:4-18
+Rovisuvannontie|281|99950:17-63:26-78
+Rovisuvanto|281|99950::
+Rovisuvato|281|99950::
+Rovstigen|201|06150:3-5:4-4
+Rovsveden|11|02340:5-13:2-8
+Röda Villan|94|02510::
+Rödbacka skogsväg|109|68500:429-429:
+Rödbackan metsätie|109|68500:429-429:
+Rödbackastigen|33|00300:1-1:2-6
+Rödbergsgatan|33|00120:1-11:2-6,00150:13-25:12-26
+Rödbergsstigen|208|49220:11-195:2-34
+Rödbergsvägen|8|22270:25-25:92-92
+Rödbersstigen|208|49220:165-179:
+Rödbrotinpolku|50|10140:5-5:2-14,10210:41-41:
+Rödbrotintie|50|10140:41-129:30-40,10210::
+Rödbrottintie|50|10120::30-30
+Rödbrottsstigen|50|10140:5-5:2-14,10210:41-41:
+Rödbrottsvägen|50|10120::30-30,10140:41-129:30-40,10210::
+Rödbrovägen|100|68230:1-17:2-10
+Röddäldsgatan|33|00130:1-1:2-4
+Röddäldsparken|33|00120::
+Rödesgölintie|26|10900::16-30
+Rödesgölsvägen|26|10900::16-30
+Rödfågelsvägen|33|00780:1-9:2-14
+Rödgrund|146|22630:55-55:
+Rödgrund|160|65760::4-30
+Rödgrunden|132|22610::
+Rödgrynnornas Lilla Trutören|160|65760::44-44
+Rödgränd|184|21600:1-3:2-4
+Rödhagegatan|286|65320:7-7:
+Rödhakegatan|286|65320:1-33:2-22
+Rödhakegränd|283|66900::2-2
+Rödhakevägen|11|02660:1-23:2-14
+Rödhakevägen|140|08500:1-7:2-12
+Rödhamn|132|22610::
+Rödholmen|201|07390::8-8
+Rödhäll|50|10270::
+Rödhäll|143|07900:1-1:
+Rödhällan|174|64510::
+Rödhällintie|184|21600:1-1:8-24
+Rödhällintie|216|10520:41-135:112-122,10570:41-41:
+Rödhällintie|249|02490::,02580:129-129:170-170
+Rödhällsgränd|33|00930:1-1:4-4
+Rödhällsgränden|33|00930:3-3:
+Rödhällsvägen|7|22840::32-32
+Rödhällsvägen|33|00930:3-13:2-14
+Rödhällsvägen|132|22610:43-43:
+Rödhällsvägen|184|21600:1-1:8-24
+Rödhällsvägen|174|64510:89-89:
+Rödhällsvägen|216|10520:41-135:112-122,10570:41-41:
+Rödhällsvägen|249|02490::,02580:129-129:170-170
+Rödingsgränden|288|01480:3-3:2-10
+Rödingsvägen|288|01480:1-25:8-26
+Rödjan|249|02550::
+Rödjanintie|94|02400:9-25:
+Rödjansbranten|249|02550:3-41:14-34
+Rödjansvägen|33|00620:1-1:2-2
+Rödjansvägen|94|02400:9-25:
+Rödjansvägen|249|02550:7-123:16-108,02570::26-26
+Rödje-Fantsin tie|33|00890:7-19:2-46
+Rödje-Fantsvägen|33|00890:7-19:2-46
+Rödjegränden|274|20540:1-3:2-4
+Rödjekärrsbacken|288|01620:3-9:2-6
+Rödjekärrsbrinken|288|01620:3-3:2-2
+Rödjeskogen|11|02740:1-5:4-4
+Rödjevägen|33|00670:1-15:2-14
+Rödjevägen|288|01690:1-11:2-10
+Rödjevägen|184|21600:3-35:2-22
+Rödjeängsvägen|50|10120:25-69:12-24
+Rödkanelgränden|33|00990:1-1:
+Rödkanelvägen|201|06150:7-13:
+Rödkanjonen|94|02400:17-39:34-38
+Rödklintsgatan|140|08150:1-7:2-6
+Rödklintsvägen|33|00950:1-7:2-12
+Rödklobbsvägen|8|22270:19-119:18-18
+Rödklubben|283|66900::
+Rödklövervägen|184|21710:3-3:
+Rödkärrsvägen|201|06200:3-49:34-72
+Rödkålsstigen|100|67800:1-5:4-12
+Rödlinintie|167|21140:59-59:56-56
+Rödluvan|301|66600::2-4
+Rödluvans väg|33|00820:1-7:2-16
+Rödluvegränden|94|02400:3-5:4-4
+Rödmossegatan|216|10300:15-19:
+Rödmyllestigen|288|01600:1-3:
+Rödportsvägen|140|08350:5-27:2-18
+Rödräven|301|66830::
+Rödrävsgatan|100|67800::4-4
+Rödsandsvägen|288|01390:1-7:2-2
+Rödskog|11|02940::
+Rödskogsvägen|11|02940:5-39:8-42
+Rödskär|88|25940::
+Rödskär|235|22430::
+Rödskärsklobben|235|22430::
+Rödstensgatan|286|65300:1-13:2-14
+Rödstensgränden|33|00980:1-1:2-4
+Rödstensgränden|288|01700:1-7:2-2
+Rödstensvägen|33|00980:1-19:2-12
+Rödstensvägen|288|01700:1-23:2-20,01760:3-3:
+Rödstjärtgränden|286|65320:1-9:4-8
+Rödstjärtgänden|286|65320:5-5:
+Rödstjärtsbranten|11|02620:3-11:4-18
+Rödstjärtsgränden|11|02620:3-7:2-12
+Rödstjärtsstigen|11|02620:1-11:2-26
+Rödstjärtstigen|11|02620::18-18
+Rödstjärtsvägen|33|00730:1-11:4-10,00780:13-19:12-22
+Rödstjärtvägen|100|67800:1-7:2-20
+Rödstolpevägen|140|09220:5-13:
+Rödstuguvägen|33|00680:1-9:2-12
+Rödsvedsbrinken|94|02400:5-31:
+Rödsvedsgränden|94|02400:19-29:8-28
+Rödsvedsstråket|94|02400:7-31:
+Rödsvedsvägen|94|02400:9-87:2-90
+Rödsvesbrinken|94|02400:31-31:
+Rödsö|100|67100:5-5:,67400:7-75:70-70
+Rödsö Orres|100|67400::
+Rödsöntie|100|67100:7-81:,67300::54-54,67400:27-155:52-120
+Rödsövägen|100|67100:7-81:,67300::54-54,67400:27-155:52-120
+Rödtorpsgatan|274|20400:1-19:4-30
+Rödö|132|22610::
+Rögrundintie|184|21600:3-43:
+Rögrundsvägen|184|21600:3-43:
+Röhkölä|140|09810:9-47:2-46
+Röhkölä 09810 Nummi|140|09810::
+Röhkömukka|101|95970:1-5:
+Röhköntie|304|34110::6-6
+Röhköperä|101|95970:1-5:2-2
+Röhköpulju|101|95970:1-11:2-6
+Röhkörinne|101|95970:1-13:2-12
+Röhmynniementie|258|89800:1-1:2-2
+Röhmänkuja|275|71260:9-15:
+Röhmänlahdentie|275|71260::76-76
+Röhmänniementie|275|71260:55-199:
+Röhmäänmäentie|292|37420:15-19:26-26
+Röhniontie|4|17320:235-235:
+Röhniönmutka|4|17320:33-39:10-44
+Röhniönranta|4|17320:31-35:26-26
+Röhniöntie|4|17320:65-235:58-246
+Röhnäntie|4|17200:51-85:
+Röholmsvägen|132|22610:25-25:20-20
+Röhället|143|07780:1-1:
+Röhönrannantie|186|39700:3-67:
+Röhöntie|261|27800:173-173:10-92,27920:11-257:10-216
+Röhörannantie|192|77330:27-27:28-58
+Röhörannantie|210|86800:39-43:40-40
+Röijelikatu|66|20660:1-13:2-12
+Röjarevägen|201|06450:1-13:4-24
+Röjargränden|11|02920:1-9:2-8
+Röjarstigen|184|21600:1-7:2-2
+Röjarstigen|286|65300:1-9:2-12
+Röjarvägen|11|02920:3-13:4-14
+Röjarvägen|100|67600:1-25:2-16
+Röjbackvägen|149|66140:5-37:
+Röjgatan|286|65370:1-1:4-4
+Röjholm|255|22720::
+Röjknivsgränden|140|03850::2-10
+Röjmarinkuja|160|66550:5-5:
+Röjmarintie|160|66550:5-15:2-16
+Röjmarsgränden|160|66550:5-5:
+Röjmarsvägen|160|66550:5-15:2-16
+Röjningsvägen|11|02780:1-7:8-12
+Röjningsvägen|100|67700:1-9:2-10
+Röjnäsintie|184|21630:125-125:34-58
+Röjnäsvägen|112|22840:29-29:
+Röjnäsvägen|184|21630:125-125:34-58
+Röjskär|56|22120::
+Röjskärsvägen|56|22120:3-29:
+Röjörsvägen|160|65760:23-27:100-100
+Rökbastugränden|33|00730:1-3:4-4
+Rökbastuvägen|33|00730:1-19:2-26
+Rökerigatan|274|20540:1-23:2-28
+Rökeristigen|274|20540:1-3:
+Rökerivägen|104|66200:3-3:
+Rökerivägen|184|21650:27-51:
+Rökgränden|140|08680:1-7:2-6
+Rökhusforsvägen|143|07960:33-33:
+Rökilintie|184|21710:61-69:38-74
+Rökilsvägen|184|21710:61-69:38-74
+Rökiöntie|301|66600:5-1031:4-1000
+Rökiövägen|301|66600:5-1031:4-1000
+Rökkäännokka|236|38460:27-39:14-42
+Rökkösentie|219|97760:5-5:
+Rökpörtesgränden|11|02740:1-1:2-4
+Rökpörtesvägen|11|02740:5-5:4-8
+Röksvampsvägen|288|01690:5-23:2-12
+Röksylahdentie|228|56100:31-31:,56120:43-67:38-38
+Röksä|54|82120::
+Röksäntie|58|19650:169-169:324-362
+Rökverksgatan|194|68600:3-9:2-2
+Rökvägen|11|02770:1-13:2-14
+Rökärrsgränd|143|07990::118-118
+Rökässaari|213|36450::
+Rökästie|115|61710:15-15:80-90
+Rölandintie|149|66100:7-9:2-4
+Rölandsgränd|149|66100::2-8
+Rölandsvägen|149|66100:7-9:
+Rölandsvägen|160|66590:13-13:
+Rölleksgränden|288|01350:3-5:2-6
+Rölli|101|95970:1-3:2-2
+Röllikuja|175|16300:1-3:2-2
+Röllikuja|179|90540:1-15:2-14
+Rölliniitty|248|06880:13-23:14-44
+Röllinkatu|66|20660::20-20
+Röllinkulmantie|234|25260:101-101:28-110
+Röllinpolku|107|47650:15-41:42-42
+Röllinpolku|156|50970:1-1:2-2
+Röllintie|113|71520:15-15:
+Röllipolku|33|00940:1-1:
+Röllipolku|69|85100:1-5:2-6
+Röllitie|54|80260:3-5:4-4
+Rölläntie|220|27310:1-27:4-24
+Rölysniemi|31|18300:81-85:
+Römarintie|208|49220:1-15:2-14
+Römarsvägen|208|49220:1-15:2-14
+Römintie|227|97310::16-18
+Römmeiköntie|179|91300::146-146
+Römmiläntie|166|52700:105-135:44-176
+Römminkatu|307|44120::22-22,44150::10-22
+Römminlahdentie|140|03600:27-27:,03850:27-35:
+Römmintie|62|41800:23-23:14-20
+Römmintie|156|52300::32-60,52780:95-95:60-90
+Römmitie|41|16900::14-24
+Römossagränd|187|68810:11-19:4-24,68820:19-19:18-18
+Römossankuja|187|68810:11-19:4-24,68820:19-19:18-18
+Römossantie|187|68810:15-19:8-48,68820::4-4
+Römossavägen|187|68810:15-19:8-48,68820::4-4
+Römpelinmäentie|156|51520:3-37:2-26
+Römperintie|159|99300:85-85:10-198
+Römppäkuja|117|93600:1-5:2-6
+Römpsänperäntie|260|19700:43-77:
+Römpäsnperäntie|260|19700:49-49:
+Römsä|111|17800:1-1:
+Römsänperä|267|72210::
+Römsöntie|187|68530:1-31:
+Römsövägen|187|68530:1-31:
+Römöläntie|275|71260:69-69:
+Röngönsaari|185|59210::
+Rönkköläntie|253|74300:83-83:
+Rönkköntie|100|68240::30-30
+Rönkkövägen|100|68240::30-30
+Rönkullavägen|248|01190::30-30
+Rönkäläntie|84|72600:55-89:36-60
+Rönkäläntie|126|71910:9-9:28-42
+Rönkönahontie|97|74700:21-511:100-450
+Rönkönkaari|239|58390::44-44
+Rönkönkuja|157|91500:5-9:
+Rönkönniementie|126|73200:17-243:2-20
+Rönköntie|157|91500:11-19:2-68
+Rönköntie|172|75530:3-7:2-2
+Rönköntie|239|58140:31-31:74-74
+Rönkönvaarantie|139|83100:17-17:6-6
+Rönkönvaarantie|239|58360:61-261:252-252,58390:61-801:402-798
+Rönkönvaarantie|254|88670:5-5:2-6
+Rönnaksenpolku|286|65280:1-3:2-4
+Rönnallen|26|10820:1-9:2-10
+Rönnasstigen|286|65280:1-3:2-4
+Rönnasvägen|160|65520:3-21:18-22
+Rönnbacka|7|22940::
+Rönnbackantie|109|68500:97-203:164-164
+Rönnbackavägen|7|22920:5-5:10-10
+Rönnbackavägen|33|00700:35-37:,00710::30-38,00790:5-5:2-4
+Rönnbackavägen|109|68500:97-203:164-164
+Rönnbackavägen|88|25870:21-21:6-50
+Rönnbackavägen|216|10300:41-65:26-30
+Rönnbackvägen|160|65610:1-5:4-10
+Rönnberga|216|10420::
+Rönnberginkuja|48|55510:1-11:2-2
+Rönnblomintie|286|65410:15-25:
+Rönnblomsvägen|286|65410:15-25:
+Rönnbuskörarna|286|65410::
+Rönnbäck|216|10570::
+Rönnbärsklasen|11|02940:1-7:2-8
+Rönnbärsstigen|160|65710:9-33:
+Rönnbärsstigen|201|06100::4-4
+Rönnbärsvägen|11|02940:1-13:2-18
+Rönndungevägen|11|02940:1-9:8-8
+Rönneiköntie|156|52830::118-168
+Rönngrund|11|02100::
+Rönngrund|104|66210::
+Rönngrund|286|65410::
+Rönngrundet|104|66210::
+Rönngränd|24|22240:27-37:20-26
+Rönngränd|104|66200:3-5:
+Rönngränd|109|68500:1-5:2-6
+Rönngränden|11|02940:3-7:4-10
+Rönngränden|274|20520::2-2,20720:1-1:
+Rönngärdan Hus IV|147|68555::
+Rönngärdan III|147|68570::
+Rönngårdan Hus III|147|68555::
+Rönnhagen|100|68300::4-20
+Rönnhagen I|174|64200::
+Rönnhemsgränd|56|22120:15-17:
+Rönnhemsvägen|15|22220:5-41:4-22
+Rönnholm|112|22810::
+Rönninautiontie|156|50100::16-24,50200:11-11:16-24
+Rönningegränden|33|00710:3-3:2-4
+Rönningevägen|33|00710:1-3:2-2
+Rönninhaara|229|34430:45-63:
+Rönninkatu|156|50100:1-7:2-6
+Rönninkuja|229|34430:43-47:66-66
+Rönninmäentie|46|60800:7-11:4-16
+Rönnintie|29|13880::12-36
+Rönnintie|45|39580:9-9:10-10
+Rönnintie|69|85100:1-3:2-6
+Rönnintie|153|86230:127-139:
+Rönnintie|229|34430:37-75:88-188,34600:65-65:
+Rönnintie|295|03790:119-275:82-270
+Rönnklasen|184|21600:1-3:2-6
+Rönnkullantie|184|21670:45-45:52-52
+Rönnkullantie|201|07130:19-33:26-48
+Rönnkullantie|216|10600:31-55:10-50
+Rönnkullantie|248|01190:33-39:28-32
+Rönnkullavägen|184|21670:45-45:52-52
+Rönnkullavägen|201|07130:19-33:26-48
+Rönnkullavägen|216|10600:31-55:10-50
+Rönnkullavägen|248|01190:33-39:28-32
+Rönnkärr|50|10210::
+Rönnkärrintie|50|10210:193-193:188-188
+Rönnkärrsvägen|50|10210:193-193:188-188
+Rönnlandet|88|25940::
+Rönnraset Holme|17|22710::
+Rönnsholmen|88|25930::,25940::
+Rönnskagsvägen|132|22610:47-47:
+Rönnskrintie|108|64490:287-287:
+Rönnskär|33|00150::
+Rönnskär|79|64260::
+Rönnskär|112|22810::
+Rönnskär|88|25700::,25730::,25900::
+Rönnskär|132|22610::
+Rönnskär|184|21630::
+Rönnskär|174|64250::
+Rönnskär|286|65410::
+Rönnskär|301|66800:11-11:8-8
+Rönnskär Finbo|8|22270::
+Rönnskär Kalvholmen|301|66800::
+Rönnskäret|88|25940::
+Rönnskäret|147|68570:33-545:16-456
+Rönnskäret|201|06950::6-6
+Rönnskäret|286|65410::
+Rönnskäret Kvarter|79|64260:311-311:
+Rönnskäret-Slåttskäret|160|65870::2636-3400,65970::1852-2222
+Rönnskärintie|108|64490:127-345:32-356
+Rönnskärs Villateam|301|66800::
+Rönnskärs Villateamområde|301|66800::
+Rönnskärs villateam|301|66800::
+Rönnskärs villaväg|79|64260:169-287:180-180
+Rönnskärs villaväg|174|64260::2-160
+Rönnskärsberget|147|68570:37-123:
+Rönnskärsbodan|79|64260::
+Rönnskärsbådan|79|64260:53-55:8-8
+Rönnskärsgrundes Storstensgrund|160|65870::2-26
+Rönnskärsvägen|79|64260::
+Rönnskärsvägen|108|64490:127-345:32-356
+Rönnskärsvägen|160|65730:71-175:46-116
+Rönnskärsvägen|174|64250:101-277:98-278,64260::34-34
+Rönnstigen|26|10960:1-3:2-6
+Rönnstigen|132|22610:7-31:
+Rönnstigen|143|07955:1-3:2-4
+Rönnstigen|300|22550:41-41:
+Rönntrastgränden|33|00730:1-9:2-14
+Rönntraststigen|33|00730:1-5:2-10
+Rönntrastvägen|33|00730:1-21:2-26
+Rönnträdsvägen|11|02940:1-7:2-18
+Rönnvikin rantatie|213|36660:25-25:28-36
+Rönnviksvägen|24|22240:127-127:
+Rönnviksvägen|160|66530:9-19:,66580:33-261:,66590:117-117:
+Rönnvägen|11|02270:3-19:4-10,02300::
+Rönnvägen|33|00270:1-47:2-50
+Rönnvägen|288|01400:1-13:2-24
+Rönnvägen|94|02880:13-29:2-28
+Rönnvägen|100|67200:3-19:2-16
+Rönnvägen|108|64100::2-24
+Rönnvägen|88|25700:1-19:6-6
+Rönnvägen|143|07920:1-17:2-16
+Rönnvägen|147|68570::2-10
+Rönnvägen|184|21600:1-31:2-24
+Rönnvägen|149|66100:1-5:2-6
+Rönnvägen|174|64200:1-9:2-10
+Rönnvägen|201|06100:1-35:2-26
+Rönnvägen|216|10600::20-20,10650:3-19:2-16
+Rönnvägen|248|04130:1-17:4-18
+Rönnvägen|286|65370:1-25:2-28,65380::18-18
+Rönny|195|44800::
+Rönnynniementie|258|89600::12-12,89800:3-11:4-14
+Rönnynrannantie|117|93800:11-47:2-46,93900:41-41:
+Rönnyntie|195|44800:45-53:16-82
+Rönnängsvägen|11|02940:1-11:2-16
+Rönnäs|143|07750::
+Rönnäsgård|143|07750::
+Rönnöntie|215|86400::254-254
+Rönnör|50|10270::
+Rönnören|88|25900::
+Rönnören|143|07910::4-4
+Rönnören|146|22630::
+Rönnören|184|21710::
+Rönskeri|154|29900::
+Rönskerin Saaristo|154|29900::
+Rönsytie|41|13300:3-7:2-8
+Rönsytie|122|15540:1-3:2-4
+Röntylä|267|72210::
+Röntylä Tuomela|258|89800::
+Röntyläntie|221|77930:21-21:38-52
+Rönämäentie|128|54300::50-90
+Rönö|192|77330::
+Rönöläntie|101|95900:1-1:2-2
+Rönön Honkasaari|113|70100::2-142
+Rönön Lehtosaari|113|70100:1-25:4-26
+Rönön Seitsemänpuunsaari|113|70100:1-1:
+Rönön Varvisaari|113|70100::10-134
+Rönönmäentie|192|77330:1-17:
+Rönöntie|113|70100:1-27:2-18
+Rönöntie|224|85900:1-43:4-28
+Röplöväntie|172|75700::230-230,75770:25-155:60-332
+Röppeiköntie|95|82500:21-21:
+Röppääntie|156|50670:3-9:2-10
+Röpötintie|180|83500:15-15:2-34,83550:5-35:2-34
+Röpötintie, Pieni Iljasaari|180|83500::
+Röpötti|180|83500::,83550::
+Röpötti, Viinijärven saari|180|83500::
+Rörarbetargränden|274|20320:1-11:2-10
+Rörbådan|286|65410::
+Rörgrund|149|66100::
+Rörgrund|174|64250::
+Rörgrund|286|65280::
+Rörgrunden|109|68500:51-89:78-78
+Rörgrundet|283|66950::
+Rörgrundsgrynnan|174|64550::
+Rörgrundsskären|174|64530:105-153:104-106
+Rörgrundsudd|174|64550:29-29:4-16
+Rörgrundsvägen|149|66100::14-114
+Rörgrundsvägen|174|64250:171-299:12-248
+Rörgrundsvägen|194|68660::4-8
+Röringintie|104|66290:79-81:80-82
+Röringsvägen|104|66290:79-81:80-82
+Rörsbyntie|216|10520:111-111:102-220
+Rörsbyvägen|216|10520:111-111:102-220
+Rörstorp|132|22610::
+Rörstrandinkatu|33|00560:3-5:4-4
+Rörstrandinpiha|33|00560:1-1:
+Rörstrandintie|248|04170:21-21:18-90
+Rörstrandsgatan|33|00560:3-5:4-4
+Rörstrandsgården|33|00560:1-1:
+Rörstrandsvägen|248|04170:21-21:18-90
+Rörsundsvägen|301|66600::30-132,66660:749-749:30-112
+Röruddsvägen|201|06950:19-27:14-40
+Rörvik|201|06950::16-16
+Rörvikinkuja|286|65380::30-62
+Rörvikintie|201|06950::26-40
+Rörvikstået|286|65380::30-62
+Rörviksvägen|160|65930:59-59:10-22
+Rörviksvägen|201|06950::26-40
+Rörvikvägen|18|22340:45-45:34-50
+Rörvägen|33|00880:1-3:2-6
+Rörvägen|174|64550:7-21:20-20
+Rörängsvägen|301|66800:3-7:2-2
+Rösandsbacken|163|07600::2-2
+Rösandsvägen|163|07600:7-17:
+Rösbergsvägen|174|64200:49-73:24-72
+Rösegränd|56|22140:3-9:2-8
+Röset|160|66540::22-22
+Rösgränd|143|07910:3-5:
+Rösholm|88|25940::
+Röskär|88|25900::
+Röskärsörarna|112|22820::
+Rösköntie|95|82580:1-11:2-12
+Rössijussintie|282|41240:81-81:
+Rössintie|130|41370::6-24
+Rösslentie|160|65520:1-3:2-10
+Rösslevägen|160|65520:1-3:2-8
+Rösslevägen|301|66600:9-585:2-532
+Röstintie|133|33880:1-7:4-10
+Röstmossantie|283|66900:21-21:16-34
+Röstmossavägen|283|66900:21-21:16-34
+Rösund|143|07930::
+Rösund|216|10600::,10710::
+Rösund Kråkholmen|216|10600::
+Rösund Lillgård|216|10600::
+Rösund Långholmen|216|10710::
+Rösund Pbb|216|10600:1-1:
+Rösundintie|143|07780:1-219:22-180
+Rösundintie|216|10600:59-485:12-460,10710:55-55:
+Rösundsvägen|143|07780:1-219:22-180
+Rösundsvägen|216|10600:59-485:12-460,10710:55-55:
+Rösvägen|88|25870:9-29:
+Rötikkä|113|71160::
+Rötikkömäentie|113|73360:33-87:20-82
+Rötikön Kipansalo|113|71160:1-1:
+Rötikön Kumpusaari|113|71160:1-1:26-356
+Rötikön Kyöränsaari|113|71150:1-1:
+Rötikön Lamposaari|113|71160:1-1:
+Rötikönniementie|113|71160:23-53:
+Rötikönpolku|275|71240:11-11:68-112
+Rötiköntie|113|71150:41-41:,71160:157-1321:70-1316
+Rötiköntie|275|71160:1249-1249:1240-1252
+Rötkölahdentie|228|56210:205-205:160-194
+Rötkönahontie|219|97715:3-9:
+Rötkönkuja|107|45910:3-3:4-4
+Rötkönkuja|238|54800:33-39:
+Rötkönlahdentie|113|71130:93-95:72-72
+Rötköntie|113|71130::48-60
+Rötkösensaari|268|95300::150-230
+Rötsänniementie|256|58700:99-143:44-144
+Rötsäntie|172|75500:3-13:10-10,75530:5-5:
+Rötsöinpellontie|239|58520:51-51:
+Rötykänniemi|32|79810::
+Rötöläntie|141|32440::8-62
+Röukas|301|66820::
+Rövaren|11|02380::
+Rövargränd|50|10210:5-5:
+Rövarholm|184|21750::
+Rövarholmantie|66|21620:7-123:42-122
+Rövarholmen|88|25730::
+Rövarhällorna|149|66240::
+Rövarlandsklobben|50|10160::
+Rövarnäs Måsagrundet|184|21630:1-1:
+Rövarnäs Pässisaari|184|21630:1-1:
+Rövarnäs villaväg|184|21630:67-67:28-88
+Rövarnäsin huvilatie|184|21630:67-67:28-88
+Rövarnäsintie|184|21600::198-198,21630:7-391:8-740
+Rövarnäsvägen|184|21600::198-198,21630:7-391:8-740
+Rövarskärsvägen|100|67200:1-11:4-4
+Rövarskärsvägen|286|65380:5-5:4-16
+Rövass|50|10270::
+Rövass norrberg|50|10270::
+Röverholmantie|66|21620:61-61:
+Rövik|88|25870::,25900::
+Rövik Gloskär|88|25870::
+Rövikintie|184|21600:15-33:
+Röviksvägen|184|21600:15-33:
+Rövärholmantie|66|21620:63-63:
+Röyhdänsaarentie|177|35400::164-164,35420:89-365:82-552
+Röyhynsuontie|53|12380::160-160
+Röyhyntie|107|47710:1-45:72-250
+Röykkä|173|05100::
+Röykkälä|58|19650::
+Röykkälänkatu|234|24100:1-23:2-24
+Röykkänäsvägen|234|25610:15-15:2-22
+Röykynmäentie|107|45370:1-15:2-10
+Röykyntie|279|31110::
+Röykän Peruskoulu|173|05100::
+Röykänlahdentie|58|41770::70-80
+Röykännokantie|234|25610:15-15:2-22
+Röykänpisto|58|41730::2-6,41770::16-16
+Röykänrinne|173|05100:1-19:4-16
+Röykäntie|76|03600:37-37:20-40
+Röylä|11|02940::
+Röylägatan|140|08100:1-3:4-4
+Röylänkatu|140|08100:1-3:4-4
+Röyläntie|11|02940:5-39:8-42
+Röyniön saari|304|34180::
+Röyniöntie|299|34800::16-142
+Röyniöntie 104 /Pimeäsaari|299|34800::
+Röynänkatu|65|04400:3-7:2-8
+Röynääntie|131|54710:51-53:54-54
+Röyskän Yksityistie|212|23960::
+Röyskänmäentie|265|30100:161-161:
+Röyskäntie|13|29100:53-55:26-394
+Röyskäntie|236|38510:1-11:2-16
+Röyskäpolku|220|26660:1-5:2-6
+Röyskölänkuja|46|60800:9-15:20-24
+Röysköläntie|46|60800:33-351:8-358
+Röysköntie|3|63300:7-7:2-10
+Röysköntie|128|54100:1-13:4-16
+Röysynkulmantie|234|25380:491-491:,25390:65-379:12-376
+Röysö|248|01120::10-680,01150::
+Röysö Brändholmen|248|01120::20-26
+Röysö Sandholmen|248|01120::34-146
+Röysön Brändholmen|248|01120::20-26
+Röysön Sandholmen|248|01120::34-146
+Röytiönrannantie|210|86800:163-207:82-186,86810:181-181:
+Röyttä|42|91100::
+Röyttä|273|95400::,95450::,95490::
+Röyttä Ii|42|91100::
+Röyttä ajoneuvohuoltamo|273|95400::
+Röyttä aluesuojelun toimitilat|273|95400::
+Röyttä happikaasun tuotantolaitos|273|95400::
+Röyttä höyrystimön suojarakennus|273|95400::
+Röyttä jäähdytysvesilaitos|273|95400::
+Röyttä kuumavalssaamo|273|95400::
+Röyttä lämpökeskus|273|95400::
+Röyttä muuntoasema|273|95470::
+Röyttä nestekaasun höytystinkeskus|273|95400::
+Röyttä neutralointi happovarasto|273|95400::
+Röyttä paineilmalaitos|273|95400::
+Röyttä pellettivarastohalli|273|95400::
+Röyttä pääkytkinasema|273|95400::
+Röyttä sähkönjakeluasema|273|95400::
+Röyttä tarvikevarastot|273|95400::
+Röyttä toimisto ja henkilöstön huoltorakennus|273|95400::
+Röyttä väestösuoja|273|95400::
+Röyttäkuusentie|70|36200:39-39:20-46,36270:39-39:20-30
+Röyttän Saari|42|91100::
+Röyttän saha|273|95400::
+Röyttänletto|273|95440:1-1:
+Röyttänsaari|273|95440::22-110
+Röyttänsaha kuivaamo|273|95400::
+Röyttäntie|42|95100::72-100,95110:21-21:32-98
+Röyttäntie|273|95420:1-129:4-6
+Röytynkuja|262|54920:3-7:4-14
+Röytyntie|262|54920:1-17:2-26
+Röyväntie|203|93277:271-271:
+Röökerinniementie|134|71460::94-134
+Röökluppi|154|29900:41-41:
+Röökluppi Oura|154|29900::
+Röökärrinpolku|143|07990::118-118
+Rööläntie|167|21140:69-81:70-142,21150:287-369:252-376
+Rööpeenkuja|40|39150:51-71:20-58
+Rööpeenmaantie|40|39150:1-215:36-120
+Röören|201|06950::6-14
+Röösantinmäki|163|07600::2-2
+Röösantintie|163|07600:7-17:
+Röösvägen|174|66295:23-27:6-6
+roonesintie|208|49270:121-121:

@@ -1,0 +1,101 @@
+Y-Tie|284|23200:1579-1579:1580-1582,23450:1729-1883:
+Y-Tie|290|23200:121-733:460-1522,23210:779-1393:1342-1466
+Y-tie|284|23200::1582-1582
+Y-tie|290|23200:731-731:
+Ytinkari|179|90830:3-15:2-10
+Ytinkuja|36|32700::2-2
+Ytintie|99|32920:5-5:16-16
+Ytmäentie|107|47200:87-87:
+Ytsaari Lappeenrannantie|148|54530:519-519:
+Yttarintie|184|21670:1-129:58-114
+Yttarvägen|184|21670:1-129:58-114
+Ytteläntie|234|24800:67-69:64-64
+Ytter|284|23500::160-170,23930::20-20
+Ytter-Paila|140|08700:15-157:6-144
+Ytterbergsgränden|33|00570:1-3:2-6
+Ytterby|56|22150::
+Ytterby Pl|56|22150::22-22
+Ytterby Öjvägen|56|22150:151-265:6-70
+Ytterbyvägen|56|22150:47-199:6-172
+Ytterbyvägen|216|10420:55-75:
+Ytteresse|187|68810::,68820::
+Ytteresse ringväg|187|68810:57-69:10-48
+Ytteressen rengastie|187|68810:57-69:10-48
+Ytteressentie|187|68810:49-411:34-418,68820::414-418
+Ytteressevägen|187|68810:49-411:34-418,68820::414-418
+Yttergrundintie|104|66290:23-51:82-82
+Yttergrundsvägen|7|22920:23-31:
+Yttergrundsvägen|104|66290:23-51:82-82
+Yttergränden|288|01390:1-1:2-6
+Yttergränden|274|20460::2-8
+Yttergårdinpolku|286|65280:1-35:2-18
+Yttergårdsstigen|286|65280:1-35:2-18
+Ytterholm|184|21650::,21660::
+Ytterholmantie|283|66980:27-29:14-26
+Ytterholmen|88|25830::
+Ytterholmsvägen|283|66980:27-29:14-26
+Ytterjeppo|283|66900::
+Ytterjeppovägen|283|66900:305-863:262-880
+Ytterkanten|33|00760:1-7:2-8
+Ytterklobben|79|64260::
+Ytterkullantie|88|25870:1-5:
+Ytterkullavägen|88|25870:1-5:
+Yttermark Lågstadieskola|174|64220::
+Ytternes|56|22100::
+Ytternäs|150|22100::
+Ytternäsfjärden-Lervik|150|22100:7-7:
+Ytternäsinpolku|184|21600::2-2,21660:1-3:2-2
+Ytternäsintie|184|21660:1-7:2-12
+Ytternässtigen|184|21600::2-2,21660:1-3:2-2
+Ytternäsvägen|184|21660:1-7:2-12
+Ytterskär|26|10900::
+Ytterslandet|149|66100::
+Yttersta hamnskär|88|25940::
+Ytterstbådarna|160|65930::
+Ytterstgrund|174|66295::
+Ytterstrandsvägen|143|07900:15-15:74-84
+Ytterstrandsvägen|208|49220::36-100
+Ytterstö|184|23390::
+Ytterstören|50|10270::
+Yttersundom|286|65410::
+Ytterträskvägen|17|22710:13-73:40-40
+Yttervikintie|104|66290::18-26,66295::26-26
+Ytterviksvägen|104|66290::18-26,66295::26-26
+Yttervägen|33|00760:1-5:2-14
+Ytterängsgatan|235|22320:41-93:40-42
+Ytterö|216|10600::
+Ytterö Torsö|216|10600::
+Yttilä|261|27750::
+Yttilän Kansakoulu|261|27750::
+Yttilän Ottantie|261|27750:57-93:54-64
+Yttilänrivi|261|27750::
+Yttiläntie|99|32910:333-1241:332-1208,32920:5-519:106-318
+Yttmontie|184|21750:33-55:2-46
+Yttmovägen|184|21750:33-55:2-46
+Yttrastbådan|160|65760::50-50
+Yttre Berggrynnan|147|68560:1-197:18-180
+Yttre Bergskäret|147|68560:73-185:8-180,68580:185-185:
+Yttre Bergskäret|160|65760:3-57:
+Yttre Bredskärsgrund|160|65760::6-6
+Yttre Fårholmen|100|68550::246-246
+Yttre Getören|201|01180::30-30
+Yttre Granskärsören|286|65280::
+Yttre Hamnskär|160|65760::
+Yttre Hamnskäret|160|65760::246-344
+Yttre Kalvskär|132|22160::
+Yttre Korsö|132|22160::
+Yttre Kubban|147|68570:9-9:
+Yttre Långskat|160|65870::10-10
+Yttre Mostra|100|68550::
+Yttre Pungö|132|22160::
+Yttre Sandreveln|147|68560:55-55:50-50
+Yttre Torgrund|286|65410::
+Yttre Uddskäret|160|65760::64-208
+Yttre Uddskäret, Uddskär (Köklot/Värlax)|160|65760::
+Yttre Utstenarna|104|66290::
+Yttre kläppen|132|22160::
+Yttre Örn|249|02580::
+Yttrehamn|79|64260:1-1:
+Yttrehamnsvägen|79|64260:15-15:
+Yttöläntie|4|17320:23-23:
+Ytyntie|52|61500:3-3:

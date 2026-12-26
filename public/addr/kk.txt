@@ -1,0 +1,17 @@
+K-Kauppa Kuukkeli|49|99830::
+KKierinniementie|221|77700::8-8
+Kk Haitula|141|32210::
+Kk Hiisvuori|207|52200::
+Kk Kirveskoski|200|07170::
+Kk Kyllästämö|183|88300::
+Kk Lukio|218|58900::
+Kk Majaranta|158|42600::
+Kk N Kaatopaikka|54|82730::
+Kk Oivanki|117|93600::
+Kk Parkintaus|32|79700::2-2
+Kk Rauhala|206|89200::
+Kk Saapunki|117|93600::
+Kk Tvl|206|89200::
+Kk Tyynelä|200|07170::
+Kk-Kaatopaikka|289|79480::
+Kkappelisatamantie|26|10960::132-132

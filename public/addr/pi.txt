@@ -1,0 +1,5626 @@
+PIESJOKI|281|99980::
+PIETARINTIE|142|12700::164-164
+PIHATIE|246|71800::18-18,71820::24-24
+PIILOLANTIE|296|44760::118-118
+PIIMÄTIE|214|21800:379-379:
+PILKANTIE|246|71800::180-180
+PILVENMÄKI|16|30420::
+PISPANPALTANTIE|66|21500:37-37:
+PISTONIEMENTIE|47|82900::2-2
+PITKÄNPÄÄNTIE|246|71820::2-2
+PIeksämäentie|61|51900::436-436
+PIhtikatu|122|15500::16-16
+PIkku Niinisaari|33|00980::
+Pianakuja|140|08500:5-5:
+Pianonsoittajankatu|90|04200:1-3:6-6
+Pibackastigen|33|00380::2-2
+Pickala|249|02580::
+Pickala gård|249|02580:25-37:80-80
+Pickalaberget|11|02600::2-14
+Pickalagatan|33|00700:1-7:2-2
+Pickalagränden|11|02600:1-5:
+Pickalahörnet|11|02600::2-2
+Pickalavägen|11|02600:3-21:2-18
+Pickolastigen|33|00420:1-1:2-2
+Pidesluodonkatu|220|26100:1-35:2-32
+Pidisjärventie|169|85500:9-27:8-42
+Piekanankuja|113|70820:1-3:2-8
+Piekanankuja|217|21210:1-1:2-2
+Piekanankuja|276|05400:3-3:4-8
+Piekananpolku|243|29810:9-9:
+Piekanasaaret|49|99800:155-155:110-520
+Piekanatie|227|96400:1-9:2-20
+Piekkalanniemi|234|25410:3-161:48-156
+Piekkarinniementie|96|99180:35-35:
+Piekkarintie|96|99250::10-32
+Piekkolankari|21|90480::
+Piekkolankarintie|21|90480:131-267:
+Piekkolantie|4|17200:1-11:2-14
+Piekkolantie|21|90480:7-9:10-10
+Piekkolantie|40|39230:9-19:8-18
+Piekkonniementie|69|85180::156-160
+Piekkontie|69|85180::2-12
+Piekkälä|193|72710::
+Piekkälänniementie|193|72710:119-153:2-154
+Piekkäälänmäentie|113|73350:145-145:,73360:145-291:92-390
+Piekslahdentie|234|25230:9-97:98-98
+Pieksukatu|72|38700:1-25:6-20
+Pieksupetäjäntie|193|72400:1-19:2-18
+Pieksupolku|33|00720:1-5:
+Pieksuu|256|58700::
+Pieksuunpolku|256|58700:15-15:16-20
+Pieksämäentie|25|41520:15-15:262-262,41580:179-477:220-478
+Pieksämäentie|57|79600:1-267:6-264
+Pieksämäentie|61|51860:1751-1949:1616-1944,51900:33-1407:24-1590
+Pieksämäentie|71|51200:25-813:106-1072,51270:1011-2083:1210-2140
+Pieksämäentie|156|50100:83-83:32-32,50170::32-32,50300:41-41:,51520:89-209:96-208,51540::240-262,51600:315-425:290-438
+Pieksämäentie|192|50100::712-712,76100:725-1069:,77320:715-905:510-772,77330:141-291:100-652,77570::
+Pieksämäentie|259|77600:101-1239:98-1236
+Pieksämäntie|71|51200:25-25:,51270:1231-1231:
+Pieksänkoskentie|113|73300::300-300,73350:31-517:4-564,73360:599-599:,73410:357-357:532-532
+Pieksänlahdentie|256|58700:1-645:2-644
+Pieksänlahti|256|58700::
+Pieksänpääntie|113|73300:71-109:24-138,73320::138-138,73460::180-180,73500::138-138
+Pieksänranta|93|43940::
+Pieksäntaipale|113|73410:79-919:14-670,73460::400-400
+Pieksäntie|113|73300:227-227:,73320:137-371:42-370
+Pieksäranta|93|43940::
+Piekäinen|97|74640::
+Piekälä|156|52100::
+Piekälänmäentie|156|52100:19-55:
+Piekälänsaaren Metsätie|156|52100::
+Piekälänsaarentie|156|52100:27-663:98-850,52150:695-695:
+Piekälänsaarentie 385b Keulankärki|156|52100::
+Piekälänsaarentie 385c Heinäsaari|156|52100::
+Piekälänsaarentie 385d Hietasaari|156|52100::
+Piekälänsaari|156|52100::
+Pielankatu|72|38700:5-7:4-14
+Pielavedentie|43|74100:689-2087:,74150:209-2063:448-1996
+Pielavedentie|84|72600:1-13:4-4
+Pielavedentie|97|74630:595-1559:668-1494,74640:1617-2403:1908-2386,74700:13-2037:168-2232
+Pielavedentie|113|71750:73-671:108-250,71760:477-853:540-904,71775:1057-1349:1244-1400
+Pielavedentie|193|72400:151-447:242-250
+Pielavedentie|267|72100:431-431:,72210:165-2089:200-2262
+Pieles|54|82110:1-1:2-2
+Pieles|62|40340::2-4
+Pieleskalliontie|156|51670:201-201:8-8
+Pieleslehdontie|130|41310::2-10
+Pielesniementie|166|52890:13-19:18-18
+Pielesrinne|130|41310:1-7:2-6
+Pielestie|156|50190:3-11:4-12
+Pielikatu|122|15700:3-5:4-6
+Pielikuja|179|90540:1-13:2-14
+Pieliniemi|54|81295::
+Pielisen Edussaari|136|81590:1-1:
+Pielisen Eussaari|136|81570:1-283:6-278,81590::
+Pielisen Halkosaari|136|81820:1-1:
+Pielisen Harvasaari|136|81810:19-27:2-38
+Pielisen Hattuselän Niittysaari|136|83960:85-85:116-164
+Pielisen Hekla|136|81820::190-190
+Pielisen Hiekkasaari|136|81720:15-15:
+Pielisen Honkasaari|136|81720:83-83:
+Pielisen Hupeli|136|81590:113-113:90-126
+Pielisen Hupelin Kalkut eteläinen|136|81590:1-1:
+Pielisen Hupelin Kalkut pohjoinen|136|81590:1-1:
+Pielisen Iso Ahvensaari|136|81820:1-177:190-228
+Pielisen Iso Mahosaari|136|81820:27-109:10-190
+Pielisen Iso Ristisaari|136|81820:73-1031:98-962
+Pielisen Iso-Läpsy|136|81820:1-1:198-416
+Pielisen Iso-Pentu|136|83960::290-290
+Pielisen Iso-Tolvanen|136|81590:217-237:
+Pielisen Jänissaari|136|83960:1-1:
+Pielisen Kahvisaari|136|81590:27-27:30-36
+Pielisen Kalkinlahden Niittysaari|136|81820::48-48
+Pielisen Kalkkusaari|136|81820:145-145:
+Pielisen Kalliosaari|136|81720:1-1:
+Pielisen Kanasaari|136|81590::12-12
+Pielisen Kantelesaari|136|81820::68-92
+Pielisen Kelvän Korpisaari|136|81590:1-1:
+Pielisen Kelvänsaari|136|81590:1131-1857:502-1562
+Pielisen Kinahmonsaari|136|81720:1-1037:108-1144
+Pielisen Koivusaari|136|81720:1-1:
+Pielisen Kokkonen|136|81590:1-1:
+Pielisen Kokkosaari|136|81720:1-151:50-190
+Pielisen Kontiosaari|54|81295:53-53:
+Pielisen Korppisaari|136|83960::24-24
+Pielisen Kuikkasaari|136|81720:1-1:
+Pielisen Kuivasaari|136|81820:1-1:340-386
+Pielisen Kuottuunsaari|136|83960:1-1:
+Pielisen Kutkutsaari|136|81820:1-671:118-688
+Pielisen Köhmyri-Kalkku|136|81820::32-32
+Pielisen Laitosaari|136|83960::522-522
+Pielisen Lamposaaret eteläinen|136|81820::70-70
+Pielisen Lamposaaret pohjoinen|136|81820:95-95:8-8
+Pielisen Lehti-Hamara|136|81820::70-70
+Pielisen Liklamo|136|81820:1-423:24-492
+Pielisen Liukkusaari|136|83960:1-1:
+Pielisen Lokkisaari|136|83960:1-1:
+Pielisen Mantina|136|81590:161-161:
+Pielisen Matikkasaari|136|81720::30-30
+Pielisen Miessaari|54|81295:31-55:
+Pielisen Muuraissaari|136|81820::180-180
+Pielisen Muuraussaari|136|81810::34-40
+Pielisen Mönninsaari|136|81810:1-221:120-250
+Pielisen Pentusaari|136|81820::10-10
+Pielisen Petäjäsaari|136|83960:1-1:
+Pielisen Pienet Mahosaaret pohjoinen|136|81820:105-105:
+Pielisen Pieni Ahvensaari|136|81820:1-75:72-118
+Pielisen Pieni Kanasaari|136|81590:1-1:
+Pielisen Pieni Murtosaari|136|81570:7-7:
+Pielisen Pieni Pyysaari|136|83960:45-45:144-144
+Pielisen Pieni Ristisaari|136|81820:743-765:120-842
+Pielisen Pieni-Läpsy|136|81820:51-87:
+Pielisen Pieni-Patvi|136|81820:323-525:102-510
+Pielisen Pikku-Kinahmo|136|81720:1-215:100-254
+Pielisen Rapasaari|136|83960:1-1:
+Pielisen Reittulansaari|136|81590:57-57:
+Pielisen Repaleet itäinen|136|83960:1-1:
+Pielisen Riihisaari|136|83960:1-1:
+Pielisen Satjanko|136|83960:913-913:
+Pielisen Saunasaari|136|83960:1-1:
+Pielisen Siikaselän Korpisaari|136|81720:137-137:
+Pielisen Siiransaari|136|81590:1-1:
+Pielisen Sipolan Niittysaari|136|81820::86-86
+Pielisen Suuri-Patvi|136|81820:95-627:30-640
+Pielisen Turakka|136|81820:165-443:334-436
+Pielisen Vattusaari|136|81590::124-124
+Pielisen Vuonislahden Lamposaari|136|81590::144-144
+Pielisen eteläinen Ketsinäsaari|136|81720:1-1:
+Pielisen eteläinen Konttiluoto|136|81720:1-1:
+Pielisen eteläinen Siikasaari|136|81720::124-124
+Pielisen itäinen Romonsaari|136|81590::76-76
+Pielisen läntinen Jäkäläsaari|136|81810:1-1:
+Pielisen läntinen Orisaari|136|81720:23-23:
+Pielisen pohjoinen Ketsinäsaari|136|81720:1-1:46-66
+Pielisen pohjoinen Konttiluoto|136|81720:1-1:
+Pielisen pohjoinen Kukkosaari|136|81590:1-1:
+Pielisen pohjoinen Romonsaari|136|81590::126-126
+Pielisen pohjoinen Siikasaari|136|81720:1-1:20-168
+Pielisen pohjoinen Uramonsaari|136|81820::180-180
+Pielisenkatu|172|75500:1-7:2-8
+Pielisensuunkatu|54|80200:3-29:2-30
+Pielisentie|136|81700:1-127:2-130,81701:3-3:
+Pielisjoen Kokkosaari|54|81270:5-5:
+Pielistie|54|81210:1-13:2-12
+Pielniementie|54|81260::,81290:295-295:,81295:31-299:24-280
+Pielonsalmentie|57|78880:49-115:84-116
+Pielonsalmentie 43 Haapasaari|57|78880::
+Pielpavuono|49|99870:95-149:
+Pielppa|177|35420:1-1:
+Pielustie|303|84100:15-199:14-230
+Pien Kirvesniemi|262|54960:47-59:78-78
+Pien Ristivaarantie|54|82750:23-23:14-24
+Pien-Ahmon tie|43|74520:41-133:6-78
+Pien-Haapasaari|31|18300::
+Pien-Haikkaanlahdentie|131|54820:49-49:,54920::40-40
+Pien-Haikkaanlahdentie|262|54820:241-241:140-180
+Pien-Hirsikangas|191|41900::12-64
+Pien-Lautalantie|128|54100::16-40
+Pien-Liikkalantie|107|46710::6-234,46750:253-409:248-408
+Pien-Maaninkajärventie|113|71730::392-392,71775:175-777:202-802
+Pien-Miettiläntie|223|56610:7-91:20-20,56710:431-585:316-524
+Pien-Mikkolantie|291|72360::48-48
+Pien-Nousijärven ranta|207|52200::
+Pien-Punasaari|31|18300::
+Pien-Punkaharjuntie|128|54120:35-63:
+Pien-Pyöreentie|253|74270:111-305:256-260
+Pien-Ristisentie|193|72530:75-75:
+Pien-Ristisentie|267|72530::200-200
+Pien-Roinilantie|222|73900::92-92
+Pien-Salajärventie|238|54770:35-35:,54800:35-35:
+Pien-Siikalammentie|253|74270::40-40,74300:1-83:34-102
+Pien-Sulkava|246|71800::
+Pien-Sulkavantie|193|74640:177-679:68-668
+Pien-Suomäentie|253|74340:99-135:
+Pien-Taipaleentie|307|44280:55-265:62-302
+Pien-Toijola|156|52300::
+Pien-Tourusen Saari|71|51310::
+Pien-mikkolantie|291|72360::48-48
+Pien-vihtalahdentie|275|71280:161-315:104-224
+Pienamintie|64|42100:17-199:20-226
+Pienangantie|206|89210:351-415:402-830,91720:329-357:
+Pienangantie|285|91720::82-330
+Pienangantie 84|285|91720::
+Pienelänkuja|196|33950::2-8
+Pieneläntie|25|41540:11-11:120-120
+Pieneläntie|172|75700:5-15:
+Pieneläntie|195|44860::18-36
+Pieneläntie|266|34260:5-11:8-12
+Pieneläntie|289|79480:13-17:12-12
+Pienen Kapolan tie|221|77700::8-102
+Pienen Monnintie|246|71800::430-430,71890:177-291:86-472
+Pienen Neulamäentie|113|70800:5-13:2-2
+Pienen Varassaare ntie|147|68570::
+Pienen Varassaarentie|147|68570:7-37:38-38,68580:7-33:4-36,68600:35-35:
+Pienen Villasaaren kuja|33|00960:1-1:2-2
+Pienen Villasaaren tie|33|00960:1-15:2-8
+Pienen-Mäkrän tie|103|83960:19-19:
+Pienen-Poihmaan ranta|71|51200::
+Pienenhiekantie|113|71130:161-165:160-160
+Pienenkarhunpolku|33|00740:1-3:2-2
+Pienenkujantie|40|39100:11-21:50-50
+Pienenkyläntie|208|48100:1-9:2-14
+Pienenkyläntie 6 B|208|48100::
+Pienenlahdentie|130|41390:41-41:30-44
+Pienenlahdentie|221|77700:95-95:20-140
+Pienenlammintie|228|55800::156-156,56800::156-156
+Pienenmaantie|215|86470:119-119:
+Pienenmäentie|38|89400:23-41:24-30
+Pienenmäentie|102|44300:23-23:104-150
+Pienenmäentie|126|73200:11-153:
+Pienenniementie|195|44860:23-87:22-52
+Pienenniementie|221|77700::30-200,77960:15-15:
+Pienenrannantie|289|79480:25-65:50-50
+Pienet Hietasaaret|134|79100:1-1:
+Pienet Huutsaaret|134|79100:1-1:
+Pienet Karhusaaret|307|44150::2-2
+Pienet Karttusaaret|307|44420::,44460::
+Pienet Litmassaaret|134|78480:1-1:
+Pienet Marjosaaret|107|47910::80-80
+Pienet huuhkosaaret|275|71280:1-1:
+Pienet-Rettelöt, eteläinen|103|81100::14-14
+Pienet-Rettelöt, pohjoinen|103|81100::16-16
+Pienetsaaret|166|19430::
+Pienharjuntie|216|10300:39-43:
+Pienhirvimäentie|32|79940:3-3:2-4
+Pieni Ailanganjärvi|86|98420::
+Pieni Bovägintie|104|66200:9-17:8-18
+Pieni Haapasaari|134|79350:1-1:
+Pieni Haapasaari|228|56310::12-12
+Pieni Haapasaari|239|58770:1-1:
+Pieni Haapasalo|239|58520:1-1:
+Pieni Haaponeva|20|86600::
+Pieni Haaposaari|299|42870:1-1:
+Pieni Harjujärvi|49|99930::
+Pieni Haukijärventie|203|93390::74-112
+Pieni Haukkasaari|239|58580:1-1:
+Pieni Haukkasaari a|71|51200::
+Pieni Heponiemi|185|59730::
+Pieni Herasalo|239|57100:1-3:2-2,57310:1-1:2-2
+Pieni Hevossaari|239|58570:1-1:
+Pieni Hietajärvi|49|99860:45-45:10-60
+Pieni Hietasaari|307|44280::
+Pieni Hirsisaari|292|37470::
+Pieni Hirvisaari|239|58500:1-1:
+Pieni Honkasaari|31|18100:1-1:
+Pieni Honkasaari|296|44530:31-31:
+Pieni Huhtisaari|31|18300::
+Pieni Juhonsaari|134|78310:1-1:
+Pieni Jukajärvenetie|256|58620::180-180
+Pieni Jukajärventie|256|58620::180-180
+Pieni Jänissaari|185|59210::
+Pieni Jänissaari|231|82300:1-1:
+Pieni Jänissaari|239|58550:1-1:
+Pieni Jänkäsalo|262|54920:563-563:300-300,54960:1-1469:2-738
+Pieni Kaijansaari|128|53100:5-99:
+Pieni Kaitasaari|62|41800:75-121:30-110
+Pieni Kalholmantie|283|66970:117-119:80-118
+Pieni Kantosaari|58|19650::
+Pieni Kasisalo|134|79100:1-1:
+Pieni Kellosaari|71|51340:1-1:
+Pieni Kirkkokatu|100|67100:3-3:2-2
+Pieni Kirkkokatu|128|53100:1-59:56-64
+Pieni Kirvesniemi|262|54960::78-78
+Pieni Kivilampi|47|82915::
+Pieni Koivusaari|33|00930:1-1:
+Pieni Korppiluoto|289|79480::14-14
+Pieni Kortesaari|107|47710::24-24
+Pieni Kotkatsaari|207|52200::
+Pieni Koukkusaari|208|49240:87-185:76-304
+Pieni Koulupolku|248|04130::4-4
+Pieni Kuivinsaari|207|52200::
+Pieni Kukkosaari|185|59130::
+Pieni Kuoppasaari|231|82335:1-1:
+Pieni Lahnanen|97|74700::
+Pieni Lammassaari|239|58690:1-1:2-2
+Pieni Lamposaari|113|73300:3-3:
+Pieni Lamposaari|239|57310:1-1:
+Pieni Lautlampi|76|03600::6-20
+Pieni Lehmisaari|307|44370::
+Pieni Lehmäsaari|128|54100:1-1:
+Pieni Lehtisaari|11|02380::2-180
+Pieni Lehtosaari Koitere|47|81450:1-1:
+Pieni Leposaari|239|57230:1-1:
+Pieni Lintusaari|228|56140::640-640,56330::640-770
+Pieni Lokkisaari|172|75990:1-1:
+Pieni Majasaari|64|42440::36-36
+Pieni Majasaari|107|46230::10-10
+Pieni Merkjärvi|23|49540:35-147:58-150,49570::136-136
+Pieni Metsäluoto|128|54100::40-40
+Pieni Moossinasaari|49|99800::
+Pieni Mäntyjärvi|23|49640:33-131:
+Pieni Mäntysaari|59|83940::
+Pieni Mäntysaari|239|58360:1-1:
+Pieni Mäntysaari|262|54920:3-81:94-142
+Pieni Niinisaari|134|79100:1-1:
+Pieni Palosaari|207|52200::
+Pieni Patasaari|239|58610:1-1:
+Pieni Pehessalo|9|58180::
+Pieni Pihlajasaari|254|88610:23-23:
+Pieni Pihtisaari|239|57230:1-1:
+Pieni Piikainsaari|221|77700::28-28
+Pieni Pirttisaari|62|41870:1-1:
+Pieni Poikkijärventie|183|88300:9-9:4-4,88400:9-37:
+Pieni Puuskansaari Honkasaarentie 68|156|52780::
+Pieni Puuskansaari Honkasaarentie 74|156|52420::
+Pieni Puuskansaari Honkasaarentie 78|156|52780::
+Pieni Pyhävesi|166|52700::
+Pieni Pyhävesi Ryönä|166|52700::
+Pieni Pyssysaari|107|47910::10-10
+Pieni Pyydyssaari|307|44200::22-74
+Pieni Pääskysaari|239|58360:1-1:
+Pieni Rapasalonsaari Pöydänpää|148|54530::86-86
+Pieni Rappaatsaari|102|44320::
+Pieni Rekivaarantie|136|81700:39-39:
+Pieni Ristiniementie|136|81570:3-7:4-6
+Pieni Ristisaari|111|17850:1-1:
+Pieni Ristisaari|136|81820::
+Pieni Roobertinkatu|33|00120::10-16,00130:1-13:2-8
+Pieni Ruissaari|218|58900::
+Pieni Ruissaari|239|57810:1-1:2-2
+Pieni Ruissaari Voisalmi|218|58900::
+Pieni Ruissalo|221|77700::
+Pieni Rukasaari|54|81200:47-47:,81280:47-47:
+Pieni Ruohosaari|134|79140:1-1:
+Pieni Ruokoniementie|256|58610:103-103:76-76,58620::76-76
+Pieni Räväjärvi|117|93900::
+Pieni Räystätsalo|221|77700::
+Pieni Sammalkari|116|23360:1-1:
+Pieni Sammalsaari|239|57170:1-9:2-10
+Pieni Saposaari|58|19650::
+Pieni Savonjärvi|221|77770::
+Pieni Selkäsaari|62|41710:1-1:
+Pieni Selkäsaari|166|19460::
+Pieni Selkäsaari|254|88490::26-26
+Pieni Selkäsaari|307|44260::2-68
+Pieni Selkäsalo|221|77700:21-25:72-126
+Pieni Sikosaari|32|79700::
+Pieni Sikosaari|64|42100::10-10
+Pieni Sikosaari|185|59130::
+Pieni Suolasaari|113|71310::2-92
+Pieni Suottaansaari|239|57310:1-1:2-2
+Pieni Säkkisalo|34|52550::
+Pieni Särkiluoma|117|93600::
+Pieni Särkivaarantie|136|81700::2-8
+Pieni Takomasaari|34|52620::
+Pieni Tallusjärven Kalmonsaari|113|72100::28-28
+Pieni Tallusjärven Nuottisaari|113|72100:1-1:
+Pieni Tallusjärven Tuohisalo|113|72100::78-312
+Pieni Tavinsaari|221|77770::
+Pieni Teivonsaari|128|53950:1-1:
+Pieni Teollisuuskatu|11|02920:5-9:2-6
+Pieni Tervasaari|207|52200::
+Pieni Tiaisensaari|256|58700::
+Pieni Toivosaari|156|52360::
+Pieni Tulisaari|134|79140:1-1:
+Pieni Tupasaari|128|53100:3-3:,53300::
+Pieni Uronkari|106|48910:51-51:34-34
+Pieni Vakoinen|244|92350::
+Pieni Varassaarentie|147|68580:35-35:24-24
+Pieni Varpanen|166|52700::
+Pieni Vasikkasaari|11|02230::86-102
+Pieni Vattusaari|134|79100:1-1:
+Pieni Venesalo|246|71800::
+Pieni Vepsä|228|56140::8-8
+Pieni Viklansaari|185|59730:1-1:
+Pieni Villasaari|33|00980:1-1:
+Pieni Virtasaari|239|57810:1-1:2-2
+Pieni Vuohisaari|23|49400:1-1:
+Pieni Vuohisaari|232|43240:1-1:
+Pieni Vuohisaari|239|58690:1-1:
+Pieni Vuoritsalo|62|40820:1-33:66-66
+Pieni Ylimensaari|307|44460::
+Pieni jänissaari|185|59210::
+Pieni kaitasaari|62|41800::30-30
+Pieni reposaari|275|71280:1-1:
+Pieni teollisuuskatu|11|02920:1-1:2-2
+Pieni-Aittomäki|102|44280::
+Pieni-Hanno|239|57100:1-1:
+Pieni-Hautasaari|67|73620:1-1:
+Pieni-Heikkiläntie|59|83900:1-49:4-4
+Pieni-Hukkala|134|78310:1-1:
+Pieni-Häkkö|95|82430:1-3:2-2
+Pieni-Ilja|180|83500::
+Pieni-Kaita|289|79480::36-42
+Pieni-Kaljusaari|58|19650::
+Pieni-Kalmo|9|58175::
+Pieni-Kankainen|239|57100:1-9:4-8,57230::4-4
+Pieni-Kaukuuntie|62|41800:33-87:162-254
+Pieni-Kemppi|161|40950::
+Pieni-Keyrettisaari|59|83910::
+Pieni-Kinnas|59|83900::
+Pieni-Koivusaari|172|75500:1-1:
+Pieni-Konappa|254|88530::
+Pieni-Kongo|239|57230:1-1:
+Pieni-Kuolajärven Autiotupa|96|99100::
+Pieni-Kuona|59|83900::
+Pieni-Kuorantie|136|81570:13-13:8-8,81700:31-45:40-40
+Pieni-Kuorikantie|64|35600::242-246
+Pieni-Kuusinen|23|49840:1-55:38-38
+Pieni-Lamposaari|134|71460:1-1:
+Pieni-Lehtinen|58|19460::
+Pieni-Lehtinen|62|40820:1-37:10-70
+Pieni-Lehtinen|262|54920:15-15:
+Pieni-Lehtinen (Puula)|71|51340::2-2
+Pieni-Lehtosaari|239|57600:1-1:
+Pieni-Lepistö|239|57100:1-1:
+Pieni-Leväntie|126|74470:3-23:40-40
+Pieni-Luukas|296|44640::4-4
+Pieni-Malli|134|79350::160-160
+Pieni-Masontie|25|41520::8-30,41580::14-14
+Pieni-Matti|9|58180:1-1:
+Pieni-Mielantie|47|81430:3-3:
+Pieni-Mikkolantie|291|72360:51-51:32-48
+Pieni-Musta|23|49400::94-94
+Pieni-Musta|95|82430:1-1:
+Pieni-Musta|239|58520::2-2
+Pieni-Muurainen|134|71460:1-1:
+Pieni-Mökärän saari|71|51200:1-1:102-102
+Pieni-Mökärän saari a|71|51200::
+Pieni-Olli|113|70100::42-126,70780::48-56
+Pieni-Ollin luoto|113|70780:1-1:
+Pieni-Onkamon Koivusaari|54|82200:1-1:
+Pieni-Paihmas|71|51200::
+Pieni-Palvas|148|54500:111-111:,54590:111-843:132-132
+Pieni-Papinsaari|31|17150::
+Pieni-Petäjä|128|54120::10-10
+Pieni-Pihlainen|68|87800:39-39:
+Pieni-Polvijärventie|139|83450:7-9:,83460:3-15:24-24
+Pieni-Pyhävesi|166|52700::
+Pieni-Pyysaari Tuomilahti|207|52200::
+Pieni-Pöykynsaari|177|35220:1-1:
+Pieni-Rappaatsaari|102|44300::
+Pieni-Riehkiö|262|54920::104-104,54960:19-173:48-104
+Pieni-Ruokoniemi|256|58700::
+Pieni-Räsysaari|180|83550::
+Pieni-Salmijärvi|191|41920::68-70
+Pieni-Sammalsaari|239|57100:3-3:
+Pieni-Sapari|262|53850::16-16
+Pieni-Sarvulin saari|71|51200:235-235:280-280
+Pieni-Sarvulin saari (Puula)|71|51200::156-156
+Pieni-Sarvulin saari a|71|51200::
+Pieni-Simuna|239|57100:1-5:2-4
+Pieni-Suksijärventie|236|38460:173-189:
+Pieni-Teippo|128|53950:1-1:
+Pieni-Tähtisaari a|71|51200::
+Pieni-Uramo|172|75700::
+Pieni-Uurainen|282|41230::
+Pieni-Uurainen Pa|282|41230:561-561:
+Pieni-Vaippo|113|71360:1-1:
+Pieni-Vappo|228|56140::
+Pieni-Varissaari|296|44460::8-8
+Pieni-Varvio|23|49480:1-23:50-50
+Pieni-Vasikkasaari|180|83550::
+Pieni-Vaskon saari|23|49840::
+Pieni-Vepsä|228|56140::8-8
+Pieni-Viittaa|239|57600:1-1:
+Pieni-Vilkki|166|19410::
+Pieni-Vinkki|113|73320:1-3:
+Pieni-Vitsai|128|54100:27-27:
+Pieni-Vuohisaari|23|49400:1-1:
+Pieni-Väärä Pitkolanharju|9|58150::
+Pieni-loukku|275|71200:1-1:
+Pieni-polvijärventie|139|83460::24-24
+Pienihiekantie|73|43300:185-185:84-180
+Pienihiekantie|239|58610:69-109:,58700:101-101:
+Pienijoentie|176|32500:13-135:90-132
+Pienijärventie|43|74520:1-1:
+Pienijärventie|73|43300:175-175:18-140,44580::140-140
+Pienijärventie|258|89610::4-8
+Pienikaarre|285|88340::
+Pienikaarteentie|102|44320:117-117:128-128
+Pienikangas|71|51200::
+Pienikankaantie|285|88340::6-38
+Pienikankaantie 10|285|88340::
+Pienikari|139|83400::
+Pienikuja|55|31630:43-43:40-40
+Pienikuja|164|04740:11-11:8-12
+Pienikylä|245|92500::
+Pienilahdentie|113|72100:67-139:12-190
+Pienilehtinen|58|19650::
+Pieniluomantie|3|63600:29-51:2-30
+Pieniluoto|103|80510:5-5:
+Pienimäentie|62|41930::80-80
+Pienimäentie|130|41310:3-37:2-28
+Pienimäentie|133|37550:1-5:2-4
+Pienimäentie|191|41900:135-135:
+Pienimäentie|222|73900:55-55:20-22
+Pienimäentie|282|41210:55-55:
+Pienimäki|1|63500::
+Pienimäki|253|74300::
+Pieniniementie|262|53650::40-40,56350:111-111:12-110
+Pieniniementie|280|91600::8-18
+Pieninousujärvi|207|52200::
+Pienipellontie|239|57230:55-55:96-96
+Pienipönnönsaari|207|52200::
+Pieniritolampi|61|51980::
+Pieniruokoniementie|256|58610::76-76
+Pienisaari|107|46430::12-12
+Pienisaari|130|41360:7-7:
+Pienisaari|172|75710:1-1:
+Pienisaari|185|59310::,59410::
+Pienisaari|208|49290::
+Pienisaari|239|58300:1-1:
+Pienisaari 1 (karisjärvi)|161|40950::
+Pienisaari Kaihlalahti|148|54510::68-68,54530::68-68
+Pienisaari Mylsäntie|148|54590:377-377:
+Pienisalmensaari|86|98100::
+Pieniselkä saari (Lääminki)|71|51260:1-1:
+Pienisotilaskoti Rak|225|11310::2-2
+Pienistö|41|16960::
+Pienistö Pl|41|16900::,16960::
+Pienistöntie|41|16900:17-73:84-84,16960:17-337:20-308
+Pienisärkijärvi|233|98790::
+Pienitie|166|52720:1-23:
+Pienivaara|47|81350::
+Pienivaarantie|95|59800::2-4
+Pienivaarantie|197|83700:11-11:,83830:15-15:
+Pienivaarantie|258|89600:19-19:
+Pienivaarantie|270|82770:43-145:
+Pienivedentie|253|74340:41-59:22-22
+Pienivedentie|282|41240:81-81:60-60
+Pieniviklan Saari|185|59730::
+Pieniönlammentie|86|98420::
+Pienjaakkolantie|161|40950:1-9:10-12
+Pienkalliontie|47|81350:13-13:6-12
+Pienkankaistentie|71|41410:121-121:100-100,51360:51-73:
+Pienkankaistentie|272|41410::120-130
+Pienkatu|27|29200:3-5:4-6
+Pienkodinkatu|266|33560:1-9:2-14
+Pienkolmikanta|95|59800:1-1:
+Pienkontusentie|61|51900:51-51:40-40,51930::40-40
+Pienkorventie|307|44200:65-67:,44220:65-67:
+Pienkuukkalantie|130|41310:3-21:4-28
+Pienkyläntie|286|65230::12-12,65280:3-49:2-52
+Pienkämäräisentie|113|73830:29-55:28-74
+Pienkäringinkuja|228|56100::8-32
+Pienlahdentie|156|52150:167-167:102-102
+Pienlahdentie|166|52700:115-119:32-32
+Pienlahdentie|195|44860:41-47:12-34
+Pienlahdentie|207|52200::86-86
+Pienlahdentie|213|36600::8-18
+Pienlahdentie|253|74380::36-36
+Pienlahdentie|267|72210:1-33:
+Pienlahti|207|52200::
+Pienlahti|267|72210::
+Pienluukkaantie|128|53300:3-3:4-10
+Pienmikkola|291|72360::
+Pienmikkolantie|291|72360::78-78
+Pienmustalammintie|48|55400:1-13:2-14
+Pienmäenraitti|128|53400:5-19:2-24
+Pienmäentie|25|41490:5-151:10-56,41500:237-353:236-344
+Pienmäentie|128|53400:29-39:22-44
+Piennar|33|00680:1-9:2-8
+Piennar|64|42100:1-15:2-14
+Piennarkatu|266|33500:21-47:22-44
+Piennarkuja|288|01390:3-9:4-10
+Piennarkuja|41|13300:3-11:6-20
+Piennarkuja|65|04430:3-9:2-6
+Piennarkuja|94|02430:1-1:2-4
+Piennarkuja|107|46900:1-1:2-2
+Piennarkuja|178|86300::2-4
+Piennarkuja|217|21200:3-3:4-4
+Piennarkuja|295|03100::2-12
+Piennarlenkki|173|01840:1-21:2-4
+Piennarmäki|11|02970:5-5:6-6
+Piennarpolku|11|02760:1-1:2-2
+Piennarpolku|65|04430:1-3:6-6
+Piennarpolku|89|90440::6-16,90450:5-5:
+Piennarpolku|107|45360:5-11:6-10
+Piennarpolku|113|71360::20-52
+Piennarpolku|128|53300:5-15:4-20
+Piennarpolku|156|50600:1-11:4-12
+Piennartie|1|62740:15-27:
+Piennartie|11|02970:1-7:2-18
+Piennartie|35|15880:3-5:2-2
+Piennartie|41|16900:1-15:2-8
+Piennartie|54|81200:1-5:4-6
+Piennartie|65|04430:1-19:2-18
+Piennartie|72|38700:11-15:20-28
+Piennartie|107|45100:5-7:2-22
+Piennartie|113|73300:5-5:2-14
+Piennartie|119|16600:15-17:
+Piennartie|126|73200:1-13:2-12
+Piennartie|139|83400:1-9:4-4,83450::
+Piennartie|155|49700:1-1:2-2
+Piennartie|175|16300:1-11:2-6
+Piennartie|179|90940:3-7:
+Piennartie|231|82300:7-21:
+Piennartie|234|25630:1-1:2-2
+Piennartie|238|54800:1-11:2-10
+Piennartie|259|77600:1-3:
+Piennartie|236|32740:3-5:
+Piennartie|304|33480:1-3:2-4
+Pienniemenkatu|128|53850:1-29:18-38
+Pienniementie|166|52720:9-101:
+Pienniementie|167|21195:13-13:10-10
+Pienniementie|238|54770:43-55:8-58
+Pienniementie|262|56350:111-111:52-52
+Pienniemi|207|52230::
+Pienniemi|264|23310:107-121:18-110
+Pienniityntie|23|49480:9-19:
+Pienojakuja|76|03600::36-36
+Pienojan lampi|76|03600:97-97:
+Pienojankuja|76|03600::48-48
+Pienojanlampi|76|03600:31-97:
+Pienola|102|44300::
+Pienola|291|72350::
+Pienolantie|192|76100::24-24,76150:3-35:8-30
+Pienpaljärventie|228|56210:21-129:126-134
+Pienpellontie|106|48720:5-29:2-8
+Pienpellontie|199|29700:33-33:22-22
+Pienpurontie|113|73830:25-25:44-52
+Pienpyöree|134|79100:1-1:
+Pienpällinkatu|128|53300::2-6
+Pienritolammentie|61|51900::50-60
+Piensaarenpolku|107|46430:17-27:
+Piensaarenpolku|223|56610:25-25:10-12
+Piensaari|208|49290::
+Piensalmentie|148|46530:57-221:
+Piensalontie|156|52300:181-203:62-180,52360:47-181:26-170
+Piensalontie 127 Pienisalo|156|52360:127-127:
+Piensalontie 135 Pienisalo|156|52300::,52360::
+Piensalontie 141 Pienisalo|156|52360:141-141:
+Piensalontie 184 Lehtisensaari|156|52300::
+Piensalontie 190 Lehtisensaari|156|52300::
+Piensalontie 75A Pienisalo|156|52360::
+Piensalontie 75B Pienisalo|156|52360::
+Pienseläntie|223|56800:19-61:2-22
+Piensilta|34|52550::
+Piensyrjäläntie|156|51600:25-25:
+Pientaipaleentie|156|52300::74-170,52360:157-157:2-170
+Pientareenkatu|66|20780::2-4
+Pientarhankatu|122|15320:5-9:2-14
+Piententie|113|71570::8-30
+Pienteollisuuskatu|23|49400:3-11:
+Pienteollisuustie|36|32610:1-1:2-4
+Pienteollisuustie|200|07170:3-5:
+Pienteollisuustie|201|06450:1-35:2-24
+Pienteollisuustie|284|23500:1-1:4-18
+Pienteollisuustie|304|34300:5-5:
+Pientie|189|95780:1-25:2-20
+Pientorsantie|223|56730:9-31:6-132
+Pienunnokka|284|23500:21-21:,23930:21-25:10-40
+Pienvaara|47|81470::
+Pienvalkeantie|228|56140:141-141:96-224
+Pienvedentie|61|51780:55-59:66-66
+Pienvedentie|166|19430:37-59:20-46,52730:1365-1365:
+Pienvehkajärventie|228|56310:247-247:196-200
+Pienvenesatama|307|44120::
+Pienviljelijäntie|94|02880:1-7:2-6
+Pienvirrantie|239|58300:9-23:
+Pienvuokatintie|68|87900:19-19:60-100
+Pieponkuja|187|68600::4-4
+Piepontie|37|31640:5-7:10-10
+Pieppolankuja|48|55100:1-5:
+Pieppolantie|107|45360:1-5:2-4
+Pieranperä|250|99690:5-81:14-92
+Pierkunpolku|96|99140::60-60
+Pierlampi|140|03810:11-11:176-182
+Pieronkuja|137|21420:41-41:
+Piertiöniementie|71|51200:43-43:
+Piertiönniementie|71|51200:43-43:30-70
+Piertiöntie|71|51200::40-60
+Pierusaari|107|47760:1-1:
+Piesala|191|41900::2-80
+Piesala|282|41240::
+Piesalantie|28|19620:129-225:218-218
+Piesalantilantie|191|41900:13-17:14-18
+Piesas-Iivarin tie|62|41800:27-61:
+Piesasenaho|77|43520::
+Piesasentie|62|41800:79-175:
+Piesasentie|77|43520:39-39:110-150
+Piesaskyläntie|191|41900:187-403:24-410
+Piesjoki|281|99950::
+Pieska|229|34640::
+Pieska|299|42850:1-1:,42870:1-3:2-2
+Pieskalahdentie|117|93900::2-6
+Pieskankankaantie|86|98100:29-29:
+Pieskankatu|86|98100:1-5:2-6
+Pieskankuja|196|33920:1-5:2-6
+Pieskanmaantie|236|32730::556-556,38300::10-392
+Pieskanniemi|227|97520:143-151:130-160
+Pieskansalmenhaara|229|34600::28-28
+Pieskantie|165|35800:9-9:2-2
+Pieskantie|227|97510:11-67:62-122
+Pieskantie|304|34130:15-17:
+Pieskerinkuja|116|23360:7-225:16-228
+Pieskerintie|154|29900:85-85:12-86
+Piessankuja|273|95460:3-7:
+Piestanyn Rantatie|31|18100:5-5:
+Piestinkuja|289|78500:1-7:2-6
+Pietakallio|267|71640::40-40
+Pietalantie|125|47310:33-161:
+Pietalantie|200|07190::6-20
+Pietalavägen|125|47310:33-33:
+Pietankallio|267|71640:19-33:40-40
+Pietanpolku|106|48410:1-11:2-4
+Pietantie|131|54710:3-9:2-10
+Pietari Brahenkatu|108|64100:5-15:10-20
+Pietari Hannikainens väg|33|00400:1-3:2-8
+Pietari Hannikaisen tie|33|00400:1-3:2-8
+Pietari Kalmin katu|33|00520::10-10,00560:1-5:2-4
+Pietari Kylliäisentie|239|57710:1-69:2-64
+Pietari Lyötintie|44|47540:19-259:14-332
+Pietari Makkosen tie|9|58175:3-3:
+Pietari Valdin katu|274|20100:1-13:2-14,20300:15-15:
+Pietari Valdin kuja|274|20100:1-1:
+Pietarijärventie|227|97655::
+Pietarijärvi|227|97655::
+Pietarilankatu|194|68600:7-23:2-22
+Pietarilankuja|244|92430:1-5:2-4
+Pietarilantie|203|93100:45-45:2-48
+Pietarilantie|230|21290:5-21:30-30
+Pietarinhaantie|107|47200::76-228
+Pietarinjärventie|227|97655::314-510
+Pietarinjärvi|227|97655::
+Pietarinkankaantie|250|99600:1-19:2-16
+Pietarinkari|284|23500:1-1:
+Pietarinkarintie|127|62600:17-27:28-28
+Pietarinkarit|23|49490::40-40
+Pietarinkatu|33|00140:1-19:2-20,00150:21-25:22-26
+Pietarinkatu|86|98100:3-3:2-2
+Pietarinkatu|156|50100:1-23:2-24
+Pietarinkatu|216|10300:17-25:2-28
+Pietarinkatu|234|24100:1-19:4-18
+Pietarinkatu|274|20320:1-3:2-4
+Pietarinkoskentie|80|61850:63-69:
+Pietarinkuja|33|00140:1-11:,00150::2-18
+Pietarinkuja|119|16600:27-111:8-82
+Pietarinkuja|86|98360::20-20
+Pietarinkuja|127|62600:1-5:2-14
+Pietarinkuja|185|59100:1-5:2-4
+Pietarinkummuntie|250|99600:3-85:16-108
+Pietarinkumpu|250|99600::
+Pietarinmäentie|113|73300:125-125:50-50,73320:11-11:58-58
+Pietarinmäentie|173|01800:1-11:2-14
+Pietarinojantie|164|04530:55-87:
+Pietarinpolku|41|14300:59-65:76-194
+Pietarinpolku|119|16600::10-10
+Pietarinpolku|86|98440:1-25:4-20
+Pietarinpolku|215|92140:1-13:2-46
+Pietarinpolku|297|62800::2-4
+Pietarinpuistikko|194|68600:1-31:36-36,68620::6-36
+Pietarinrinne|173|01800:1-15:2-8
+Pietarintie|1|62900:1-5:2-6
+Pietarintie|25|41520:1-3:2-4
+Pietarintie|48|55610:1-1:2-2
+Pietarintie|54|82730:1-5:2-2
+Pietarintie|80|61850:3-3:28-58
+Pietarintie|91|42560::14-32,42700:29-29:32-32
+Pietarintie|86|98400::118-118
+Pietarintie|135|69450:29-41:
+Pietarintie|142|12700:19-19:32-164,12920::170-170
+Pietarintie|143|07955:33-659:286-694,07960:1029-1083:
+Pietarintie|140|09120:9-41:
+Pietarintie|156|52300::4-6
+Pietarintie|173|01820:3-9:2-12
+Pietarintie|258|89800:15-35:30-36
+Pietarintie|236|38300::2-112
+Pietarintie|279|31700:37-95:36-44,37800::36-36
+Pietarintorppa|140|08480::36-36,09430:15-15:,09520:15-63:34-44
+Pietarinvaarantie|227|97655:161-183:144-144
+Pietarisentie|246|71800::10-20
+Pietarivaarantie|227|97655::168-168
+Pietarniementie|260|19700:67-119:140-140,19740:103-119:
+Pietarniemi|31|18300:203-399:386-386
+Pietarsaarenkatu|286|65350:1-1:2-10
+Pietarsaarentie|14|62500:225-1601:140-1562,62510:137-225:14-140,62540:763-1603:858-1562,65100:1535-1535:
+Pietarsaarentie|81|62420:131-749:108-880,62430:869-871:
+Pietarsaarentie|100|67900::
+Pietarsaarentie|187|68970:879-879:
+Pietarsaarentie|283|66900:1-43:2-38,66910:585-595:472-602
+Pietarsaari|95|82380:1-1:
+Pietaryrtintie|288|01350:1-13:4-8
+Pietaryrtintie|54|80160:1-3:2-4
+Pietaryrtintie|100|67700:1-19:2-30
+Pietaryrtintie|276|04300:1-13:2-14
+Pietihuhdantie|198|38680::12-20
+Pietihuhdantie|236|38510::60-60
+Pietilä|102|44330::
+Pietilä|144|19910::
+Pietilä|245|92500::50-50
+Pietilänkalliontie|162|23100:51-61:
+Pietilänkatu|141|32200:3-19:4-14
+Pietilänkatu|225|11130:3-11:2-26
+Pietilänkatu|266|33720:1-11:2-8
+Pietilänkuja|12|27510:23-23:10-48
+Pietilänkuja|135|69440::6-8
+Pietilänkuja|179|90230:5-11:2-18
+Pietilänkuja|220|27220:1-21:14-14
+Pietilänkuja|224|85900::14-24
+Pietilänkuja|290|23200:1-3:2-6
+Pietilänkuja|295|03250::4-4
+Pietilänlahti|140|08800::12-90
+Pietilänniementie|102|41550:591-595:,44330:13-441:52-610
+Pietilänniemi|262|54940::
+Pietilänperäntie|64|42100:29-39:44-44
+Pietilänpolku|135|69440::10-10
+Pietilänpolku|164|04600:1-13:4-16
+Pietilänpolku|287|37630::4-4,37860:1-3:2-6
+Pietilänpolku|295|03250::18-18
+Pietilänranta|140|08800:71-71:18-166
+Pietiläntie|14|62500:29-103:2-132
+Pietiläntie|25|41520:89-89:,41580:33-95:
+Pietiläntie|33|00700:1-13:2-16
+Pietiläntie|35|15700:1-135:2-32
+Pietiläntie|36|32700:5-109:100-194
+Pietiläntie|40|39130:19-19:2-40
+Pietiläntie|41|13130:3-15:4-8
+Pietiläntie|57|79620:17-17:56-56
+Pietiläntie|64|42100:1-13:4-14
+Pietiläntie|70|36240::18-18,36420:53-83:8-90
+Pietiläntie|77|43540::90-90
+Pietiläntie|87|95370:7-27:10-22
+Pietiläntie|107|46810::32-32
+Pietiläntie|113|70870:5-59:18-88
+Pietiläntie|127|62600:5-35:14-14
+Pietiläntie|135|69440:3-233:24-24
+Pietiläntie|141|32410:3-113:110-110
+Pietiläntie|140|08800:15-381:26-218
+Pietiläntie|152|21250:17-17:6-30
+Pietiläntie|164|04600:3-31:14-22
+Pietiläntie|166|52740::40-60
+Pietiläntie|178|86510:71-71:,86530:37-177:148-162
+Pietiläntie|179|90230:19-37:26-40
+Pietiläntie|199|28600:3-25:2-24
+Pietiläntie|209|86100:79-79:,86110:1-117:2-134
+Pietiläntie|213|36760:47-47:,36930:45-45:24-50
+Pietiläntie|224|85900:41-53:50-54
+Pietiläntie|239|58150:23-43:4-48
+Pietiläntie|244|92430:3-17:4-16
+Pietiläntie|260|19700:29-35:34-40
+Pietiläntie|261|21900::,27650:17-101:104-104
+Pietiläntie|262|54940:11-135:
+Pietiläntie|264|23310:89-89:18-66
+Pietiläntie|280|91600:3-7:2-4
+Pietiläntie|295|03100:1-21:2-18
+Pietilänvuorentie|260|19700::150-190
+Pietinhuhdantie|198|38680:15-215:52-52
+Pietinkoskentie|100|68300:23-581:2-590
+Pietinkoskivägen|100|68300:23-161:46-570
+Pietinkuja|145|91980:1-19:22-28
+Pietinkuja|140|09220:9-9:18-18
+Pietinkuja|274|20900:1-11:2-10
+Pietintie|137|21450:7-7:6-16
+Pietintie|302|95615:61-61:24-56
+Pietinvaarantie|302|95600:231-231:
+Pietirovantie|302|95615:33-33:
+Pietisaarentie|152|21270:99-99:
+Pietisaarentie|171|21270:45-181:20-106
+Pietisaarwentie|171|21270::90-90
+Pietlassuontie|295|03430:49-49:36-48
+Pietmaantie|140|09120:69-69:,10360::50-50,10480:69-69:2-80
+Pietniementie|199|28540:239-239:,28600::,28660:1-53:10-80
+Pietola|183|88310::
+Pietolankatu|65|04400:25-35:30-30,04410:7-37:4-32,04440:41-59:34-64
+Pietolankatu|284|23500:1-13:2-14
+Pietolankuja|287|37850:3-7:20-26
+Pietolansaaren-Korvenaluksentie|239|58650:11-83:
+Pietolansaarentie|239|57810::176-176,58690:141-141:66-316
+Pieton saari|234|25160::
+Pietonkankaantie|245|92700::16-74
+Pietontie|245|92700:253-907:90-894
+Pietosentie|41|14700:25-107:140-140
+Pietsaarentie|171|21270:181-181:
+Pietsintie|155|49720:57-57:18-48
+Piettasenkatu|266|33580:1-43:2-44
+Piettasenristi|266|33580:7-9:4-14
+Piettie|223|56730:41-49:
+Piettinen|290|23210::
+Piettistentie|290|23210:41-63:40-40
+Piettiönpisto|86|98720:5-7:4-12
+Piettämä|250|99645::
+Piettämäntie|250|99645::444-474
+Pietulanniementie|59|83900:17-63:,83910:17-75:
+Pietulantie|96|99100:1-3:2-4
+Pietulantie|240|98950::2-2
+Piganören|160|65970::196-196
+Pigby|248|04130::
+Piggatan|274|20400:9-17:2-12
+Piggrynnan Bergögaddarna|149|66220::
+Piggrynnan Strömmingsbådan|149|66220::
+Piggränd|283|66950:1-1:
+Piggränden|11|02940:1-5:
+Piggränden|274|20250:1-3:2-4
+Pigmentfickan|274|20250:5-7:2-2
+Pigmenttitasku|274|20250:5-7:2-2
+Pigstigen|33|00410:3-7:2-2
+Pihaintie|35|15880:109-109:74-108
+Pihakatu|49|99830:3-7:2-10
+Pihakatu|122|15810:1-11:2-14
+Pihakatu|126|73100:3-3:
+Pihakatu|236|38200:3-5:2-4
+Pihakatu|277|91800:1-9:4-8
+Pihakatu|307|44100:3-5:4-4,44220:3-3:
+Pihakoivuntie|288|01680::2-4
+Pihakoivuntie|35|16800::2-10
+Pihakoivuntie|179|90630:1-15:2-14
+Pihakoivuntie|220|26820::8-8
+Pihakoivuntie|239|57220:13-21:4-22
+Pihakuja|0|37830::2-4
+Pihakuja|23|49660:13-55:
+Pihakuja|30|12100:1-5:2-2
+Pihakuja|65|04420:3-7:
+Pihakuja|95|82430:3-7:
+Pihakuja|115|61600:1-5:2-6
+Pihakuja|133|37550::2-6
+Pihakuja|137|21410::2-4
+Pihakuja|156|52420::74-80
+Pihakuja|160|65610:3-3:
+Pihakuja|162|23100:3-3:
+Pihakuja|173|01900:1-1:2-4
+Pihakuja|179|90650:1-5:
+Pihakuja|186|39700:1-3:2-6
+Pihakuja|199|28800:3-5:4-4
+Pihakuja|220|26510:9-11:12-12
+Pihakuja|289|78400:1-7:4-12
+Pihakulma|11|02730:1-21:4-14
+Pihakuusenkuja|37|31640:1-5:4-4
+Pihakuusentie|39|05460:1-1:2-12
+Pihalammentie|39|05460:3-5:2-14
+Pihalantie|162|23100:9-9:16-48
+Pihalasalo|61|51880::
+Pihalinnunkuja|48|55420:23-33:24-38
+Pihamaa|118|43520::
+Pihamaantie|16|31110:31-171:4-142
+Pihamaantie|260|19320:21-181:6-266
+Pihamaantie|279|31110:299-355:80-222,31140:247-255:
+Pihamittari|246|70900:1-15:2-16
+Pihamontie|238|54800:59-59:20-82
+Pihamäentie|124|23800:15-151:4-292
+Pihaniementie|59|83940:33-33:64-86
+Pihaniemi|139|80400::
+Pihaniitunpolku|284|23600:11-29:18-24
+Pihanperäntie|113|71160:103-103:100-100
+Pihanperäntie|152|21230:91-91:22-78
+Pihantie|212|23950::6-12
+Pihantie|241|61100:1-17:2-10
+Pihapellontie|62|40530:1-13:2-14
+Pihapihlaja|113|71520:11-21:
+Pihapiiri|172|75500:1-7:6-18
+Pihapiirinkatu|66|20780:1-11:2-12
+Pihapiirinkuja|173|01800:1-3:2-4
+Pihapirtintie|11|02740:1-17:2-36
+Pihapirtti|140|09810::
+Pihapolku|26|10940:1-9:2-6
+Pihapolku|33|00700::2-2
+Pihapolku|288|01760:1-1:6-8
+Pihapolku|41|13500:1-3:2-6
+Pihapolku|44|47400:3-3:2-4
+Pihapolku|62|40420:1-17:2-16
+Pihapolku|94|02420:13-31:
+Pihapolku|100|68230::6-8
+Pihapolku|141|32200:5-5:4-6
+Pihapolku|166|52700:1-5:2-6
+Pihapolku|170|37120:1-3:2-8
+Pihapolku|179|90820:5-37:2-24
+Pihapolku|220|26410:1-1:2-4
+Pihapolku|239|57710::2-6
+Pihaportintie|54|80260:1-9:2-6
+Pihapuuntie|140|08500:7-27:6-30
+Piharakennus|41|13130::
+Piharannantie|136|81650::12-12
+Piharatamo|62|41840:15-15:
+Piharinne|156|50500:3-5:2-4
+Pihasaunionkuja|276|04300::2-8
+Pihasauniontie|276|04300:3-5:4-4
+Pihasireenikuja|65|04480::4-6
+Pihatanhua|304|33480:3-19:2-20
+Pihatie|0|37830:3-5:4-4
+Pihatie|13|27100::18-64
+Pihatie|33|00700:1-25:2-20
+Pihatie|41|14680:1-5:
+Pihatie|42|91140:11-11:6-14
+Pihatie|47|82900:5-5:2-6
+Pihatie|54|82140:17-17:
+Pihatie|61|51900:29-29:2-12
+Pihatie|95|82380::2-2
+Pihatie|99|32810:1-11:6-18
+Pihatie|100|67700:1-3:2-8
+Pihatie|101|95900:3-5:2-2
+Pihatie|103|80710::2-4
+Pihatie|107|46910:3-3:4-4
+Pihatie|119|16600:5-5:4-12
+Pihatie|86|98440:11-11:6-6
+Pihatie|128|55300:3-3:
+Pihatie|129|62100:1-7:2-10
+Pihatie|130|41340:3-5:
+Pihatie|139|80400:3-3:2-14,83130::6-10
+Pihatie|142|12600::8-8
+Pihatie|156|52420:1-5:2-8
+Pihatie|179|90650:3-21:2-18
+Pihatie|195|44800::2-4
+Pihatie|203|93140::4-130
+Pihatie|209|86110:1-27:14-14
+Pihatie|214|21870:1-3:2-4
+Pihatie|215|86460:31-31:8-22
+Pihatie|220|26510:1-7:2-8
+Pihatie|227|97635::6-42
+Pihatie|230|21290:1-1:2-12
+Pihatie|246|71820::12-24
+Pihatie|247|95230:1-11:2-4
+Pihatie|260|19230:15-15:
+Pihatie|265|31300:1-5:10-12
+Pihatie|279|31140::30-40
+Pihatie|286|66510:1-1:2-2
+Pihatonkatu|215|92140:1-3:2-4
+Pihattotie|52|61550:5-15:80-80
+Pihatähtimönkatu|303|84100:5-5:2-6
+Pihatörmä|11|02240:1-1:2-6
+Pihjankarintie|264|23310:89-101:
+Pihkahovintie|81|62375:1-5:
+Pihkainmäentie|134|79150:159-159:94-150,79160:19-55:26-26
+Pihkakaarre|53|14200:1-17:2-18
+Pihkakatu|65|04440:3-3:2-8
+Pihkakatu|90|04260:3-11:4-12
+Pihkakatu|122|15300:3-13:2-10
+Pihkakatu|266|33340:1-17:2-18
+Pihkakinttu|241|60510:1-11:2-4
+Pihkakuja|11|02740::4-4
+Pihkakuja|54|80230:1-5:4-8
+Pihkakuja|70|36200::10-10,37600::10-18
+Pihkakuja|87|94400:3-3:2-4
+Pihkakuja|113|71570:1-9:2-10
+Pihkakuja|122|15300:1-3:4-4,15320:1-1:
+Pihkakuja|128|54120:1-3:4-4
+Pihkakuja|167|21110:1-3:2-6
+Pihkakuja|173|05200:1-3:4-4
+Pihkakuja|179|90910::6-18
+Pihkakuja|200|07170:1-5:2-12
+Pihkakuja|217|21120:1-3:2-2
+Pihkakuja|227|96800:3-5:6-10
+Pihkakuja|228|56510:3-3:2-4
+Pihkakuja|234|25500:1-1:4-4
+Pihkakuja|243|29880::12-22
+Pihkakuja|274|20540:1-3:2-2
+Pihkakuja|295|03100::2-2
+Pihkakuusentie|107|47200::18-100
+Pihkakuusentie|179|90240::2-8
+Pihkala|245|92700::
+Pihkalagatan|274|20610:1-9:6-6
+Pihkalahdentie|243|29880::128-128
+Pihkalanjärvenkuja|128|54230::2-2
+Pihkalanjärventie|128|54230:3-9:4-18
+Pihkalankatu|274|20610:1-9:6-6
+Pihkalanmäentie|41|16960:19-57:40-48
+Pihkalanranta|245|92700::
+Pihkalantie|288|01480::2-24
+Pihkalantie|38|89400:7-9:10-10
+Pihkalantie|31|19120:1-3:2-6
+Pihkalantie|107|46810:61-61:28-60
+Pihkalantie|152|21250::2-20
+Pihkalantie|156|51600:1-7:4-6
+Pihkalantie|234|24280:1-5:
+Pihkalantie|260|19370:13-15:88-88
+Pihkalantie|245|92620:89-1085:6-518,92700:1473-1851:792-1858
+Pihkalantie|287|37850:21-21:30-30
+Pihkalavägen|288|01480::2-24
+Pihkalehdontie|245|92620:131-219:116-132
+Pihkalehto|97|74740::
+Pihkalehto|245|92620::
+Pihkametsä|11|02740:5-5:2-10
+Pihkamutka|113|71570:1-13:2-8
+Pihkamäentie|123|66420::
+Pihkamännyntie|129|62100:1-7:2-10
+Pihkanevantie|243|29880::128-136
+Pihkaniityntie|90|04200:79-79:,04230:9-9:120-122
+Pihkaniskanpolku|286|65280:3-7:4-8
+Pihkaniskantie|239|57710:1-21:2-16
+Pihkanokankatu|266|33900:5-5:6-6
+Pihkapalontie|140|03850:235-401:120-396
+Pihkaperä|304|33480::
+Pihkaperä Antaverkka|304|33480::
+Pihkaperäntie|304|33470:25-25:,33480:25-219:48-258
+Pihkapeukalo|241|60200:1-11:2-10
+Pihkapiha|220|26720:1-3:2-6
+Pihkapolku|11|02110:1-3:
+Pihkapolku|13|27100:1-3:2-6
+Pihkapolku|19|85800:3-25:
+Pihkapolku|33|00410:3-5:4-6
+Pihkapolku|68|87500:1-31:2-42
+Pihkapolku|91|42700:1-3:
+Pihkapolku|100|67900:1-3:2-4
+Pihkapolku|103|81100:3-3:2-8
+Pihkapolku|106|48350:1-1:2-2
+Pihkapolku|113|71570:1-19:2-10
+Pihkapolku|114|63100:3-3:6-8
+Pihkapolku|115|61300:3-15:2-18
+Pihkapolku|140|08500:1-5:4-4
+Pihkapolku|156|50170:3-3:
+Pihkapolku|164|04620:1-7:4-8
+Pihkapolku|177|35100:1-7:2-2
+Pihkapolku|179|90820::4-8
+Pihkapolku|192|76100:3-9:2-6
+Pihkapolku|210|86800:1-3:2-2
+Pihkapolku|215|92160:21-27:14-24
+Pihkapolku|246|71850:1-5:2-8
+Pihkapolku|264|23310:33-41:30-38
+Pihkaporintie|227|96800:1-7:2-6
+Pihkapuisto|33|00410::
+Pihkapuro|97|74700::,74740::
+Pihkapuuntie|276|04340:3-23:4-12
+Pihkaraitti|113|71570:1-95:2-106,72100:97-97:
+Pihkarinne|234|24280:1-11:2-12
+Pihkarinne|248|04240::8-8
+Pihkarinteentie|113|71570:1-39:2-46
+Pihkarinteentie|86|98720:7-9:4-4
+Pihkasalmi|35|16800::
+Pihkasentie|215|92160:3-3:
+Pihkatie|1|62900:1-5:2-6
+Pihkatie|4|17200:1-7:2-10
+Pihkatie|30|12100:5-15:4-8
+Pihkatie|33|00410:1-11:4-18
+Pihkatie|35|15870:1-19:2-20
+Pihkatie|39|05810:1-1:2-4
+Pihkatie|31|18120:3-15:2-14
+Pihkatie|54|81280:1-7:4-4
+Pihkatie|62|40530:1-3:2-4
+Pihkatie|64|42300:1-7:4-4
+Pihkatie|107|45720:3-7:2-10
+Pihkatie|113|70870:7-33:22-40
+Pihkatie|122|15550:1-5:2-4
+Pihkatie|140|08500:3-45:4-36
+Pihkatie|165|35700::98-120
+Pihkatie|175|16300:1-9:2-6
+Pihkatie|179|90800:1-7:2-14
+Pihkatie|227|96910:3-15:2-12
+Pihkatie|241|60510:1-5:2-4
+Pihkatie|248|04240:5-39:12-38
+Pihkatie|250|99555::2-6
+Pihkatie|245|92620:43-43:86-86
+Pihkatie|278|28450::2-8
+Pihkatie|286|65320:1-17:2-18
+Pihkatie|295|03400:1-9:6-10
+Pihkatie|303|84100:1-15:4-16
+Pihkatie|304|39160:1-9:2-10
+Pihkaviita|241|60150:1-15:2-14
+Pihkavuorentie|234|25130:9-19:18-76
+Pihkontie|234|25250:1-5:
+Pihkoonraitti|106|48410:27-149:16-80
+Pihkurinkuja|296|44500:3-3:
+Pihkurintie|305|32100:53-125:
+Pihlaisen Isosaari|113|70870::18-18
+Pihlaisenkuja|113|70870:9-21:6-6
+Pihlaisenpää|113|70870::
+Pihlaisenpääntie|113|70780::94-94,70870:5-95:32-96
+Pihlaisentie|113|70870:167-167:122-166
+Pihlaisentie|245|92620:103-195:52-52
+Pihlaiskoskentie|91|42910:139-139:,42930:19-131:8-30
+Pihlaissuontie|62|41800::78-78
+Pihlaisto|64|35610::
+Pihlaistontie|64|35530:943-997:,35610:57-649:136-472
+Pihlaja|258|89830::
+Pihlaja|285|91760::
+Pihlaja|273|95400:1-1:
+Pihlajahaka|100|68300::4-20
+Pihlajaharjun Palvelukoti|95|82500::
+Pihlajaharjuntie|43|74120:7-77:2-86
+Pihlajaharjuntie|113|70340:1-23:2-6
+Pihlajaharjuntie|219|97700::
+Pihlajaharjuntie|253|74270:29-123:
+Pihlajaisenoja|245|92620::
+Pihlajaisentie|129|62100:323-323:,62160:11-325:10-398
+Pihlajajärventie|111|17840:39-39:20-20
+Pihlajajärventie|138|91950:7-7:
+Pihlajajärventie|299|42870:5-77:134-134
+Pihlajakaari|1|62900:1-1:2-8
+Pihlajakaari|175|16300:1-5:2-38
+Pihlajakaarre|156|50670:3-17:2-22
+Pihlajakalliontie|156|51670:55-55:
+Pihlajakalliontie|185|59610:81-81:44-100
+Pihlajakangas|215|92240:41-77:8-72
+Pihlajakangas|189|95710:5-9:2-4
+Pihlajakankaantie|100|68210:9-19:14-18
+Pihlajakankaantie|271|69340:3-3:
+Pihlajakari|42|91100::
+Pihlajakari|79|64260:53-55:8-8
+Pihlajakari|85|94900:1-1:
+Pihlajakari|106|48100:1-73:
+Pihlajakari|154|29900::
+Pihlajakari|199|29700::
+Pihlajakari saari|247|95220::
+Pihlajakarin saari|247|95220::
+Pihlajakarintie|42|91100:21-203:16-220
+Pihlajakatu|16|30420:9-9:4-4
+Pihlajakatu|41|13210:1-5:2-10,13220:9-21:12-32
+Pihlajakatu|43|74130:1-5:2-4
+Pihlajakatu|72|38700:1-5:2-10
+Pihlajakatu|90|04260:3-13:4-10
+Pihlajakatu|101|95980:1-13:2-6
+Pihlajakatu|259|77600:1-45:10-38
+Pihlajakatu|266|33900:1-31:6-26
+Pihlajakatu|273|95410:5-23:2-2,95420:23-23:
+Pihlajakiventie|34|52550:25-25:
+Pihlajakiventie|47|82915:1-1:2-4
+Pihlajakiventie|260|19700::18-46
+Pihlajakorven metsätie|138|91900::
+Pihlajakorventie|193|74640:21-103:6-6
+Pihlajakoskentie|93|43900:113-445:72-274
+Pihlajakoskentie|111|17840:17-171:150-178,17850:239-449:342-444
+Pihlajakuja|3|63300:1-3:2-2
+Pihlajakuja|6|21380:1-9:4-6
+Pihlajakuja|0|37900:3-15:
+Pihlajakuja|11|02940:3-7:4-10
+Pihlajakuja|16|30420:1-1:4-4
+Pihlajakuja|26|10820:1-9:2-10
+Pihlajakuja|32|79700:1-5:2-6
+Pihlajakuja|35|16800:1-1:
+Pihlajakuja|37|31640:3-5:2-4
+Pihlajakuja|41|13210:5-11:10-12
+Pihlajakuja|42|91100:1-13:2-6
+Pihlajakuja|53|12400:1-5:2-6
+Pihlajakuja|65|04480:1-13:2-2
+Pihlajakuja|70|36420:1-3:2-2
+Pihlajakuja|80|61800:3-15:4-14
+Pihlajakuja|81|62420::10-10
+Pihlajakuja|89|90450:1-5:2-6
+Pihlajakuja|104|66200:3-5:
+Pihlajakuja|109|68500:1-5:2-6
+Pihlajakuja|113|73310:11-17:16-16
+Pihlajakuja|115|61600:3-7:2-10
+Pihlajakuja|130|41330:1-3:2-4
+Pihlajakuja|138|91900:1-9:2-8
+Pihlajakuja|152|21250:1-19:2-6
+Pihlajakuja|157|91500:79-79:
+Pihlajakuja|166|52700:1-11:2-12
+Pihlajakuja|169|85500:1-1:6-8
+Pihlajakuja|175|16300:1-9:2-14
+Pihlajakuja|177|35100:11-11:6-18
+Pihlajakuja|179|90460:1-13:2-10
+Pihlajakuja|199|29570:1-3:2-2
+Pihlajakuja|214|21900:1-1:2-4
+Pihlajakuja|217|21260:1-1:
+Pihlajakuja|241|60100::2-12
+Pihlajakuja|236|38200:1-1:4-4,38210:1-1:
+Pihlajakuja|274|20520::2-2,20720:1-1:
+Pihlajakuja|189|95710:5-9:
+Pihlajakuja|289|78210:1-19:2-18
+Pihlajakuja|306|63700::4-4
+Pihlajakukantie|215|92140:1-7:2-10
+Pihlajakumpu|86|98440:17-17:
+Pihlajalahdentie|34|52550::100-100
+Pihlajalahdentie|158|42660:67-67:
+Pihlajalahdentie|229|34600:129-1363:130-1314
+Pihlajalahdentie|295|03220:19-41:2-40
+Pihlajalahti Seppälä|256|58700::
+Pihlajalammentie|95|59800:13-41:14-36
+Pihlajalammentie|117|93830:3-11:2-10
+Pihlajalammintie|179|91200:491-495:
+Pihlajalammintie|298|49960::140-140
+Pihlajalehdontie|202|97900::24-24
+Pihlajaluodontie|197|83835:11-15:2-14
+Pihlajamaa|293|69850::
+Pihlajamaantie|97|74700::90-130,74940::20-70
+Pihlajamaantie|129|62100::258-260,62190:7-195:30-258
+Pihlajamaantie|293|69820:31-31:,69850:9-185:32-200
+Pihlajamajankatu|266|33580:1-15:4-16
+Pihlajamajankuja|266|33580:3-3:2-4
+Pihlajamarjantie|11|02940:1-13:2-18
+Pihlajamarjatie|206|89200:1-1:
+Pihlajamarjatie|230|21310:3-7:8-14
+Pihlajamäenperäntie|3|61180:45-45:,63300:115-115:
+Pihlajamäenperäntie|241|61180:181-487:12-488
+Pihlajamäenpolku|29|13720:1-1:4-4
+Pihlajamäenpolku|158|42600:51-51:
+Pihlajamäenpolku|241|60550:1-13:2-20
+Pihlajamäentie|4|17440::62-62,17450:5-5:
+Pihlajamäentie|0|37800::10-32
+Pihlajamäentie|23|49400:3-57:
+Pihlajamäentie|25|41580:27-111:110-148
+Pihlajamäentie|28|19600:11-11:6-54
+Pihlajamäentie|29|13500::12-18
+Pihlajamäentie|33|00700:35-37:,00710::30-38,00790:5-5:2-4
+Pihlajamäentie|35|16800:23-23:2-26
+Pihlajamäentie|41|14680:9-45:
+Pihlajamäentie|63|38800::42-66,39620:35-35:
+Pihlajamäentie|67|73670:125-125:94-94
+Pihlajamäentie|72|38950:37-63:
+Pihlajamäentie|80|61980:15-29:28-28
+Pihlajamäentie|81|62200:31-131:30-144
+Pihlajamäentie|91|42700:21-21:2-284
+Pihlajamäentie|95|82430:5-5:4-14
+Pihlajamäentie|97|74680:49-101:56-120,74700:69-69:
+Pihlajamäentie|113|71330:75-75:24-76
+Pihlajamäentie|115|61300:17-19:6-38
+Pihlajamäentie|88|25870:21-21:6-50
+Pihlajamäentie|128|54300:3-23:24-24
+Pihlajamäentie|134|79130:159-159:
+Pihlajamäentie|144|19910:9-11:2-2
+Pihlajamäentie|152|21230:29-29:
+Pihlajamäentie|154|29900:27-37:
+Pihlajamäentie|160|65610:1-5:4-10
+Pihlajamäentie|164|04530:3-7:6-6
+Pihlajamäentie|170|37120::8-24
+Pihlajamäentie|177|35300:9-81:12-12
+Pihlajamäentie|222|75680:19-19:24-24
+Pihlajamäentie|229|34600::4-38
+Pihlajamäentie|216|10300:41-65:26-30
+Pihlajamäentie|243|29810:47-47:30-68
+Pihlajamäentie|251|63800::24-48
+Pihlajamäentie|260|19700:5-21:2-30
+Pihlajamäentie|245|92530:51-51:6-50
+Pihlajamäentie|295|03250:1-25:2-10
+Pihlajamäentie|304|34300:171-175:32-32
+Pihlajamäki|97|74700::
+Pihlajamäki|113|71480::
+Pihlajamäki|118|43700::
+Pihlajamäki|239|57810::10-20
+Pihlajaniemen kylätie|239|58320:103-781:62-874
+Pihlajaniemenkatu|148|54530:5-19:10-14
+Pihlajaniementie|1|63510::16-38
+Pihlajaniementie|40|39130::66-66,39150:15-15:14-94
+Pihlajaniementie|46|60800:15-19:12-12
+Pihlajaniementie|68|87970:49-49:44-50
+Pihlajaniementie|97|74700:11-49:20-120
+Pihlajaniementie|120|86710:33-33:20-44
+Pihlajaniementie|166|52700::32-70
+Pihlajaniementie|169|85500:127-127:,85630:43-201:16-22
+Pihlajaniementie|192|77430:31-31:22-100
+Pihlajaniementie|198|29630:33-65:
+Pihlajaniementie|199|38600:149-173:154-154
+Pihlajaniementie|215|92220::34-58
+Pihlajaniementie|219|97700:5-5:
+Pihlajaniementie|239|57600:3-705:2-2,57810:199-831:150-768
+Pihlajaniementie|241|60250:87-149:
+Pihlajaniementie|242|85430:1-15:6-52
+Pihlajaniementie|251|63800:61-61:
+Pihlajaniementie|253|74300:53-53:60-60
+Pihlajaniementie|254|88600:3-33:24-24
+Pihlajaniementie|285|88300::114-114,88340:69-145:126-154
+Pihlajaniementie|304|39340:141-167:34-150
+Pihlajaniemi|93|43900::
+Pihlajaniemi|118|43700::
+Pihlajaniemi|191|41920:9-49:18-48
+Pihlajaniemi|210|86800:15-39:
+Pihlajaniemi|258|89800::
+Pihlajaniemi|285|91750::
+Pihlajaniitty|14|62500:29-29:
+Pihlajaniityntie|11|02940:1-11:2-16
+Pihlajankaari|128|54100:1-21:6-18
+Pihlajankuja|4|17410:3-3:18-18
+Pihlajankuja|157|91500:49-79:4-62
+Pihlajanmarjakuja|179|90800:1-9:2-8
+Pihlajanmarjantie|16|31110:13-25:28-28
+Pihlajanmarjapolku|201|06100::4-4
+Pihlajanmarjatie|179|90800:1-25:2-30
+Pihlajanmarjatie|206|89200:1-7:2-8
+Pihlajanotkontie|276|04390:11-101:10-48
+Pihlajanpuolenkuja|51|64900:1-3:2-2
+Pihlajanpuolentie|51|64900:11-347:16-348
+Pihlajanranta|80|61910:33-33:12-16
+Pihlajantie|75|64350:9-9:6-42
+Pihlajantie|87|94500::10-10
+Pihlajantie|108|64100::2-24
+Pihlajantie|141|32560:9-9:2-10
+Pihlajantie|179|90900:15-15:14-14
+Pihlajantie|186|39700::48-48,39750:3-25:48-48
+Pihlajantie|195|44920::12-80
+Pihlajantie|219|97700::2-2
+Pihlajantie|221|77700:59-109:62-118
+Pihlajantie|258|89600:5-13:14-14
+Pihlajantie|269|64720:17-39:34-68
+Pihlajantie|298|49960:9-521:60-498
+Pihlajanvedentie|91|42800::4-8
+Pihlajaojantie|42|91210::2-20
+Pihlajaojantie|91|42800:1-233:4-154
+Pihlajapiha|107|45100:1-7:2-12
+Pihlajapiha|179|90830:1-9:2-10
+Pihlajapiha|285|92810::
+Pihlajapolku|0|37800::2-2
+Pihlajapolku|26|10960:1-3:2-6
+Pihlajapolku|54|81210::4-24
+Pihlajapolku|62|40250:1-15:
+Pihlajapolku|70|36880:11-11:6-6
+Pihlajapolku|107|45700:1-15:2-26
+Pihlajapolku|113|71480:5-7:8-8
+Pihlajapolku|115|66300::2-2
+Pihlajapolku|143|07955:1-3:2-4
+Pihlajapolku|158|42600::2-4
+Pihlajapolku|164|04600:3-5:2-6
+Pihlajapolku|170|37200:1-1:2-6
+Pihlajapolku|225|11130:1-9:2-6
+Pihlajapolku|227|97630:25-25:14-14
+Pihlajapolku|246|71800:3-19:2-18
+Pihlajapolku|254|88610::2-4
+Pihlajapurontie|3|63600:105-105:
+Pihlajapurontie|254|88620:1-9:4-12
+Pihlajapuuntie|11|02940:1-7:2-18
+Pihlajarannantie|19|85820:1-31:2-18
+Pihlajarannantie|54|80260:3-11:
+Pihlajarannantie|113|72100::22-38
+Pihlajarannantie|155|49700:1-5:2-14
+Pihlajarannantie|192|76850:19-49:34-44
+Pihlajarannantie|275|71160::16-30
+Pihlajarannantie|277|91800:3-33:
+Pihlajaranta|179|90460:1-9:2-18
+Pihlajaranta|221|77700:59-59:,77930::
+Pihlajaranta|277|91800::
+Pihlajaranta|278|28400:9-13:2-12
+Pihlajaranta Var|221|77700::
+Pihlajarinne|0|37910:5-15:12-14
+Pihlajarinne|43|74120:1-13:2-10
+Pihlajarinne|48|55800:1-3:2-2
+Pihlajarinne|58|41660::
+Pihlajarinne|66|20660:1-9:2-8
+Pihlajarinne|113|70870:15-25:46-46
+Pihlajarinne|170|37120:5-17:
+Pihlajarinne|246|71800:3-13:2-2,71820::,71850:1-7:4-6
+Pihlajarinne|282|41230::
+Pihlajarinne|307|44150:1-3:2-4
+Pihlajarinteentie|1|62900:9-9:
+Pihlajasaaren huvilatie|79|64260:169-287:178-180
+Pihlajasaarentie|79|64260::
+Pihlajasaarentie|81|62280::150-150
+Pihlajasaarentie|107|46230:61-323:20-278
+Pihlajasaarentie|210|86800:65-65:30-38
+Pihlajasaarentie|273|95420:69-209:202-202,95470:41-255:24-238
+Pihlajasaari|14|62500:5-5:
+Pihlajasaari|33|00150::
+Pihlajasaari|79|64260::
+Pihlajasaari|107|46230::
+Pihlajasaari|156|52830::
+Pihlajasaari|198|29630::
+Pihlajasaari|213|36660::
+Pihlajasalo|61|51880::
+Pihlajasalo|156|51880::,51900::,52100::
+Pihlajasalontie|61|51880:5-351:172-206
+Pihlajasalontie|156|51880:647-873:564-804,51900::778-778,52100:351-969:400-856
+Pihlajaseläntie|25|41500:43-105:40-96,41520::92-92
+Pihlajaseläntie|192|77140:9-95:10-80
+Pihlajasuontie|107|46230:53-259:88-230
+Pihlajasuontie|253|74345:11-11:330-330
+Pihlajaterttu|184|21600:1-3:2-6
+Pihlajatertuntie|11|02940:1-7:2-8
+Pihlajatie|1|62720:3-23:6-16
+Pihlajatie|3|63400:1-5:2-4
+Pihlajatie|0|37830:1-3:2-2
+Pihlajatie|11|02270:3-19:4-10,02300::
+Pihlajatie|12|27510:15-15:22-54
+Pihlajatie|23|49410::4-4,49460:1-13:2-32
+Pihlajatie|25|41490:5-17:10-10
+Pihlajatie|29|13720:1-13:2-14
+Pihlajatie|30|12100:1-5:2-6
+Pihlajatie|33|00270:1-47:2-50
+Pihlajatie|288|01400:1-13:2-24
+Pihlajatie|35|16730:11-49:10-20
+Pihlajatie|31|18200:1-19:2-14
+Pihlajatie|42|91100:1-9:2-26
+Pihlajatie|47|82900:1-19:2-24
+Pihlajatie|51|64900:3-5:2-6
+Pihlajatie|54|80100:25-25:,80110:1-27:2-26
+Pihlajatie|58|41770::2-8
+Pihlajatie|64|42300:5-5:2-8
+Pihlajatie|65|04480:1-25:2-30
+Pihlajatie|70|36200:1-19:2-20
+Pihlajatie|85|94830:1-11:2-26
+Pihlajatie|87|94500:9-9:6-10
+Pihlajatie|94|02880:13-29:2-28
+Pihlajatie|99|32810:11-11:10-14
+Pihlajatie|100|67200:3-19:2-16
+Pihlajatie|103|81100:3-3:2-4
+Pihlajatie|105|31500:3-5:6-10
+Pihlajatie|106|48130:1-25:6-38
+Pihlajatie|107|45700:3-11:4-12
+Pihlajatie|111|17850::8-44
+Pihlajatie|113|71750::4-10
+Pihlajatie|115|61300:1-23:2-20
+Pihlajatie|119|16600:1-13:2-22
+Pihlajatie|86|98230::40-60
+Pihlajatie|88|25700:1-19:6-6
+Pihlajatie|122|15540:1-25:4-4
+Pihlajatie|123|66400::2-4
+Pihlajatie|128|55300:1-17:4-12
+Pihlajatie|129|62100:1-1:2-6
+Pihlajatie|133|37550:1-27:2-24
+Pihlajatie|134|79100:3-15:6-22
+Pihlajatie|136|81700:3-3:4-4
+Pihlajatie|137|21450:1-7:2-10
+Pihlajatie|139|80400:1-3:2-8
+Pihlajatie|142|12820:53-53:34-36
+Pihlajatie|143|07920:1-17:2-16
+Pihlajatie|147|68570::2-10
+Pihlajatie|140|03850:9-19:4-14
+Pihlajatie|184|21600:1-31:2-24
+Pihlajatie|149|66100:1-5:2-6
+Pihlajatie|156|50130:3-45:2-32,50670:7-7:
+Pihlajatie|158|42600:3-5:2-8
+Pihlajatie|165|35700:1-5:2-4
+Pihlajatie|169|85500:21-21:,85580:615-615:756-756,85620:41-41:,85630:3-455:2-458
+Pihlajatie|172|75530::6-10
+Pihlajatie|173|05200:1-27:2-24
+Pihlajatie|174|64200:7-9:8-10
+Pihlajatie|177|35270::170-170,35300:97-97:82-170,35400::82-82,35420::156-156
+Pihlajatie|179|90230:1-23:2-26
+Pihlajatie|182|21530:3-13:2-14
+Pihlajatie|183|88470:5-9:4-18
+Pihlajatie|185|59310:1-13:2-14
+Pihlajatie|191|41900:1-3:2-4
+Pihlajatie|198|29630:1-1:4-4
+Pihlajatie|199|38600:3-5:4-4
+Pihlajatie|200|07190:5-51:60-80
+Pihlajatie|205|31900:3-3:
+Pihlajatie|211|92930::4-4
+Pihlajatie|214|21870:3-5:4-6,21880::6-6
+Pihlajatie|201|06100:1-35:2-26
+Pihlajatie|215|86400:21-27:4-26
+Pihlajatie|218|58900::62-62
+Pihlajatie|219|97700:1-7:2-4
+Pihlajatie|220|26410:3-3:4-4
+Pihlajatie|227|96100:5-7:,96190:1-13:2-12
+Pihlajatie|231|82300:5-11:6-12
+Pihlajatie|216|10600::20-20,10650:3-19:2-16
+Pihlajatie|234|25360:3-15:4-24
+Pihlajatie|238|54770:11-71:54-110,54800:57-57:
+Pihlajatie|241|60510:1-17:10-18
+Pihlajatie|244|92400:3-5:
+Pihlajatie|247|97700:5-5:
+Pihlajatie|248|04130:1-17:4-18
+Pihlajatie|250|99600:1-3:4-4
+Pihlajatie|252|31400:3-17:4-10
+Pihlajatie|253|74300:1-7:2-4
+Pihlajatie|261|27750:27-27:,27840:25-41:
+Pihlajatie|263|93400:1-9:2-10
+Pihlajatie|264|23310:1-5:2-8
+Pihlajatie|276|04310:3-5:2-8,04340:7-7:
+Pihlajatie|278|28450:1-15:2-12
+Pihlajatie|279|31720:5-11:2-2
+Pihlajatie|286|65370:1-25:2-28,65380::18-18
+Pihlajatie|287|37630:1-21:2-16
+Pihlajatie|289|78710:35-35:,79480:7-35:36-154
+Pihlajatie|303|84100:3-11:2-12
+Pihlajatie|304|33470::2-2
+Pihlajatie|307|44220:1-1:2-4
+Pihlajatie 6talo3|47|82900::
+Pihlajatörmäntie|86|98230::70-70
+Pihlajavaara|47|81470::
+Pihlajavaara|59|83940::
+Pihlajavaara|258|89670::
+Pihlajavaarantie|136|81700:9-25:32-32
+Pihlajavaarantie|172|75500:3-9:16-26
+Pihlajavaarantie|226|88400:1-25:2-22
+Pihlajavaarantie|258|89600:1-1:16-26,89800:27-35:
+Pihlajavainiontie|69|85100:17-17:22-22
+Pihlajaveden|91|42910::
+Pihlajaveden Autom Kesk|91|42910::
+Pihlajavedenkuja|239|57170:1-5:2-6
+Pihlajavedenpolku|239|57170:5-5:
+Pihlajavedentie|91|42800:1-11:2-6
+Pihlajavedentie|239|57120::4-4,57170:9-25:6-8
+Pihlajavedentie|306|63700:11-1551:46-1520
+Pihlajisto|140|03850:43-65:26-70
+Pihlajistonkuja|33|00710:3-3:2-4
+Pihlajistonkuja|276|04500:37-37:24-24
+Pihlajistonpolku|276|04500::12-28
+Pihlajistontie|11|02940:1-9:8-8
+Pihlajistontie|33|00710:1-3:2-2
+Pihlajistontie|55|30100:5-7:2-2
+Pihlajistontie|172|75770::90-120
+Pihlajistontie|181|17740::20-20
+Pihlajistontie|276|04500:13-207:12-210
+Pihlajlahdentie|229|34600:1321-1321:
+Pihlakantie|167|21100:19-19:
+Pihlakarintie|264|23310::2-2
+Pihlakuja|124|23800::2-8
+Pihlakuja|138|91900::4-4
+Pihlamaantie|70|36570:55-55:44-52
+Pihlapolku|115|66300:19-39:24-24
+Pihlapolku|161|40950:1-9:2-12
+Pihlapuuntie|179|90840:1-11:
+Pihlasmäentie|95|59800:1-1:
+Pihlasmäentie|156|52300:7-7:8-50
+Pihlasmäentie|191|41925:31-157:36-158
+Pihlasniementie|156|52300::18-18,52330:53-53:28-42
+Pihlastontie|290|23260:3-11:4-10
+Pihlasvägen|149|66220:5-25:30-30
+Pihlatie|41|14700::28-38,14930::12-40
+Pihlatie|54|80330:1-3:2-4
+Pihlatie|62|41800::2-2
+Pihlatie|141|32270:11-87:60-78
+Pihlatie|199|28800::2-14
+Pihlatie|229|34600:1-3:2-14
+Pihlauksentie|13|27170:3-609:4-618
+Pihlauksentie Tyrnikari|13|27170::
+Pihlaus|13|27170::
+Pihlava-Linskeri|154|29900:41-41:
+Pihlava-linskeri|154|29900:41-41:
+Pihlavainen|167|21160:1-1:
+Pihlavaistentie|152|21250:25-31:20-116
+Pihlavajärventie|214|21820:7-761:10-758,21890:981-1015:758-1068
+Pihlavakari|116|23360:1-1:
+Pihlavakari|152|21230::
+Pihlavakari|199|28900::4-106
+Pihlavakarintie|116|23360:11-11:8-28
+Pihlavakarintie|152|21230:61-61:
+Pihlavakarintie|162|23120:33-33:,23140:17-17:24-24
+Pihlavakarintie 13|162|23140::
+Pihlavaluodontie|199|28660:1-215:24-230
+Pihlavan Tehdas|199|28800::
+Pihlavan Tehtaat|199|28800::
+Pihlavan Tehtaat Muuntaja F|199|28800::66-66
+Pihlavan Tehtaat Vedenpuhdistamo|199|28800::
+Pihlavan kirkkotie|199|28800:1-7:2-12
+Pihlavan peruskoulu|199|28800::
+Pihlavan tehdas|199|28800::
+Pihlavanlahden Kalliokari|199|28190::14-14
+Pihlavanlahden Ruohokari|199|28900::18-18
+Pihlavanlahdentie|214|21900:171-171:
+Pihlavantie|99|32810:7-27:
+Pihlavantie|137|20460:1-61:36-80
+Pihlavantie|141|32200:1-15:6-16
+Pihlavantie|171|21270:33-213:32-82
+Pihlavantie|176|32500:461-565:492-502
+Pihlavantie|182|21530:43-47:60-80
+Pihlavantie|199|28800:37-37:8-32
+Pihlavantie|214|21890:9-393:36-330,32500:411-459:
+Pihlavariutta|116|23360:1-1:
+Pihlavkarintie|264|23310::10-36
+Pihlintie|187|68800:51-173:10-120
+Pihlintie|213|36600:3-5:4-6
+Pihlmannintie|278|29340:1-305:6-244
+Pihlus Nurmesluoto|220|26200::
+Pihlvägen|187|68800:51-173:10-120
+Pihnalanperä|170|37130::,37310::
+Pihnalanperän Lahti|170|37310::
+Pihnalanperäntie|170|37310:29-95:54-74,37370:67-67:
+Pihnari|45|39610::,39660::
+Pihnari|186|39660::
+Pihnarinlammentie|45|39500::,39660:205-205:
+Pihnarintie|45|39660:145-145:
+Pihnarintie|186|39660:59-59:14-14
+Pihonkaarre|30|05800:5-11:4-8
+Pihonkuja|30|05800:5-5:4-8
+Pihonkärki|30|12100:47-47:10-12
+Pihonlahdentie|70|36270:23-27:24-24
+Pihontie|30|05820:71-85:20-58
+Pihtakatu|128|53810:3-5:4-6
+Pihtakuja|111|17800:25-25:,17930:11-25:26-26
+Pihtakuja|179|90230:1-7:2-4
+Pihtakuja|182|21530::4-4
+Pihtakuusenkatu|128|53420:1-5:2-4
+Pihtakuusenkuja|35|15880:5-7:
+Pihtakuusenkuja|41|13500:1-5:2-6
+Pihtakuusenkuja|266|33840:1-3:2-2
+Pihtakuusentie|213|36600:1-5:2-6
+Pihtatie|62|40800:1-19:2-16
+Pihtatie|182|21530:1-5:6-6
+Pihtijoentie|240|98830::1320-1320
+Pihtijoentie|272|41660:25-119:2-180
+Pihtikalliontie|117|93600:1-1:,93700:31-31:
+Pihtikannonkatu|266|33820:1-11:2-2
+Pihtikannontie|46|60800::100-100
+Pihtikanta|64|35400::50-80
+Pihtikatu|122|15500:1-9:2-16
+Pihtikorventie|70|36340:7-13:2-12
+Pihtikorventie|170|37120:3-59:8-62
+Pihtikorventie|196|33960::2-2
+Pihtikoskentie|265|30100::,31300:1-103:24-124
+Pihtikuja|41|16900:1-5:2-2
+Pihtikuja|91|42700:3-3:4-6
+Pihtikummuntie|86|98310:3-7:2-8
+Pihtilahdentie|28|19600::36-234,19850::234-234
+Pihtilahdentie|166|52960:179-315:204-204
+Pihtilammentie|213|36760:171-351:498-498,36910:7-425:2-70
+Pihtiläntie|122|15540:55-57:22-78
+Pihtiläntie|133|37500:41-105:16-74
+Pihtiläntie|232|43100:13-15:20-32
+Pihtiniementie|166|52960::
+Pihtiniementie|192|77330:247-285:76-298
+Pihtiniementie|213|36910::362-362
+Pihtiniemi|192|77330::
+Pihtiniityntie|63|38800:1-1:
+Pihtiniityntie|272|41660:65-165:34-290
+Pihtipolku|113|71750:3-13:8-16
+Pihtipuro|281|99950::
+Pihtiputaantie|84|72950:181-181:106-206
+Pihtiputaantie|93|43960::44-44
+Pihtiputaantie|224|85900:267-873:150-832,85980:709-1079:678-1240
+Pihtiputaantie|296|44500:871-1685:552-1158,44730:1905-2779:1646-2438,44740:1957-1957:
+Pihtiranta|281|99950::
+Pihtisaari|113|71360:1-1:2-2
+Pihtisaari|166|52960::
+Pihtisaari|239|57100:5-5:,57230:5-5:
+Pihtisalmentie|113|71750:1-147:6-158,71760:141-141:
+Pihtisalmentie|213|36910:73-383:28-362,36930::340-340
+Pihtisalmentie|232|43220::2-140
+Pihtisalmentie|299|34710:3-641:8-818,34870:819-819:782-782
+Pihtisalmi|113|71750::
+Pihtisalmi Var|113|71750::
+Pihtisalontie|100|68300:3-5:82-82,68320:3-3:82-82
+Pihtisillanpolku|295|03100::16-16,03150:1-3:12-38
+Pihtisillantie|295|03100::18-212,03150:41-303:80-334,03400::234-234
+Pihtisulunkatu|266|33330:1-9:2-10
+Pihtitie|211|92930:1-9:2-10
+Pihtiäntie|142|12920:15-15:14-56
+Pihtkiventie|207|52230:115-231:
+Pihtojantie|107|46900:7-43:6-50
+Pihtsalmentie|107|45460:73-73:10-20
+Pihtsusjärvi|10|99490::
+Piialantie|173|01830::36-44
+Piiankalliontie|122|16100::16-54
+Piiankatu|90|04200:1-7:2-4
+Piiankatu|122|15700:1-5:2-6
+Piiankatu|274|20400:9-17:2-12
+Piiankuja|11|02940:1-5:
+Piiankuja|53|14200:1-7:2-8
+Piiankuja|157|91500:1-7:2-10
+Piiankuja|185|59100:1-3:2-4
+Piiankuja|192|76130:1-3:2-10
+Piiankuja|225|11710:3-5:4-4
+Piiankuja|236|38200:1-1:4-8
+Piiankuja|274|20250:1-3:2-4
+Piiankuja|277|91800:1-5:2-6
+Piianlahdentie|113|73500::10-30
+Piianpiha|41|16900::4-46
+Piianpolku|33|00410:3-7:2-2
+Piianpolku|46|60800:3-3:4-4
+Piianpolku|103|80710:1-9:2-4
+Piianpolku|122|15540:1-17:2-8
+Piianpolku|124|23800::2-2
+Piianpolku|156|50600:1-1:2-2
+Piianpolku|228|56410::20-36
+Piianpolku|241|61400:3-5:4-4
+Piianpolku|270|82600:1-11:2-10
+Piianpolku|278|28450:1-11:2-12
+Piiansaarentie|213|36600:33-33:,37600:11-33:2-2
+Piiansaari|231|82310:1-1:
+Piiansaari 1|231|82310::
+Piiantaival|156|52420:1-3:2-2
+Piiantie|161|40950:1-5:4-8
+Piiantie|162|23120::4-8
+Piiantie|304|33470:1-5:2-6
+Piijärventie|47|82980:23-23:
+Piikahaantie|170|37310:1-1:
+Piikainkari|284|23500::2-24
+Piikainkyrönhaara|175|16300:21-211:34-56
+Piikainkyröntie|175|16300:1-545:2-524
+Piikainniityntie|40|39100:9-29:10-30
+Piikainpajuntie|252|31400:25-135:34-54
+Piikainsaari|221|77700:59-59:42-42
+Piikainsillantie|70|36120:1-23:2-16
+Piikainvuorentie|304|34300:111-111:112-112
+Piikakalliontie|185|59410:1-111:150-160
+Piikakiventie|53|12450:95-97:92-92
+Piikakiventie|113|71490:27-85:
+Piikakoskentie|232|41230::116-116,41270:105-105:34-46
+Piikakuja|283|66950:1-1:
+Piikamaantie|141|32200:53-53:12-48
+Piikametsäntie|170|37310:1-7:6-6
+Piikamäentie|228|56210:3-87:8-176
+Piikaniementie|228|56410:11-79:66-118
+Piikatie|113|70820:1-7:2-8
+Piikatu|48|55120:7-7:2-20
+Piikatu|122|15340:1-5:2-6
+Piikavuorentie|152|21250:5-17:6-20
+Piikinkaari|88|25900::4-6
+Piikinkuja|33|00680:1-5:2-4
+Piikinkuja|61|51900:1-1:
+Piikinkujantie|3|63600:1-13:2-16
+Piikinmäentie|228|56440:287-287:52-296
+Piikinmäki|225|11130:1-3:
+Piikinniementie|166|52550:117-117:42-66
+Piikinrannantie|166|52550::24-38
+Piikintie|33|00680:1-19:2-28
+Piikintie|61|51900:1-5:4-8
+Piikivenkatu|241|60320:1-15:2-14
+Piikivenkuja|156|50600:1-5:2-6
+Piikivenkuja|276|04300:1-5:2-6
+Piikivenpolku|100|67100:1-3:2-4
+Piikiventie|90|04250:1-13:4-10
+Piikiventie|100|67100:1-37:2-34
+Piikivi|11|02680:7-9:4-12
+Piikivikatu|266|33710:1-3:4-28
+Piikkaajankuja|217|21280:3-3:2-4
+Piikkartie|223|56800:25-45:10-40
+Piikkeenniementie|95|59800:1-17:
+Piikki|62|40520:1-3:2-2
+Piikki|172|75500:1-1:
+Piikkikuja|288|01650:3-3:6-6
+Piikkikuja|46|61330::4-4
+Piikkikuja|167|21110:1-1:2-6
+Piikkilä|61|51900::
+Piikkilän Harju|61|51900::
+Piikkilänjärventie|170|37200:89-107:86-100,37210::
+Piikkilänjärvi|170|37200::
+Piikkilänkyläntie|51|64900:171-583:334-592
+Piikkiläntie|51|64900:181-181:4-158
+Piikkiläntie|61|51900:3-5:2-8
+Piikkiläntie|92|39820:55-207:2-180
+Piikkiläntie|115|61640:41-131:60-62
+Piikkiläntie|156|50600:1-7:2-6
+Piikkiläntie|177|35420:15-127:82-82,35540::12-12
+Piikkiläntie|236|38420:77-85:2-100
+Piikkiläntie|269|64770:35-531:50-474
+Piikkimäentie|185|59410:35-47:2-238
+Piikkimäentie|261|27820:1-3:2-8
+Piikkipelto|77|43610::
+Piikkipolku|161|40950:1-5:4-4
+Piikkirinne|288|01650:1-3:4-4
+Piikkisaaret|111|17800:1-1:
+Piikkissuontie|66|21500:223-267:48-326
+Piikkistentie|44|47450::230-230
+Piikkistentie|175|47450:39-115:
+Piikkitie|107|45100::4-4
+Piikkitie|246|71870::6-6
+Piikkitie|266|34240:3-27:42-42
+Piikkiönkatu|274|20400:1-7:2-6
+Piiksselän Apajasaaret|117|93700::2-2
+Piiksselän Hautaniemi|117|93800::2-2
+Piiksselän Koiraniemi|117|93800::4-4
+Piiksselän Suovasaari|117|93800::2-2
+Piiksseläntie|117|93800:7-25:58-58
+Piiksseläntie Koiraniemi|117|93800::4-4
+Piikstammentie|117|93700:1-35:32-32
+Piiksvuorentie|152|21250:23-29:4-32
+Piikuja|11|02760:1-1:2-2
+Piikuja|288|01600:1-11:2-6
+Piikuja|54|80260:1-3:2-6
+Piikuja|55|31600::2-4
+Piikuja|179|90620:1-9:2-10
+Piikuja|274|20460:1-7:2-6
+Piikuja|286|65230:1-5:2-4
+Piilahdentie|44|19160:33-367:6-366
+Piilahdentie|47|82815::4-4
+Piilahdentie|228|59210::44-44
+Piilammentie|228|58580:23-23:,59210:23-29:44-44
+Piilampi|139|83480::8-8
+Piilampi|190|69950::
+Piileksenpolku|100|67700:3-11:
+Piilenkuja|137|21420:1-5:2-6
+Piilenmäenkatu|170|37120:1-11:2-18
+Piilianlahdentie|67|73600:7-73:22-116
+Piilijoen Koulutie|99|32920:35-325:16-302
+Piilijoen koulutie|99|32800::,32920:35-331:86-346
+Piilijoki|236|32920::
+Piilikuja|33|00700:1-3:2-4
+Piilikuja|64|42100:1-1:
+Piilikuja|179|90460:1-13:2-16
+Piilikuja|199|28190:7-9:2-8
+Piilikuja|241|60100:1-11:2-14
+Piilikuja|295|03100:1-5:2-6
+Piililäntie|272|41630:71-71:22-22
+Piiliniityntie|12|27400:1-21:16-26
+Piilinjärventie|299|42870::40-56
+Piilinkatu|266|33820:1-11:2-10
+Piilinkuja|181|17510:29-43:40-56
+Piilinraitti|299|42870:31-33:
+Piilintie|25|41540:49-123:124-124
+Piilintie|34|52550:3-75:20-20
+Piilintie|91|42870:39-47:,42910:39-39:
+Piilintie|103|81100:11-21:18-18,81160:11-35:10-36,83960:5-5:
+Piilintie|156|51420:11-11:
+Piiliontie|54|81320:331-331:,81390:331-359:64-162
+Piilipolku|33|00700::
+Piilipuunkatu|217|21200:1-11:2-4
+Piilipuunkuja|65|04480:5-11:10-14
+Piilipuunkuja|137|21410:1-11:2-10
+Piilipuunpolku|288|01360::2-2
+Piilipuuntie|11|02200::12-12,02250:1-31:4-18
+Piilipuuntie|41|14700:5-21:28-28
+Piilipuuntie|65|04480:135-141:4-44
+Piilipuuntie|261|27800:1-5:2-4
+Piilisaarentie|51|64810::2-44
+Piilitie|199|29600:3-9:2-4
+Piilitie|276|04310:29-33:,04340:1-27:4-20
+Piilitie|303|84100:3-5:2-8
+Piiljopintie|234|25240:9-211:34-144
+Piiljärventie|234|25130:25-209:34-198
+Piilohaantie|157|91500:1-13:2-18
+Piilohaka|177|35300:45-47:44-62
+Piiloinen|290|23210::
+Piiloistentie|290|23210:7-67:4-216
+Piilokaarteentie|32|79700::10-20
+Piilokalliontie|234|25500:1-3:2-8
+Piilokiventie|53|14200:87-87:
+Piilokiventie|152|21250:1-3:
+Piilokivi|53|14200:87-235:12-220
+Piilokuja|80|61800:15-17:
+Piilokuja|107|45720:3-7:
+Piilokuja|157|91500:1-5:2-12
+Piilokuja|229|34600:1-5:2-2
+Piilola|25|41520::
+Piilola|73|43300::
+Piilola|291|72380::
+Piilola|302|95660:7-53:4-72
+Piilola Pa|219|97765:723-723:
+Piilolahdentie|54|82730::8-22
+Piilolahdentie|270|82360:35-95:8-198
+Piilolammintie|39|05720:35-99:74-74
+Piilolammintie|54|81260:93-111:130-130
+Piilolankuja|20|86680:5-21:8-34
+Piilolankuja|62|40600:1-3:4-4
+Piilolankuja|263|93400::2-2
+Piilolanmäki|296|44610:19-75:,44640:75-75:
+Piilolanpolku|62|41860:19-19:
+Piilolanrinne|62|41860::8-22
+Piilolantei|25|41520::170-170
+Piilolantie|1|62830:9-9:16-22
+Piilolantie|25|41490::90-90,41520::42-180
+Piilolantie|28|19600::20-40
+Piilolantie|35|16630:23-95:
+Piilolantie|58|41770::38-134
+Piilolantie|83|69600:5-19:20-288
+Piilolantie|110|88900:5-47:6-100
+Piilolantie|113|72100::20-44,72101::36-36
+Piilolantie|117|93800:1-9:6-8
+Piilolantie|130|41325::36-60
+Piilolantie|144|19910:25-287:52-142,19950:17-17:
+Piilolantie|157|91410:3-17:2-6,91500::6-6
+Piilolantie|165|35820::8-8
+Piilolantie|179|90900:27-27:
+Piilolantie|191|41920:17-17:
+Piilolantie|195|44860::4-140
+Piilolantie|203|93220:25-29:70-70
+Piilolantie|210|86800:13-133:
+Piilolantie|213|36910:7-7:34-34
+Piilolantie|219|97700:3-3:,97765:3-3:4-4
+Piilolantie|224|85940::16-54
+Piilolantie|231|82290::38-134
+Piilolantie|232|43100:31-239:16-50,43250:239-425:312-406
+Piilolantie|250|99600:1-3:4-4
+Piilolantie|254|88600:5-7:2-4
+Piilolantie|245|92500::2-70
+Piilolantie|263|93400:5-7:
+Piilolantie|265|31300:19-173:16-124
+Piilolantie|280|91600:17-21:
+Piilolantie|296|44760:53-175:74-140
+Piilolantie|307|44100:1-17:2-18
+Piiloluodot Ilomantsinjärvi|47|82900::
+Piiloluolantie|52|61500::4-4
+Piiloluolantie|91|42700::82-82
+Piilometsänpolku|96|99135:3-3:
+Piilomutka|157|91500:1-5:2-26
+Piilomäentie|4|17130:19-19:10-10
+Piilomäentie|142|12540:5-39:4-16
+Piiloniementie|95|59800:7-17:2-10
+Piiloniementie|139|83400::12-12,83480:9-13:10-26
+Piilonkulmantie|53|11120::540-540,12400:637-689:,12540:385-741:62-696
+Piilonkulmantie|142|12520:105-315:,12540:151-377:160-344
+Piilonsaari|4|17320::
+Piilonsuontie|53|12400:137-137:4-148,14200:137-137:
+Piilontie|31|18300:83-83:62-62
+Piilontie|53|12400:1-9:2-8
+Piilontie|64|42300:1-39:2-28
+Piilontie|95|82500:5-5:8-10
+Piilontie|113|72100::4-18
+Piilontie|136|81650:77-85:78-84
+Piilontie|158|42600::6-160
+Piilontie|165|35700:13-13:170-170
+Piilontie|229|34600:1-109:50-86
+Piilontie|266|34270:23-103:38-106
+Piilopaikantie|140|08480:13-13:70-86
+Piilopaikantie|157|91500::34-34
+Piilopaikka|220|26200:5-5:6-6
+Piiloperä|117|93900::
+Piiloperäntie|19|85840:7-187:14-238
+Piilopirtinpolku|28|19600::132-142
+Piilopirtinpolku|76|03600::6-22
+Piilopirtinpolku|219|97700::2-2
+Piilopirtintie|2|85200:15-17:6-14
+Piilopirtintie|11|02740:3-9:4-4
+Piilopirtintie|96|99130::20-22
+Piilopirtintie|122|15560:41-41:40-40
+Piilopirtintie|140|09220:11-33:72-72
+Piilopirtintie|152|21250:29-31:6-6
+Piilopirtintie|166|52700:25-25:4-18
+Piilopirtintie|167|21140:25-49:
+Piilopirtintie|181|17510:21-49:
+Piilopirtintie|227|97290:143-171:80-80
+Piilopirtintie|259|77600:23-55:36-74
+Piilopirtintie|277|91800:1-5:2-8
+Piilopirtintie|291|72350:27-33:
+Piilopirtti|73|43300::
+Piilopirtti|130|41350::
+Piilopirtti|221|77700::
+Piilopirtti|285|91760::
+Piilopirtti|267|71640::
+Piilopirtti|291|72300::
+Piilopohja|130|41310::
+Piilopohjantie|130|41310:11-175:6-178,41330::380-380
+Piilopolku|11|02130:3-3:4-6
+Piilopolku|53|12400:7-7:,12540:7-51:68-80,14200::80-80
+Piilopolku|107|45120:1-3:
+Piilopolku|110|88900:1-11:6-12
+Piilopolku|163|07690:71-83:
+Piilopolku|246|71800:1-1:4-4
+Piilopritintie|181|17501:21-21:
+Piilopuro|291|72300:25-25:30-30,72350::30-30
+Piilorannantie|47|81460:23-27:
+Piilorannantie|134|79100::40-94,79130::40-40
+Piiloriihentie|95|59820::2-16
+Piilorinteentie|47|81460:3-5:4-4
+Piilosaarentie|54|82730:7-11:
+Piilosaarentie|71|51200:81-91:
+Piilosaari|29|13880::
+Piilosenkaari|241|60220:9-25:2-12
+Piilosentie|129|62190::10-70
+Piilostentie|181|17470:1-355:8-506,17500:355-355:,17510::494-494
+Piilotie|5|07530:1-9:2-52
+Piilotie|14|60150:21-21:,62500::32-34,62540:35-35:30-32
+Piilotie|54|82140:83-83:42-42
+Piilotie|66|21620:1-5:2-2
+Piilotie|199|28610:1-1:
+Piilotien Sivuhaara|5|07530::
+Piilovaara|47|81460::
+Piilovaarantie|47|81460:41-51:38-52,81470:41-41:
+Piiloviita|241|60150:3-3:2-6
+Piilovuorentie|214|21900:123-123:8-8
+Piilukirveentie|39|05800::8-8,05820:1-9:4-8
+Piilukko|62|40630:1-39:2-44
+Piilukkokuja|274|20900:1-5:2-4
+Piilunkorventie|25|41490:93-93:38-144
+Piilutie|191|41900:5-5:2-6
+Piiluvankatu|128|53950:5-37:4-40
+Piimäenpolku|33|00380::2-2
+Piimäharjuntie|113|72100::42-84
+Piimäjuova|273|95450:105-225:216-222
+Piimäjärventie|95|82380:13-87:12-88
+Piimäkallionkuja|227|97110:45-49:26-52
+Piimäkalliontie|227|97110:37-37:30-110
+Piimäkari|284|23500:1-1:
+Piimäkarintie|70|36200:7-23:18-18
+Piimäkiventie|136|81570:5-7:4-4
+Piimäkoskentie|42|91260:61-61:72-72
+Piimäkuja|5|07230:7-7:6-6
+Piimälahdentie|231|82335:29-621:24-650
+Piimälahdentie 430|231|82335::
+Piimälammentie|179|90900::140-140
+Piimäläntie|213|37600:301-301:
+Piimämaantie|219|97715::8-8
+Piimäniityntie|66|21620:29-89:
+Piimänkatu|259|77600:1-1:,77800:1-1:4-4
+Piimäperäntie|179|90800:107-121:2-112,90820:131-165:132-158
+Piimäpiianpolku|23|49400:1-3:2-2
+Piimäpirtinkuja|199|28300:1-21:2-20
+Piimäsaari|239|58130:1-7:2-2,58140:5-5:4-6
+Piimäsentie|73|43300:51-71:
+Piimäsillantie|62|41930:31-229:56-140
+Piimäsjärventie|236|38140:265-553:226-510,38220:3-29:86-486
+Piimätie|59|83900:261-261:,83940:187-303:220-258
+Piimätie|72|38840:41-393:52-412
+Piimätie|105|31500:1-23:2-24
+Piimätie|141|32300:47-293:8-292
+Piimätie|167|21140:1-9:4-10
+Piimätie|169|85580:3-61:128-166
+Piimätie|214|21800:301-1179:356-1194,21820:1035-1223:1104-1212,21870:57-139:68-168
+Piimätie|277|91800::2-10
+Piimätie|302|95670:455-643:406-518,95680:37-195:116-194
+Piinkatu|62|40900:1-5:2-16
+Piinkuja|91|42800:1-1:
+Piinokankatu|274|20610:1-7:2-4
+Piinokankuja|274|20610:1-1:2-4
+Piinokkagatan|274|20610:1-7:2-4
+Piinokkagränden|274|20610:1-1:2-4
+Piintiläntie|234|25240:25-143:144-144
+Piinuntie|62|41800:31-127:2-148
+Piipalantie|29|13880:1-409:10-302
+Piipalantie|234|25340::2-10
+Piipanniementie|62|41450:9-21:20-20
+Piipantie|71|51200:321-321:22-620,51310:23-615:22-620
+Piipantie|113|73310::2-6
+Piipantie|254|88120:7-13:2-2
+Piipantie (Puulasalo)|34|51310::622-622
+Piipantie 622a pu|34|51310::
+Piipantie, Iso-Sarvuli|71|51310::620-620
+Piiparilantie|80|61800::34-34
+Piiparilantie|185|59100:45-49:
+Piiparinaho|138|91900:7-21:4-26
+Piiparinkatu|72|38700:3-5:4-6
+Piiparinkuja|48|55910:1-19:4-24
+Piiparinkuja|179|90670:1-5:2-10
+Piiparinpolku|246|71800:1-3:10-10
+Piiparinpolku|274|20360:1-23:2-26
+Piiparintie|54|82200:61-99:
+Piiparintie|122|15550:1-3:2-4
+Piiparintie|128|55100:21-21:18-94
+Piiparintie|211|92930:1-1:2-2
+Piiparintie|236|38100:25-41:40-40
+Piiparintie|307|44250:7-31:2-2
+Piiparkalliobågen|208|49290::12-20
+Piiparkallionkaari|208|49290::12-20
+Piiparniementie|106|48810:131-131:66-118,48910:129-147:94-134
+Piiparniementie|228|56100::108-186
+Piiperinkuja|106|48720:1-7:4-4
+Piipolansaari|54|82140:45-45:
+Piipolantie|213|36910:51-51:
+Piiponkatu|85|94700:1-7:4-12
+Piiponkuja|179|90540:1-3:4-4
+Piiponniementie|113|71310:15-59:
+Piiponperäntie|245|92620:3-123:8-124
+Piiponraitti|133|37500:1-1:2-6
+Piiponranta|179|90540:1-1:2-4
+Piiponsaari|210|86850::
+Piiponsuo|244|92400::
+Piiponsuontie|244|92400:109-247:76-108
+Piipontie|87|94500:3-21:2-26
+Piipontie|133|37500:3-5:2-2
+Piipontie|179|90540:1-17:2-24
+Piipontie|211|92930:1-1:
+Piippa-Aho|54|81200::
+Piippakari|167|21140::
+Piippalantie|91|42520:17-35:22-58
+Piippalantie|192|77330:53-53:
+Piippalantie|279|31700:105-105:102-102
+Piippo|134|79255:1-1:
+Piippokuja|113|73300:5-5:
+Piippolabrinken|94|02400:1-3:2-4
+Piippolanpolku|94|02400::8-8
+Piippolanrinne|94|02400:1-3:2-4
+Piippolantie|191|41920:5-5:2-22
+Piippolantie|254|88620:1-7:
+Piippolastigen|94|02400::8-8
+Piippopurontie|62|41800:75-75:74-74
+Piipposentie|96|99130:1-5:4-6
+Piipposentie|203|93250::16-36
+Piippostie|54|82730:11-11:,82850:3-3:4-4
+Piippotie|304|33470:1-13:2-6
+Piippuhitsarintie|77|43520::44-62
+Piippuhylly|33|00960:1-3:2-2
+Piippukalliontie|30|12130:207-275:154-238
+Piippukalliontie|70|36270:1-65:26-44
+Piippukari|202|97900::10-10
+Piippukatu|62|40100:1-11:2-4
+Piippukorpi|267|71640::
+Piippukuja|57|79600:1-3:4-4
+Piippukuja|133|37500:1-21:4-34
+Piippukuja|137|20660::
+Piippukuja|140|08700:1-5:2-4
+Piippukuja|225|11130:3-3:4-4
+Piippuloukontie|46|61340:15-15:8-28
+Piippuluoto|289|79520::4-4
+Piippumäenkuja|35|15270:3-3:4-4
+Piippumäentie|47|81350:7-7:2-26
+Piippumäentie|64|42100:87-87:266-292
+Piippumäentie|166|52730:89-89:
+Piippuniementie|95|82590::4-10
+Piippuniementie|166|52740:21-21:30-40
+Piippuniemi|139|80400:7-7:6-8
+Piippupolku|23|49400:1-1:4-4
+Piippupolku|163|07600::28-28,07690::10-24
+Piippurinne|218|58900::
+Piippusaari|111|17850:1-1:
+Piippuseläntie|32|79895:9-29:
+Piipputie|48|55800:1-25:10-30
+Piipputie|100|67900:5-39:
+Piipputie|122|15540:1-5:2-8
+Piipputie|128|54120:5-5:4-4
+Piipputie|252|31400:7-11:4-6
+Piipputie -|128|54120::
+Piipputori|62|40100:1-7:2-2
+Piippuvarvarintie|218|58900:1-1:
+Piipsanneva|20|86650::
+Piipsannevantie|20|86600::,86650:461-461:
+Piipsantie|215|86360:1-49:,86470:117-535:164-198
+Piipsjärvi|153|86300::
+Piipurintie|220|26100::2-2
+Piipusuontie|64|35530:83-83:
+Piiraalanperäntie|68|88200:13-365:306-366
+Piiragårdsvägen|174|66295:33-33:8-34
+Piirainen|277|91800::
+Piiraisentie|227|97635:7-79:24-80
+Piirakka|96|99130:1-7:2-6
+Piirakkakatu|36|32700:1-3:4-4
+Piiralantie|68|87900:43-233:180-238
+Piirankuja|3|63300:1-7:2-2
+Piiranniementie|95|82430:9-9:4-10
+Piirantie|3|63300:1-17:16-22
+Piirantie|136|81970::8-8
+Piirantie|166|52700:11-499:4-468
+Piiraspolku|128|54110:1-5:2-2
+Piiravägen|174|66295:25-161:18-294
+Piirikatu|286|65320:3-39:2-22
+Piirilä|93|43900::
+Piirilänkatu|287|37600::4-4
+Piirilänkuja|29|14430:159-159:40-42
+Piiriniementie|207|52200:47-195:70-222
+Piiriniitynkatu|266|33340:1-21:2-6
+Piirinpääntie|41|14700::108-108,14840::210-210
+Piirinrannantie|70|36270::16-32
+Piirintie|241|60220:1-17:2-10
+Piiripellontie|41|13210::2-4
+Piiritanssikuja|274|21330:1-9:2-14
+Piirittävaara|227|96900::
+Piiritäntie|227|96900:9-31:
+Piirlahden Falkholmen|201|06200::10-166
+Piirlahden Högholmen|201|06200::20-20
+Piirniementie|228|56140::20-104
+Piirniementie|239|58260:1-245:194-246
+Piiroisenpellontie|139|83400:1-11:2-12
+Piirolankuja|172|75700:3-3:2-8
+Piirolanmäki|134|79410::
+Piirolantie|254|88610:1-13:4-8
+Piironki|103|81120::12-46
+Piironpolku|65|04410::2-2
+Piirontanhua|284|23660:31-31:12-36
+Piirontie|227|96600:5-43:2-26
+Piirontie|268|95340:33-33:34-34
+Piiroomäentie|95|82510:5-7:8-8
+Piiroonmäentie|113|71160:17-253:18-156
+Piiroonniementie|113|71160:171-195:,71310:183-205:114-160
+Piiroonniementie|231|82310:3-181:10-174
+Piiroonsaari|113|71310::34-136
+Piirosenniemi|54|81200::44-44
+Piirosenpelto|139|83400::16-16
+Piirovantie|280|91600:27-35:
+Piirrettyläntie|0|37800:3-13:14-14
+Piirronkuja|115|61630:47-47:
+Piirrontie|115|61300:1069-1223:,61360:7-821:16-802,61380:929-1225:1012-1048
+Piirteenkoskentie|107|46900:1-39:2-18
+Piirteenmäentie|76|03600:1-9:2-6
+Piirtoheinätie|179|90630:1-13:2-12
+Piirtokankaantie|41|14700::46-46
+Piirtolantie|46|61330:5-7:14-16
+Piirtolantie|92|39820:63-99:
+Piirtoolantie|81|62300:1-5:2-6
+Piirturiväylä|241|60100::2-2
+Piirtäjänkatu|170|37130:1-1:2-6
+Piirtäjänpolku|274|20320:3-5:
+Piirtäjäntie|57|78880:1-9:2-12
+Piirukatu|266|33400:3-35:2-26
+Piirukuja|48|55610::2-2
+Piirukuja|65|04440:1-7:2-10
+Piirurakantie|227|96900:45-45:,97610:25-45:118-252
+Piirutie|179|90800:3-21:4-16
+Piisaari|107|47910::10-10
+Piisamikatu|65|04430:1-3:4-10
+Piisamikatu|122|15680::6-8
+Piisamikuja|30|05800:1-3:2-4
+Piisamikuja|288|01450:3-13:4-10
+Piisaminkatu|43|74130:1-9:2-22
+Piisaminkatu|48|55400:1-13:6-6,55420::4-4
+Piisaminkatu|106|48770:1-11:2-12
+Piisaminkatu|234|24100:1-5:2-8
+Piisaminkuja|100|67800:1-9:2-10
+Piisaminkuja|156|50190:1-5:
+Piisaminpolku|107|45700:3-11:2-6
+Piisaminpolku|170|37100:3-7:2-6
+Piisaminpolku|216|10620:3-5:4-6
+Piisaminpolku|246|71800:1-9:2-10
+Piisamintaival|241|60200:1-13:2-14
+Piisamintie|141|32210:3-5:2-16
+Piisamintie|199|28240:1-33:2-32
+Piisamintie|227|96500:1-19:2-18
+Piisamipolku|94|02480:5-9:2-10
+Piisamipolku|115|61300:3-5:4-8
+Piisamipolku|217|21220:1-9:2-10
+Piisamipolku|220|26200:1-9:2-8
+Piisamirinne|288|01450:1-11:2-6
+Piisikuja|129|62100:7-7:2-12
+Piisilta|42|91100:1-1:2-2
+Piisilänkatu|129|62100:1-3:4-8
+Piisintie|99|32810:3-3:8-8
+Piisipolku|179|91200:1-5:
+Piisirpinkatu|234|24130:5-5:2-22
+Piisitie|115|61300:1-3:2-4
+Piisitie|117|93600:1-11:
+Piisitie|234|24910:3-7:2-6
+Piisitie|250|99600:1-7:2-6
+Piisivalkeantie|227|96100:5-23:6-24,96200:17-17:30-36
+Piiskakuja|19|85800:1-15:2-6
+Piiskakuja|274|20380:1-7:8-10
+Piiskaluhdantie|289|79480:95-135:
+Piiskaniementie|156|52300::126-178,52360:171-171:126-178
+Piiskarinniementie|113|71660:197-197:,71670:81-197:32-182
+Piiskatie|174|64200:3-5:
+Piiskookuja|81|62200:1-3:
+Piiskukatu|66|21620:3-3:2-6
+Piiskukuja|192|76150:1-19:2-26
+Piiskunpolku|35|16630:3-17:
+Piiskunpolku|256|58700:1-9:2-10
+Piiskuntie|49|99800:1-7:2-4
+Piiskusalmentie|304|33450:3-3:4-4
+Piispala|64|42100::
+Piispala|73|43300::
+Piispala|98|43800::
+Piispala Bällby|216|10360::
+Piispalanatie|61|51850::10-10
+Piispalanmäentie|259|77600:41-71:122-122
+Piispalanmäki|156|50100::
+Piispalanpolku|137|21420::4-4
+Piispalantie|61|51850::10-10
+Piispalantie|73|43300:567-641:150-634
+Piispalantie|134|79100:233-233:,79150:35-321:16-322,79160:321-321:
+Piispalantie|137|21420:1-7:2-20
+Piispalantie|140|10360:239-343:188-394
+Piispalantie|208|49290:1-21:22-56
+Piispalantie|216|10360:11-105:26-92
+Piispalantie|237|21570:127-149:,21590:31-161:40-40
+Piispalantie|262|54930:9-29:28-30
+Piispalantie|298|49900:69-69:
+Piispalavägen|208|49290:1-21:22-56
+Piispanhiippa|216|10650:1-7:2-4
+Piispankallio|11|02200:3-9:2-6
+Piispankallionpää|11|02200::2-4
+Piispankalliontie|234|25630:15-47:50-50
+Piispankatu|23|49400:1-11:2-10
+Piispankatu|27|29200:3-13:6-16
+Piispankatu|113|70100:1-1:2-14
+Piispankatu|129|62100::2-2
+Piispankatu|140|08100:15-29:
+Piispankatu|184|21600:1-11:4-18
+Piispankatu|194|68600:1-23:2-24
+Piispankatu|201|06100:3-25:6-38
+Piispankatu|274|20500:1-19:2-16
+Piispankatu|286|65350:3-3:,65380::20-24
+Piispankiventie|49|99830:1-7:
+Piispankuja|39|05820::2-6
+Piispankuja|130|41340:1-1:2-2
+Piispankuja|208|49270:1-5:6-6
+Piispankuja|244|92400:3-7:4-6
+Piispankulma|11|02200:1-1:
+Piispankylänkuja|11|02200::16-16
+Piispankyläntie|11|02200::6-6
+Piispankyläntie|288|01730:1-3:2-14
+Piispanletontie|179|90580:1-1:2-2
+Piispanmäenkuja|11|02240:5-5:2-6
+Piispanmäentie|11|02240:5-5:8-8
+Piispanneva|20|86650::
+Piispanniemi|286|65410:11-43:10-42
+Piispanpellonkatu|234|24100:3-9:2-18
+Piispanpelto|11|02200:3-3:2-12
+Piispanpelto|274|20540:1-11:2-4
+Piispanpiha|11|02200:1-7:4-4
+Piispanpolku|64|42100:1-5:2-6
+Piispanpolku|129|62100:1-7:2-4
+Piispanportti|11|02200::8-12,02240:7-11:
+Piispanpuisto|11|02200:1-3:2-10
+Piispanristi|11|02200::2-4
+Piispanristigatan|274|20760:1-23:2-22
+Piispanristinkatu|274|20760:1-23:2-22
+Piispanristintie|66|20760:1-3:2-10,20780::18-20
+Piispansaarentie|160|66530:7-41:46-46
+Piispansilta|11|02230:9-21:10-24
+Piispantie|33|00370:3-9:2-8
+Piispantie|54|82200:7-15:6-24
+Piispantie|61|51740:45-45:34-34,51760:45-45:
+Piispantie|62|41820::30-30
+Piispantie|66|20660:1-11:4-12
+Piispantie|72|38760:51-51:
+Piispantie|97|74700:1-5:4-4
+Piispantie|100|67100:15-15:,67400:1-21:2-26
+Piispantie|113|71130::66-66
+Piispantie|162|23100:3-5:2-6
+Piispantie|167|21100:5-5:2-2
+Piispantie|176|32500::144-160
+Piispantie|179|90800:1-11:2-14
+Piispantie|191|41900:1-13:2-8
+Piispantie|199|29600:3-7:6-6
+Piispantie|206|89200:1-5:
+Piispantie|270|82600:17-71:90-90
+Piispantie|298|49980:3-567:18-610
+Piispantilankuja|11|02240:1-1:2-6
+Piispantilantie|11|02240:1-7:2-4
+Piispantoe|27|29200:29-29:26-28
+Piispasentie|64|42100::4-8
+Piistiinjärventie|47|82980::2-2
+Piistiinniementie|47|82900:23-25:16-16
+Piistiinrannantie|47|82900::2-6,82980::2-6
+Piistiinvaarantie|47|82900::4-4
+Piitana|215|92220:21-21:16-18
+Piitanantie|215|92210:9-157:64-94,92220:155-155:
+Piitanmaantie|72|38950:19-21:8-188
+Piitanoja|99|32910:41-41:,32920:35-49:
+Piitantie|198|38680:19-447:12-282,38750:447-475:478-478
+Piitie|288|01510:1-3:2-2
+Piitie|68|87250:1-15:2-14
+Piitie|115|61300:1-5:6-6
+Piitie|179|90620::2-4
+Piitie|269|64700:1-1:2-2
+Piitinpolku|254|88610:1-7:4-8
+Piitontie|184|21630:225-245:20-248
+Piitoraumankuja|284|23600::40-40
+Piitsamo|139|83150::
+Piitsamonniemi|139|83100::12-12,83150:1-27:4-30
+Piitsiinvaarantie|47|82980::2-2
+Piitsintie|47|82900:19-19:2-4
+Piitsniementie|207|52200:85-99:136-136
+Piittalanniemi|177|35300:77-199:156-206
+Piittalantie|72|38720:113-179:2-176
+Piittatie|10|99400:7-7:6-8
+Piitterintie|59|83900:35-131:106-128
+Piittisentie|227|96460:9-25:16-16
+Piittisjärventie|227|97650:11-343:8-310
+Piittisjärvi|219|97665::,97700::
+Piittisvaara|219|97665::
+Piittiövaarantie|250|99600::474-474
+Piitulanmäentie|54|82850:3-3:4-4,82865:5-5:
+Piituniemenkuja|107|45410::6-54
+Piituniemi|44|19160:123-177:
+Piitunpolku|122|15460:9-9:16-18
+Piivuorentie|128|53420:151-151:32-122
+Pikajuoksijankuja|33|00920:1-7:4-4
+Pikajuoksijanpolku|33|00920::2-2
+Pikakyläntie|199|28760:21-41:8-72
+Pikalähetintie|33|00620:1-15:2-18
+Pikanderinkuja|66|21500:1-3:2-2
+Pikanevägen|257|22520:3-7:8-12
+Pikankuja|52|66440:21-21:10-28
+Pikankyläntie|254|88600:3-7:6-12
+Pikantie|179|91240::4-14
+Pikapolku|107|45120:3-3:
+Pikarikivenkatu|122|15300:1-3:4-4
+Pikariniementie|206|89110:9-15:,89200:13-13:
+Pikarintie|215|92140::8-8
+Pikaripolku|86|98720:3-3:2-2
+Pikarisaari|287|37600:1-1:
+Pikaritie|70|36200:23-23:8-8
+Pikarniementie|239|58200:263-263:,58300:263-351:250-250,58320:15-351:308-310
+Pikataival|107|46910:3-7:6-10
+Pikatie|133|37500:7-51:54-54
+Pikatie|199|29600:303-303:,29680:9-47:
+Pikatie|244|92470:111-301:186-302
+Pikatie|278|29340::312-312
+Pikatie 2 Salmi|16|30100::
+Pikbrinken|288|01650:1-3:4-4
+Pikekalliontie|128|54330:7-45:54-54
+Pikendal|143|07880::12-20
+Pikensgränden|100|67700:3-7:4-4
+Pikensinkuja|100|67700:3-7:4-4
+Piketintie|218|58830:5-155:6-178
+Pikettivuorenkuja|228|56100:1-5:4-6
+Pikettivuorentie|228|56100:1-3:8-14
+Pikgränden|288|01650:3-3:6-6
+Pikihovintie|264|23310:99-99:48-96
+Pikijärventie|31|18100:1-167:,18120:1-247:122-224
+Pikijärventie|166|52960:45-53:
+Pikikallio|130|41330:1-7:2-6
+Pikikatu|65|04440:3-7:2-6
+Pikikatu|122|15230:3-3:,15240:3-5:2-8
+Pikikatu|179|90100:3-5:
+Pikikuja|11|02810:1-1:
+Pikikuja|80|61800:1-9:2-16
+Pikikuja|274|20900:5-7:2-6
+Pikikuja|295|03400:7-11:
+Pikikurjentie|274|20900:45-49:16-68
+Pikilangantie|70|36200:1-7:2-8
+Pikiluoto|260|19700:1-1:
+Pikiläntie|175|16450:3-113:68-68
+Pikimetsä|11|02810:1-7:2-10
+Pikimetsäntie|173|01800:5-23:4-6
+Pikimyllyntie|220|26910:9-9:14-30
+Pikimäki|11|02810:1-5:2-6
+Pikinoukka|241|60200:1-9:2-4
+Pikipannuntie|100|67200:1-5:2-8
+Pikipolku|33|00670:1-11:2-14
+Pikipolku|274|20900::4-4
+Pikirinne|11|02810:1-9:2-10
+Pikiruukinkatu|215|92100:1-5:8-8
+Pikiruukinpolku|227|96960:1-3:
+Pikiruukintie|53|14200:1-11:
+Pikiruukintie|100|67100::4-4,67200:1-9:2-4
+Pikiruukintie|194|68620:5-7:6-6
+Pikiruukki|100|67200::
+Pikisaarenkatu|128|53900:21-43:4-54
+Pikisaarenkatu|286|65200:1-1:
+Pikisaarenkuja|128|53900:3-9:2-8
+Pikisaarentie|103|81160:9-11:
+Pikisaarentie|152|21240:145-145:
+Pikisaarentie|179|90100:1-15:2-20
+Pikisaarentie|274|20900:1-5:4-30
+Pikisaarentie|304|34300::2-6
+Pikisgatan|274|20400:1-7:2-6
+Pikitaipale|166|52960:195-195:102-102
+Pikitehtaankatu|33|00700:21-21:4-8
+Pikitehtaankatu|286|65200:9-29:8-28
+Pikitehtaanpuisto|286|65200::
+Pikitie|76|03620:1-13:2-16
+Pikitie|100|67200:5-23:10-22
+Pikitie|119|16600:69-85:
+Pikitie|122|15560:3-5:2-8
+Pikitie|304|33470:1-9:4-6
+Pikitynnyrintie|100|67200:1-11:2-8,67300:5-5:
+Pikivälkkeentie|179|90240:1-39:2-28
+Pikiväylä|215|92100:1-1:
+Pikjärventie|107|47710:3-61:40-40
+Pikjärventie|238|54770:55-61:,54800:133-133:
+Pikjärvi|31|19260::
+Pikkaa|156|52300::
+Pikkaantie|156|52300:53-53:92-92
+Pikkala|249|02580::
+Pikkalan kartano|249|02580:25-37:80-80
+Pikkalankallio|11|02600::2-14
+Pikkalankatu|33|00700:1-7:2-2
+Pikkalankatu|128|53300:7-27:4-32
+Pikkalankuja|11|02600:1-5:
+Pikkalankulma|11|02600::2-2
+Pikkalanlähteenkatu|128|53300:5-19:4-8,53500:1-25:10-30
+Pikkalantie|11|02600:3-21:2-18
+Pikkalantie|241|60420:1-7:4-16
+Pikkalantie|245|92700:619-619:
+Pikkamäentie|169|85580:23-37:20-40
+Pikkarainen|134|79100:1-1:
+Pikkaraisenkuja|280|91660::4-14
+Pikkaraisenkylä|157|90310::
+Pikkaraisentie|38|89400:3-5:2-16
+Pikkaraisentie|117|93700:1-195:14-190
+Pikkaraisentie|138|91910:11-11:2-4
+Pikkaraisentie|179|90230:1-7:2-14
+Pikkaraisentie|203|93270:27-97:44-54
+Pikkaraisentie|215|92120:1-5:4-4
+Pikkaraisentie|227|97680:81-81:40-40,97685:69-81:42-62
+Pikkaraisentie|265|30100::46-46,31230:33-419:6-132
+Pikkaraisentie|280|91600:13-13:16-50
+Pikkaraisentie Tasala|117|93600::
+Pikkaraiskuja|33|00750:1-3:2-8
+Pikkaraispolku|33|00750:1-3:
+Pikkaraisstigen|94|02860::2-6
+Pikkaraistenpolku|94|02860::2-6
+Pikkaraistentie|94|02400:19-19:,02860:3-27:4-24
+Pikkaraistie|33|00750:1-7:2-12
+Pikkaraisvägen|94|02400:19-19:,02860:3-27:4-24
+Pikkarala|179|90310::
+Pikkaralantie|89|90310:63-491:,90450::4-4
+Pikkaralantie|277|90310:41-71:66-70,90450:1-13:2-20
+Pikkasenpolku|142|12750:5-43:,12920:5-23:
+Pikkelinpolku|70|36880::8-38
+Pikkijyrhämä YliKerpuajoki|96|97470::
+Pikkolopiha|179|90670::2-10
+Pikkolopolku|33|00420:1-1:2-2
+Pikku Cygnaeuksenkatu|201|06100:1-3:2-2
+Pikku Haapajärvi|304|34140::
+Pikku Haapasaari|31|18300::
+Pikku Hannijärven tie|100|68300:39-39:
+Pikku Hannijärvivägen|100|68300:39-39:
+Pikku Honkasaari|213|14960::
+Pikku Huhtasaari|287|37600:1-35:22-44
+Pikku Hyypiäntie|298|49900:71-105:
+Pikku Ilves|134|79350:1-1:
+Pikku Immasaari Savitaipaleentie|148|54500::246-246
+Pikku KRAASELI|215|92100::236-236
+Pikku Kaihilanjärventie|100|68230::220-220
+Pikku Keskuskarintie|69|85100:5-77:30-78
+Pikku Kirkkokatu|216|10600:1-3:4-6
+Pikku Kivijärvi|49|99860:39-47:
+Pikku Konginkari|100|68300:25-25:,68320:25-37:
+Pikku Konnansaari|289|78400::2-2
+Pikku Korkeakari|199|28660::4-4
+Pikku Koukkusaari|208|49220::
+Pikku Kuivikkoniementie|203|93290:31-31:16-38
+Pikku Kynsilammen Itäpuoli|233|98770::
+Pikku Laduholmen|248|01180:1-1:
+Pikku Laitajärvi|159|99300::28-40
+Pikku Leppäkarvo|69|68100::
+Pikku Lohikari|100|68380::
+Pikku Louekarvo|69|68100:43-43:
+Pikku Muruskrunni|154|29900:19-19:
+Pikku Mustisaari|70|36810::16-40
+Pikku Mörvikintie|194|68600::2-2
+Pikku Niinisaari|33|00980:253-277:2-254
+Pikku Palijärventie|214|21900:167-167:
+Pikku Paratiisin tie|289|78200:1-3:
+Pikku Pukkisaari|11|02230::
+Pikku Puutiojärvi|206|89200::26-26
+Pikku Pääskynluoto|299|42870:1-1:
+Pikku Raasholma|199|29700::14-14
+Pikku Rajasaaret|287|37600:1-1:
+Pikku Ruskialuoto|167|21195::
+Pikku Saarijärvi|202|97880::
+Pikku Saarijärvi|233|98790::
+Pikku Sarvilampi|240|98800::
+Pikku Satamakatu|33|00160:3-3:2-6
+Pikku Siilinlampi|219|97700::
+Pikku Särkijärvi|233|98790::
+Pikku Vakaskari|220|26410::6-6
+Pikku Venejärvi|227|97540::
+Pikku Viitajärventie|179|90900:39-285:20-284
+Pikku Vohlakari|199|28900::12-12
+Pikku Vuomajärvi|49|99800::
+Pikku-Aho|93|43900::
+Pikku-Ahvenisto|304|33470::
+Pikku-Ahvenistontie|304|33470::64-64
+Pikku-Autiontie|206|89200:1-1:10-22
+Pikku-Berliinintie|190|69980::12-12
+Pikku-Eskontie|199|28660:15-15:16-24
+Pikku-Eurantie|137|21450:9-95:28-74
+Pikku-Halssi|106|48100::6-60
+Pikku-Heinu|142|12950:5-21:
+Pikku-Helsingintie|80|61800::8-28
+Pikku-Huikari|213|36450::
+Pikku-Humalkari|116|23360:1-1:
+Pikku-Hunkeri|111|17800:1-1:
+Pikku-Hustuntie|236|38460::20-36
+Pikku-Iikan katu|179|90120::2-6
+Pikku-Isterintie|179|91200:143-143:,91260:143-143:
+Pikku-Jatulintie|86|98720:153-153:
+Pikku-Jouhtenantie|76|03600::18-22
+Pikku-Jylhät|99|32920:17-17:
+Pikku-Kaari|113|70420:5-7:6-26
+Pikku-Kaarni|227|97625::
+Pikku-Kaarnijärvi|227|97630::
+Pikku-Kaarnintie|227|97625::
+Pikku-Kaihuajärvi|227|97630::
+Pikku-Kallentie|126|73100:3-3:4-4
+Pikku-Kannus|135|69440:3-7:
+Pikku-Karjalansaari|177|35220:1-1:
+Pikku-Karjalantie|237|21590:117-477:98-532
+Pikku-Kero|117|93700::
+Pikku-Kevojärvi|281|99980::
+Pikku-Kiannantie|258|89800:9-11:8-8
+Pikku-Kirakkajärvi|49|99930::
+Pikku-Koivunen|63|38800:1-1:
+Pikku-Kojolan tie|236|38140:155-205:30-218
+Pikku-Kojolantie|236|38140:189-189:
+Pikku-Kokkola|199|28900::16-16
+Pikku-Konnantie|289|78400::100-100
+Pikku-Korkiainen|165|42850::
+Pikku-Kraaseli|179|90460::
+Pikku-Kraaseli|215|92100:27-301:10-314
+Pikku-Kuivalan tie|179|90410:1-21:4-16
+Pikku-Kulusjärvi|227|97620::,97625::
+Pikku-Kuusinen|165|42850:1-1:
+Pikku-Kypäräntie|225|11710::282-284
+Pikku-Laattoontie|253|74300::80-80
+Pikku-Lahdontie|6|21380:1-47:2-12
+Pikku-Laitajärvi|159|99300::
+Pikku-Lallintie|304|34140::16-16
+Pikku-Lapintie|253|74300:25-37:
+Pikku-Latokarin saari|100|68320::
+Pikku-Leheentie|41|14870:11-45:6-70
+Pikku-Lehtinen|111|17800:1-1:
+Pikku-Lemuri|100|68320::66-66
+Pikku-Leppäkarvo|69|68100::
+Pikku-Leukumaantie|302|95680:19-25:28-36
+Pikku-Levon tie|236|38300::8-14
+Pikku-Liesjärvi|265|31230::
+Pikku-Liirin tie|266|34240:49-51:46-56
+Pikku-Liisantie|122|15500:3-19:4-20
+Pikku-Liisantie|126|73100:1-11:6-12
+Pikku-Liukolantie|230|21290:25-167:30-170
+Pikku-Loisto|199|28190::4-4
+Pikku-Loulu|199|28190::40-40
+Pikku-Luostontie|250|99555:3-7:2-12
+Pikku-Lättönen|213|36570::
+Pikku-Mansikantie|69|68100:19-35:4-16
+Pikku-Mansikka|69|68100::
+Pikku-Marttantie|304|33450::4-6
+Pikku-Mervi|29|13880::
+Pikku-Metso|239|58300:1-1:
+Pikku-Miehikkä|179|90830::22-30
+Pikku-Miekantie|177|35300:33-33:6-40
+Pikku-Muna|213|36600::
+Pikku-Muojärventie|117|93800:3-13:12-14
+Pikku-Muojärvi|117|93700::
+Pikku-Musta|33|00190::
+Pikku-Mustilantie|41|14700:69-69:76-76,14870:5-75:68-72,14980:21-67:150-150,16900:15-85:54-100
+Pikku-Niihaman tie|266|33560::80-98
+Pikku-Niittysaari|133|37500::
+Pikku-Nujulan kuja|179|90410:3-5:4-10
+Pikku-Näkiäinen|265|30100::
+Pikku-Oriluoto|284|23500::10-10
+Pikku-Osmalahdentie|237|21570:51-51:
+Pikku-Otava|304|34130:209-217:10-178
+Pikku-Palojärvi|42|91110::
+Pikku-Palosentie|253|74300::48-60
+Pikku-Pappilantie|41|13430:1-21:2-22
+Pikku-Parola|41|13130::10-10
+Pikku-Parola rak|41|13130:1-1:
+Pikku-Parolantie|41|13100:7-7:,13130:5-7:6-22,13600:5-15:20-20
+Pikku-Pasko|67|73670:1-1:
+Pikku-Pasko|130|41370::
+Pikku-Patuna|49|99800::
+Pikku-Pelliläntie|55|31600:3-9:4-14
+Pikku-Pensaskari|179|90820::
+Pikku-Penttiläntie|100|68300:11-11:8-8
+Pikku-Petsamo|49|99800::
+Pikku-Petuntie|299|34930:25-27:342-378
+Pikku-Pihlajasaari|198|29630::
+Pikku-Pihlava|199|29700::14-14
+Pikku-Piispanoja Var|49|99600::
+Pikku-Pikari|167|21195::
+Pikku-Pimee|304|34300::
+Pikku-Praakkarin saari|13|29100:1-1:
+Pikku-Pukinpromenadi|274|20100::12-44
+Pikku-Pukintie|274|20100:59-89:50-82
+Pikku-Pukki|274|20100:1-1:2-2
+Pikku-Punelia|142|12750::
+Pikku-Pyteri|29|13720::
+Pikku-Pyötisentie|106|48900::12-32
+Pikku-Pässin kuja|33|00180:1-1:2-2
+Pikku-Pääsaari|49|99870::
+Pikku-Raiva|173|01900::32-76
+Pikku-Rietu|62|41860:1-1:
+Pikku-Räväjärven Rävänsaari|117|93900::6-6
+Pikku-Räväjärvi|117|93900::
+Pikku-Saarisentie|126|73200:215-231:20-242
+Pikku-Sammatintie|304|34110:3-3:20-64
+Pikku-Sammatti|304|34110::
+Pikku-Siikosaari|133|37500::
+Pikku-Sirviö|210|86800::2-2,86850::2-10
+Pikku-Soini|215|92100::8-36
+Pikku-Staffa|154|29900::2-2
+Pikku-Suini|167|21140::
+Pikku-Tammelantie|227|97220:23-23:10-36
+Pikku-Taulajärventie|64|35530::64-64
+Pikku-Taulantie|64|35530:27-89:8-76
+Pikku-Tupakki|154|29900::60-60
+Pikku-Tyrvääntie|236|38360:27-155:18-176
+Pikku-Urhatti|274|20900:1-1:
+Pikku-Valkjärventie|198|29630:139-139:
+Pikku-Vehka|11|02100::2-58
+Pikku-Venejärvi|227|97540::
+Pikku-Veräjänpieli|199|29600::
+Pikku-Veskalampi|117|93830::
+Pikku-Viekkalan tie|236|38140:17-53:,38200:53-53:
+Pikku-Viekkalantie|236|38140:43-43:
+Pikku-Vihtanen|4|17240::,17320::
+Pikku-Viinamäentie|115|61630:27-27:12-152
+Pikku-Viitajärvi|179|90820::
+Pikku-Vuomajärvi|49|99870::
+Pikku-Väärä|267|71640::
+Pikku-kaarnintie|227|97625::
+Pikku-kulusjärvi|227|97630::
+Pikku-menninkäisentie|173|05200:1-15:2-18
+Pikku-ukontie|228|56120:1-9:4-8
+Pikku-venejärvi|227|97540::
+Pikku-Ätämön tie|252|31470:31-55:46-78
+Pikku-Öörnintie|179|90460:1-9:2-8
+Pikkuahontie|117|93900:5-5:
+Pikkuahontie|179|91300:57-101:16-94
+Pikkuahontie|203|93240::6-52
+Pikkuahontie|219|97700:5-5:2-4
+Pikkuahontie|224|85900:11-11:38-74
+Pikkuahteentie|63|38800::2-4
+Pikkuaidantie|201|06200:3-19:4-12
+Pikkuaro|41|13210:3-3:4-6
+Pikkuasevelitie|99|32810:3-7:
+Pikkuhaankuja|227|96460::2-12
+Pikkuhaankuja|274|20900:1-3:2-6
+Pikkuhaanpolku|227|96400::,96460:5-25:8-22
+Pikkuhaantie|29|13800:83-101:
+Pikkuhaantie|76|03600:3-11:6-6
+Pikkuhaantie|199|38600:33-33:18-18
+Pikkuhaka|35|15270:1-5:2-6
+Pikkuhaka|69|85100:3-3:2-8
+Pikkuhakantie|278|28400:7-27:2-28
+Pikkuharjuntie|41|14680:3-41:26-28
+Pikkuharjuntie|179|90310:25-25:
+Pikkuhaudankangas|1|62900::190-510,62950::702-702
+Pikkuhaudantie|80|61800:27-95:48-88
+Pikkuhiekantie|194|68620:19-263:16-274
+Pikkuhiekantie|201|06950:33-33:8-18
+Pikkuhietasaari|194|68620:21-101:
+Pikkuhimmerkki|202|97900:7-7:8-8
+Pikkuhirventie|35|16800:5-13:4-4
+Pikkuholminkatu|215|92130:1-15:2-26
+Pikkuhongantie|10|99440:23-23:12-22
+Pikkuhookanantie|179|90820:7-41:10-22,90830:11-11:
+Pikkuhukantie|80|61980:53-53:2-56
+Pikkuhuldanpolku|227|96900::
+Pikkuhärjänkatu|234|24240:1-9:
+Pikkujoentie|143|07890:49-309:50-260
+Pikkujoentie|163|07890:21-21:22-22
+Pikkujoentie|201|06500:45-93:12-14
+Pikkujoentie|273|94430:9-21:14-22
+Pikkujurvantie|115|66300:1-9:2-36
+Pikkujussi|115|61300::8-8
+Pikkujärvenkuja|288|01680:1-3:4-6
+Pikkujärventie|288|01680:1-25:2-36
+Pikkujärventie|41|13200:7-9:6-8
+Pikkujärventie|64|35820:155-299:50-300
+Pikkukaaminpolku|227|97625::
+Pikkukaari|288|01300:1-3:
+Pikkukaari|50|10210:1-19:4-12
+Pikkukaari|177|35300:3-13:2-10
+Pikkukaari|195|44800::4-4
+Pikkukaari|199|29600:3-5:2-4
+Pikkukaari|241|60560:1-5:2-8
+Pikkukaarnin Kämppä|227|97620::
+Pikkukaarninkuja|227|97625:19-147:
+Pikkukaarninpolku|227|97625::88-116
+Pikkukaarnintie|227|97625:607-769:542-634,97630::
+Pikkukaarre|184|21600:5-5:2-6
+Pikkukaihilanjärvivägen|100|68230::220-220
+Pikkukallio|50|10210::4-18
+Pikkukallionkuja|101|95970:1-5:
+Pikkukallionkuja|115|61300:13-13:2-20
+Pikkukalliontie|41|14810:37-41:26-44
+Pikkukalliontie|173|05620:1-25:2-20
+Pikkukalliontie|199|38600:21-21:74-74
+Pikkukalliontie|215|86400::4-30
+Pikkukalliontie|271|69300:1-3:2-10
+Pikkukankaantie|179|90130:3-3:2-2
+Pikkukankaantie|203|93250::122-122
+Pikkukankuntie|68|87800:29-37:
+Pikkukannantie|86|98420::44-68
+Pikkukannus|135|69440:7-7:6-8
+Pikkukappa|274|20540:1-3:2-4
+Pikkukarhunaukio|276|04300:1-1:
+Pikkukarhunkierto|276|04300:1-13:2-30
+Pikkukarhuntie|54|80230:3-13:2-18
+Pikkukari|69|68100:7-7:
+Pikkukari|106|48930::10-10
+Pikkukari/Kuusi-Höyskeri|154|29900:21-21:
+Pikkukarintie|179|90470:5-63:8-62
+Pikkukarkkimalantie|160|65520:5-39:40-122
+Pikkukartanontie|216|10420:5-15:2-20
+Pikkukatu|62|40600:3-3:2-4
+Pikkukatu|165|35700:15-15:
+Pikkukatu|286|65100:1-1:
+Pikkukauhavaarantie|86|98420::122-122
+Pikkukaupinkuja|101|95970:3-3:
+Pikkuketunkuja|175|16300:7-7:
+Pikkukierto|38|89400::2-2
+Pikkukierto|179|90900:1-9:2-2
+Pikkukiitäjänkuja|48|55100:1-5:2-6
+Pikkukirrintie|199|28900:9-13:16-22
+Pikkukivenkuja|179|90620:5-5:2-4
+Pikkukivenpolku|54|80230:3-13:2-14
+Pikkukiventie|22|69510:25-25:
+Pikkukiventie|152|21250:9-9:8-8
+Pikkukiventie|179|90620:5-5:4-12,90630:7-7:
+Pikkukoivistonkuja|0|37830:1-9:2-6
+Pikkukoivistontie|0|37830:1-11:8-10
+Pikkukoivukuja|199|29600::20-20
+Pikkukokko|89|90450::2-4
+Pikkukonnonkuja|227|97290::46-106,97320::64-64,97340::46-46
+Pikkukonnontie|227|97290:3-223:2-224,97320::
+Pikkukorkeantie|142|12700:1-9:2-8
+Pikkukorkeantie|280|91630:115-199:
+Pikkukorventie|170|37150:1-21:2-34
+Pikkukoskentie|10|99450:1-1:
+Pikkukoskentie|33|00650:1-27:2-20
+Pikkukoskentie|224|85900::44-44,85940:65-65:44-44
+Pikkukotamäki|286|65380:1-9:2-22
+Pikkukoukku|69|85100:1-5:2-6
+Pikkukoulunmäki|199|28800:1-5:4-6
+Pikkukouluntie|11|02770:1-5:2-6
+Pikkukraaseli|215|92100::228-228
+Pikkukreivintie|234|24800:41-41:14-80
+Pikkukuha|130|41330:17-61:
+Pikkukuja|30|12310:1-1:2-4
+Pikkukuja|288|01400:1-3:4-4
+Pikkukuja|53|14200:1-3:2-4
+Pikkukuja|60|35500:1-1:2-2
+Pikkukuja|74|69100:1-1:2-4
+Pikkukuja|100|67600:3-3:2-4
+Pikkukuja|107|45610:5-5:4-12
+Pikkukuja|114|63100:3-3:
+Pikkukuja|128|53100:1-3:2-4
+Pikkukuja|125|07800:1-3:2-4
+Pikkukuja|143|07900:1-5:2-14
+Pikkukuja|184|21600:1-3:
+Pikkukuja|164|04620:1-7:2-4
+Pikkukuja|187|68600:1-1:2-6
+Pikkukuja|204|07560:1-5:4-6
+Pikkukuja|215|92120:3-9:4-10
+Pikkukuja|227|97280:41-41:
+Pikkukuja|241|60320:1-3:2-2
+Pikkukuja|248|04130:1-3:2-2
+Pikkukuja|278|29340:1-1:4-4
+Pikkukumu saari|247|95200::
+Pikkukuoksantie|227|97280:33-231:
+Pikkukuusentie|199|28200:1-1:2-8
+Pikkukydöntie|1|62720:3-3:4-4
+Pikkukydöntie|45|39410::70-70
+Pikkukylä|86|97635::
+Pikkukylänkuja|227|97635::6-16
+Pikkukyläntie|30|12350:3-11:46-84
+Pikkukyläntie|140|08800::4-8
+Pikkukyläntie|254|88610:3-33:6-34
+Pikkukyläntie|304|34140:7-7:10-20
+Pikkukyröntie|214|21800:1-1:
+Pikkukämpäntie|91|42910::28-134
+Pikkukämpäntie|143|07955:219-219:,07960:219-219:,07970:219-233:
+Pikkukäpälä|241|60510:1-5:2-4
+Pikkukönkä|62|40520:1-17:2-8
+Pikkula|25|41540::
+Pikkula|203|93170::
+Pikkula|285|91750::
+Pikkula|291|72350:7-7:
+Pikkulahden|69|85100::16-16
+Pikkulahdenmetsä|69|85100:1-1:
+Pikkulahdenranta|69|85100:3-3:
+Pikkulahdentie|69|85100:1-15:2-28
+Pikkulahdentie|100|68230:1-7:2-4
+Pikkulahdentie|117|93800:3-3:
+Pikkulahdentie|201|07450:31-59:4-62
+Pikkulaitajärvi|159|99300::22-22
+Pikkulammenkatu|85|94700::2-2,94720:1-5:4-6
+Pikkulammenkatu|266|33710:3-7:
+Pikkulammenkuja|203|93280:1-7:
+Pikkulammenpolku|295|03300:29-29:8-20
+Pikkulammentie|201|06200:21-21:2-20
+Pikkulammintie|29|14300::28-108
+Pikkulammintie|41|14300:33-33:
+Pikkulammintie|304|34130:7-7:
+Pikkulampi|42|91140::
+Pikkulampi|62|41940::16-16
+Pikkulampsintie|62|41930:27-61:12-12
+Pikkulankkistentie|162|23100:23-31:16-98
+Pikkulanpistotie|62|41800:135-135:
+Pikkulantie|25|41540::104-104
+Pikkulantie|57|78880:7-41:
+Pikkulantie|69|85100:1-23:4-22
+Pikkulantie|144|19910:93-93:
+Pikkulantie|161|40950:1-3:4-8
+Pikkulantie|166|19430::20-68
+Pikkulantie|179|91300::4-24
+Pikkulantie|215|86400:3-5:2-2
+Pikkulavalampi|179|90840::76-216,90900::76-234
+Pikkuleipomontie|41|13270::16-28
+Pikkuleipäkari/leipäkarit|154|29900:5-5:
+Pikkulepikontie|69|85100::36-36
+Pikkuletto|179|90810::4-4
+Pikkulinjamäentie|276|05430:49-61:12-58
+Pikkulinnantie|44|47540:25-51:
+Pikkulinnunkuja|11|02660:1-3:2-4
+Pikkulinnunreitti|11|02660:11-25:6-16
+Pikkulinnuntie|11|02650::8-12,02660::4-6
+Pikkulinnuntie|16|30100:27-27:24-30,30420::26-26
+Pikkulinnuntie|137|21420:17-17:36-36
+Pikkulokintie|179|90460:9-17:2-18
+Pikkulompolo|159|99300:29-63:72-100
+Pikkulotankuja|11|02680:1-3:2-4
+Pikkuluhdantie|236|38220:57-57:54-58
+Pikkuluhdantie|286|66500:3-51:
+Pikkuluhtavägen|286|66500:7-51:
+Pikkuluiskantie|303|84540:41-41:
+Pikkulukontie|39|05830:1-3:
+Pikkulukontie|70|36200:1-7:4-4
+Pikkuluomankatu|266|33330:7-7:
+Pikkuluostontie|250|99555::10-10
+Pikkuluoto|177|35300:1-1:
+Pikkuluoto|199|28100:3-5:2-4,28600::
+Pikkuluotosentie|253|74490:91-91:
+Pikkulysarholmintie|147|68570::38-38,68580:15-39:38-38
+Pikkumatinkuja|157|91500:9-15:
+Pikkumatintie|33|00640:1-11:
+Pikkumattivägen|33|00640:1-11:
+Pikkumestarinkatu|66|20780:1-1:2-2
+Pikkumetsäntie|66|21500:3-45:
+Pikkumetsäntie|184|21600:29-57:
+Pikkumetsäntie|204|07560:19-21:
+Pikkumikonkatu|186|39700:1-15:2-12
+Pikkumoisiontie|137|21350:71-71:40-40
+Pikkumuojärvi|117|93800::
+Pikkumurrontie|179|90840:71-71:16-72
+Pikkumykylampi|219|97700::
+Pikkumäenkatu|170|37120:1-29:2-38
+Pikkumäenkatu|266|33560:3-7:2-4
+Pikkumäenkuja|288|01390:1-9:
+Pikkumäenmutka|234|25130:7-7:2-12
+Pikkumäentie|53|12400:1-11:2-12
+Pikkumäentie|55|31600:3-7:4-8
+Pikkumäentie|72|38740:5-23:58-58
+Pikkumäentie|81|62200:65-65:64-64
+Pikkumäentie|117|93830::2-4
+Pikkumäentie|164|04620:1-9:4-12
+Pikkumäentie|166|52700:13-29:10-40
+Pikkumäki|35|15270:1-1:4-10
+Pikkumäkitie|269|64700::12-12
+Pikkumännistö|302|97250:21-21:12-12
+Pikkumännyntie|286|65280:1-17:2-16
+Pikkumökintie|42|91100:1-7:2-30
+Pikkunevankuja|11|02920:3-3:2-4
+Pikkunevanmäki|11|02920:3-3:2-6
+Pikkunevantie|11|02920:5-29:8-28
+Pikkuniemeläntie|179|90900:11-43:40-60
+Pikkuniemenkatu|266|33400:1-9:2-10
+Pikkuniementie|41|14690:25-55:
+Pikkuniementie|68|88340:75-75:58-58
+Pikkuniementie|70|36270:19-25:
+Pikkuniementie|99|32800::12-12,32830:11-11:
+Pikkuniementie|110|88900:109-141:140-142
+Pikkuniementie|209|86100:95-117:82-178
+Pikkuniementie|201|06950:25-107:18-80
+Pikkuniementie|227|97675:5-19:40-62
+Pikkuniementie|229|34870:29-29:
+Pikkuniementie|250|99620:15-45:8-44
+Pikkuniementie|285|88340:95-111:
+Pikkuniementie|263|93440:5-7:6-6
+Pikkuniituntie|40|37200:49-49:,39130:47-87:36-150
+Pikkuniituntie|140|08500::90-90,09520::18-100
+Pikkuniituntie|214|21900:1-15:8-14
+Pikkuniituntie|236|38250:11-59:152-152
+Pikkuniituntie 36-3-14|40|39130::
+Pikkuniityntie|30|12310::2-22
+Pikkuniityntie|40|39130::150-150
+Pikkuniityntie|42|91100:1-119:2-114
+Pikkuniityntie|53|12400:3-5:2-4
+Pikkuniityntie|107|45370::
+Pikkuniityntie|113|70940:9-9:,71130:9-11:
+Pikkuniityntie|119|16670:29-45:34-34
+Pikkuniityntie|157|91500:1-1:12-12
+Pikkuniityntie|177|35100:1-35:16-16
+Pikkuniityntie|214|21900::12-12
+Pikkuniityntie|201|07370:5-43:6-6
+Pikkunokantie|140|03850::54-60
+Pikkunummenkaari|50|10210:1-3:2-14
+Pikkunummentie|50|10210:1-7:2-26
+Pikkunummentie|106|49300:23-51:12-36
+Pikkupaanantie|165|35800::4-6
+Pikkupaasontie|42|91110::30-40
+Pikkupakantie|140|09220::14-28
+Pikkupalontie|273|95410:13-13:
+Pikkupankki|273|95450:1-37:
+Pikkupappila|47|82900::
+Pikkupappilantie|115|66300:1-5:4-10
+Pikkuparkkilantie|246|71890:11-17:2-26
+Pikkupasontie|179|90900:5-33:2-28
+Pikkupatunantie|49|99800:1-11:2-16
+Pikkupellonkuja|20|86600:1-5:4-6
+Pikkupellonkuja|234|25390:1-11:4-14
+Pikkupellonmutka|236|38250:3-7:8-14
+Pikkupellontie|31|18300:37-59:10-60
+Pikkupellontie|53|12450:39-39:
+Pikkupellontie|83|69600:13-15:22-30
+Pikkupellontie|164|04600:1-17:2-14
+Pikkupellontie|214|21800:5-5:4-4
+Pikkupellontie|201|07110:39-39:8-10
+Pikkupellontie|234|25390:1-5:2-8
+Pikkupensaskari|179|90820::
+Pikkuperäntie|86|98230:23-23:36-36
+Pikkupeura|250|99600::42-42
+Pikkupeura|281|99980::
+Pikkupielpajärvi|49|99870::
+Pikkupihantie|113|70870:15-15:2-6
+Pikkupihlaja|227|96500:1-3:2-4
+Pikkupihlaja|295|03250::
+Pikkupiiankatu|266|33580:1-3:4-4
+Pikkupiiankatu|286|65370:1-23:2-20
+Pikkupiianpolku|286|65370:17-17:18-18
+Pikkupiiantie|201|06400:1-7:2-8
+Pikkupirtintie|236|38120:65-65:8-80
+Pikkupirtti|276|05400:1-7:2-8
+Pikkupispalantie|304|39310:1-81:2-100
+Pikkupisto|113|73310::4-4
+Pikkupisto|227|97240::4-18
+Pikkupolku|33|00630:1-3:
+Pikkupolku|35|15270:1-1:2-10
+Pikkupolku|62|40420:1-9:2-8
+Pikkupolku|94|02400:1-1:4-4
+Pikkupolku|154|29900:45-53:2-40
+Pikkupolku|216|10680:1-3:2-2
+Pikkupolku|233|98900:1-1:
+Pikkupolku|250|99555::6-6
+Pikkupolku|276|04300:1-3:2-2
+Pikkupolku|304|34300::4-4
+Pikkupoostanluoto|116|23360:1-1:
+Pikkupuolentie|141|32300:1-201:2-146
+Pikkupurnu|136|83960:1-1:
+Pikkupuronkatu|36|32700:1-7:
+Pikkupurontie|33|00820:11-11:,00880:1-13:2-8
+Pikkupurontie|35|16800::22-22
+Pikkupurontie|113|73300:19-19:,73310:19-21:
+Pikkupurontie|215|92220:11-31:10-30
+Pikkupyynpolku|250|99560:11-11:26-26
+Pikkupölläntie|42|91100:13-13:12-14
+Pikkupörkäntie|209|86170:7-15:2-20
+Pikkuradantie|242|85310::774-774,85320:465-535:
+Pikkuraitti|160|65630:3-23:12-22
+Pikkuraitti|307|44150::24-24
+Pikkurakka|96|99130:1-7:2-8
+Pikkurannantie|215|92220:19-101:102-110
+Pikkuriipi|189|95700:15-15:
+Pikkurinki|81|62300:3-29:4-28
+Pikkurinne|206|89110::
+Pikkurinteentie|179|90910:21-21:16-16
+Pikkurintie|62|40660:1-5:2-14
+Pikkuruinenkatu|122|15820::6-6
+Pikkuruskeentie|266|34260:41-89:42-92
+Pikkurytintie|100|67400:1-19:2-32
+Pikkurölli|89|90440:15-15:,90450:1-19:2-8
+Pikkusaaari|170|37200:1-1:
+Pikkusaarenkuja|266|33410:3-11:2-6
+Pikkusaarenpolku|205|38270::32-32
+Pikkusaarentie|68|87850:7-19:28-40
+Pikkusaarentie|70|36810:11-47:42-42
+Pikkusaarentie|179|91300:17-17:
+Pikkusaarentie|190|69920::10-10,69950:3-99:18-60
+Pikkusaarentie|220|26100:1-1:
+Pikkusaarentie|227|97580:13-17:30-30
+Pikkusaarentie|241|60250:7-37:6-144
+Pikkusaaret|111|17800:1-1:2-2
+Pikkusaari|177|35300:1-17:
+Pikkusaari|213|36600::
+Pikkusaari|227|97580::
+Pikkusaari|231|82290:1-1:
+Pikkusaari|234|25230:1-1:
+Pikkusaari|241|61100:1-1:4-4
+Pikkusaari|299|34800:1-3:2-2,42870::
+Pikkusaari Ivalojoki|49|99800::30-30
+Pikkusaari Vaalajärvi|250|99710::
+Pikkusaari, Kaartusjärvi|1|62900::
+Pikkusaarijärvi|202|97870::
+Pikkusaarikko|140|08700::
+Pikkusaartenkuja|11|02160:3-7:2-4
+Pikkusalmenkaarre|202|97890:3-3:2-4
+Pikkusantalantie|230|21310:1-7:2-6
+Pikkusappiontie|61|51900:21-21:40-60
+Pikkuseläntie|210|86800:19-43:8-42
+Pikkusepäntie|234|24280:1-17:4-14
+Pikkusieponkuja|287|37630:1-3:2-4
+Pikkusiilinkuja|288|01450:3-3:4-6
+Pikkusiirantie|280|91600:1-15:18-50
+Pikkusillantie|215|92220:3-11:20-20
+Pikkusirkunkatu|66|21500:5-5:8-8
+Pikkusirkuntie|11|02660:1-1:2-6
+Pikkusirkuntie|117|93600:1-31:2-16
+Pikkusorosentie|42|91100:19-73:18-62
+Pikkusuntinkatu|266|33710:3-3:
+Pikkusuonkatu|236|38200:1-5:2-10
+Pikkusuonkuja|33|00670:3-5:4-4
+Pikkusuontie|33|00670:1-7:2-16
+Pikkusuontie|107|46900:29-29:38-80
+Pikkusuontie|244|92400:19-19:
+Pikkusyväntie|280|91670:61-71:
+Pikkusyötteentie|203|93280:3-5:4-24
+Pikkutaalo|96|99130:1-7:
+Pikkutaivaantie|189|95700:1-25:16-18
+Pikkutalontie|179|90900::6-8
+Pikkutalvikintie|203|93280:3-13:2-28
+Pikkutanhuantie|0|37830:13-39:16-16
+Pikkutannilantie|42|91100:1-7:2-6
+Pikkutasku|12|27510:1-5:6-6
+Pikkutatinkuja|48|55510:3-3:
+Pikkutaulantie|64|35530:89-89:88-88
+Pikkutervaniementie|86|98100::18-18
+Pikkutie|22|69510:3-5:4-4
+Pikkutie|41|14770:9-207:18-218
+Pikkutie|52|61500:21-45:20-48
+Pikkutie|60|35500:3-3:
+Pikkutie|62|41940:3-9:2-8
+Pikkutie|80|61800:1-3:
+Pikkutie|89|90440:1-3:2-4
+Pikkutie|98|43800:1-9:4-12
+Pikkutie|104|66200:3-13:10-10
+Pikkutie|106|49300:7-27:16-26
+Pikkutie|114|63100:3-3:
+Pikkutie|166|52700:5-9:
+Pikkutie|171|21270:3-3:2-6
+Pikkutie|182|21530:1-7:2-6
+Pikkutie|199|29720:1-45:
+Pikkutie|224|85900::2-2
+Pikkutie|227|96900:1-3:2-2
+Pikkutie|241|61100:1-3:2-4
+Pikkutie|254|88600::4-16
+Pikkutie|265|31300:5-7:
+Pikkutie|276|04300::2-6
+Pikkutie|278|28400:13-17:8-12
+Pikkutie|283|66950:3-3:2-2
+Pikkutievantie|101|95980:1-3:4-6
+Pikkutiirantie|69|85100:7-7:4-8
+Pikkutikankuja|54|80220:1-9:2-12
+Pikkutikankuja|173|01800:3-5:2-4
+Pikkutikankuja|179|90420:1-21:2-22
+Pikkutikantie|70|36220:3-13:4-32
+Pikkutikantie|113|73300:3-5:2-4
+Pikkutikantie|179|90460:1-7:2-8
+Pikkutikka|53|14200::76-110
+Pikkutikkalantie|192|77330:87-87:76-76
+Pikkutilantie|54|80260:1-1:2-2
+Pikkutimosentie|83|69600:5-21:26-66
+Pikkutimosentie|280|91630:59-59:60-60
+Pikkutunturilampi|233|98770::
+Pikkutuohentie|227|97530:1-9:
+Pikkutyllinkuja|48|55400:3-5:2-6
+Pikkutyllinkuja|66|20760:1-1:6-6
+Pikkutyllintie|66|20760:5-17:2-16
+Pikkutyrvääntie|236|38360:27-27:
+Pikkuvaarantie|86|98440::8-8
+Pikkuvalkjärventie|198|29630:83-277:200-200
+Pikkuvarpusenkatu|286|65320:1-15:2-12
+Pikkuveräjä|199|29600:3-3:2-4
+Pikkuveräjäntie|301|66840::10-14
+Pikkuvesantie|179|91240:9-23:
+Pikkuviirinkuja|227|97610::22-32
+Pikkuviirintie|227|97610:65-65:
+Pikkuviitalantie|179|88400:287-287:,91300:81-267:
+Pikkuvinkiäntie|177|35400:57-113:44-76
+Pikkuvirvelintie|41|13100:1-11:2-10
+Pikkuvuorenkuja|115|61310:1-1:
+Pikkuvuorentie|43|74140:13-13:4-4
+Pikkuvuorentie|115|61310:3-5:2-12
+Pikkuympyräkatu|23|49400:3-25:4-38
+Pikkypyynpolku|250|99560:29-29:28-28
+Pikointie|295|03430::8-80
+Pikomäentie|84|72600::4-16
+Pikomäentie|181|17610:1-19:
+Pikoniementie|156|52100:33-33:78-150
+Pikonkangas|70|36200::
+Pikonkankaantie|70|36200:1-33:2-34
+Pikonkankaantie|193|72400:31-349:76-312
+Pikonkorventie|265|31230:33-41:28-28
+Pikonkuja|113|73500:3-3:2-4
+Pikonlahdentie|71|51200::24-50
+Pikonlahdentie|218|58900:23-101:4-130
+Pikonlinnantie|70|36200:33-205:66-274,36280::240-240
+Pikonlinnantie 70 , Kissakari 20|70|36110::
+Pikonmäentie|84|72600:1-851:4-886
+Pikonmäentie|156|50100:7-7:,50970:1-11:
+Pikonmäki|84|72600::
+Pikonniemenkatu|113|70800:1-7:2-16
+Pikonniementie|61|51900:49-49:38-44
+Pikonniementie|71|51460:11-35:
+Pikonniementie|113|73500:1-9:2-12
+Pikonniementie|218|58900:53-63:40-40
+Pikonniemi|71|51460:25-25:
+Pikonniemi|193|72400::
+Pikonnokantie|214|21900:49-49:42-52
+Pikonnokka|137|21410:3-13:2-14
+Pikonpolku|35|17120::28-42
+Pikonrannantie|207|52230::110-110
+Pikonranta|246|71820:45-45:26-60
+Pikonsaari|246|71800::
+Pikonsuontie|128|54230:29-33:30-54
+Pikontie|28|19540:105-319:48-326
+Pikontie|70|36200:1-11:2-18
+Pikontie|84|72600:91-119:,72630:91-119:66-132
+Pikontie|113|73500:1-11:2-24
+Pikontie|193|72400:217-379:6-380
+Pikonvirrantie|134|79100:1-15:2-2
+Pikosenpirtti|31|18300:1-3:
+Pikosentie|31|18300:1-1:2-2
+Pikosuonkatu|39|05800:19-35:,05830:3-39:4-42
+Piksgränd|33|00680:1-1:2-2
+Piksgränden|33|00680:3-5:4-4
+Piksmäentie|137|21420:5-33:
+Piksvägen|33|00680:1-19:2-28
+Pikunmäentie|173|05450:65-133:10-10
+Pikäkari|215|92100:5-5:
+Pikäsalmentie|208|49200::102-102
+Pilarikatu|66|20780:1-5:2-6
+Pilarikuusenkatu|48|55610:5-5:
+Pilaritie|23|49420:5-159:4-170
+Pilaritie|303|84100:3-3:2-10
+Pilbackevägen|201|06450:1-7:2-6
+Pilbranten|11|02240:1-5:2-6
+Pilbärarvägen|33|00370:5-15:10-20
+Pilbågsstigen|33|00370:1-1:
+Pilbågsvägen|201|06150:15-33:2-10
+Pilbågsvägen|286|65300:1-7:2-8,65320:5-5:4-4
+Pilentie|273|95440:21-21:
+Pilesstigen|100|67700:3-11:
+Pilfinkgatan|286|65320:1-15:2-12
+Pilgränden|288|01740:15-15:2-8
+Pilhanmoisiontie|304|34140::100-100
+Pilhantie|304|34140:11-43:
+Pilhatie|39|05720:79-79:
+Piljantie|47|82900:3-23:4-26
+Pilkankaarteentie|258|89800:7-13:
+Pilkankorventie|307|44260:133-523:2-310
+Pilkankuja|107|45700:3-5:2-4
+Pilkanlahdenranta|166|19470::16-16
+Pilkanlahdentie|166|52960:27-27:12-32
+Pilkanlahdentie|307|44460:123-123:152-152
+Pilkanlahti|221|77930::
+Pilkanlenkki|144|19910:99-135:
+Pilkanlähteentie|107|45700:1-23:10-24
+Pilkanmaa|107|45810::2-2
+Pilkanmaantie|107|45810:49-259:38-270
+Pilkanmäentie|166|52700:13-113:182-182
+Pilkanniementie|25|41520:61-95:,41540:95-95:,41550:61-135:
+Pilkanniementie|166|52700:63-63:
+Pilkanniementie|165|35990::200-200
+Pilkanniementie|207|52200:205-205:
+Pilkanniemi|25|41550::
+Pilkannokantie|304|34180:5-211:20-208
+Pilkanpolku|107|45700:3-5:4-6
+Pilkanpolku|113|73410:65-75:
+Pilkanrannantie|113|73410:23-47:
+Pilkanrannantie|307|44260:51-51:26-520
+Pilkanranta|144|19910:143-143:
+Pilkanrinne|107|45700:1-5:
+Pilkanrinteentie|126|73100:59-143:
+Pilkansaarentie|25|41520:15-451:90-110
+Pilkansalontie|113|73410:189-195:
+Pilkantie|71|51200:97-97:4-98
+Pilkantie|107|45700:1-5:2-12,45720:7-7:
+Pilkantie|111|17710:87-113:110-110
+Pilkantie|122|15580:15-15:6-22
+Pilkantie|185|59610:11-69:8-8
+Pilkantie|228|56140:97-169:158-168
+Pilkantie|246|70100::,71800:167-173:20-100
+Pilkantie|304|34180:15-91:116-116
+Pilkarvägen|100|67600:3-11:6-6,67700:7-7:
+Pilkasenniementie|62|41870:61-61:18-66
+Pilkassaari|62|41870:1-1:
+Pilkbackvägen|174|66270::72-72,66370:25-25:12-24
+Pilkekatu|122|15240:1-17:2-14
+Pilkekuja|33|00660:1-1:2-10
+Pilkekuja|140|09220:1-3:2-4
+Pilkemäentie|306|63900:15-39:10-14
+Pilkepolku|127|62600::72-86
+Pilketehtaantie|220|27220:5-15:20-20
+Pilketehtaantie|250|99550:1-17:42-258
+Pilketie|47|82900:1-5:2-6
+Pilketie|179|90630:1-7:2-10
+Pilketie|191|41900:1-3:2-2
+Pilkgatan|33|00580:1-11:2-6
+Pilkgränden|33|00580:1-1:2-2
+Pilkka|126|74540::
+Pilkkaanlahdentie|70|36880:31-31:48-146
+Pilkkaantie|177|35270:115-131:100-100,35480::140-140
+Pilkkabackantie|109|68700:61-61:58-58
+Pilkkabackavägen|109|68700:61-61:58-58
+Pilkkahiekka|262|54920:37-37:
+Pilkkahongantie|71|51200::50-114
+Pilkkajärventie|126|73100:97-97:6-40
+Pilkkakoskenkatu|239|57100:1-3:2-8
+Pilkkakuusenkuja|266|33870:1-3:8-10
+Pilkkalammentie|107|47760:5-73:120-120
+Pilkkalampi|42|91140::
+Pilkkalantie|34|52550::60-110
+Pilkkalantie 60A Telkonniemi|34|52550::
+Pilkkalantie 60B Telkonniemi|34|52550::
+Pilkkaniementie|166|52700:27-63:6-146
+Pilkkaniementie|195|44860:77-143:
+Pilkkaniementie|228|56800:35-97:40-84,59210:97-97:
+Pilkkarintie|100|67600:3-11:6-6,67700:7-7:
+Pilkkasentie|165|35990:43-219:184-184
+Pilkkasiipikuja|284|23500:1-33:2-34
+Pilkkasiiventie|288|01450:1-13:2-16
+Pilkkasiiventie|95|82500:1-11:2-6
+Pilkkasuontie|103|81200::46-46,81230:3-31:18-18
+Pilkkatie|107|46900:1-41:6-22
+Pilkkatie|134|79100:49-105:12-60
+Pilkkatie|285|92810:325-325:
+Pilkkavaarantie|233|98660:17-53:14-30
+Pilkki|134|79130:1-1:
+Pilkkikatu|33|00580:1-11:2-6
+Pilkkikuja|33|00580:1-1:2-2
+Pilkkikuja|117|93830:1-1:
+Pilkkikuja|289|78500:1-11:4-10
+Pilkkimiehenpolku|70|36340:5-11:14-14
+Pilkkimiehenpolku|287|37600:1-13:2-2
+Pilkkimiehenpolku 40 , Palaneensaari 26|70|36200::
+Pilkkimiehentie|106|48800:13-15:4-18
+Pilkkipojanpolku|217|21120::2-4
+Pilkkipolku|36|27800:1-1:,32700:1-1:4-4
+Pilkkipolku|95|82500:3-13:
+Pilkkiranta|179|90550:1-5:2-6
+Pilkkitie|54|80160:5-5:,80170:1-9:6-16
+Pilkkitie|179|90550:1-11:2-16
+Pilkkitie|254|88600:1-5:2-4
+Pilkko|103|80130::
+Pilkkukuja|295|03100:1-1:
+Pilkkumitie|11|02780:1-15:4-10
+Pilkonkuja|54|80130:1-3:2-4
+Pilkonlahdentie|95|59800:1-3:2-2
+Pilkonlahdentie|262|53850:193-193:10-160
+Pilkontie|54|80130:3-39:2-40
+Pilkotunmäenkatu|122|15240:5-9:6-6
+Pilkotuntie|229|35500:911-911:990-990,35740:11-415:10-750,35750:31-31:210-1026
+Pilkuttimenpolku|142|12750:9-127:
+Pilkvuorentie|260|19700:97-97:
+Pilleiköntie|294|74230::60-144
+Pillerintie|28|19600:75-75:70-70
+Pilleshovintie|134|71470:1-9:
+Pillikatu|225|11910:1-3:2-4
+Pilliketie|157|91500:1-15:2-14
+Pilliketie|179|90580:3-7:4-6
+Pilliketie|276|04330:1-9:2-10
+Pillikistöntie|16|31110:25-35:10-158
+Pillikko|118|43700::
+Pillikorpi|173|05620::
+Pillikorventie|173|05620::38-50
+Pillilammenkuja|62|40270:1-9:4-8
+Pillilehdontie|250|99665:59-59:60-94
+Pillilläntie|282|41230:19-19:
+Pillilänkuja|80|61800:1-23:2-6
+Pillilänkuja|87|94400:3-9:4-6
+Pilliläntie|87|94400:9-9:
+Pilliläntie|86|98360::54-54
+Pilliläntie|179|90460::4-4
+Pilliläntie|282|41230:19-19:24-150
+Pillingintie|156|51670:25-33:10-10
+Pilliniementie|62|40270:1-15:20-30
+Pillinkallionkuja|107|46860:3-3:
+Pillinkankaantie|107|46800:87-87:
+Pillinkuja|34|52550::
+Pillinkulmantie|214|21800::8-182
+Pillinpolku|48|55120:5-21:8-18
+Pillinpolku|107|46900::4-4
+Pillintie|122|15550:1-5:4-4
+Pillintie|214|21800:3-5:2-6
+Pillintie|265|31230:31-93:100-120,31300:33-33:
+Pillipiiparinkuja|156|50100:5-5:,50970:1-13:2-8
+Pillipolku|107|45130:1-17:
+Pillisaarentie|41|14500::18-18
+Pillisniementie|118|43700:53-53:36-48
+Pillistöntaival|295|03100::14-14
+Pillistöntie|23|49400:1-7:2-14
+Pillistöntie|140|09220:3-15:2-14
+Pillistöntie|156|50670:1-37:8-36
+Pillistöntie|295|03100:91-101:90-108
+Pillisuontie|234|25410:55-357:276-318
+Pillitie|70|36200:1-3:2-4
+Pillitkankaantie|195|44920:13-23:
+Pilotinkatu|128|53600::10-10,53650:9-11:12-16
+Pilotinkatu|266|33900:11-43:20-52
+Pilotinpolku|266|33900:1-13:4-6
+Pilotvägen|288|01530:1-7:2-2
+Pilotvägen|56|22120:1-251:2-2
+Pilpa-ahontie|179|90660:87-215:
+Pilpajärventie|179|90660:3-49:360-506
+Pilpakantie|297|62800::32-32,62880:11-125:32-86
+Pilpakontie|47|81420:3-3:4-8,81430:25-25:18-28
+Pilpalan Ala-Aste|142|12750::
+Pilpalantie|142|12700:1-805:2-798,12750:997-1433:932-1424
+Pilpan Kanava|32|79910::
+Pilpan kanava|32|79700::
+Pilpankalliontie|32|79700:1-9:4-8
+Pilpanniementie|32|79700:7-75:
+Pilpanniemientie|32|79700:55-55:
+Pilpantie|32|79700:41-41:,79910:25-75:12-76
+Pilpantie|97|74940:249-289:156-402
+Pilpantie|113|70700:257-261:10-10
+Pilpantie|211|74940::450-450
+Pilpaseläntie|179|90660::12-12
+Pilperoinen|140|09810::
+Pilperoisentie|140|09810:49-49:28-30
+Pilppa|32|79700::,79910::
+Pilppala|113|71160:33-143:92-128
+Pilppalantie|32|79910:1-9:2-2
+Pilppulankuja|124|23800:3-3:4-4
+Pilppulantie|124|23800:1-7:2-6
+Pilppusentie|77|43270::70-70
+Pilsarintie|166|19410:73-73:,19430:81-85:
+Pilskäret|88|25950::
+Pilslättsvägen|33|00420:1-11:2-12
+Pilssarintie|166|19430:73-81:
+Pilssikuja|33|00980:3-3:2-4
+Pilssitie|69|85100:1-7:4-14
+Pilssitie|284|23500:19-23:2-12
+Pilstigen|274|20360:1-5:
+Piltentie|245|92500:5-21:2-34
+Piltgatan|274|20900:3-17:4-12
+Piltinkuja|261|27710:5-5:2-4
+Piltintie|31|18300::384-384,19210:61-291:26-384
+Piltontie|99|32800:1-13:2-24
+Piltontie|179|90810:1-11:2-12
+Piltosentie|178|86300:5-25:22-68
+Piltosentie|179|90940:15-63:10-66
+Pilträdsgränden|33|00700:1-3:2-4
+Pilträdsstigen|33|00700::
+Pilträdsstigen|288|01360::2-2
+Pilträdsvägen|216|10300:1-1:,10360:1-27:2-24
+Pilttarintie|200|07150:7-171:20-70
+Pilttikatu|274|20900:3-17:4-12
+Pilttuusaaret|207|52200::
+Pilttuutie|286|65230:1-3:
+Piltuanjoki Saunakangas|203|93160::
+Piltunginjärventie|206|89200:29-39:24-24,89210:7-39:2-24
+Piltåget|174|64610:53-53:62-62
+Pilveksentie|71|51200::90-128
+Pilveläntie|68|87500:13-25:46-46
+Pilvenhattara|227|96190:1-7:2-8
+Pilvenkarintie|284|23930:11-85:4-124
+Pilvenmäentie|16|30420:1-11:
+Pilvenmäki|16|30420::
+Pilvenmäki Hevosten Pesurakennus|16|30420::
+Pilvenmäki Huoltorakennus|16|30420::
+Pilvenmäki Salon Talli|16|30420::
+Pilvenmäki Tallikahvio|16|30420::
+Pilvenmäki Valjastuskatos|16|30420::
+Pilvenmäki Vanha Katsomo|16|30420::
+Pilvenpyörteentie|33|00700:1-29:2-8
+Pilventie|39|05840:1-59:2-52
+Pilventie|115|61300::10-10
+Pilventuvantie|201|06950:9-25:
+Pilvettärenpolku|11|02100:1-9:2-10
+Pilvetärstigen|11|02100:1-9:2-10
+Pilvijärventie|94|02480:11-223:50-236
+Pilvijärventie|248|01150::12-70
+Pilvikallio|94|02480:3-61:16-58
+Pilvikatu|66|20780:1-5:2-6
+Pilvikinkuja|54|80230:1-7:2-8
+Pilvikuja|48|55100:3-9:2-14
+Pilvikuja|54|80140:1-3:2-4
+Pilvikuja|107|45910:1-3:2-8
+Pilvikuja|184|21600:3-5:4-6
+Pilvikuja|164|04740::8-14
+Pilvikuja|304|33420:5-5:
+Pilvilammentie|293|69700::
+Pilvilampi|286|65380::
+Pilvilampintie|293|69700:1-1:30-30
+Pilvilinnankatu|33|00960:3-15:6-8,00980:1-1:
+Pilvilinnankatu|45|39500:3-7:2-2
+Pilvilinnankuja|33|00960::2-2
+Pilvilinnantie|113|73410:57-115:140-140
+Pilvilinnantie|140|08480:85-103:2-2
+Pilvilinnantie|199|28760:155-155:10-10
+Pilvilinnantie|248|04130:1-7:2-4
+Pilvilinnavägen|248|04130:1-7:2-4
+Pilvimetsä|94|02480:5-35:2-42
+Pilvinevantie|293|69700::
+Pilviniitty|94|02480:7-51:36-36
+Pilviniityntie|108|64140:3-79:2-104
+Pilvipelto|94|02480:5-27:12-12
+Pilvipolku|41|13500:1-7:
+Pilvipolku|100|67900:1-3:2-4
+Pilvipolku|140|09120::20-34
+Pilvipolku|156|50500:1-11:2-10
+Pilvipolku|286|65380:1-3:4-4
+Pilvipuro|94|02480:15-21:16-18
+Pilviraitti|304|33420:5-5:6-8
+Pilvitie|33|00700:1-13:2-8
+Pilvitie|288|01670:1-7:2-10
+Pilvitie|94|02400:51-51:,02480:49-83:34-90
+Pilvitie|107|45120:3-17:
+Pilvitie|179|90620:1-13:2-16
+Pilvitie|199|28200:1-7:2-8
+Pilvitie|287|37600:1-23:10-20
+Pilvägen|11|02240:1-57:4-48
+Pilvägen|33|00370:1-5:2-10
+Pilvägen|288|01740:9-11:2-20
+Pilvägen|100|67100:1-7:2-14
+Pilvägen|184|21600:1-11:2-18
+Pilvägen|174|64230:1-7:2-2
+Pilörtsvägen|288|01300:3-21:4-16
+Pimeesalmentie|304|34130:15-15:4-6
+Pimeäkorventie|61|51780:73-73:112-112
+Pimeälahti|177|35300:17-27:10-10
+Pimeämetsäntie|199|28660:1-13:6-14
+Pimeäsaari|91|42910::
+Pimijärventie|163|07600:93-127:48-48
+Pimiäkuja|52|61500:21-99:48-48
+Pimiälahdentie|207|52200:35-35:,56310:21-49:32-40
+Pimiänrannantie|227|97220:27-33:24-36
+Pimiäntie|213|36910:1-29:40-40
+Pimjalontie|100|67500:33-35:34-38
+Pimjalovägen|100|67500:33-35:34-38
+Pimpinellrosgränden|33|00990:3-5:2-4
+Pinaattikuja|179|90460:1-7:2-14
+Pinaattipolku|43|74120:3-9:10-10,74160::2-4
+Pinarintie|168|29250:3-15:4-10
+Pingstgränden|274|20400:1-7:2-16
+Pingststigen|33|00730:1-3:2-4
+Pingststråket|33|00730:5-13:4-14
+Pinipajuntie|284|23450:71-81:66-86
+Pinjaisen Tehdas|216|10330::
+Pinjaisten Saha|216|10330::
+Pinjanpolku|199|28200:3-3:4-4
+Pinjantie|29|14430:17-17:2-24
+Pinjapolku|107|45120:1-3:
+Pinjatie|62|40800:1-7:2-4
+Pinjatie|234|24260:3-3:4-4
+Pinkantie|12|27400:7-29:12-12
+Pinkelikatu|179|90520::2-6
+Pinkintie|27|29200:45-197:
+Pinkjärvi|13|29100::
+Pinkkalantie|63|38800:39-219:
+Pinkkalantie|232|41270:213-221:34-236
+Pinkkarinkuja|33|00540::2-4
+Pinkkerintie|13|29100:107-179:172-172,29180:49-183:
+Pinkkilänkuja|13|29100::2-32,29180::2-30
+Pinkkiläntie|13|29100:279-279:,29180:5-279:32-290
+Pinkkiläntie|278|28400:1-21:2-8
+Pinnapora|69|68100::
+Pinnegränden|11|02760:1-1:2-2
+Pinniahde|274|20300::4-4
+Pinnikuja|137|20660:3-7:2-8
+Pinnikuja|299|34980::10-22
+Pinninkatu|39|05800:1-5:2-14
+Pinninkatu|266|33100:13-59:14-78
+Pinninkuja|130|41330::2-4
+Pinnintie|173|05200:3-155:4-246
+Pinnklobbarna|88|25930::
+Pinnkullantie|94|02480::44-54
+Pinnkullavägen|94|02480::44-54
+Pinnolantie|35|15880::12-12,16800:193-303:12-386
+Pinnontie|41|14700:87-87:,14930:79-115:12-86
+Pinnonäsgatan|194|68600:1-1:,68620:1-43:2-38
+Pinnonäsinkatu|194|68600:1-1:,68620:1-43:2-38
+Pinogrundet|109|68500::32-32
+Pinogrundet|187|68530:45-45:
+Pinoharjuntie|113|71130:29-341:48-356
+Pinojenmäenkuja|41|14770:5-9:2-6
+Pinojenmäentie|41|14770:19-33:18-32
+Pinokalliontie|237|21570:113-113:
+Pinokari|167|21140::
+Pinokatu|122|15610::4-4,15680:1-5:6-8
+Pinokedontie|234|25190:9-23:4-12
+Pinokorventie|23|49540:53-55:62-68
+Pinokuja|288|01680:1-3:4-4
+Pinokuja|64|42300:1-5:2-8
+Pinokuja|113|70150:3-3:6-6
+Pinokuja|179|90940::8-8
+Pinokunnantie|12|27430:5-5:4-8
+Pinolaakso|199|29700::
+Pinolaaksonkatu|241|60320:1-33:2-36
+Pinolahdenpolku|238|54770:39-39:40-40
+Pinolahdentie|63|38800:7-15:
+Pinolahdentie|295|03400::400-400,03430:17-389:2-400,09630::420-420
+Pinolankatu|74|69150:1-3:2-2
+Pinolankuja|124|23800:1-3:2-4
+Pinolansalontie|275|71200:29-275:68-230
+Pinolantie|46|60760:5-47:26-26
+Pinolantie|120|86710::70-70
+Pinolantie|124|23800:1-13:2-14
+Pinolantie|182|21530:25-25:10-40
+Pinolantie|234|25460:63-63:2-88
+Pinolantie|242|85340:3-31:46-46,85430:19-19:
+Pinolantie|254|88600:3-15:6-10
+Pinolantie|303|84650:15-375:12-406
+Pinoluodontie|284|23450:25-131:22-128
+Pinomitantie|179|90420:1-17:2-22
+Pinomäenraitti|29|13900:7-9:8-14
+Pinomäentie|137|21420:9-63:6-48
+Pinomäentie|184|21600:9-9:,21610:9-9:6-18
+Pinomäentie|173|01900:1-7:2-10
+Pinomäentie|199|28540:11-763:54-664,28560:403-771:534-738
+Pinomäentie|237|21570:5-5:12-12
+Pinomäentie|236|38510:51-83:56-122
+Pinomäentie|292|37370:65-115:
+Pinomäki|41|13430:3-9:4-4
+Pinomäki|199|28540::
+Pinoniementie|167|21130:33-43:38-38
+Pinoniementie|218|58900:27-45:32-40
+Pinoniementie|239|58140::4-96
+Pinoniemi|97|74700::
+Pinoperäntie|264|23310::72-80
+Pinotie|179|90570:3-11:2-12
+Pinotie|241|60510:1-5:2-6
+Pinotie|304|33470:1-15:2-12,39160:5-5:8-8
+Pinsiäntie|170|37130::46-46
+Pinsiö|170|39150::
+Pinsiön Paikallistie|304|39160::
+Pinsiön koulutie|40|39150:9-9:
+Pinsiönkankaantie|304|39150:207-361:246-340,39160:51-71:60-128
+Pinsiöntie|40|37200:533-533:,39150:1385-1385:1130-1388
+Pinsiöntie|170|37100:1-1153:6-500,37130:23-31:26-46,37200:551-831:830-830,39150:551-1355:894-1352
+Pintakatu|266|33400:1-3:4-18
+Pintalammintie|181|17610:61-121:24-120
+Pintamo|203|93290::
+Pintamokangas Linkkiasema|203|93290::
+Pintamon Tiemestaripiiri|203|93270::
+Pintamon Varastoalue|203|93390::
+Pintamontie|203|93290:21-321:2-286
+Pintarintie|286|66500:57-73:12-72
+Pintarivägen|286|66500:57-73:12-72
+Pintasniementie|4|17320:67-67:,17450:57-91:,17470:9-93:50-118
+Pintatie|285|91700:1-5:2-6
+Pinteeläntie|28|19630::78-78
+Pinteleentie|213|36640:1-27:2-16
+Pintelikatu|66|20660:1-15:
+Pintelikuja|278|28400:1-1:
+Pintiläntie|128|53400:19-19:36-44
+Pintiäläntie|41|13210:1-15:2-26
+Pintopolku|181|17610::6-26
+Pinttitie|41|14500:3-5:2-2
+Pinturitie|179|90650:1-21:2-12
+Piojärventie|239|58680:67-69:34-170
+Piojärventie|256|58620:137-251:
+Piolahdenpolku|238|54770:25-55:
+Piolahdentie|166|52850:9-9:92-92
+Piolahdentie|238|54770:39-273:
+Piolahti|238|54770::
+Pioneerinkatu|113|70800:3-25:6-26
+Pioneerinpolku|85|94100::6-6
+Pioneerintie|41|13500:3-11:4-14
+Pioneerintie|201|06100:1-11:2-12
+Pioneeritie|107|45610:3-3:4-18
+Pioneeritie|261|27800:1-91:2-160
+Piongränden|274|20320:1-15:
+Pioniemi|207|52230::
+Pionikuja|217|20320:17-17:
+Pionikuja|274|20320:1-15:
+Pionitie|179|90310:1-17:
+Pionitie|239|58770:49-111:92-150
+Pionjärvägen|201|06100:1-11:2-12
+Piotkäpalontie|219|97765:15-15:
+Pipanmäentie|31|19260:59-105:18-104
+Pipantie|164|04630:43-45:22-84
+Piparby|184|21650::,21660::
+Piparby Anisor|184|21650::
+Piparestigen|274|20360:1-23:2-26
+Piparitie|3|63410:5-5:
+Piparnäs|216|10420::,10570::
+Piparnäsintie|216|10600:87-101:,10620:87-101:
+Piparnäsvägen|216|10600:87-101:,10620:87-101:
+Piparsidtåget|174|66270:45-83:34-104
+Piparuddintie|216|10570:35-91:78-90
+Piparuddsvägen|216|10570:35-91:78-90
+Piparuuttikuja|290|23200:1-7:2-2
+Pipgränden|140|08700:1-5:2-4
+Piphyllan|33|00960:1-3:2-2
+Piplärksgränden|288|01450:1-1:8-14
+Piplärksstigen|288|01450:3-3:
+Piplärksvägen|11|02660::2-10
+Pipola|140|09120::
+Piponellantie|166|52960:35-51:
+Piponintie|85|94800:5-25:4-18
+Pipontie|236|38120:11-11:30-54
+Pipotie|217|21200:1-5:2-6
+Pipponkatu|122|15150:1-1:
+Pippuri|140|03850:17-17:80-80
+Pippurikuja|33|00990:1-1:2-2
+Pippurikuja|184|21600:1-1:2-8
+Pippurikuja|179|90460:1-9:
+Pippurimyllynkatu|62|40530:1-31:2-32
+Pippurimäentie|134|79255:35-55:36-36
+Pippurinmäentie|231|82310:37-141:92-180
+Pippurinmäentie 141b|231|82310::
+Pippurinpolku|94|02480:7-137:12-136
+Pippurinpolku|231|82300:3-3:4-4
+Pippurintie|94|02400::102-102,02480:9-137:2-136
+Pippurintie|111|17780:17-37:40-40
+Pippurisaari|134|79410:1-1:
+Pippurniemi|94|02480:49-103:10-94
+Pippursstigen|94|02480:7-137:12-136
+Pippursvägen|94|02400::102-102,02480:9-137:2-136
+Pippurudden|94|02480:49-103:10-94
+Pippusvägen|94|02480:39-39:
+Pipsaminpolku|70|36120::18-18
+Pipskäggsstigen|11|02330:1-5:
+Pipstigen|163|07600::28-28,07690::10-24
+Pipsvarvargränd|56|22150::4-8
+Pipsvarvarvägen|56|22150:1-9:
+Pipulintie|304|34140::8-8
+Piranapolku|128|54110:1-7:2-8
+Piranniementie|231|82290:31-471:190-308
+Piranniementie 155a|231|82290::
+Piranniementie 236f|231|82290::
+Pirantie|236|38200::34-34,38210:1-39:2-34
+Pirelintie|208|49220:59-91:2-92
+Pirhiänniementie|239|58810:55-131:62-130
+Pirholantie|31|18300:1-9:2-10
+Pirholantie|199|28660:19-19:22-40
+Pirholantie|223|56610:115-237:2-190
+Pirhosentie|117|93800:25-25:22-24
+Pirhosentie|185|59410:31-31:60-60
+Pirilä|27|29200::
+Pirilä|42|91100::
+Pirilä|218|58920::
+Pirilä Järvelä|218|58920::
+Pirilänkatu|27|29200:3-9:2-4
+Pirilänkuja|266|34240:1-7:4-8
+Pirilänmäentie|51|64900:3-33:2-36
+Pirilänperäntie|244|92320:85-145:120-124
+Piriläntie|54|81320:99-141:40-176,81390:117-141:60-66
+Piriläntie|59|83900:15-211:8-210
+Piriläntie|89|90440:3-175:2-190
+Piriläntie|107|46800:1-1:4-4
+Piriläntie|113|73810:27-27:6-6
+Piriläntie|217|21200:1-19:2-28
+Piriläntie|226|88400:3-7:
+Piriläntie|241|61650:15-15:14-74
+Piriläntie|244|92320:65-207:120-124
+Piriläntie|266|34240:7-39:30-78
+Piriläntie|273|95540:7-9:10-12
+Pirilänvaarantie|54|81390:45-49:48-48
+Pirilö|194|68600::
+Pirilöntie|194|68600:5-111:4-124
+Pirilövägen|194|68600:5-111:4-124
+Pirinkatu|27|29200:1-1:2-2
+Pirinkatu|241|60320:3-27:2-18
+Pirinkärjentie|181|17470::24-40,17510::24-60
+Pirinpisto|179|91300::4-6
+Pirinranta|203|93100::
+Pirintie|27|29200:9-11:6-14
+Pirintie|81|62300:1-41:2-36
+Pirisenkaari|6|21380:87-87:30-130
+Pirisenkuja|180|83500::4-6
+Pirisentie|58|41710:3-25:,41770::6-6
+Pirisholma|116|23360::34-34
+Pirisholmi|116|23360::16-210
+Pirisjoentie|99|32920:23-79:6-78
+Piristys|98|43800::
+Piritagatan|33|00150:1-5:4-4
+Piritagränden|33|00150:1-1:2-2
+Piritanaukio|33|00150:1-3:2-2
+Piritankatu|33|00150:1-5:4-4
+Piritankatu|234|24240::2-8
+Piritankuja|33|00150:1-1:2-2
+Piritankuja|274|20880:1-3:2-4
+Piritantie|234|24800:1-5:2-4
+Piritaplatsen|33|00150:1-3:2-2
+Pirjasojantie|236|38300::10-10
+Pirjeläntie|66|20660:1-5:4-12
+Pirjerinkuja|85|94600::2-6
+Pirjetinkuja|107|46800:3-33:8-8
+Pirjetintie|107|46800:5-51:16-16
+Pirjetä|302|95600::26-26
+Pirjobrinken|288|01400::2-4
+Pirjogränden|288|01400:3-5:2-8
+Pirjolantie|30|12240:17-129:28-116
+Pirjolantie|196|33950:1-25:2-70
+Pirjolantie|236|38510:5-5:50-50
+Pirjolanvainio|213|36640:7-23:
+Pirjoniementie|70|36880:7-85:74-82
+Pirjonkaivonkatu|266|33710:1-17:2-14
+Pirjonkatu|122|15610:1-5:2-6
+Pirjonkatu|241|60510:1-5:2-8
+Pirjonkivi|177|35300::44-60
+Pirjonkuja|288|01400:3-5:2-8
+Pirjonmäentie|0|37830:33-55:
+Pirjonpolku|288|01400:1-1:2-2
+Pirjonraitti|73|43340::20-20
+Pirjonrinne|288|01400::2-4
+Pirjontie|30|12100:7-7:20-20,12240:53-103:
+Pirjontie|33|00630:3-59:28-48
+Pirjontie|288|01400:3-19:2-10
+Pirjontie|164|04660:5-83:16-34
+Pirjontie|171|21270:1-5:2-4
+Pirjostigen|288|01400:1-1:2-2
+Pirjovägen|288|01400:3-19:2-10
+Pirkanahontie|258|89600:21-21:
+Pirkankatu|27|29200:3-5:2-14
+Pirkankatu|266|33210::2-8,33230:1-59:10-30
+Pirkankatu|273|95400:25-25:10-12,95430:1-43:2-36
+Pirkankatu muuntamo|273|95400::
+Pirkankuja|288|01360:1-11:2-8
+Pirkankuja|173|01900:3-3:
+Pirkanlaaksonkatu|72|38700:3-3:
+Pirkanmaankuja|274|20740:1-1:4-4
+Pirkanmaanpolku|70|36200::78-78,36270::28-78
+Pirkanmaantie|236|38140:1085-1085:,38200:35-209:,38220:605-1057:598-950
+Pirkanportti|11|02780:1-7:2-6
+Pirkansalo|282|41230::
+Pirkantie|23|49400:1-43:2-50
+Pirkantie|40|39200:1-11:4-16
+Pirkantie|45|39500::2-2
+Pirkantie|49|99800:3-5:2-12
+Pirkantie|70|36810:3-11:4-4
+Pirkantie|159|99300:3-43:2-32
+Pirkantie|196|33950:3-29:6-30,33960:11-11:
+Pirkantie|229|34600:1-3:4-6
+Pirkantie|299|34800:1-15:16-26
+Pirkholma|284|23500::
+Pirkholmantie|284|23500:15-137:10-10
+Pirkkagränden|288|01360:1-11:2-8
+Pirkkakatu|227|96200:3-3:2-8
+Pirkkakoivuntie|170|37240:5-31:4-36
+Pirkkala|27|29200::
+Pirkkala|130|41390::
+Pirkkala|285|91740::
+Pirkkala|282|41230::
+Pirkkalaisentie|302|95600::8-10
+Pirkkalaistie|170|37100:1-33:2-22
+Pirkkalaistori|170|37100:1-3:4-10
+Pirkkalan Mäkitie|27|29200:5-31:24-24
+Pirkkalan mäkitie|27|29200:29-29:6-6
+Pirkkalankallio|164|04480::4-12
+Pirkkalankatu|27|29200::2-2
+Pirkkalankatu|241|60100:19-19:,60320:1-25:2-8
+Pirkkalankolve|27|29200:5-5:
+Pirkkalankuja|1|62900:11-37:10-40
+Pirkkalanmäkitie|27|29200:31-31:
+Pirkkalanniementie|292|37420:27-113:,37470:113-113:110-110
+Pirkkalanrinne|164|04480:5-19:4-4
+Pirkkalantie|27|29200:5-43:4-34
+Pirkkalantie|102|44320:27-201:68-220
+Pirkkalantie|130|41390:19-55:38-38
+Pirkkalantie|133|37500:183-555:154-562,37530:753-1197:748-1296,37550:55-55:2-558
+Pirkkalantie|203|93100::10-10,93280::2-10
+Pirkkalantie|282|41230:7-127:
+Pirkkasentie|103|80710:1-5:2-10
+Pirkkiö murskaamo|273|95420::
+Pirkkiönkatu|273|95420:3-9:2-20
+Pirkkiönmäki|273|95470:15-17:
+Pirkkiöntie|273|95450:1-85:46-96,95460::96-96
+Pirkkolan metsätie|33|00630::2-8,00660::2-2
+Pirkkolankatu|107|45130:1-13:2-6
+Pirkkolantie|13|29100::48-78
+Pirkkolantie|33|00630:1-21:22-22
+Pirkkolantie|62|40270:1-5:
+Pirkkolantie|103|81220:5-13:2-6
+Pirkkolantie|219|97700:5-5:
+Pirkkolantie|279|31160:7-53:28-54
+Pirkkolantie|296|44500:5-9:4-8
+Pirkkovägen|11|02330:1-1:4-8
+Pirkkulantie|140|09430:33-35:36-92
+Pirkköyri Kuutsalo|106|48100::26-50
+Pirkköyri Tiutinen|106|48930:23-235:42-232
+Pirkköyrintie|106|48930::4-16
+Pirklahti|140|08100:107-117:28-88
+Pirklot|301|66640:93-147:38-148
+Pirklot Thorsviken|301|66640::
+Pirklotintie|301|66640:147-147:38-148
+Pirklotvägen|301|66640::
+Pirkniementie|140|08800:7-33:14-32
+Pirkola Esko|209|86170::
+Pirkola Pauli|209|86170::
+Pirkola Yrjö|209|86170::
+Pirkolantie|20|86600::42-42
+Pirkolantie|21|90480:9-63:8-28
+Pirkolantie|273|95450:3-11:2-24
+Pirkonhaudantie|273|95560:13-17:
+Pirkonkatu|122|15500:1-13:2-14
+Pirkonkatu|129|62100:1-3:2-4
+Pirkonkuja|64|42100:1-9:4-12
+Pirkonkuja|82|02700:3-3:
+Pirkonkuja|156|50100:5-5:,50800:3-7:
+Pirkonkuja|284|23660:35-67:
+Pirkonlahdentie|180|83500:9-17:,83660:7-19:
+Pirkonlahdentie|239|58650:9-15:74-120
+Pirkonlehdontie|28|19540:119-119:46-142,19600::12-12
+Pirkonlähteenkatu|128|53850:5-5:2-6
+Pirkonmäentie|41|14500:11-37:34-34
+Pirkonniementie|134|79150:67-147:56-190
+Pirkonniemi|113|71750::
+Pirkonpalontie|169|85580:39-39:4-4
+Pirkonpolku|170|37120:15-15:10-18
+Pirkonpolku|199|38600:1-7:2-8
+Pirkonportintie|34|52550:23-23:
+Pirkonsaarentie|148|54590::126-126
+Pirkonsaari|148|54590::40-156
+Pirkonsuontie|69|85100:9-19:6-104
+Pirkontie|11|02330:1-1:4-8
+Pirkontie|273|95410:1-3:2-24
+Pirkontie|295|03150:7-87:62-78
+Pirlammentie|156|50100::6-6,50800:1-1:2-6
+Pirlax Falkholmen|201|06200::10-166
+Pirlax Högholmen|201|06200::20-20
+Pirnankatu|289|78200:1-1:2-4
+Pirnes|20|86600::
+Pirnesjärventie|20|86600::
+Pirnesjärvi|20|86600::
+Pirnesjärvi Katosniemi|20|86600::
+Pirnesperä|20|86600::
+Pirnestie|20|86470:1271-1271:,86600:77-1271:4-698
+Pirnestie|178|86470::998-998
+Pirosenvuorentie|106|48400:1-13:2-6
+Pirpanakuja|274|20900:1-3:2-4
+Pirppilahdentie|111|17800::38-48
+Pirrakatu|179|90520:1-1:
+Pirranmutka|178|86300:9-29:
+Pirrilampi|227|97320::
+Pirronsaaret|64|42100::94-160
+Pirrontie|64|41820:21-21:,42100:21-35:
+Pirsasintie|155|49730::60-298
+Pirskalantie|218|58900::132-138
+Pirskanahontie|110|88900:131-133:
+Pirskanlammintie|289|78710:191-191:208-310
+Pirskantie|68|88270:177-177:30-128
+Pirskerin Kalliokarin saari|13|29100:1-1:
+Pirskerin saari|13|29100::4-4
+Pirskerintie|100|68320:43-525:62-546
+Pirskerintie|201|06950::22-22
+Pirssalantie|57|79600:19-19:
+Pirssipolku|61|51760::34-72,51780:79-79:
+Pirssirannantie|289|78710:65-65:,79480:11-93:
+Pirtajärventie|270|82655:345-739:92-728
+Pirtakatu|66|20660:1-15:14-32
+Pirtakatu 18|66|20660::
+Pirtakuja|288|01260:3-9:2-16
+Pirtakuja|81|62200:3-5:2-20
+Pirtapolku|68|87700:3-29:2-52
+Pirtapolku|286|65300:1-1:4-4
+Pirtilähteentie|152|21250::
+Pirtinhaara|122|15560:15-35:,16100:35-35:
+Pirtinkaari|113|70820:1-13:4-30
+Pirtinkankaantie|54|81200:67-137:,82120:67-149:32-32
+Pirtinkari|234|25430:109-151:
+Pirtinkarra|284|23930:1-1:
+Pirtinkentäntie|41|14820::2-10
+Pirtinkuja|13|29100:5-5:6-6
+Pirtinkuja|122|15560:21-21:12-12
+Pirtinkuja|156|52780::8-8
+Pirtinlahdentie|31|18300:37-37:72-130,52980::124-124
+Pirtinmutka|130|41400:1-7:2-6
+Pirtinmutka|227|97160::26-26
+Pirtinmutka 9-11-a|130|41400::
+Pirtinmutka 9-11-b|130|41400::
+Pirtinmutka 9-11-c|130|41400::
+Pirtinmutka 9-11-d|130|41400::
+Pirtinmäenpolku|106|48400::4-4,48410:7-15:4-8
+Pirtinpellontie|156|51520:5-5:4-8
+Pirtinperänpolku|212|27340:17-29:18-30
+Pirtinpisto|227|97580::8-18
+Pirtinpohja|31|18300::
+Pirtinpolku|28|19600:35-39:34-42
+Pirtinpolku|31|18300::6-6
+Pirtinpolku|272|41660::4-14
+Pirtinranta|31|18300:1-15:
+Pirtinranta|289|78200:3-3:2-6
+Pirtinsalo|134|79230::
+Pirtintaival|179|90900:5-85:
+Pirtintie|53|14240:7-31:8-8
+Pirtintie|64|42440:1-1:
+Pirtintie|98|43960:183-183:160-160
+Pirtintie|101|95900:1-3:4-4
+Pirtintie|113|70820:21-21:
+Pirtintie|119|16610:7-11:2-10
+Pirtintie|122|15560:51-87:2-166,16100::156-156
+Pirtintie|128|53420:11-35:26-30
+Pirtintie|130|41400:3-17:4-16
+Pirtintie|140|09220:37-37:38-50
+Pirtintie|156|51520::2-8
+Pirtintie|166|19430::50-64
+Pirtintie|179|90230::8-8
+Pirtintie|228|56100:7-31:8-54
+Pirtintie|234|25430:7-39:2-86
+Pirtintie|246|71800:1-9:2-4
+Pirtintie|268|95355:17-17:
+Pirtintie|291|72300:79-79:210-210
+Pirtintie|295|03400::20-30
+Pirtinvaara Pj|227|97420::
+Pirtinvaaranmutka|227|97420:255-255:
+Pirtjärventie|31|19260:55-63:62-152
+Pirtnuorantie|208|49270:15-507:4-540
+Pirtsaarenpolku|213|36450::12-22
+Pirtsaarentie|213|36450:59-185:4-184,36600::190-190
+Pirtti-Kunnoton|100|68240::
+Pirtti-Kuusentie|172|75700:9-9:2-2
+Pirtti-Louttu|220|26100::
+Pirtti-Maskalin saari|13|29100:1-1:2-2
+Pirttiaho|93|43900::
+Pirttiaho|161|41800::
+Pirttiahontie|34|52620:61-61:24-24
+Pirttiahontie|58|19650:13-13:26-70
+Pirttiahontie|68|87900:161-197:
+Pirttiahontie|107|46230::44-218
+Pirttiahontie|156|50970:1-5:4-4
+Pirttiahontie|169|85500:29-33:4-12
+Pirttiahontie|192|76150:5-23:16-24
+Pirttiahontie|307|44150:105-105:156-158
+Pirttialhonkatu|220|26100:1-27:2-32
+Pirttihaantie|69|68100:3-3:4-14
+Pirttihaantie|70|36200:1-67:
+Pirttihaara|140|09120:3-3:6-10
+Pirttiharju|11|02330:1-3:2-4
+Pirttiharjunkatu|122|15830:25-47:32-48,15840:51-75:50-66,15850:49-49:
+Pirttiharjuntie|113|71360:195-195:
+Pirttiharjuntie|237|21570:39-125:
+Pirttiharjuntie|242|85410:23-925:24-32
+Pirttihertuntie|25|41500:59-59:26-80
+Pirttihertuntie|102|41500::42-42
+Pirttihiekantie|161|40950:31-241:6-326
+Pirttihieta Leirikeskustie|302|95600::8-8
+Pirttijoentie|113|71310:5-69:14-14
+Pirttijärven Kalliosaari|54|82840:3-3:
+Pirttijärven Venesatama|254|88600::
+Pirttijärvenkuja|199|29700:21-23:16-32,29720::16-16
+Pirttijärvenpolku|165|35700:5-121:82-122
+Pirttijärventie|40|39360:65-65:
+Pirttijärventie|31|19260::138-138
+Pirttijärventie|54|82730:1-149:4-54,82820::168-168,82840:117-155:122-140,82850:75-111:80-122
+Pirttijärventie|61|51980:43-67:66-66
+Pirttijärventie|62|41800::
+Pirttijärventie|64|42100:61-67:,42300:61-71:
+Pirttijärventie|113|73470:45-131:26-302
+Pirttijärventie|86|98100:241-241:
+Pirttijärventie|154|29700::22-32,29750::6-6
+Pirttijärventie|186|39700:51-167:
+Pirttijärventie|199|29700:27-313:88-308,29720:117-117:128-128
+Pirttijärventie|227|97510::,97530:527-527:,97580:9-613:108-600
+Pirttijärventie|229|35740:229-279:154-154,35750:61-61:66-66
+Pirttijärventie|253|74300::102-102
+Pirttijärventie|254|88600::4-6
+Pirttijärventie|266|34260:243-507:502-524,34270:249-249:230-230,34410::502-502
+Pirttijärventie|272|41400::28-28,41440:23-201:90-274,41660::510-510
+Pirttijärventie|282|41210:21-83:64-64
+Pirttijärventie|296|44670:141-291:
+Pirttijärventie|304|39360:135-171:126-126
+Pirttijärventie 179-19-a|186|39700::
+Pirttijärventie 179-19-b|186|39700::
+Pirttijärventie 179-19-c|186|39700::
+Pirttijärvi|31|19260::
+Pirttijärvi|45|38800:319-319:312-362,39500::,39530::362-384
+Pirttijärvi|54|82730::
+Pirttijärvi|61|51980::
+Pirttijärvi|63|38800:271-275:248-248
+Pirttijärvi|154|29700::
+Pirttijärvi|198|29630::,29700::
+Pirttijärvi|199|29700::
+Pirttijärvi|227|97580::,97625::,97630::,97635::
+Pirttijärvi|189|95750::4-4
+Pirttijärvi|282|41210::
+Pirttijärvi Pj|31|19260::
+Pirttijärvi Tuusjärvi|31|18100::
+Pirttijärvi Vahtipaikka|86|98100::
+Pirttikaarteentie|253|74300:43-83:70-70
+Pirttikallio|41|16900:17-29:6-18
+Pirttikallio|267|71640::
+Pirttikallionkuja|113|72100:5-5:26-26
+Pirttikallionkuja|199|29600:1-3:2-2
+Pirttikallionpolku|304|33480:3-7:
+Pirttikalliontie|41|14300:31-55:28-32
+Pirttikalliontie|113|71570:23-23:2-30
+Pirttikalliontie|133|37560:3-5:4-4
+Pirttikalliontie|236|38200:75-75:,38210:11-197:74-192
+Pirttikalliontie|304|33480:29-29:
+Pirttikankaankuja|60|35500:17-17:,35520:21-73:
+Pirttikankaantie|60|35500:1-321:52-408,35520:515-1035:498-1130,35530:705-705:
+Pirttikankaantie|68|88270:61-151:6-6
+Pirttikankaantie|80|61850:23-139:72-72
+Pirttikankaantie|100|68230::38-156
+Pirttikankaantie|156|52420::20-20
+Pirttikankaantie|272|41660:71-117:
+Pirttikankareentie|182|21530:11-147:38-38
+Pirttikari|42|91100::,91140::
+Pirttikari|284|23500::20-50
+Pirttikarin Saari|42|91100::
+Pirttikarin saari|13|29100:1-1:
+Pirttikarin saari|42|91100::,91140::
+Pirttikarintie|179|90860:7-29:
+Pirttikarvo|69|68100:73-75:46-54
+Pirttikatu|62|40500:1-7:4-6
+Pirttikatu|68|87150:1-11:4-16
+Pirttikatu|106|48900:1-7:4-16
+Pirttikatu|128|53500:3-11:2-10
+Pirttikatu|141|32200:3-3:4-4
+Pirttikatu|266|33560:1-11:4-10
+Pirttikatu|274|20320:1-5:2-14
+Pirttikiventie|207|52200:159-159:,58700:159-159:
+Pirttikiventie|256|58700:171-285:92-284,58720:221-315:140-262
+Pirttikorpi|11|02330:1-11:2-12
+Pirttikorventie|72|38740:115-115:
+Pirttikorventie|222|73900::72-130
+Pirttikoskenkuja|179|90660::8-8
+Pirttikoskentie|5|07500:5-5:,07510:5-159:2-70
+Pirttikoskentie|41|14500:563-2003:18-1808
+Pirttikoskentie|179|90840:55-99:200-232
+Pirttikoskentie|190|69980:49-261:2-158
+Pirttikoskentie|209|86100:71-103:,86160:219-1119:246-1120
+Pirttikoskentie|227|97625:15-2237:14-2356,97630:731-1519:704-1696,97635:1363-2387:1340-2402
+Pirttikoskentie|273|95500:15-37:12-14
+Pirttikoski|41|14500::
+Pirttikoski|227|97625::,97655::
+Pirttikoski|268|95340::
+Pirttikuja|11|02330:3-7:4-8
+Pirttikuja|288|01680:3-3:2-6
+Pirttikuja|39|05460:1-1:2-8
+Pirttikuja|49|99800:3-15:2-12
+Pirttikuja|89|90450:3-5:2-10
+Pirttikuja|122|15840:5-5:4-6
+Pirttikuja|141|32200:1-7:2-2
+Pirttikuja|143|07980:9-21:10-10
+Pirttikuja|140|09120::30-64
+Pirttikuja|166|52700::10-18
+Pirttikuja|167|21160:1-3:
+Pirttikuja|169|85500:5-59:2-66
+Pirttikuja|179|91200:1-3:4-4
+Pirttikuja|200|07170:31-31:14-20
+Pirttikuja|217|21260:1-13:4-8
+Pirttikuja|234|25410:119-121:66-150
+Pirttikuja|254|88600:1-7:2-8
+Pirttikulma|111|17800::
+Pirttikulmantie|111|17800:51-417:78-418,17930:255-493:284-308
+Pirttikulmantie|141|32270:49-55:50-90
+Pirttikulmantie|236|38510:57-155:70-70
+Pirttikulmlantie|111|17800:51-51:
+Pirttikummuntie|59|83940:89-89:,83950:59-89:
+Pirttikyläntie|116|23360:113-113:122-166
+Pirttikyläntie|124|23800:133-389:144-372
+Pirttikyläntie|165|35700:205-387:34-358
+Pirttikyläntie|299|34710:525-583:310-572,34740:9-361:2-196
+Pirttilahdenkatu|170|37120:1-3:2-4
+Pirttilahdenkuja|33|00920::2-2
+Pirttilahdenkuja|64|42440:21-63:
+Pirttilahdenkuja|179|90240:1-7:
+Pirttilahdenraitti|228|56310:105-105:74-74
+Pirttilahdensaari a|71|51200::
+Pirttilahdentie|9|58175:1-15:4-10
+Pirttilahdentie|62|41450:175-221:176-362
+Pirttilahdentie|64|35400::22-54
+Pirttilahdentie|68|87930:23-23:4-32
+Pirttilahdentie|91|42560::10-20,42700::20-20
+Pirttilahdentie|95|82430:1-61:2-42
+Pirttilahdentie|98|43800::34-88
+Pirttilahdentie|111|17500:45-45:,17800:33-65:
+Pirttilahdentie|113|71740:19-185:32-182,71750::50-50
+Pirttilahdentie|133|33880:1-23:4-22
+Pirttilahdentie|144|19950::96-96
+Pirttilahdentie|156|51740:13-13:4-20,51760:13-13:
+Pirttilahdentie|161|40950::
+Pirttilahdentie|165|35820:1-11:6-10
+Pirttilahdentie|179|90240:1-1:4-18
+Pirttilahdentie|191|41900::38-68,41980::30-64
+Pirttilahdentie|195|44800:59-59:112-134,44880:493-493:
+Pirttilahdentie|199|38600::106-106
+Pirttilahdentie|259|77690:17-65:28-28
+Pirttilahdentie|236|38600:143-143:124-146
+Pirttilahdentie|267|71640:25-25:6-150,72210::130-130
+Pirttilahdentie|287|37600::2-24
+Pirttilahdentie|296|44670:35-81:18-18
+Pirttilahdentie|307|44100:113-113:116-116,44200:57-65:48-84,44220:47-65:48-116
+Pirttilahti|98|43800::
+Pirttilahti|86|98100::
+Pirttilahti|207|52200::
+Pirttilahti|246|71800::
+Pirttilahti|267|71640::
+Pirttilahti Nuottaniemi|267|71640::
+Pirttilahtigränden|33|00920::2-2
+Pirttilammentie|113|73300:9-75:2-82
+Pirttilammentie|156|52420:21-21:
+Pirttilammentie|179|90420:21-27:30-30
+Pirttilammentie|207|52200::54-62,52270:23-23:
+Pirttilammentie|227|97240::6-184
+Pirttilammentie|232|43220:29-29:
+Pirttilammentie|282|41290::2-4
+Pirttilammintie|260|19700:25-33:8-42
+Pirttilammintie|282|41290::2-4
+Pirttilampi|126|73230::
+Pirttilampi|202|97890:3-5:4-14,97900:5-5:14-14
+Pirttilampi|221|77700::
+Pirttiluodon saari|13|29100:1-1:
+Pirttiluodonpolku|199|28660:1-13:4-4
+Pirttiluodontie|167|21110:13-133:2-60
+Pirttiluodontie|199|28660:9-141:2-132
+Pirttiluomantie|100|68300::158-158
+Pirttiluomavägen|100|68300::158-158
+Pirttiluoto|95|59800:1-1:
+Pirttiluoto|260|19700:1-1:
+Pirttilä|30|12170:57-71:86-110
+Pirttilä|102|44370::
+Pirttilä|113|70800:71-71:,71520:51-71:30-32
+Pirttilä|249|02570::
+Pirttilä|280|91600::
+Pirttilä|291|72350::
+Pirttilä|307|44190::
+Pirttilähde|53|14200::62-74
+Pirttilähdegatan|274|20320:1-37:2-60
+Pirttilähteenkatu|274|20320:1-37:2-60
+Pirttilähteentie|152|21250:11-33:18-38
+Pirttilänkuja|16|30100:3-15:4-8
+Pirttilänkuja|62|40420:1-7:2-6
+Pirttilänkuja|269|64700:3-7:2-8
+Pirttilänpolku|62|40420::2-2
+Pirttiläntie|4|17200:1-13:14-72
+Pirttiläntie|25|41550::16-40
+Pirttiläntie|59|83880:129-129:290-290
+Pirttiläntie|62|40420:5-9:2-18
+Pirttiläntie|93|43940:15-15:
+Pirttiläntie|117|93900:1-7:4-4
+Pirttiläntie|128|55300:5-5:,55320:1-13:2-6
+Pirttiläntie|218|58900:11-13:6-6
+Pirttiläntie|225|11130:79-145:90-150,11710:5-5:
+Pirttiläntie|229|34450::150-252
+Pirttiläntie|239|58200:3-3:62-196
+Pirttiläntie|258|89600:23-23:4-22
+Pirttiläntie|259|77600:31-115:56-116
+Pirttiläntie|266|33680:11-79:32-32
+Pirttiläntie|307|44190:3-9:
+Pirttimaa|25|41560::
+Pirttimaa|273|95530::
+Pirttimaantie|115|61300::38-454,61360:225-539:38-538
+Pirttimaantie|159|99300:877-877:,99360:45-63:64-64
+Pirttimaantie|169|85500::,85640:5-215:20-228
+Pirttimatalankuja|145|91980:25-25:6-150
+Pirttimäenkatu|36|32700:7-77:6-16
+Pirttimäenkatu|192|76150:5-41:12-42
+Pirttimäenkuja|62|40270:105-109:20-46
+Pirttimäenrinne|113|71520:19-47:
+Pirttimäentie|25|41520::492-492,41560:87-603:12-624,44320::652-652
+Pirttimäentie|34|52610:115-121:,52620:35-85:
+Pirttimäentie|39|05200:67-87:72-72
+Pirttimäentie|53|14200:3-11:2-14
+Pirttimäentie|60|35520:11-63:10-32
+Pirttimäentie|62|40520:1-37:2-30
+Pirttimäentie|71|41500:15-17:72-72
+Pirttimäentie|77|43520:3-83:28-110
+Pirttimäentie|97|74700:573-573:30-30,74840:101-755:130-570
+Pirttimäentie|110|88730:175-175:28-372
+Pirttimäentie|113|73300:29-29:34-34
+Pirttimäentie|152|21250:29-171:46-190
+Pirttimäentie|153|86240:25-157:64-102
+Pirttimäentie|156|51520::6-8
+Pirttimäentie|162|23100:9-111:4-42
+Pirttimäentie|172|75500:1-53:2-48
+Pirttimäentie|173|05200:1-233:8-192
+Pirttimäentie|192|76100:39-405:4-326,76150:3-405:22-360,76850::126-126
+Pirttimäentie|204|07550:19-27:18-24,07560:19-19:
+Pirttimäentie|207|52200:109-495:20-376,52270:303-387:
+Pirttimäentie|213|36760:3-3:
+Pirttimäentie|222|73850:3-259:74-300,73900::220-220
+Pirttimäentie|239|58300:3-1341:2-1500
+Pirttimäentie|253|74380::488-498
+Pirttimäentie|254|88620::14-14
+Pirttimäentie|282|41210:615-755:570-778,41230:69-431:10-500
+Pirttimäentie|292|37380:55-55:34-38
+Pirttimäentie|299|34710:67-251:62-224,34800::62-146
+Pirttimäki|9|58300::
+Pirttimäki|153|86220::,86240::
+Pirttimäki|162|23100::
+Pirttimäki|173|05200::
+Pirttimäki|196|33960:1-1:2-6
+Pirttimäki|207|52200::,52270::
+Pirttimäki|222|73810::,73850::,73990::
+Pirttimäki|267|72210::
+Pirttimäki|294|74200::
+Pirttimäki|299|34710::
+Pirttimäki Kp 5|153|86300::
+Pirttimäki Var|207|52200::
+Pirttimäkitie|156|52300::128-128,52420:145-145:6-128
+Pirttiniemen Kääpänen|113|70870:1-3:2-2
+Pirttiniemen Saunasaari|113|70820:1-1:
+Pirttiniemen Vuorisalo|113|71330::26-1030
+Pirttiniemenkatu|156|50100:1-21:2-10
+Pirttiniemenkuja|227|96900::,97340::42-42
+Pirttiniemenpolku|109|68410:17-31:32-32
+Pirttiniemenpolku|227|96900:9-21:
+Pirttiniemenpolku|272|41660:35-63:20-52
+Pirttiniemenranta|109|68410:13-13:38-50
+Pirttiniemenranta|307|44400:87-87:86-86
+Pirttiniementie|9|58175:3-57:4-60
+Pirttiniementie|20|86680::22-22
+Pirttiniementie|28|19540:73-73:8-76
+Pirttiniementie|35|16730:43-57:56-56
+Pirttiniementie|38|89400:3-7:8-8
+Pirttiniementie|31|18300:3-33:2-34
+Pirttiniementie|58|19650:39-183:
+Pirttiniementie|62|41120:31-155:52-162
+Pirttiniementie|68|87930:29-57:8-60
+Pirttiniementie|70|36200:7-7:16-90,37600:179-181:
+Pirttiniementie|71|51200::320-320,51360::350-350
+Pirttiniementie|95|82430:3-9:6-10
+Pirttiniementie|110|88900:49-49:36-68
+Pirttiniementie|111|17800:61-109:,17930:47-157:
+Pirttiniementie|113|71160:69-185:4-184
+Pirttiniementie|86|98100:213-213:186-216
+Pirttiniementie|134|79100:81-85:94-108
+Pirttiniementie|140|09220::26-56
+Pirttiniementie|156|52780:45-45:30-46
+Pirttiniementie|164|04840:11-75:42-72
+Pirttiniementie|166|52970:85-85:72-96
+Pirttiniementie|179|91260:25-39:28-30
+Pirttiniementie|195|44800::44-44,44950:625-625:34-52,44970::4-4
+Pirttiniementie|199|29680:5-83:18-90
+Pirttiniementie|207|52200:237-237:96-96
+Pirttiniementie|213|36910:15-61:36-50
+Pirttiniementie|215|92100:3-3:
+Pirttiniementie|221|77910:47-189:98-218
+Pirttiniementie|227|96190:189-189:,96900:185-185:142-182
+Pirttiniementie|232|43270:11-231:208-222
+Pirttiniementie|239|58520:67-145:58-208
+Pirttiniementie|242|85450::132-132,85470:59-143:132-138
+Pirttiniementie|260|19700:55-263:100-266
+Pirttiniementie|265|30100:125-125:192-192,31380:93-201:2-194
+Pirttiniementie|275|71200:61-61:32-32
+Pirttiniementie|291|72350:23-87:
+Pirttiniementie|292|37380:53-55:,37470:55-55:
+Pirttiniementie|299|34800:5-135:66-138
+Pirttiniementie|306|63700:191-191:,63910:189-199:166-166
+Pirttiniementie 159 , Väipiö 20|70|36570::
+Pirttiniemi|31|19370::
+Pirttiniemi|71|51260::
+Pirttiniemi|207|52200:7-129:56-96,52270:115-115:56-56
+Pirttiniemi Ailanganlahti|86|98400::
+Pirttiniemi Keskinen|31|19370::
+Pirttiniemistigen|109|68410:17-31:32-32
+Pirttiniemistranden|109|68410:13-13:38-50
+Pirttinokka|100|68300:39-39:,68320:5-39:
+Pirttiojantie|55|31600::238-238,31630:55-199:120-182
+Pirttipellontie|68|88270:15-15:
+Pirttiperä|158|42600::
+Pirttiperäntie|42|95100:53-53:,95110:39-45:68-72
+Pirttiperäntie|77|43500::226-226,43660:27-211:4-226
+Pirttiperäntie|97|74700::140-140,74840:9-9:170-170
+Pirttiperäntie|100|68320:31-51:
+Pirttiperäntie|158|42600:81-1191:72-1232
+Pirttiperäntie|210|86800:113-113:66-68
+Pirttiperäntie|251|63800:29-29:34-36
+Pirttiperävägen|100|68320:31-51:
+Pirttipohja|62|41800:31-205:36-220
+Pirttipohjantie|62|41800::70-70
+Pirttipohjantie|64|35400:49-59:28-66
+Pirttipohjantie|156|52300:71-93:44-72
+Pirttipohjantie 97A Vuohisaari|156|52300::
+Pirttipohjantie 97B Iso Papinsaari|156|52300::
+Pirttipohjantie 97C Kavatsaari|156|52300::
+Pirttipolku|11|02330:1-5:2-6
+Pirttipolku|12|27510:3-3:4-4
+Pirttipolku|33|00630:1-11:2-18
+Pirttipolku|53|14200:1-3:2-4
+Pirttipolku|64|42330:35-45:42-46,42440:45-45:
+Pirttipolku|70|36120::14-26
+Pirttipolku|107|45150:1-11:2-22
+Pirttipolku|113|70900:17-67:24-124
+Pirttipolku|179|90820:1-1:2-2
+Pirttipolku|215|92140:1-9:2-10
+Pirttipolku|306|63910:5-33:
+Pirttipuhdontie|169|85500:7-67:12-64
+Pirttipuro|222|73900::,73990::
+Pirttipurontie|222|73990:77-579:44-672
+Pirttipölläntie|69|85100:93-127:30-126
+Pirttirannankuja|69|85180:1-3:
+Pirttirannanpolku|169|85500:1-9:
+Pirttirannantie|28|19540:35-85:
+Pirttirannantie|288|01760:9-9:6-8
+Pirttirannantie|41|14500::
+Pirttirannantie|69|85180::28-32
+Pirttirannantie|91|42700:11-11:,42910:11-43:30-150
+Pirttirannantie|169|85500:181-371:226-396
+Pirttirannantie|259|77600:31-61:
+Pirttirannantie|291|72350::74-74
+Pirttirannantie 2 Kp|169|85500::
+Pirttiranta|80|61910:5-17:
+Pirttiranta|113|70900::32-60
+Pirttiranta|114|63130:23-29:22-40
+Pirttiranta|169|85500::
+Pirttiranta|250|99550::
+Pirttiranta 5 Kp|169|85500::
+Pirttirantavägen|288|01760:9-9:6-8
+Pirttirinne|11|02740:1-3:2-6
+Pirttirinne|227|97580::8-40
+Pirttisaaren Granskär|201|01180::50-60
+Pirttisaaren Halsholmen|201|01180::10-10
+Pirttisaaren Hamnholmen|201|01180:59-59:6-322
+Pirttisaarentie|100|68300:1-35:
+Pirttisaarentie|166|19460:37-43:60-60
+Pirttisaarentie|169|85500:5-5:20-180
+Pirttisaarentie|201|01180:15-131:16-122
+Pirttisaarentie|215|86400:5-79:120-120
+Pirttisaarentie|260|19700:25-49:2-38
+Pirttisaarentie|307|44280:15-31:16-16
+Pirttisaaret|213|36600::
+Pirttisaari|4|17240::
+Pirttisaari|62|41870:123-175:50-166
+Pirttisaari|70|36200::2-2
+Pirttisaari|73|43300::
+Pirttisaari|95|82430:1-11:4-12,82500::2-2
+Pirttisaari|106|46930::80-80
+Pirttisaari|111|17850:13-13:36-36
+Pirttisaari|88|25930::
+Pirttisaari|144|19950::
+Pirttisaari|161|40950:1-1:
+Pirttisaari|166|19460::
+Pirttisaari|181|17500::60-68
+Pirttisaari|185|59730::
+Pirttisaari|193|72400::,72740::
+Pirttisaari|195|44800:295-295:430-430
+Pirttisaari|201|01180::10-1240
+Pirttisaari|218|58830::,58900::
+Pirttisaari|221|77700::162-202
+Pirttisaari|239|57230:1-1:
+Pirttisaari|260|19700::68-68
+Pirttisaari|307|44280:359-359:234-274,44460::
+Pirttisaari Joutsenmäki|218|58830::
+Pirttisalmentie|58|19650::4-28
+Pirttisalmentie|195|44880:45-377:18-46
+Pirttisalmentie|307|44280:23-51:
+Pirttisalmi|98|44760::
+Pirttisalo|100|68300::
+Pirttisalontie|32|79700:9-9:8-8
+Pirttisalontie|100|68300:131-131:
+Pirttisalontie|134|79700::12-24
+Pirttisarantie|60|35540:79-139:90-90
+Pirttiselkä|49|99930::
+Pirttiselkämä|291|72310::
+Pirttiselänne|32|79700::
+Pirttiseläntie|215|92260:235-235:220-220
+Pirttiseläntie|218|58920:31-621:46-620,58940:583-583:148-148
+Pirttisentie|81|62420:231-231:96-306,62435:59-339:62-314
+Pirttisuonkuja|266|33870:1-1:2-4
+Pirttisuonraitti|266|33870:1-3:2-4
+Pirttisuonrinne|266|33870::2-2
+Pirttisuontie|158|42600::656-656
+Pirttisuontie|222|73900::24-24
+Pirttisuvannontie|227|97340::538-538
+Pirttisuvanto Pl|227|97340::
+Pirttitaipaleentie|102|44370:41-61:100-100
+Pirttitie|11|02330:3-21:2-22
+Pirttitie|288|01680:1-23:2-30
+Pirttitie|64|42100::18-20,42140::6-20
+Pirttitie|107|45700:1-13:2-20
+Pirttitie|116|23360:5-17:
+Pirttitie|86|98100:3-3:,98450:3-49:26-34
+Pirttitie|156|51600:7-19:2-18
+Pirttitie|173|01800:1-3:2-4
+Pirttitie|218|58920:55-55:92-92
+Pirttitie|220|26820:3-9:2-24
+Pirttitie|225|11910:15-85:4-32
+Pirttitie|227|96100::16-16,96200:1-29:2-22
+Pirttitie|276|04310:9-31:
+Pirttitie|304|33480::4-4
+Pirttitönnäs|64|42100::
+Pirttivaara|54|81200::,81360::
+Pirttivaarantie|47|81460:25-25:,82815::6-6
+Pirttivaarantie|54|81200::110-782,81320:457-457:,81360:1-471:118-850,81390:457-457:
+Pirttivaarantie|86|98100:331-331:
+Pirttivaarantie|227|97280::6-20
+Pirttivaarantie|254|88600:25-41:6-6
+Pirttivaarantie|258|89920:19-141:12-138
+Pirttivuoren metsätie|62|41870:69-203:
+Pirttivuorenkuja|274|20900:7-11:2-14
+Pirttivuorentie|25|41560:9-9:
+Pirttivuorentie|144|19950::100-100
+Pirttivuorentie|266|34260:21-43:44-46
+Pirttti|130|41400::
+Pirtttimäentie|25|41560::12-12
+Pirtujärvi|49|99910::
+Pirtutie|96|99120:1-1:6-8
+Pirtutie|172|75500:1-79:6-86
+Pirtviidankuja|289|79480:15-19:26-26
+Pirtviidantie|289|79480:27-29:140-140
+Pirukari|199|29700::20-20
+Pirulankuja|45|39500:3-9:4-12
+Pirulantie|45|39500:9-9:14-14
+Pirulantie|304|39310::8-48
+Pirunkallio|76|03600:7-49:
+Pirunkari|167|21160::
+Pirunkirkko|31|18300:105-105:
+Pirunkirkontie|218|58830:73-73:38-38
+Pirunkorventie|295|03300:79-151:2-136
+Pirunkynnyksen metsätie|115|61720::6-154
+Pirunlinnantie|133|37560:7-151:28-142
+Pirunpaanantie|241|61400:57-57:
+Pirunpellontie|100|67100:19-35:22-22,67300:21-29:30-34
+Pirunpellontie|113|71520:13-31:
+Pirunpelto|219|97700:1-1:
+Pirunportintie|166|52970:91-109:58-114
+Pirunsaari|195|44800:61-75:84-84
+Pirunsaari|213|36910:1-1:
+Pirunsaari|287|37600:39-39:
+Pirunsalmentie|213|36910:29-103:
+Piruntaskuntie|234|25390:81-381:360-420
+Pirunvuoren metsätie|40|39290::54-54
+Pirunvuorentie|44|47610::12-280
+Pirunvuorentie|60|35520:117-125:
+Pirunvuorentie|61|51980::28-98
+Pirunvuorentie|234|25210:117-117:,25230:21-97:124-124
+Pirunvuorentie|261|21900:73-129:130-130,27800:95-95:
+Pirunvuorentie|236|38130:1-11:14-16
+Pisa|227|97140::,97160::
+Pisahöökintie|143|07970:53-259:54-268
+Pisajärventie|227|97140::8-36
+Pisamakaita|289|79480::82-156
+Pisamalahti|256|58700::
+Pisamaniemen Koivusaari|289|79480::12-12
+Pisamaniemen Ristiluodot|289|79480::4-74
+Pisamaniemen Vehkasaari|289|79480::72-154
+Pisamaniemen Vehksaaari|289|78710::72-72
+Pisamaniemen Verkkosaaret|289|79480::10-10
+Pisamaniementie|289|78710:449-449:,79480:9-657:178-650
+Pisan Pisanpuro|113|73320:1-1:
+Pisankatu|41|13500:7-7:
+Pisanmäki|11|02280:1-1:2-8
+Pisanniitty|11|02280::2-4
+Pisantie|11|02280:11-11:2-18
+Pisantie|113|73300:1-27:2-22
+Pisantie|227|97140:671-2029:514-2178,97160:731-731:1340-1340,97170:25-25:28-28
+Pisanvirrantie|113|73770:3-67:12-26
+Pisarakatu|66|20780:1-3:2-4
+Pisarapolku|286|65370::4-4,65380:1-9:2-8
+Pisararinne|288|01760:3-5:4-6
+Pisaratie|87|94500:17-29:
+Pisaratie|86|98720:1-7:6-14
+Pisaratie|227|97140:1-5:2-6
+Pisaratie|234|25430:1-1:2-2
+Pisaratie|304|33480:1-3:2-4
+Pisatie|227|97140::1396-1396
+Pisiläntanhua|209|86170:15-37:22-30
+Pisiläntie|100|68230:21-81:
+Pisinkuja|138|91900:3-3:
+Pisintie|271|69300::238-238
+Piskamojärventie|117|93800:5-9:6-6
+Piskamontie|117|93600:1-17:6-10
+Piskantie|285|91740::100-100,91750:45-81:
+Piskantie 67|285|91750::
+Piskeljärvi|49|99910:1-155:
+Piskgränden|274|20380:1-7:8-10
+Piskola|156|52100::
+Piskola|207|52230::
+Piskolantie|156|50200:1-1:14-20
+Piskonniementie|32|79700:11-15:16-16
+Piskontie|32|79700::14-20
+Piskvägen|174|64200:1-11:2-10
+Pislapintie|154|29900:11-19:4-18
+Pisminiementie|71|51200:409-409:
+Pisminniementie|71|51200:123-481:426-480
+Pisminniemi|71|51200:371-371:
+Pisminniemi Hokka|71|51200::
+Pispala|70|36200::,36340::
+Pispalan valtatie|266|33250:1-73:2-28,33270:73-143:32-136
+Pispalanharju|266|33250:1-47:2-50
+Pispalankatu|16|30100:1-5:4-4
+Pispalanniementie|229|35750::
+Pispalanpolku|70|36200:11-15:,36340:13-13:
+Pispalanportaat|266|33240:19-19:,33250:5-5:6-6
+Pispalantie|64|42100:3-25:2-28
+Pispalantie|141|32210:25-25:30-58,32440::224-262
+Pispalantie|274|20540:5-23:14-22
+Pispalantie|279|31160:13-51:,31650::6-6
+Pispalavägen|274|20540:5-23:14-22
+Pispanaronraitti|266|33270:9-11:10-10
+Pispankatu|266|33240:1-41:2-32,33250:47-53:
+Pispanpaltantie|66|21500:9-21:
+Pispansaarenkatu|16|30100::60-60,30420:7-69:8-72
+Pispansaarentie|292|37420::30-30
+Pispantallinkatu|287|37630:1-9:4-6
+Pispantanhua|236|38210:27-53:28-50
+Pispantie|3|63300:17-31:
+Pispantie|52|61500:5-39:6-6
+Pispantie|99|32830:9-73:4-74
+Pispantie|261|27710:25-149:120-120
+Pispantie|286|66440:3-29:2-28,66500::14-14
+Pispanviidantie|299|63355:69-69:
+Pispasaari|140|08100::
+Pispavägen|286|66440:3-29:10-28,66500::14-14
+Pissilinna|274|20900:1-1:
+Pissiniementie|227|96100:115-115:,96900:115-123:112-112
+Pissinjärvi|10|99420::
+Pistalanharjuntie|239|58320:97-323:44-446
+Pistalantie|239|58200:383-383:,58300:811-1147:750-1232,58320:235-811:40-942
+Pistantie|292|37370::20-34
+Pisteenkaari|295|03100:1-17:4-8
+Pisteentie|202|97980::4-14
+Pistekankaantie|113|71720:3-237:22-144
+Pistelahdentie|239|58450:1-15:2-12
+Pistepääntie|42|91210:15-15:4-16
+Pisteri|49|99910::
+Pisteriniemi|49|99800::1136-1600
+Pisterinniemenkuja|254|88610:1-7:2-2
+Pisterinniementie|254|88610:1-9:4-10
+Pisterintie|236|38200:9-23:46-46
+Pistermänniementie|207|52230::120-130
+Pistiinrannantie|47|82900::4-6
+Pistilänkuja|284|23600:61-61:66-108
+Pistiäisenkuja|288|01490:1-3:2-4
+Pistiäisenpolku|288|01490:1-13:2-14
+Pistiäisentie|288|01490:1-5:2-8
+Pistiäisentie|199|28200:3-13:2-12
+Pisto-Ojansuu Kuoppaniva|281|99950::
+Pisto-ojan suu|281|99950::
+Pistohiekanraitti|207|52200:33-79:24-24
+Pistohiekka|207|52200::
+Pistokas|33|00790:1-1:2-2
+Pistokatu|39|05800:3-3:
+Pistokatu|72|38700:3-3:2-10
+Pistokatu|107|45100:1-1:
+Pistokatu|113|70820:1-5:4-8
+Pistokoskentie|273|95410:3-3:4-26
+Pistokuja|0|37830:3-3:4-4
+Pistokuja|12|27500:1-7:2-6
+Pistokuja|23|49400:1-9:2-12
+Pistokuja|27|29200:1-1:2-4
+Pistokuja|58|19650::4-4
+Pistokuja|106|48910:1-3:2-6
+Pistokuja|122|15560:3-3:
+Pistokuja|130|41400:1-3:
+Pistokuja|140|09120:3-3:
+Pistokuja|179|90630:11-11:8-8
+Pistokuja|203|93100::4-4
+Pistokuja|227|96460:21-21:2-8
+Pistokuja|273|95410:1-5:2-2
+Pistokuja|279|31160:1-3:4-4
+Pistokuja|295|03400:3-3:2-2
+Pistolantie|164|04500:1-7:2-2
+Pistolekorsintie|239|57710:5-129:12-80
+Piston Kokkoniementie|258|89770:5-5:,93540:3-3:
+Piston Kokkoniementie|263|93540:1-1:
+Pistoniementie|47|82900:9-9:2-12
+Pistoniementie|185|59100:57-189:56-176
+Pistonlehdontie|258|89730::2-2,89770:207-211:2-66,89920::
+Pistonniementie|185|59100:95-95:
+Pistontie|258|93540:1-5:6-6,93600:5-5:2-2
+Pistoolikiventie|23|49400:21-21:10-62
+Pistoolintie|209|86100:3-11:4-14
+Pistooliradantie|107|45100:1-1:2-2
+Pistopolku|101|95900:1-1:,95980:1-1:
+Pistopolku|107|45360:3-3:
+Pistopolku|155|49700:1-1:
+Pistopolku|183|88300:1-3:2-4
+Pistos|101|95970:1-5:2-10
+Pistosahankatu|122|15300:3-11:2-10
+Pistote|210|86800::6-6
+Pistotie|12|27400:3-3:4-4
+Pistotie|23|49570:67-97:
+Pistotie|35|15860::4-4
+Pistotie|49|99800:3-7:4-6
+Pistotie|55|31600:5-9:
+Pistotie|58|19650::20-36
+Pistotie|64|42100:1-1:
+Pistotie|77|43500:1-3:2-6
+Pistotie|80|61800:1-7:2-8
+Pistotie|96|99130:1-7:2-8
+Pistotie|113|73500:3-5:2-2
+Pistotie|115|61600:1-3:2-4
+Pistotie|122|15560:1-5:2-12
+Pistotie|133|37560:3-3:2-4
+Pistotie|141|32210:1-5:2-6
+Pistotie|155|49700::4-6
+Pistotie|191|41900:1-1:2-6
+Pistotie|195|44800:1-9:2-2
+Pistotie|199|28800:1-19:2-24
+Pistotie|203|93240:31-53:32-42
+Pistotie|206|89200:1-9:2-6
+Pistotie|209|86100:3-7:2-2
+Pistotie|210|86800::2-6
+Pistotie|201|07320:23-31:
+Pistotie|227|96900:1-5:2-8
+Pistotie|241|61100::112-112
+Pistotie|256|58700:3-5:
+Pistotie|259|77600::2-4
+Pistotie|285|91700:7-7:8-10
+Pistotie|236|32740:1-5:4-4
+Pistotie|265|31300::2-4
+Pistotie|279|31760:1-1:2-4
+Pistotie|303|84100:1-7:4-10
+Pistotie|304|34300:1-3:
+Pistotie|307|44400::6-6
+Pistotie P|96|99130:1-11:2-10
+Pistotie R|96|99130:1-1:
+Pistovaara|185|59720::
+Pisukantie|59|83940:27-77:60-60
+Pitalsaari|228|56140::2-2
+Pitesskatan|160|65760::
+Pitesskatan, Pitesfladan|160|65760::
+Pitigrundsvägen|274|20960:21-67:
+Pitiskarintie|274|20960:21-67:
+Pitisvägen|160|65760:75-189:
+Pitkakujantie|86|98450:69-69:
+Pitkiskallio|290|23200::
+Pitkiskarta|284|23930::42-42
+Pitkolanharjuntie|9|58150:217-289:242-242
+Pitkonlahdentie|266|34260::62-62
+Pitkonniementie|266|34260:31-37:
+Pitkonranta|213|36450:5-21:4-4
+Pitkontie|213|36720:15-53:2-166
+Pitkontie|266|33580::86-86,34260::82-108
+Pitkos|283|66900:1-3:2-2
+Pitkosaari|239|58500::,58520:1-1:
+Pitkoskuja|285|91700:1-11:2-12
+Pitkospolku|35|15870:1-9:2-8
+Pitkospolku|50|10210:1-7:6-6
+Pitkospolku|110|88900:1-23:2-32
+Pitkospolku|234|25500:1-5:2-4
+Pitkostie|11|02970::
+Pitkostie|62|40800:1-9:2-10
+Pitkostie|68|87250:1-19:2-8
+Pitkostie|285|91700::6-6
+Pitkotuntie|212|23960:71-71:24-80
+Pitkuslammentie|61|51890:89-89:80-104
+Pitkä Enonkarin saari|13|29100:1-1:2-2
+Pitkä Huuaskari|284|23500::100-100
+Pitkä Ikävä|88|25930::242-242
+Pitkä Ikävä vägen|88|25930::242-242
+Pitkä Kuja|4|17320:17-17:24-24
+Pitkä Porolammi|4|17150::
+Pitkä Rynkänlampi|219|97700::
+Pitkä Surnujärvi|49|99800:11-119:,99860:1-115:
+Pitkä-Aho|222|73900::
+Pitkä-Kaito|128|54100:59-247:26-414
+Pitkä-Kotka|23|49400::10-50
+Pitkä-Maura|49|99800::290-660
+Pitkä-Pultti|154|29900::8-8
+Pitkä-Ruokonen|35|16730::40-320
+Pitkäaho|93|43940::
+Pitkäaho|222|73900::
+Pitkäahonkuja|306|63920:3-19:
+Pitkäahonmutka|156|51600:57-57:26-98,51620:33-59:22-84
+Pitkäahontie|25|41540::14-32
+Pitkäahontie|68|87200:3-3:2-10
+Pitkäahontie|113|71730::14-28
+Pitkäahontie|126|73200:15-155:128-128
+Pitkäahontie|136|81650:81-81:
+Pitkäahontie|156|51600:15-31:54-398,51620::150-398
+Pitkäahontie|179|90900:5-203:14-152
+Pitkäahontie|192|77460:3-19:10-20,77570::16-16
+Pitkäahontie|207|51890:213-229:240-240
+Pitkäahontie|232|43220:47-213:30-94
+Pitkäahontie|239|58430:47-107:4-108
+Pitkäahontie|259|77600:11-87:
+Pitkäahontie|306|63700::42-42,63920::42-106
+Pitkäahteentie|133|33880:1-11:2-14
+Pitkäahteentie|265|30100:15-31:14-14
+Pitkäalhontie|234|25180::32-60
+Pitkäalhontie|264|23310:13-43:44-48
+Pitkäaro|41|13210:1-19:2-14
+Pitkäarontie|164|04600:1-35:2-38
+Pitkähaankatu|41|13500:1-9:2-4
+Pitkäharjuntie|201|07450:5-51:
+Pitkähiedantie|71|51200:111-143:
+Pitkähiedantie|211|92930:1-3:4-4
+Pitkähiekantie|302|97250::16-26
+Pitkähiekantie|306|63900:85-223:,63920:239-239:
+Pitkähiekka|221|77930::
+Pitkähuhdantie|123|66400::48-48,66460:3-25:4-48
+Pitkähuuhdantie|47|82967:15-19:
+Pitkäjalka|140|09430:9-9:16-16
+Pitkäjoentie|272|41660:13-203:2-248
+Pitkäjärven Itärannantie|156|50130:1-19:
+Pitkäjärven Pitkäsaari|289|79480::28-32
+Pitkäjärven itärannantie|156|50130:19-19:
+Pitkäjärven metsätie|154|29940:61-61:
+Pitkäjärven rantatie|64|17930::124-160
+Pitkäjärvenkatu|156|50100:17-27:,50130:11-25:18-42
+Pitkäjärvenkatu|220|26660:1-49:2-56
+Pitkäjärvenpolku|10|99440:169-169:96-112
+Pitkäjärvenpolku|69|85150:9-79:
+Pitkäjärvenranta|11|02730:1-47:2-46
+Pitkäjärvenranta|62|41940:33-109:
+Pitkäjärvenranta|64|42440:125-145:6-114
+Pitkäjärvenrantatie|64|17930::150-150
+Pitkäjärvensuontie|179|91200::6-6
+Pitkäjärventie|3|63600:29-29:,63640:25-113:84-84
+Pitkäjärventie|4|17150:5-341:62-340
+Pitkäjärventie|11|02720:1-25:,02730:31-97:48-60
+Pitkäjärventie|27|29200:123-123:,29320:121-457:230-386
+Pitkäjärventie|41|14300::30-32
+Pitkäjärventie|45|39450::156-280
+Pitkäjärventie|47|82980:5-5:
+Pitkäjärventie|54|82140:27-271:30-1000,82180::502-1174
+Pitkäjärventie|55|31610:55-163:34-34
+Pitkäjärventie|61|51900::138-138
+Pitkäjärventie|62|41450:9-719:10-216,41660:679-719:678-678
+Pitkäjärventie|64|42100:53-71:44-422
+Pitkäjärventie|67|73600:7-69:62-102
+Pitkäjärventie|69|68100::,85100::422-422,85150:7-455:6-396
+Pitkäjärventie|70|35240:43-43:,36810:41-41:102-102
+Pitkäjärventie|73|43300:251-251:
+Pitkäjärventie|93|43900::368-368
+Pitkäjärventie|96|99120:47-47:
+Pitkäjärventie|97|74680:81-271:40-300
+Pitkäjärventie|99|32800::,32860:137-137:14-62
+Pitkäjärventie|109|68700:3-7:2-6
+Pitkäjärventie|113|71310::70-92
+Pitkäjärventie|88|25700::36-36
+Pitkäjärventie|142|11710:49-145:
+Pitkäjärventie|154|29940:503-577:
+Pitkäjärventie|156|51540:61-75:
+Pitkäjärventie|164|04740:3-251:12-266
+Pitkäjärventie|166|52960:1-281:44-68,52970:453-625:482-676
+Pitkäjärventie|172|75500::20-32
+Pitkäjärventie|177|35100:1-813:32-878,35300:437-1013:916-1016
+Pitkäjärventie|186|39700:271-351:150-194
+Pitkäjärventie|193|72740:107-345:12-242
+Pitkäjärventie|199|38600:33-33:70-248,38670:33-151:70-674
+Pitkäjärventie|207|52200:53-53:
+Pitkäjärventie|220|26740:79-125:120-120
+Pitkäjärventie|223|56800:77-537:80-524
+Pitkäjärventie|224|85900:9-1539:20-720,85930:791-1549:
+Pitkäjärventie|239|58650::4-342
+Pitkäjärventie|253|74490:59-149:318-594
+Pitkäjärventie|260|19320:151-151:2-8,19700::8-8
+Pitkäjärventie|236|38220:9-73:100-100
+Pitkäjärventie|265|31230::52-52,31610:35-49:
+Pitkäjärventie|266|34240:57-99:8-140
+Pitkäjärventie|272|41450:515-515:404-446
+Pitkäjärventie|278|29320:13-429:14-94,29340:21-191:
+Pitkäjärventie|289|78610:21-31:2-14
+Pitkäjärventie|299|34930:481-785:480-548,34950:41-489:240-334
+Pitkäjärvi|27|29200::,29320::
+Pitkäjärvi|45|39410::,39450::
+Pitkäjärvi|138|91800::,91900::
+Pitkäjärvi|156|50100::
+Pitkäjärvi|177|35100::,35300::
+Pitkäjärvi|253|74300::,74380::
+Pitkäjärvi|282|41230::
+Pitkäjärvi Itärannantie|156|50100:7-7:
+Pitkäjärvi Länsiranta|156|50100::
+Pitkäkaari|241|60450:7-7:,60560:3-15:2-16,61560::4-4
+Pitkäkallio|154|29760::10-10,29900::10-10
+Pitkäkallio (saari)|213|36450::
+Pitkäkallionkaari|122|15150:3-19:2-26,15160:3-25:2-26
+Pitkäkallionkatu|128|53850:5-29:2-46
+Pitkäkallionkatu|266|33580:1-21:2-16
+Pitkäkallionkuja|122|15150::2-6,15160:1-7:2-8
+Pitkäkallionkuja|173|01800:1-11:4-8,01830::
+Pitkäkalliontie|94|02400:1-13:2-12
+Pitkäkalliontie|106|48310:1-37:16-46
+Pitkäkalliontie|122|15540:7-59:10-38
+Pitkäkalliontie|173|01800:9-13:14-18
+Pitkäkangas|136|83960::
+Pitkäkangas|222|73900::
+Pitkäkankaantie|1|62900:1-5:6-6
+Pitkäkankaantie|14|62500:11-11:,62570:3-81:6-30
+Pitkäkankaantie|47|82980::20-20
+Pitkäkankaantie|127|62660:25-25:210-452
+Pitkäkankaantie|179|90460::10-10
+Pitkäkankaantie|199|29680::70-80
+Pitkäkankaantie|211|92920::20-20
+Pitkäkankaantie|227|97340:35-69:
+Pitkäkankaantie|239|58320:61-95:16-96
+Pitkäkankaantie|251|63800:31-31:342-362
+Pitkäkankaantie|270|82360::200-296,82600::270-270
+Pitkäkankaantie|304|34300:79-79:216-216
+Pitkäkannantie|285|88340:7-7:6-6
+Pitkäkari|42|91100::
+Pitkäkari|100|68320::12-156
+Pitkäkari|106|48310:5-5:
+Pitkäkari|116|23360:1-1:
+Pitkäkari|154|29760::26-26
+Pitkäkari|167|21130::,21150::,21195::
+Pitkäkari|199|29700:17-17:
+Pitkäkari|209|86100:3-31:4-36
+Pitkäkari|215|92100:3-53:4-56
+Pitkäkari|274|20900:1-1:
+Pitkäkari|284|23450::14-14
+Pitkäkarintie|13|29100:3-21:8-62
+Pitkäkarintie|69|85100:1-3:2-22
+Pitkäkarintie|154|29900:7-75:14-86
+Pitkäkarintie|264|23310::8-8
+Pitkäkarintie|274|20900:55-59:62-64
+Pitkäkarintie|284|23500:39-39:16-38
+Pitkäkarivägen|274|20900:55-59:62-64
+Pitkäkarta|284|23450:65-65:6-180
+Pitkäkatu|26|10900:11-51:,10940:1-3:
+Pitkäkatu|62|40600:1-1:,40700:3-45:2-44,40720:47-67:
+Pitkäkatu|122|15150:1-47:2-34
+Pitkäkatu|128|53420:1-39:4-66
+Pitkäkatu|140|08150:23-49:20-178
+Pitkäkatu|160|66530:3-3:2-4
+Pitkäkatu|172|75700:3-53:2-38
+Pitkäkatu|186|39700:1-19:4-18
+Pitkäkatu|199|28130:3-23:4-22
+Pitkäkatu|216|10600:1-27:4-22
+Pitkäkatu|273|95400:1-7:6-14
+Pitkäkatu|286|65100:1-85:2-76
+Pitkäkatu|307|44100:1-23:2-16,44120:25-25:,44150:27-45:20-46
+Pitkäkiuluntie|116|23360:27-41:
+Pitkäkorpi|148|54500::44-58
+Pitkäkorventie|0|37830:201-201:10-200,37850::166-166
+Pitkäkorventie|161|40950:15-45:48-80
+Pitkäkorventie|170|37130:3-21:8-22
+Pitkäkorventie|206|89200:5-9:12-12
+Pitkäkorventie|232|43130:3-39:38-56
+Pitkäkosken Mylly|97|74700::
+Pitkäkosken Mylly Var|97|74630::
+Pitkäkoskenpolku|219|97700:21-21:
+Pitkäkoskentie|12|27600:55-77:56-70
+Pitkäkoskentie|23|49540:23-53:32-56
+Pitkäkoskentie|43|74140:95-211:2-192
+Pitkäkoskentie|45|39500:79-79:,39530:21-123:70-332
+Pitkäkoskentie|107|46730:111-209:70-212
+Pitkäkoskentie|115|61710:3-3:32-32,61720::14-14
+Pitkäkoskentie|136|81700:19-19:18-18
+Pitkäkoskentie|138|91900:1-15:2-4
+Pitkäkoskentie|141|32770::14-54
+Pitkäkoskentie|172|75500:1-43:4-54
+Pitkäkoskentie|193|72400::104-104
+Pitkäkoskentie|203|93270::122-176
+Pitkäkoskentie|227|97130:61-69:6-6
+Pitkäkoskentie|233|98770:31-35:34-74
+Pitkäkoskentie|234|25370:33-241:14-194
+Pitkäkoskentie|240|98950:15-15:
+Pitkäkoskentie|241|61100:21-109:54-86
+Pitkäkoskentie|268|94500:13-343:114-114
+Pitkäkoskentie|293|69820::124-124
+Pitkäkoski|193|72400::
+Pitkäkoski|233|98770::
+Pitkäkoski|298|49750::
+Pitkäkuja|4|17320::34-34
+Pitkäkuja|19|85820:19-69:
+Pitkäkuja|20|86600:25-25:44-90
+Pitkäkuja|23|49520:13-369:28-368
+Pitkäkuja|41|16900:21-135:6-94
+Pitkäkuja|46|60720:35-35:6-84
+Pitkäkuja|72|38950:35-85:38-100
+Pitkäkuja|75|64350:25-25:4-26
+Pitkäkuja|99|32800:35-107:
+Pitkäkuja|107|47150:9-139:90-256
+Pitkäkuja|115|61300:7-147:56-150
+Pitkäkuja|129|62100:11-15:10-40
+Pitkäkuja|137|21420:1-55:2-90
+Pitkäkuja|143|07900:1-11:4-12
+Pitkäkuja|175|16280:15-71:32-34
+Pitkäkuja|198|29630:1-253:2-320
+Pitkäkuja|227|96900:1-7:2-10
+Pitkäkuja|232|43440:1-13:2-14
+Pitkäkuja|240|98950:3-3:2-2
+Pitkäkuja|244|92350:47-77:26-26
+Pitkäkuja|251|63800::2-2
+Pitkäkuja|296|44500:57-113:,44590:7-209:26-248
+Pitkäkumpu|96|99100::14-14
+Pitkäkurunkuja|133|37570:5-5:6-8
+Pitkäkuruntie|133|37560:3-5:
+Pitkäkydöntie|55|31610:61-61:
+Pitkäkyläntie|175|16200:299-299:,16260:13-389:12-204
+Pitkäkämentie|307|44260:231-231:
+Pitkäkärjentie|4|17150:29-39:24-44
+Pitkälahdenkatu|43|74120:1-5:2-4
+Pitkälahdenkuja|166|52890:9-21:
+Pitkälahdenkuja|199|29700:17-17:20-20
+Pitkälahdenmutka|156|52420:29-37:4-4
+Pitkälahdenpolku|158|42660:83-83:
+Pitkälahdenpolku|228|56140:7-11:142-142
+Pitkälahdenraitti|239|58200:1-35:2-8
+Pitkälahdenranta|23|49540:27-27:,49570:19-27:
+Pitkälahdenranta|179|91300:3-3:48-54
+Pitkälahdenranta|307|44200::8-8,44220::8-30
+Pitkälahdentie|34|52550::28-92
+Pitkälahdentie|43|74520:19-25:10-66
+Pitkälahdentie|45|39410:13-19:18-22
+Pitkälahdentie|54|82850:39-39:,82865:9-39:24-24
+Pitkälahdentie|73|43300:49-59:10-50
+Pitkälahdentie|113|70800:11-13:2-8,70820:33-33:
+Pitkälahdentie|180|83500::4-4,83630::4-4
+Pitkälahdentie|130|41360::120-120
+Pitkälahdentie|156|51200:349-349:,52100:1-953:2-954
+Pitkälahdentie|157|91670:3-171:
+Pitkälahdentie|166|52850:405-483:,52890::96-96
+Pitkälahdentie|177|35300::116-126
+Pitkälahdentie|199|29700:19-81:
+Pitkälahdentie|203|93390:21-21:118-118
+Pitkälahdentie|213|36450:9-151:20-112
+Pitkälahdentie|218|58900:39-39:20-30
+Pitkälahdentie|228|56140:11-15:6-6
+Pitkälahdentie|233|98790::10-10
+Pitkälahdentie|234|25130:155-591:148-590
+Pitkälahdentie|239|58580:89-281:92-250
+Pitkälahdentie|253|74420::32-86
+Pitkälahdentie|266|33680:7-99:,34240:89-363:306-306
+Pitkälahdentie|296|44760:49-49:96-134
+Pitkälahdentie|306|63900:127-143:,63920:149-149:
+Pitkälahdentie|307|44100::140-140,44200:75-105:54-136,44220:27-105:8-136
+Pitkälahdenvaarantie|117|93830:9-11:
+Pitkälahti|113|70800::
+Pitkälahti|180|83500::
+Pitkälahti|148|54530:41-45:
+Pitkälahti|140|10360::
+Pitkälahti|156|52100::
+Pitkälahti|207|52200::,52230::
+Pitkälahti|282|41230:129-129:
+Pitkälahti Mustasaari|156|52100::
+Pitkälahti Pihlajasalo|156|52100::
+Pitkälahti Var|207|52200::
+Pitkälakson metsätie|243|29880::24-24
+Pitkälammentie|23|49540:77-77:42-76
+Pitkälammentie|34|52520:55-55:10-10
+Pitkälammentie|61|51900:111-137:26-82
+Pitkälammentie|91|42560::50-50,42700::50-50
+Pitkälammentie|95|59800:1-11:2-10
+Pitkälammentie|110|88730:117-145:
+Pitkälammentie|126|73200:1-7:
+Pitkälammentie|139|83100::28-28,83400::36-36,83430:9-51:6-52
+Pitkälammentie|219|97665:5-5:
+Pitkälammentie|270|82600:45-401:20-366,82660:149-149:
+Pitkälammentie 47a Karjalansaari|139|83430::
+Pitkälammenvaarantie|117|93830:9-9:
+Pitkälammi|177|35300::36-42
+Pitkälammintie|34|52520::10-10
+Pitkälammintie|47|81420:3-5:8-8
+Pitkälammintie|59|83950:53-53:
+Pitkälammintie|142|12920:45-101:
+Pitkälampi|49|99800::
+Pitkälampi|113|70500::
+Pitkälampi|233|98600::
+Pitkälampi, Lehtisaari|103|81100::
+Pitkälehdontie|97|74700::70-534,74940:31-31:50-50
+Pitkälehdontie|271|69170::710-742,69310:385-385:12-70
+Pitkälinja|199|28540:5-189:54-160,28660:97-97:
+Pitkäluodontie|167|21150:15-341:8-340
+Pitkäluodontie|201|06200:1-9:12-12
+Pitkäluodontie|264|23310::
+Pitkäluodontie|284|23450:61-383:30-362
+Pitkäluoto|103|81100:5-83:
+Pitkäluoto|106|48100:5-315:286-286
+Pitkäluoto|167|21150::
+Pitkäluoto|284|23450::,23930::
+Pitkälä|67|73600::
+Pitkälä|73|43300::
+Pitkälä|76|03600::
+Pitkälä|98|44760::
+Pitkälänkulma|41|16900::
+Pitkälänniemen tila|289|78500::
+Pitkälänniementie|289|78250::,78500:1-31:2-38
+Pitkälänpolku|164|04500:1-7:2-6
+Pitkäläntie|41|16900:63-1041:364-916
+Pitkäläntie|64|42100::612-672,42140:723-723:630-706,42330:23-597:12-554
+Pitkäläntie|76|03600::42-42,03620:1-37:4-40
+Pitkäläntie|84|72600:21-61:
+Pitkäläntie|91|42910:871-969:280-960
+Pitkäläntie|105|31500:1-3:2-8
+Pitkäläntie|130|41160::4-66
+Pitkäläntie|161|40950:1-35:2-22
+Pitkäläntie|166|19430:11-45:28-28
+Pitkäläntie|228|56140:259-267:278-278
+Pitkäläntie|265|31310::10-10
+Pitkäläntie|306|63900:77-77:60-60
+Pitkäläntie 661 Aittosaari|41|16900:1-1:46-46
+Pitkämaanpolku|164|04680:1-5:10-10
+Pitkämaansuontie|179|91240:1-1:
+Pitkämalmintie|201|06200:85-229:
+Pitkämaura, Inarijärvi|49|99800::
+Pitkämäen metsätie|48|55800::50-50
+Pitkämäenkatu|72|38700:5-31:
+Pitkämäenkatu|122|15300::2-4
+Pitkämäenkatu|216|10300:1-25:2-26
+Pitkämäenkatu|274|20250:11-25:4-30,20320::28-28
+Pitkämäenkuja|234|25130:1-9:2-10
+Pitkämäenrinne|140|08500:5-53:86-124
+Pitkämäentie|12|27510:1-49:16-48
+Pitkämäentie|33|00670:25-69:24-60
+Pitkämäentie|288|01630:7-13:4-28
+Pitkämäentie|45|39580:45-45:
+Pitkämäentie|54|82220:17-145:2-152
+Pitkämäentie|81|62240:181-191:6-100
+Pitkämäentie|113|71170:117-117:62-62,73460:117-117:128-128,73470:129-129:,73600:117-205:
+Pitkämäentie|124|23800:23-23:10-44
+Pitkämäentie|126|73100:75-1247:80-1270,73200:1411-1581:1464-1680
+Pitkämäentie|129|62100:3-333:10-256
+Pitkämäentie|130|41340:109-109:,41350:107-107:130-134
+Pitkämäentie|160|65610:7-17:2-10
+Pitkämäentie|186|39620:143-143:
+Pitkämäentie|200|07190:25-25:20-20
+Pitkämäentie|205|31900::4-14
+Pitkämäentie|228|56210:151-183:58-194
+Pitkämäentie|234|24240:1-13:2-2
+Pitkämäentie|238|54800:3-3:
+Pitkämäentie|239|58580::18-176
+Pitkämäentie|241|60550::168-168,60640::174-174,61160::168-168
+Pitkämäentie|261|27800:19-55:,27920:21-41:
+Pitkämäentie|279|31160:3-45:6-36
+Pitkämäentie|307|44260:65-547:598-610
+Pitkämäki|126|73100::
+Pitkämäki|172|75530::
+Pitkämäkigatan|274|20250:11-25:4-30,20320::28-28
+Pitkämälkiäntie|61|51900:65-75:
+Pitkämöntie|115|61360:9-345:8-306
+Pitkän Kuusikontie|219|97715:3-3:2-4
+Pitkänahontie|23|49400:9-23:6-64
+Pitkänalhontie|264|23310::48-48
+Pitkänarontie|119|16610:13-107:
+Pitkänen|287|37600::102-102,37720:1-95:26-102
+Pitkänen Saari|287|37720::
+Pitkänevantie|72|38700::392-392,38770:63-63:14-14
+Pitkänevantie|130|41370::270-270,41390::80-100
+Pitkänevantie|286|65280:1-31:2-18
+Pitkäniemenkaari|143|07910:1-11:4-6
+Pitkäniemenkatu|266|33330:1-23:2-24
+Pitkäniemenkuja|219|97680:3-3:6-6,97700:3-3:
+Pitkäniemenkuja|227|97670::36-36
+Pitkäniemenlahti|53|14200::10-10
+Pitkäniemenpolku|238|54800::16-22
+Pitkäniemenranta|113|71490:75-85:4-80
+Pitkäniementie|1|63530:11-49:30-34,63540:39-47:
+Pitkäniementie|13|29100:95-95:84-100,29180:73-73:54-100
+Pitkäniementie|28|19540:81-95:106-136
+Pitkäniementie|34|52550:55-155:120-120
+Pitkäniementie|41|13270:25-43:28-38
+Pitkäniementie|31|18100:153-209:182-210
+Pitkäniementie|42|91100:7-301:12-300
+Pitkäniementie|44|47520::32-32
+Pitkäniementie|54|82200:21-21:10-30
+Pitkäniementie|58|19650:145-171:
+Pitkäniementie|61|51760::20-198
+Pitkäniementie|63|38800:127-445:26-444
+Pitkäniementie|67|73600:5-135:58-156
+Pitkäniementie|71|51200::124-160,51310:129-161:
+Pitkäniementie|95|82490:5-13:2-10
+Pitkäniementie|110|88900:603-603:100-608
+Pitkäniementie|111|17800:9-43:
+Pitkäniementie|113|71310::180-180,71330:65-143:100-180
+Pitkäniementie|117|93900:1-1:4-12
+Pitkäniementie|126|73100:777-777:,73250:43-55:46-46
+Pitkäniementie|128|54390:27-57:30-88
+Pitkäniementie|130|41390:85-171:128-224
+Pitkäniementie|131|54710::2-2
+Pitkäniementie|134|71470:107-175:26-172
+Pitkäniementie|156|51670::262-262,52100:9-123:136-242,52150:9-243:200-242,52510:243-243:
+Pitkäniementie|158|42600::60-74,43430::628-628
+Pitkäniementie|159|99300:65-65:60-64
+Pitkäniementie|167|21150:55-139:96-134
+Pitkäniementie|170|37100:1-11:2-16
+Pitkäniementie|172|75840:41-81:118-120
+Pitkäniementie|183|88300:19-19:,88350:15-17:20-20
+Pitkäniementie|185|59130:31-47:140-140
+Pitkäniementie|193|72710:25-99:76-94
+Pitkäniementie|207|52200::132-132,52230:23-281:4-398
+Pitkäniementie|213|36720::10-50
+Pitkäniementie|218|58900:7-153:92-92
+Pitkäniementie|219|97700::2-4
+Pitkäniementie|227|97625::20-20,97630::8-8
+Pitkäniementie|228|56140::108-126
+Pitkäniementie|231|82300::52-52,82310::52-132
+Pitkäniementie|233|98900::6-6,98980:3-3:4-12
+Pitkäniementie|234|25460:81-151:80-150
+Pitkäniementie|238|54770:45-165:104-158
+Pitkäniementie|239|57710:1-53:2-48
+Pitkäniementie|260|19700:17-17:16-84
+Pitkäniementie|307|44100:55-63:,44250:55-55:
+Pitkäniementie 171as1|130|41390::
+Pitkäniemi|23|49840:15-45:38-38
+Pitkäniemi|32|79895::
+Pitkäniemi|41|16900::16-76
+Pitkäniemi|42|91100::
+Pitkäniemi|44|19160:5-57:32-54
+Pitkäniemi|58|19650::
+Pitkäniemi|61|51820::
+Pitkäniemi|115|66360:81-81:86-86
+Pitkäniemi|139|80400:1-5:2-6
+Pitkäniemi|148|54500:11-11:42-90
+Pitkäniemi|156|50800:5-11:2-12
+Pitkäniemi|202|97870:5-11:20-20
+Pitkäniemi|207|52230::
+Pitkäniemi|222|73850::
+Pitkäniemijärvi|41|16970::
+Pitkäniitty|6|21380::
+Pitkäniitty|201|07320::
+Pitkäniituntie|41|14300:259-263:
+Pitkäniituntie|290|23200::
+Pitkäniitynkatu|234|24130:27-27:18-24
+Pitkäniitynkatu|266|33710:1-33:2-44
+Pitkäniitynkuja|234|24130:1-5:2-2
+Pitkäniitynlaita|11|02810:1-17:2-24
+Pitkäniityntie|6|21380:21-167:16-210
+Pitkäniityntie|11|02810:1-27:4-30
+Pitkäniityntie|288|01200:5-7:6-6
+Pitkäniityntie|125|07800:83-83:
+Pitkäniityntie|130|41330:1-19:2-24
+Pitkäniityntie|143|07900::18-18,07910:1-69:2-62
+Pitkäniityntie|140|08500:35-35:4-14
+Pitkäniityntie|184|21600:1-15:2-16
+Pitkäniityntie|156|52830:21-35:90-90
+Pitkäniityntie|171|21270:17-141:12-76
+Pitkäniityntie|201|07320:13-175:18-20
+Pitkäniityntie|276|04300:1-1:
+Pitkäniityntie|286|65410:5-151:116-144
+Pitkänjärventie|234|25500:49-51:48-140
+Pitkänkallionkuja|11|02170:1-1:4-4
+Pitkänkallionkuja|107|46900:1-7:4-12
+Pitkänkalliontanhua|11|02170:3-3:4-6
+Pitkänkalliontie|11|02170:1-17:2-16
+Pitkänkalliontie|107|46900:1-13:2-10
+Pitkänkalliontie|178|86300::50-50
+Pitkänkankaantie|19|85800:61-507:12-102
+Pitkänkankaantie|110|88900:63-87:
+Pitkänkarinkatu|215|92100:3-17:
+Pitkänkarinnokka|69|68100:1387-1387:1390-1390
+Pitkänkarintie|167|21100:3-5:,21110:1-5:2-14
+Pitkänkarintie|264|23310:21-41:10-38
+Pitkänkedontie|182|21510:77-189:114-190
+Pitkänkiventie|156|52700::210-210
+Pitkänkoskentie|193|72400:15-117:42-192
+Pitkänkoskenvaara|250|99650::96-984,99655:1881-1881:
+Pitkänkujantie|3|63600:3-267:8-176
+Pitkänkujantie|107|46800:3-199:80-364
+Pitkänkujantie|86|98450:33-85:18-64
+Pitkänkydöntie|55|31610:121-169:62-166
+Pitkänkyläntie|236|38300:53-313:4-222
+Pitkänlahdenkatu|286|65100:1-53:2-36
+Pitkänlahdenkuja|155|54490:119-119:
+Pitkänlahdenniemi|73|43300::
+Pitkänlahdentie|47|82900:3-37:4-40
+Pitkänlahdentie|59|83870:19-137:42-42
+Pitkänlahdentie|73|43300::40-58
+Pitkänlahdentie|130|41340:33-33:,41360:99-99:56-120
+Pitkänlahdentie|273|94430:53-71:2-66
+Pitkänlahdentie_|273|94430:69-69:
+Pitkänlammentie|126|73200::
+Pitkänlamminranta|275|71280:169-169:
+Pitkänmajantie|253|74380::136-136
+Pitkänmetsätie|253|74380::164-164
+Pitkänmoisiontie|63|38800:1-9:2-6
+Pitkänmäenkatu|236|38210:3-11:2-16
+Pitkänmäenkuja|129|62100:5-27:
+Pitkänmäentie|36|32700::4-28
+Pitkänmäentie|46|61340:369-699:508-686,61350:17-215:4-180
+Pitkänmäentie|126|73100::
+Pitkänmäentie|172|75530:1-43:4-50
+Pitkänmäentie|200|07190:17-35:20-70
+Pitkänmäentie|236|38210::14-14
+Pitkänmäentie|275|73600::4-4
+Pitkänmäentie|294|74200:85-85:16-58
+Pitkänmöljäntie|179|90510:7-43:10-36
+Pitkännevantie|115|61600:25-75:
+Pitkänniemenhaara|229|34870::38-52
+Pitkänniemenjärvi|41|16970::
+Pitkänniemenkuja|60|35520::34-34,35530:23-23:28-30
+Pitkänniemenlahti|53|13330:19-19:,14200:13-23:
+Pitkänniemenpolku|208|48100:3-53:12-68,48200:45-45:
+Pitkänniementie|23|49400:1-19:
+Pitkänniementie|57|79600:59-59:74-74
+Pitkänniementie|59|83900:51-123:,83950:51-133:100-148
+Pitkänniementie|64|42440::2-2
+Pitkänniementie|229|34870:87-91:52-108
+Pitkänniementie|216|10360:3-3:10-60
+Pitkänniementie|254|88670:1-3:6-6
+Pitkänniemi|282|41220::64-64,41230::26-26
+Pitkännokantie|69|85100:39-39:26-30
+Pitkännokantie|145|91980::80-94
+Pitkännokantie|199|38600:67-67:
+Pitkännotkontie|11|02750:33-43:18-32,02760:7-27:4-10
+Pitkänokantie|76|03600:25-75:
+Pitkänokantie|199|38600:15-73:34-34
+Pitkänokantie|266|34240:5-15:10-16
+Pitkänokantie|278|29350::30-34
+Pitkänokka|140|03600:29-47:12-44
+Pitkänokka|236|38220:27-27:6-66
+Pitkänotko|11|02760:1-3:2-2
+Pitkänotkontie|113|73460:67-67:,73500:5-271:124-124
+Pitkänpalontie|219|97765:1-1:
+Pitkänpellonlahdentie|111|17930:25-69:
+Pitkänpellontie|286|65410::
+Pitkänperän metsäautotie|202|97850::,97890::
+Pitkänperänkuja|227|96900:31-53:
+Pitkänperännokka|234|25110:11-37:6-34
+Pitkänperänpisto|227|96900::6-84
+Pitkänperänrannantie|285|91780::30-30
+Pitkänperäntie|140|08100:1-169:110-160
+Pitkänperäntie|202|97890:41-41:26-40
+Pitkänperäntie|226|88400:5-5:,88460:5-41:20-20
+Pitkänperäntie|227|96900:25-25:
+Pitkänpohjankuja|106|48930:3-3:4-10
+Pitkänpohjanpolku|106|48930::4-40
+Pitkänpohjantie|64|35400:89-89:66-114
+Pitkänpohjantie|130|41400:133-135:120-132
+Pitkänpohjantie|195|44800:61-211:116-172
+Pitkänpohjantie|221|77770:63-63:
+Pitkänpohjantie|228|56310:67-79:52-52
+Pitkänpohjantie|238|54950:61-95:
+Pitkänpytingintie|62|40800:1-1:
+Pitkänpääntie|246|71820:73-73:4-702
+Pitkänrannankatu|172|75500:1-11:2-16
+Pitkänrannantie|193|72510::104-534
+Pitkänrannantie|253|74380::182-224,74390::200-202
+Pitkänranta|246|71820:29-53:40-50
+Pitkänsaarentie|166|52960:47-89:
+Pitkänsaarentie|269|64700:33-33:6-76
+Pitkänsalontie|14|62500:79-79:768-794,62570:1-833:6-830
+Pitkänsalontie|127|62660:5-27:14-14
+Pitkänsalontie|153|86220::38-38
+Pitkänsillankatu|100|67100:1-47:4-34
+Pitkänsillankuja|107|46960:55-55:
+Pitkänsillankuja|265|30100:1-73:4-78
+Pitkänsillanranta|33|00530:3-17:
+Pitkänsillantie|4|17120::760-760
+Pitkänsillantie|35|15230:321-321:,17110:7-363:8-402,17120:465-817:526-768
+Pitkänsillantie|53|14200::2-50
+Pitkänsillantie|107|46960:79-351:44-428,47200:487-495:532-550
+Pitkänsillantie|213|36720::38-58
+Pitkäntanhuantie|264|23310:13-83:10-72
+Pitkäntauksentie|282|41230:17-17:6-96
+Pitkäntaus|228|56100::58-58,56210:13-13:50-86
+Pitkäntaus|282|41230::
+Pitkäntaustantie|166|19410:209-209:
+Pitkäntie|53|11910:19-19:44-68
+Pitkäntie|127|62600:3-3:4-4
+Pitkäntie|140|03850:23-129:62-82
+Pitkäntie|223|56800:15-27:18-44
+Pitkäntienpää|154|29900::44-80
+Pitkäntörmäntie|216|10300:15-115:10-10
+Pitkäoja|234|24100::
+Pitkäojantie|44|19160:21-215:74-160
+Pitkäojantie|234|25260:7-343:106-344
+Pitkäpaadenkatu|23|49410:3-5:4-12
+Pitkäpaadentie|237|21570:1-7:2-8
+Pitkäpalontie|117|93900:7-7:4-6
+Pitkäpalontie|219|97765:3-25:12-12
+Pitkäpankki|273|95470::
+Pitkäpauhantie|100|68230:79-79:10-80
+Pitkäpauhavägen|100|68230:79-79:10-80
+Pitkäpellonkatu|274|20900:1-17:2-12
+Pitkäpellontie|213|36600:3-9:2-10
+Pitkäpellontie|304|33480::2-12
+Pitkäpelto|54|82110:1-1:2-4
+Pitkäperkontie|137|21450:3-229:10-238
+Pitkäperä|258|89600:5-5:8-8
+Pitkäperä|285|91780::
+Pitkäperä A Muojärvi|117|93700::
+Pitkäperänranta|285|91780:21-29:22-26
+Pitkäperäntie|202|97890::40-40
+Pitkäperäntie|217|21120:49-49:
+Pitkäperäntie|304|33480:1-17:2-30
+Pitkäpohja|218|58900::
+Pitkäpohjantie|54|81200:123-131:158-158
+Pitkäpohjantie|64|35400::114-114
+Pitkäpohjantie|111|17800::82-82,17930::82-82,17950::82-82
+Pitkäpohjantie|122|15320::136-136,15460:75-133:88-138
+Pitkäpohjantie|130|41370::54-54,41400:133-133:
+Pitkäpohjantie|134|78200::278-278,79410::90-90
+Pitkäpohjantie|218|58900::82-110
+Pitkäpohjantie|239|58430::46-46
+Pitkäpohjantie|262|54960:83-83:
+Pitkäpolku|107|45370:5-21:4-26
+Pitkäpolku|137|21420:1-1:2-4
+Pitkäpolku|286|65280:1-9:
+Pitkäportaan eteläinen p-alue|182|21530:1-1:
+Pitkäportaan pohjoinen p-alue|182|21530:1-1:
+Pitkäportaantie|182|21530:77-145:2-190,25240::364-364
+Pitkäpuisto|65|04400::
+Pitkäpuronkuja|113|71520:11-35:26-30
+Pitkäpussintie|41|14300::4-56
+Pitkäpussintie 46 Syrjä|41|14300::
+Pitkäpäkintie|278|28400:1-11:8-12
+Pitkäpäälä|27|29200::
+Pitkäpääntie|113|71310:75-93:90-92
+Pitkäpääntie|143|07900:303-303:,07930:31-399:32-314
+Pitkäpääntie|148|54500:7-11:2-14
+Pitkäpääntie|228|56210:25-85:20-70
+Pitkäpäävägen|143|07900:303-303:,07930:31-399:32-314
+Pitkäraitti|201|06200:11-15:20-20
+Pitkärannantie|31|19230:21-21:12-12
+Pitkärannantie|61|51900:47-67:
+Pitkärannantie|63|38800::16-110
+Pitkärannantie|83|69600:11-11:40-40
+Pitkärannantie|128|54270:15-25:20-20
+Pitkärannantie|130|41325::12-210,41340::124-172,41370::120-168
+Pitkärannantie|167|21140:59-145:130-138
+Pitkärannantie|193|72510::104-104,72530::154-154
+Pitkärannantie|199|28330:3-13:2-16
+Pitkärannantie|227|97220:15-19:4-22
+Pitkärannantie|231|82300::122-122,82310:23-23:24-184
+Pitkärannantie|241|61120:1-143:4-128
+Pitkärannantie|242|85320:9-47:2-90
+Pitkärannantie|260|19230:29-499:4-392,19370::392-392
+Pitkärannantie|278|28400:1-285:62-276
+Pitkärannantie|280|91600::110-160
+Pitkärannantie|282|41230:11-11:66-78
+Pitkärannantie 164|231|82310::
+Pitkäranta|113|71150:35-117:12-96
+Pitkäranta|130|41325::
+Pitkäranta|179|91300::24-120
+Pitkäranta|282|41230::52-52
+Pitkärasi|232|43100:1-19:2-26
+Pitkäriisi|179|90810::16-86
+Pitkäriutta|284|23450:1-1:
+Pitkärämeentie|293|69700::
+Pitkäräveli|199|28900:5-5:
+Pitkäsaarenkatu|274|20380:7-99:6-68
+Pitkäsaarenkuja|143|07900::4-4,07920::2-16
+Pitkäsaarentie|106|48930:3-13:2-8
+Pitkäsaarentie|136|81970:1-9:8-8
+Pitkäsaarentie|143|07920:1-1:4-12
+Pitkäsaarentie|265|30100:45-117:,31300:69-83:
+Pitkäsaari|11|02230::2-24
+Pitkäsaari|31|18100::
+Pitkäsaari|45|39580::
+Pitkäsaari|59|83880::106-190
+Pitkäsaari|64|42330::32-32
+Pitkäsaari|98|43390::
+Pitkäsaari|185|59100::
+Pitkäsaari|193|72400::
+Pitkäsaari|208|49210:239-239:,49220::102-372
+Pitkäsaari|213|36600::
+Pitkäsaari|215|92100::44-44
+Pitkäsaari|218|58900::
+Pitkäsaari|228|56210::
+Pitkäsaari|262|54920:53-53:90-158,54930:121-125:96-152
+Pitkäsaari|275|71260:1-1:
+Pitkäsaari E Kitkajärvi|117|93900::
+Pitkäsaari Kaarniemi|106|48810:295-295:,48910:31-601:54-618
+Pitkäsaari Kuutsalo|106|48100:25-533:12-540
+Pitkäsaari, Harjuranta|218|58900::
+Pitkäsaari, Kaarniemi|106|48910:61-569:72-618
+Pitkäsaivontie|10|99400:45-51:98-146
+Pitkäsalmenkatu|274|20900:3-11:8-22
+Pitkäsalmentie|208|49200:9-9:20-108,49220::96-96
+Pitkäseläntie|61|51860:125-235:86-194
+Pitkäseläntie|192|76100::84-84,77570::48-60
+Pitkäseläntie|280|91630:75-331:
+Pitkäsenkuja|241|61100:1-5:2-6
+Pitkäsenlahdentie|197|83750:5-31:2-28
+Pitkäsenlahti|197|83750::
+Pitkäsenlammentie|139|80400:3-11:10-10
+Pitkäsentie|1|62900:97-97:148-148,62950:7-319:68-322
+Pitkäsentie|288|01200::6-32
+Pitkäsentie|45|39500::18-18,39530:37-37:18-30
+Pitkäsentie|115|61310:3-3:
+Pitkäsentie|86|98450:67-67:
+Pitkäsentie|273|95460:23-23:14-14,95540:19-23:4-4
+Pitkäsiima|288|01490:5-33:4-22
+Pitkäsiima|113|70820:1-27:4-30
+Pitkäsillantie|140|03850:17-17:,03870:1-107:56-56
+Pitkäsillantie|234|25130:5-9:
+Pitkäsjärventie|215|86400:35-35:,92140:277-277:
+Pitkäsmäentie|137|20380:59-65:98-98
+Pitkäsmäentie|162|23120:13-15:4-14
+Pitkäsmäentie|192|77240:101-247:100-510
+Pitkäsuo|23|49400::
+Pitkäsuonkatu|122|15340:23-53:46-58
+Pitkäsuonkuja|288|01200::2-6
+Pitkäsuonpolku|122|15340:3-3:4-4
+Pitkäsuontie|23|49400:9-113:2-36
+Pitkäsuontie|288|01200::2-16
+Pitkäsuontie|156|52150:253-253:
+Pitkäsuontie|179|90900::4-24
+Pitkäsuontie|181|17500::122-122
+Pitkäsuontie|208|49270:33-59:
+Pitkäsuontie|216|10620::6-114
+Pitkäsuontie|276|05430:35-35:36-36
+Pitkäsuontie|304|33480:1-7:2-6
+Pitkäsuovägen|208|49270:33-57:
+Pitkätaipaleentie|41|14300:175-175:18-236
+Pitkätanhuankatu|41|13130:1-3:2-4
+Pitkäthiekat|23|49400:1-47:32-48
+Pitkätie|20|86600::90-104
+Pitkätie|60|35500:1-15:2-106
+Pitkätie|70|36110:1-45:4-36
+Pitkätie|87|94500::14-18
+Pitkätie|96|99340:13-59:2-72
+Pitkätie|107|46810:1-35:4-24
+Pitkätie|122|15540:147-147:572-588,15550:461-461:,15560:53-479:126-588
+Pitkätie|179|90940:15-17:
+Pitkätie|244|92320:1-25:2-26
+Pitkätie|269|64700:1-79:18-62
+Pitkävaara|86|98100::
+Pitkävaara|136|81700:1-17:2-4
+Pitkävaarantie|86|98100::96-170
+Pitkävaarantie|136|81700:9-9:
+Pitkävainiontie|278|28400:1-19:2-24
+Pitkävalkiantie|23|49660:61-85:84-84
+Pitkäveden Aittosaari|111|35270::98-98
+Pitkäveden Lammassaari|111|17930:13-13:
+Pitkävedentie|111|35270:411-411:312-350
+Pitkävedentie|177|17930::250-250,35270:125-125:132-296,35400:125-125:84-190,35480::214-310
+Pitkävilla|241|60510:1-5:2-6
+Pitkävuorentie|64|42220:93-93:
+Pitkävuorentie|130|41330:1-11:8-8
+Pitkömaura Veskoniemi|49|99800::
+Pitokuja|288|01510::2-2
+Pitopohja|96|99130:1-5:2-6
+Pitosaari|64|35600::8-8
+Pitotie|288|01510:1-19:2-20
+Pitotie|142|12700:1-5:
+Pitotie|236|38420:63-63:16-16
+Pitovägen|184|21630:225-245:20-248
+Pitsikatu|286|65230:3-23:6-16
+Pitsikuja|42|91100:3-17:
+Pitsillantie|173|01800:21-143:94-134
+Pitsiloman Varaustupa|96|99100::
+Pitsiloman Varaustuvan Sauna|96|99100::
+Pitsiläntie|34|52510:45-45:72-72
+Pitsinvirkkaajankatu|33|00770:3-5:2-18
+Pitsitie|42|91100:11-21:
+Pitsitie|175|16300:1-11:2-8
+Pitsusjärvi|10|99490::
+Pittiöjärvi|250|99710::
+Pittiöojantie|250|99600::
+Pittiövaarantie|250|99600::474-564
+Pittiövaarantie Piittiövaaran Sivuasema|250|99600::
+Pittääntie|272|41410::30-30,41440:25-309:38-356
+Pittääntite|272|41440:195-195:
+Pitunginjärventie|206|89200:29-29:
+Pituuspiiri|33|00890:3-3:4-4
+Pitvägen|174|64200:9-9:6-32
+Pitäjäahontie|166|19420:39-63:
+Pitäjämäentie|33|00380::20-20
+Pitäjäniityntie|143|07930:7-89:2-44
+Pitäjänkuja|33|00370:1-1:2-2
+Pitäjänkuja|126|73100::
+Pitäjänkuja|143|07970:1-1:
+Pitäjänmäentie|33|00360::32-32,00370:13-35:40-40,00380::12-22
+Pitäjänmäentie|195|44880:59-193:34-348
+Pitäjänmäentie|210|44880:267-267:,86850:63-457:50-1222
+Pitäjänmäki Vr Rak|33|00370::18-18
+Pitäjänniityntie|143|07930:5-5:
+Pitäjänrannantie|218|58900:129-129:92-110,58920::84-86
+Pitäjänrannantie 122a Asikonsaari|218|58920::
+Pitäjänrannantie 122b Niinisaari|218|58900::
+Pitäjänrannantie 164 Asikonsaari|218|58920::
+Pitäjänrannantie 96 Niinisaari|218|58900::
+Pitäjänristi|11|02770:1-7:2-6
+Pitäjänsuontie|307|44280:1-1:2-2
+Pitäjäntie|34|52550:3-9:2-6
+Pitäjäntie|143|07970:1-7:2-6
+Pitäjäntie|194|68600:3-13:2-14
+Pitäjäntie|200|07170:1-5:4-6
+Pitäjäntie|216|10520:1-45:2-34
+Pitäjäntuvanpolku|94|02400:3-3:2-2
+Pitäjäntuvantie|91|42700:3-5:4-4
+Pitäjänvuorentie|214|21380::40-94,21860::20-26
+Pitäjärannantie|218|58920::84-84
+Pitäjävuorentie|214|21860::26-26
+Pitämäkuja|203|93280:1-9:2-10
+Pitämälammentie|57|79600::92-154,79680:33-51:46-46
+Pitämänkatu|258|89600:1-1:
+Pitämäntie|254|88530:89-89:,88600:17-17:
+Pitämävaarantie|110|88900:185-185:110-152
+Pitänperän metsäautotie|202|97890::
+Piuha|152|21250::
+Piuhagatan|274|20320:25-41:12-30
+Piuhakuja|179|90620:3-3:4-8
+Piuhalantie|304|39310:1-5:4-10
+Piuhankatu|274|20320:25-41:12-30
+Piuhanojantie|152|21250::2-10
+Piuhanpolku|274|20320::
+Piuhantalontie|152|21250:27-27:
+Piuhantie|152|21250:141-227:126-214
+Piuhantie|217|21220:25-35:2-56
+Piuharinnantie|152|21220:15-29:4-4
+Piuharintie|304|34180:525-641:572-640,34330:9-273:56-320
+Piuhastigen|274|20320::
+Piuhatie|179|90620:7-15:2-18
+Piukkala Jorma|209|86170::
+Piukkala Juha|209|86170::
+Piukkalansuvannontie|179|91240:23-23:24-24
+Piukkalantie|203|93100:3-5:2-4
+Piukki|100|68230::
+Piukkula|42|91100::
+Piukkulankuja|42|91100:3-3:8-12
+Piukkulantie|42|91100:1-43:
+Piukkulantörmäntie|42|91100:23-31:24-40
+Piukontie|258|89600:1-13:
+Piukunsaari Ekojärvi|236|38220::
+Piukuntie|204|07550:5-5:
+Piuniementie|128|54260:25-233:28-28
+Piurunpolku|5|07510:95-95:40-40
+Piutulanniementie|23|49660:23-25:108-126
+Piutulantie|23|49570:3-387:2-410
+Piutulantie|128|54260:13-249:6-84
+Piutulantie|156|52830::52-140
+Piutulantie|238|54770:9-29:12-12
+Piuvantie|273|95500:15-33:18-18
+Pivantie|5|07230::14-40,07500::
+Pivantie|164|04600::108-108,04660::108-108
+Pivonsaari|275|71200:1-1:
+Pixnegränd|149|66100:1-9:2-8
+Pixnenkuja|149|66100:1-9:2-8
+Pixnentie|149|66100:3-65:2-76
+Pixnevägen|149|66100:3-65:2-76
+Piäntie|113|70870::30-30

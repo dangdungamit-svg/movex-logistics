@@ -1,0 +1,6 @@
+Clayhillsintie|208|49220:5-35:24-24
+Clayhillsvägen|208|49220:5-35:24-24
+Clemetasvikintie|194|68600:31-97:
+Clemetasvikintie|187|68600:99-99:
+Clemetasviksvägen|194|68600:31-97:
+Clemetasviksvägen|187|68600:99-99:

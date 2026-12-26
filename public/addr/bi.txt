@@ -1,0 +1,189 @@
+Biblioteksgatan|286|65100:3-13:2-16
+Biblioteksstigen|140|08500:3-7:2-4
+Biblioteksvägen|174|64200:5-25:2-14
+Bibrinken|288|01490:1-13:2-10
+Bicko|88|25900::,25930::
+Biedjju|281|99980::
+Bifrostgränden|11|02810:1-5:
+Bifrostinkuja|11|02810:1-5:
+Bigränd|8|22270:1-1:2-2
+Bigränden|11|02770:1-3:
+Bigränden|288|01490:3-9:2-6
+Bigränden|234|25630:1-3:2-4
+Biholmsstråket|33|00790::2-2
+Biisamintie|194|68660:1-5:4-4
+Bikakevägen|33|00730:1-15:2-8
+Bikupegränden|33|00750:1-5:2-4
+Bildkonstnärsgatan|33|00430:1-7:2-16
+Bildörsvägen|160|65760:79-105:86-104
+Bilgatan|274|20380:1-15:2-18
+Bilgränden|100|68300:1-1:2-8
+Billböle|88|25830::
+Billgränden|94|02480:1-13:2-8
+Billnäs Fabrik|216|10330::
+Billnäs Såg|216|10330::
+Billnäs allen|216|10330:1-23:10-24
+Billnäs allén|216|10330:3-17:8-8
+Billnäsin Puistotie|216|10330:3-3:
+Billnäsin puistotie|216|10330:1-23:8-24
+Billskog|50|10160::,10210::
+Billskog|249|02580::
+Billskogintie|50|02580:185-223:186-186,10160:283-329:274-282
+Billskogintie|249|02580:5-159:2-140
+Billskogsvägen|249|02580:15-159:2-140
+Billskogvägen|50|02580:185-223:186-186,10160:283-329:274-282
+Billskogvägen|249|02580:5-5:12-130
+Billsteninkatu|216|10300:1-29:2-14
+Billstenintie|216|10330:1-15:2-6
+Billstensgatan|216|10300:1-29:2-14
+Billstensvägen|216|10330:1-15:2-6
+Billvägen|94|02480:11-29:10-24
+Bilmarkgatan|274|20100:1-7:2-8
+Bilmarkinkatu|274|20100:1-7:2-8
+Bilon Ab|24|22240::
+Biltamo Var|281|99990::
+Biltontie|138|91910:1-13:2-38
+Bilvägen|194|68600::2-2
+Bindaksentie|88|25900:43-85:
+Bindasvägen|88|25900:43-85:
+Bindegränden|33|00730:1-1:2-8
+Bindevägen|33|00730:3-23:2-16
+Biokatu|266|33520:11-11:6-14
+Biolinja|274|20750:1-27:2-20
+Biolinjen|274|20750:1-27:2-20
+Biologgatan|33|00790:1-5:4-8
+Biologgränden|11|02150:5-5:2-6
+Biologinen Puhdistuslaitos|215|92100::
+Biologinen asema|10|99490::
+Biologinkatu|33|00790:1-5:4-8
+Biologinkuja|11|02150:5-5:2-6
+Biologintie|179|90570::2-2
+Biontie|85|94200::10-30
+Biotie|54|80260::4-6
+Birdiekuja|183|88300:3-3:4-4
+Birger Brunilan puistokuja|33|00100::4-4
+Birger Brunilas allé|33|00100::4-4
+Birger Carlstedtin kuja|11|02230:1-7:
+Birger Carlstedts gränd|11|02230:1-7:
+Birger Jaarlin katu|41|13100:3-33:2-24
+Birger Kaipiainens gata|33|00560:1-1:
+Birger Kaipiainens gård|33|00560:3-3:
+Birger Kaipiaisen katu|33|00560:1-1:4-4
+Birger Kaipiaisen piha|33|00560:3-3:
+Birger Kapiainens gata|33|00560::4-4
+Birgitanpolku|86|98720:15-15:
+Birgittalaiskatu|33|00150:1-1:2-6
+Birgittalaiskuja|33|00150:1-1:2-2
+Birgittantie|108|64300:1-7:4-6
+Birgittavägen|33|00630:3-59:28-48
+Birgittavägen|108|64300:1-7:4-6
+Birgittingatan|33|00150:1-1:2-6
+Birgittingränden|33|00150:1-1:2-2
+Birilsvägen|208|49220:59-91:2-92
+Birkabovägen|235|22430:23-23:
+Birkagränden|33|00710::2-2
+Birkalandsgränden|274|20740:1-1:4-4
+Birkankuja|33|00710::2-2
+Birkanpolku|288|01200:1-3:
+Birkaporten|11|02780:1-7:2-6
+Birkastigen|288|01200:1-3:
+Birkkejänkä|281|99980:1-1:
+Birkviikintie|199|29700:5-19:
+Birlingintie|286|66500:1-13:2-8
+Birlingsvägen|286|66500:7-13:2-8
+Birsskär|184|21650::,21720::
+Birsskärsvägen|100|68320:43-525:62-546
+Birsskärsvägen|201|06950::22-22
+Bisa|11|02780:5-9:
+Bisabacka|201|07370:27-27:
+Bisabacken|11|02280:1-1:2-8
+Bisahöjdsvägen|143|07970:53-259:54-268
+Bisajärventie|288|01260:21-65:16-50
+Bisambrinken|288|01450:1-11:2-6
+Bisamgränd|100|67800:1-9:2-10
+Bisamgränden|288|01450:3-13:4-10
+Bisamstigen|94|02480:5-9:2-10
+Bisamstigen|216|10620:3-5:4-6
+Bisamvägen|194|68660:1-5:4-4
+Bisaniementie|184|21670:71-91:60-92
+Bisantie|184|21670:25-25:24-24
+Bisanäsvägen|184|21670:71-91:60-92
+Bisarbrinken|94|02400:9-15:6-6
+Bisarinrinne|94|02400:9-15:6-6
+Bisarintie|94|02400:7-9:6-8
+Bisarintie|88|25700:73-171:108-162,25710::146-146
+Bisarvägen|94|02400:7-9:6-8
+Bisarvägen|88|25700:73-171:108-162,25710::146-146
+Bisastigen|33|00680:1-15:2-12
+Bisaträskvägen|288|01260:21-65:16-50
+Bisauddintie|143|07900:35-45:56-56,07955:35-35:
+Bisauddsvägen|143|07900:35-45:56-56,07955:35-35:
+Bisavägen|11|02280:11-11:2-18
+Bisavägen|184|21670:25-25:24-24
+Bisaängen|11|02280::2-4
+Bisaåkersvägen|201|07130:7-33:12-36
+Biskopinraitti|109|68500:1-7:4-12
+Biskops Sandören|109|68500:55-55:2-114
+Biskopsbacksgränden|11|02240:5-5:2-6
+Biskopsbacksvägen|11|02240:5-5:8-8
+Biskopsberget|11|02200:3-9:2-6
+Biskopsbergsvägen|234|25630:15-47:50-50
+Biskopsbergsändan|11|02200::2-4
+Biskopsbron|11|02230:9-21:10-24
+Biskopsbygränden|11|02200::16-16
+Biskopsbyvägen|11|02200::6-6
+Biskopsbölevägen|288|01730:1-3:2-14
+Biskopsgatan|140|08100:15-29:
+Biskopsgatan|184|21600:1-11:4-18
+Biskopsgatan|194|68600:1-23:2-24
+Biskopsgatan|201|06100:3-25:6-38
+Biskopsgatan|274|20500:1-19:2-16
+Biskopsgatan|286|65350:3-3:,65380::20-24
+Biskopsgrundintie|147|68570:11-21:
+Biskopsgrundsvägen|147|68570:11-21:
+Biskopsgränden|208|49270:3-5:6-6
+Biskopsgården|11|02200:1-7:4-4
+Biskopshemmansgränden|11|02240:1-1:2-6
+Biskopshemmansvägen|11|02240:1-7:2-4
+Biskopsholmen|286|65410:11-43:10-42
+Biskopsholmen, Karperöfjärden|160|65610::
+Biskopsholmsvägen|160|66530:7-41:46-46
+Biskopshörnet|11|02200:1-1:
+Biskopsintie|143|07750:65-71:26-72
+Biskopskorset|11|02200::2-4
+Biskopsmössan|216|10650:1-7:2-4
+Biskopsnäsvägen|140|10360:239-343:188-394
+Biskopsnäsvägen|216|10360:11-105:26-92
+Biskopsparken|11|02200:1-3:2-10
+Biskopsporten|11|02200::8-12,02240:7-11:
+Biskopståget|109|68500:1-7:4-12
+Biskopsviksvägen|112|22820:17-39:
+Biskopsvägen|33|00370:3-9:2-8
+Biskopsvägen|100|67100:15-15:,67400:1-21:2-26
+Biskopsvägen|143|07750:65-71:26-72
+Biskopsåkern|11|02200:3-3:2-12
+Biskopsåkern|274|20540:1-11:2-4
+Biskopsö|88|25870::,25900::
+Biskopsö|184|21650::,21660::
+Biskopsö Estholm|184|21650::,21660::
+Biskopsönpolku|184|21650:49-49:16-44
+Biskopsönranta|184|21650:5-19:8-8,21660:19-19:
+Biskopsöntie|184|21650:17-257:48-292,21660:175-183:48-48
+Biskopsöstigen|184|21650:49-49:16-44
+Biskopsöstrand|184|21650:5-19:8-8,21660:19-19:
+Biskopsövägen|184|21650:17-257:48-292,21660:175-183:48-48
+Biskpsö|88|25900::
+Bissholmantie|88|25730:21-51:30-42
+Bissholmsvägen|88|25730:21-51:30-42
+Bistervägen|11|02150:1-11:2-10
+Bistigen|11|02770::2-4
+Bistigen|288|01490:17-17:
+Bistocken|33|00750:1-3:4-4
+Bistorpsvägen|132|22610:151-151:150-150
+Bistorpvägen|132|22610:19-151:4-152
+Bistrotie|117|93830:1-1:2-2
+Bisvärmsvägen|33|00750:1-25:2-26
+Bivackvägen|216|10330:3-19:2-16
+Bivägen|288|01490:1-25:2-26
+Bivägen|201|06100:1-5:4-12
+Bivägen|286|65230:3-3:4-8

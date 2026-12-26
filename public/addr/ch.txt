@@ -1,0 +1,36 @@
+Chaffisgränden|274|20210::2-2
+Chamottefickan|274|20250::2-2
+Chamottegränden|274|20250:3-7:2-2
+Charlibackantie|100|67300:1-31:2-28
+Charlibackavägen|100|67300:1-31:2-28
+Charlotta Lönnqvistin tie|249|02580:3-5:2-2
+Charlotta Lönnqvistintie|249|02580:1-1:
+Charlotta Lönnqvists väg|249|02580:1-5:2-2
+Charlottendalintie|88|25700::24-40,25730:59-71:24-40
+Charlottendalsvägen|88|25700::24-40,25730:59-71:24-40
+Charlottengränd|88|25700::30-30,25730:19-19:28-30
+Charlottenkuja|88|25700::30-30,25730:19-19:28-30
+Chaufförsgränd|216|10600::4-4
+Chaufförsvägen|216|10600:3-5:2-12,10640:1-1:
+Chausseplan|33|00350:1-1:2-2
+Chicagogatan|216|10300:1-3:4-4
+Chicagonkatu|216|10300:1-3:4-4
+Chiewitzgatan|143|07900:1-27:4-30
+Chiewitzinkatu|143|07900:1-27:4-30
+Chikagontie|301|66600::26-26
+Chikagovägen|301|66600::26-26
+Choraeuksenkatu|194|68600:1-13:4-16
+Choraeusgatan|194|68600:1-13:4-16
+Chorellgatan|274|20540::
+Chorellinkatu|274|20540::
+Chribwillsvägen|7|22920:11-11:
+Christenholm|50|10270::
+Christiersonintie|26|10900:1-3:2-8
+Christiersonsvägen|26|10900:1-3:2-8
+Christinegatan|194|68600:5-31:2-34
+Christoffers Väg|194|68630:39-39:
+Christoffers väg|194|68600:31-31:,68630:3-39:2-18
+Chydeniuksenkatu|26|10900:1-9:
+Chydeniuksentie|33|00150:1-3:2-8
+Chydeniusgatan|26|10900:1-9:
+Chydeniusvägen|33|00150:1-3:2-8

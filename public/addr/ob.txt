@@ -1,0 +1,24 @@
+Obbelörsvägen|174|64510:101-121:
+Obbnäs Stora Lövö|94|02480:55-79:20-290
+Obbnäs strandväg|94|02470::14-144
+Obbnäs strandväg A|94|02470:1-11:2-16
+Obbnäs strandväg K|94|02470::16-16
+Obbnäsvägen|94|02470:1071-1071:1160-1160,02480:17-897:20-820
+Oberonintie|26|10940::6-6
+Oberonvägen|26|10940::6-6
+Observatoriegatan|33|00140::2-22
+Observatoriegatan|216|10300:3-15:8-24
+Observatoriegatan|274|20700:1-9:2-8
+Observatoriontie|173|05100::16-128
+Öby|216|10520::,10820::
+Öby Basaböle|216|10820::
+Öby Gustavsberg|216|10820::
+Öby Kvarnkulla|216|10820::
+Öby Långholmen|216|10820::
+Öby Nedergård|216|10820::
+Öby Ryssholmen|216|10820::
+Öby Vikars|216|10820::
+Öbyntie|26|10820::42-142
+Öbyntie|216|10820:201-305:286-316
+Öbyvägen|26|10820::42-142
+Öbyvägen|216|10820:201-305:286-316

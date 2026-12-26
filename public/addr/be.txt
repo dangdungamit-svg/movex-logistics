@@ -1,0 +1,673 @@
+Beatankuja|152|21250:1-7:2-6
+Beckasinstigen|286|65280:1-3:2-4
+Beckasinvägen|33|00200:1-9:2-14
+Beckasinvägen|288|01450:3-5:2-10
+Beckasinvägen|194|68630::4-6
+Beckbruket|100|67200::
+Beckbruksgatan|286|65200:9-29:8-28
+Beckbruksvägen|100|67100::4-4,67200:1-9:2-4
+Beckbruksvägen|194|68620:5-7:6-6
+Beckbrännarbacken|11|02810:1-5:2-6
+Beckbrännarbrinken|11|02810:1-9:2-10
+Beckbrännargången|11|02810:1-1:
+Beckbrännarskogen|11|02810:1-7:2-10
+Beckbrännarstigen|33|00670:1-11:2-14
+Beckerintie|33|00410:1-9:2-10
+Beckerintie|71|51200:1-3:2-2
+Beckersvägen|33|00410:1-9:2-10
+Beckfabriksgatan|33|00700:21-21:4-8
+Beckgrytevägen|100|67200:1-5:2-8
+Beckgränden|274|20900:5-7:2-6
+Beckholmsvägen|274|20900:1-5:4-30
+Beckhovintie|88|25930:13-41:26-30
+Beckhovsvägen|88|25930:13-41:26-30
+Beckstigen|274|20900::4-4
+Becktranevägen|274|20900:45-49:16-68
+Becktunnsvägen|100|67200:1-11:2-8,67300:5-5:
+Beckudden|216|10520:31-53:16-52,25500:31-51:16-16
+Beckvägen|100|67200:5-23:10-22
+Beckögatan|286|65200:1-1:
+Bedhamintie|250|99600:63-63:
+Beetanpolku|35|15880:115-115:
+Befallningmansvägen|33|00740::26-26
+Befallningsmansgränden|33|00740:1-3:2-2
+Befallningsmansgränden|288|01800:1-1:2-4
+Befallningsmansvägen|33|00730::42-42,00740:1-45:2-72
+Befästarvägen|33|00940:1-11:4-6
+Befästningsbron|11|02600:3-3:
+Befästningsvägen|11|02600:3-15:2-10
+Befästningsvägen|249|02580:1-1:2-2
+Begerören|149|66220::
+Begoniapolku|274|20720::4-4
+Begoniastigen|274|20720::4-4
+Begravningsplansvägen|301|66730:11-101:
+Begravningsplatsallén|33|00700::2-2,00710:1-1:
+Begravningsplatsbågen|33|00700:1-5:2-8
+Begravningsplatsområde|79|64260::
+Begravningsplatsvägen|274|20720:1-21:2-30
+Begtsintie|143|07945:11-11:
+Begtsvägen|143|07945:11-11:
+Bejarholmen|50|10270::
+Bella|143|07920::
+Bella Patuna|143|07920::
+Bellabacken|143|07920:3-7:
+Bellanmäki|143|07920:3-7:
+Bellanranta|143|07920:1-13:
+Bellarsvägen|7|22920:47-69:
+Bellastrand|143|07920:1-13:
+Bellbacken|11|02740:1-3:2-4
+Bellbranten|11|02740:1-1:4-4
+Bellinmäki|11|02740:1-3:2-4
+Bellinrinne|11|02740:1-1:4-4
+Bellintie|11|02740:1-1:4-6
+Bellvägen|11|02740:1-1:4-6
+Bembölentie|82|02700:9-25:2-40
+Bembölevägen|82|02700:9-25:2-40
+Bendby|184|21710::
+Bendbyntie|184|21710:55-85:52-86
+Bendbyvägen|184|21710:55-85:52-86
+Bengalenstigen|33|00560:1-1:2-4
+Bengalinpolku|33|00560:1-1:2-4
+Bengsbackvägen|174|64220:3-59:
+Bengsfäbodväg|174|64220:65-65:
+Bengsgrund|174|64530::
+Bengskäret|286|65280::
+Bengsvägen|160|65920:1-19:12-12
+Bengt Schalinin tie|94|02420:39-39:8-58
+Bengt Schalins väg|94|02420:39-39:8-58
+Bengtagränden|33|00810:1-1:
+Bengtintie|149|66100:1-1:4-8
+Bengtsbyn Hässjeholmen|201|06950::12-36
+Bengtsbynpolku|201|06950:11-27:12-12
+Bengtsbyntie|11|02750:5-7:6-6
+Bengtsbyntie|201|06950:45-111:32-104
+Bengtsbystigen|201|06950:11-27:12-12
+Bengtsbyvägen|11|02750:5-7:6-6
+Bengtsbyvägen|201|06950:45-111:32-104
+Bengtsbölevägen|132|22610:17-17:
+Bengtsintie|108|64440:15-159:6-6
+Bengtsintie|143|07945:11-45:
+Bengtskär|88|25950::
+Bengtskär|286|65280::,65320::
+Bengtskäret|286|65280::
+Bengtsmora|216|10360::
+Bengtsmorantie|216|10360:35-105:
+Bengtsmoravägen|216|10360:35-105:
+Bengtsplatsen|33|00740:3-5:2-2,00750::
+Bengtsstigen|33|00740:1-5:6-6
+Bengtstorpintie|50|10210::,10270:13-41:,10360:17-17:
+Bengtstorpsvägen|50|10210::,10270:13-41:,10360:17-17:
+Bengtsvägen|33|00740:1-7:2-20
+Bengtsvägen|288|01420::2-4
+Bengtsvägen|108|64440:15-159:6-6
+Bengtsvägen|143|07945:11-45:
+Bengtsvägen|174|64610:3-165:28-176
+Bengtsvägen|286|65200::16-16,65280:15-43:8-40
+Bengtsår|26|10900:835-835:290-920
+Bengtsår - Prästön|26|10900::24-24
+Bengtsår Bockarna|26|10900::
+Bengtsår Ekholmen|26|10900::
+Bengtsår Gråör|26|10900::
+Bengtsår Keijola|26|10900::
+Bengtsår Prästö|26|10900::
+Bengtsår-Prästön|26|10900::200-200
+Bengtvägen|149|66100:1-1:4-8
+Benholm|184|21670:201-201:,21760:133-239:176-242
+Benjaminsgrund|160|65870::50-50
+Benjamintie|64|42140:105-121:
+Benktankuja|33|00810:1-1:
+Bennäs Box|187|68910::434-434
+Bennäs skola|187|68910::
+Bennässkrufven|187|68910::
+Bennäsvägen|194|68600:1-91:8-90,68620::14-14
+Bennäsvägen|187|68600:101-273:102-300,68910:415-725:464-744
+Bensa-asemankuja|33|00320:1-3:
+Bensinmacksgränden|33|00320:1-3:
+Bensulsintie|11|02780:3-5:2-4
+Bensulsvägen|11|02780:3-5:2-4
+Bentersholmen|301|66710::
+Bentes Söderängen|56|22140:23-31:30-32
+Benvik|174|64260::
+Benviksgrundet Övre Rönnskäret|149|66220::
+Benviksvägen|174|64260:5-75:42-54
+Benörsvägen|174|64510:23-71:2-2,64530:103-103:
+Berby|286|65280::
+Berbyvägen|286|65230:61-61:
+Berdtbyskogsbilväg|235|22430::476-476
+Berg|216|10710::12-40
+Berg Solhäll|50|10160::
+Berga|174|66270::
+Berga Odensö|216|10600::
+Bergabo|216|10710::
+Berganpolku|88|25760:159-159:140-146
+Bergansgränden|11|02600:1-3:
+Bergansparken|11|02600::
+Bergansvägen|11|02600:3-3:6-20
+Bergantie|33|00890:7-35:8-34
+Bergantie|94|02540:9-71:68-68
+Bergantie|88|25760:11-79:38-68
+Bergarholmen|248|01150::
+Bergastigen|88|25760:159-159:140-146
+Bergavägen|33|00890:7-35:8-34
+Bergavägen|94|02540:9-71:68-68
+Bergavägen|88|25760:11-79:38-68
+Bergbackagatan|201|06400:5-23:2-12
+Bergbackagränden|201|06400::4-8
+Bergbackavägen|88|25700:9-9:6-6
+Bergbackavägen|143|07870:5-5:12-12
+Bergbacken|249|02490:11-39:38-38
+Bergbacksgränden|11|02920:1-5:
+Bergbacksgränden|288|01260:3-5:2-10
+Bergbackskröken|11|02920:1-13:6-8
+Bergbacksvägen|11|02920:1-11:2-18
+Bergbacksvägen|160|65470:11-11:,66160:13-13:14-14
+Bergblomsvägen|11|02330:3-9:2-12
+Bergbominkuja|33|00100::2-4
+Bergbomintie|179|90800::2-12
+Bergbomsgränden|33|00100::2-4
+Bergbomsvägen|235|22430::38-38
+Bergbontie|184|21610:15-41:28-42
+Bergborraregatan|274|20810:1-11:4-10
+Bergbovägen|94|02400:1-5:4-4
+Bergbovägen|88|25900:11-17:12-20
+Bergbovägen|184|21610:15-41:28-42
+Bergbrantsvägen|201|06500:13-25:30-30
+Bergbrinken|11|02770:1-39:4-24
+Bergbrinken|132|22160:17-17:28-28
+Bergbrinken|184|21600:5-27:12-20
+Bergbrinken|216|10300:1-5:2-4
+Bergbrinken|249|02580:1-21:10-10
+Bergbrinksgränden|11|02770:1-11:2-12
+Bergbrinksstigen|11|02770:1-5:2-8
+Bergbrunnsbacken|33|00570:1-5:2-8
+Bergby|216|10520::
+Bergby|301|66600::
+Bergby gårdin tie|143|07700:25-55:32-56,07740::164-164
+Bergby gårds väg|143|07700:25-55:32-56,07740::164-164
+Bergbyntie|143|07880:15-17:92-100
+Bergbyntie|216|10520:251-321:216-312
+Bergbyntie|301|66600::64-64
+Bergbyvägen|143|07880:15-17:92-100
+Bergbyvägen|216|10520:251-321:216-312
+Bergbyvägen|301|66600:5-259:2-210
+Bergbäcksgränden|143|07700:21-23:18-18
+Bergbäcksgången|11|02920::2-2
+Bergbäcksvägen|11|02920:1-21:
+Bergbåda|149|66100::
+Bergbådan|149|66220::
+Bergdalantie|249|02550:65-65:26-26,02580:37-37:36-36
+Bergdalavägen|249|02550:65-65:26-26,02580:37-37:36-36
+Bergdalsgränd|216|10300:3-15:2-20
+Bergdalsgränden|11|02920:3-3:
+Bergdalsvägen|11|02920:3-13:
+Bergdalsvägen|288|01200:1-5:2-2
+Bergdalsvägen|56|22150:11-11:
+Bergebonpolku|184|21660:1-1:
+Bergebostigen|184|21660:1-1:
+Bergendahlstigen|100|67300:1-15:2-8
+Bergengatan|274|20320:1-1:2-6
+Bergenheiminpolku|274|20380:3-3:2-10
+Bergenheimintie|26|10900::12-12,10960:1-7:2-12
+Bergenheimsstigen|274|20380:3-3:2-10
+Bergenheimvägen|26|10900::12-12,10960:1-7:2-12
+Bergeninkatu|274|20320:1-1:2-6
+Bergforsintie|283|66930:73-73:
+Bergforsvägen|283|66930:73-73:
+Bergfortsstigen|33|00430:1-3:4-4
+Bergfortsvägen|33|00430:1-15:2-22
+Berggatan|26|10900:1-21:4-18
+Berggatan|33|00100:1-19:2-22
+Berggatan|79|64260:17-73:8-68
+Berggatan|140|08100:5-5:2-2
+Berggatan|150|22100:1-11:2-14
+Berggatan|201|06100:1-17:2-20
+Berggatan|216|10300:3-5:2-6
+Berggatan|274|20700:1-7:4-10
+Berggatan|286|65100:5-11:2-22
+Berggatan Sj Byggn|79|64260:5-15:
+Berggrynnan|286|65410::
+Berggränd|26|10820::8-10
+Berggränd|132|22610:15-45:
+Berggränd|143|07910::4-4
+Berggränd|194|68600:1-5:2-12
+Berggränd|274|20700:1-1:2-2
+Berggränd|283|66900:5-13:
+Berggränd|301|66600:1-5:
+Berggränden|11|02330:3-7:4-6
+Berggränden|288|01390:1-7:4-8
+Berggränden|94|02400:1-3:2-10
+Berggränden|147|68580:1-5:2-4
+Berggränden|249|02580:11-33:16-16
+Berggräsgränden|288|01300:1-3:2-4
+Berggrässtigen|288|01300:5-7:
+Berggräsvägen|288|01300::2-20
+Berggård|216|10440::
+Berggårdintie|216|10440::10-30
+Berggårdsstigen|146|22630::10-24
+Berggårdsvägen|15|22330:21-21:16-16
+Berggårdsvägen|216|10440::10-30
+Berghagen|11|02770::6-8
+Berghagsvägen|24|22240:51-77:8-8
+Berghagsändan|11|02770:1-3:2-10
+Berghamn|184|21600::,21650::,21660::,21670::,21680::,21760::
+Berghamn Bockskär|184|21660::
+Berghamn Moderholm|184|21760::
+Berghamnsvägen|24|22100:233-233:,22240:3-745:12-770
+Berghemsvägen|132|22610:45-45:40-40
+Berghinkuja|138|91900:1-1:2-10
+Berghmansvägen|24|22240:67-67:
+Bergholm|7|22920::
+Bergholm|184|21630::,21660::,21680::,23390::
+Bergholma|88|25730::
+Bergholma|237|21590::
+Bergholman Saari|237|21590::
+Bergholmen|33|00980::
+Bergholmen|88|25860::,25900::
+Bergholmen|143|07780::128-128,07900:29-29:
+Bergholmen|201|07450::44-44
+Bergholmen|216|10570::,10600::
+Bergholmen Lofsdal|184|21600::
+Bergholminkuja|160|65610:1-3:2-4
+Bergholmintie|88|25860:21-33:,25870:29-29:,25900:25-25:
+Bergholmintie|184|21660:61-107:66-108,21670:27-107:12-130,21680:115-115:
+Bergholmintie|160|65610:1-9:12-12
+Bergholmsgränden|160|65610:1-3:2-4
+Bergholmsvägen|7|22840:13-13:
+Bergholmsvägen|88|25860:21-33:,25870:29-29:,25900:25-25:
+Bergholmsvägen|184|21660:61-107:66-108,21670:27-107:12-130,21680:115-115:
+Bergholmsvägen|160|65610:1-9:12-12
+Berghällinpolku|88|25710:1-1:2-4
+Berghälls sportplan|33|00510::
+Berghällsstigen|88|25710:1-1:2-4
+Berghällsvägen|288|01680:1-21:2-32
+Berghöjdsvägen|140|08350::14-14
+Bergintie|109|68500:5-5:2-4
+Bergis Svanören|149|66220::
+Bergkanten|288|01650::4-6
+Bergkantsgatan|274|20380:1-1:
+Bergkarsvägen|235|22430:21-21:6-24
+Bergklevsvägen|50|10210:11-11:6-16
+Bergklintsgården|248|01150:5-5:4-4
+Bergkläppen|235|22320::
+Bergkobban|143|07780:3-3:
+Bergkobban|149|66100::
+Bergkulla|26|10820::
+Bergkulla|50|10160::
+Bergkulla|216|10300::,10710::
+Bergkulla|249|02580::
+Bergkullagränd|187|68920:3-3:
+Bergkullagränden|201|06750:1-1:4-4
+Bergkullankuja|187|68920:3-3:
+Bergkullankuja|201|06750:1-1:4-4
+Bergkullanpolku|187|68920:1-1:
+Bergkullantie|50|10210:43-43:20-20
+Bergkullantie|94|02480:5-61:10-84
+Bergkullantie|108|64300:19-45:8-46
+Bergkullantie|194|68620:31-35:10-40
+Bergkullantie|187|68920::14-14
+Bergkullantie|248|01120:3-59:4-58,01150:1-1:
+Bergkullastigen|33|00390:1-1:2-8
+Bergkullastigen|187|68920:1-1:
+Bergkullatie|143|07750:5-35:2-28
+Bergkullavägen|33|00390:1-9:2-20
+Bergkullavägen|50|10210:43-43:20-44
+Bergkullavägen|94|02480:5-61:10-84
+Bergkullavägen|108|64300:19-45:8-46
+Bergkullavägen|132|22100:11-11:2-10
+Bergkullavägen|143|07750:5-35:2-28
+Bergkullavägen|194|68620:31-35:10-40
+Bergkullavägen|187|68920::14-14
+Bergkullavägen|248|01120:3-59:4-58,01150:1-1:
+Bergkällavägen|11|02210:5-5:10-10
+Berglidintie|109|68500::100-100
+Berglidsvägen|15|22310:5-29:6-72,22330::6-6
+Berglidsvägen|109|68500::100-100
+Berglundsgränden|288|01200:1-3:2-4
+Berglundsvägen|288|01200:3-3:10-20
+Bergmalm|94|02480::
+Bergmaninpolku|301|66800:1-1:
+Bergmanintie|88|25870:13-13:,25900:13-19:
+Bergmannintie|199|38670:21-21:22-22
+Bergmansgatan|33|00140:1-33:2-18,00150:35-35:20-20
+Bergmansskvären|33|00140::2-8
+Bergmansstigen|301|66800:1-1:16-20
+Bergmansväg|18|22340:5-13:16-16
+Bergmansvägen|88|25870:13-13:,25900:13-19:
+Bergmästargatan|140|08200:1-3:2-4
+Bergnäsintie|160|66590:35-47:
+Bergnäsvägen|160|66590:35-47:
+Bergogränden|288|01230:3-9:2-18
+Bergomintie|248|04130:5-15:4-54
+Bergomvägen|248|04130:5-15:4-54
+Bergpassvägen|288|01740:3-5:2-8
+Bergpörtsvägen|11|02330:5-11:2-6
+Bergravningsplats|26|10820::
+Bergrothintie|94|02550::10-10
+Bergrothsvägen|94|02550::10-10
+Bergsalantie|201|07110:5-25:26-32
+Bergsalavägen|201|07110:5-25:26-32
+Bergsbackavägen|143|07870:5-21:
+Bergsbrinken|248|01190:9-43:28-44
+Bergsfoten|11|02330:1-3:4-8
+Bergsfoten|33|00410:3-5:2-50
+Bergsfotsstigen|33|00410:3-3:4-4
+Bergsgränd|125|07800:1-3:4-4
+Bergshöjden|150|22100:1-23:2-26
+Bergshöjdsvägen|140|08350:1-9:2-12
+Bergshörnet|11|02920:1-11:
+Bergsjövägen|235|22430:1-9:
+Bergskanten|11|02610:1-5:4-4
+Bergskantsgatan|274|20380:1-11:2-12
+Bergskilen|143|07740::4-30,07750::24-24
+Bergskämmö|50|10210::2-76
+Bergskär|18|22340::
+Bergskär|24|22240::,22340::
+Bergskär|50|10270::12-196
+Bergskär|88|25900::,25950::
+Bergskär Rönnskären|149|66220::
+Bergskäret|88|25950::
+Bergskäret|147|68560::64-78
+Bergskäret|160|65800::12-12
+Bergsleden|301|66600:1-17:
+Bergsmansvägen|11|02150:1-5:2-2
+Bergspassagen|11|02330::4-6
+Bergsrådsvägen|33|00570::4-8
+Bergssidan|11|02160:1-11:2-16
+Bergssidan|33|00770:1-7:4-8
+Bergsstigen|132|22160::6-6
+Bergsta gårds väg|201|06500:25-27:2-8
+Bergstad gård|94|02480::
+Bergstadin Alören|94|02480::
+Bergstadin Kättan|94|02480::50-50
+Bergstadin Mössö|94|02480:1-1:
+Bergstadin Tallholmen|94|02480:143-143:70-174
+Bergstadintie|94|02480:7-131:46-144
+Bergstads Alören|94|02480::
+Bergstads Kättan|94|02480::50-50
+Bergstads Mössö|94|02480:1-1:
+Bergstads Tallholmen|94|02480:143-143:70-174
+Bergstadsvägen|94|02480:7-131:46-144
+Bergstan kartanon tie|201|06500:25-27:2-8
+Bergstantie|88|25700:71-147:30-146
+Bergstantie|201|06100:145-145:,06500:53-365:56-368
+Bergstavägen|88|25700:71-147:30-146
+Bergstavägen|201|06100:145-145:,06500:53-365:56-368
+Bergstigen|50|10210:5-27:4-20
+Bergstigen|132|22160:1-17:6-10
+Bergstigen|143|07955:9-9:4-4
+Bergstigen|249|03150:27-75:52-52
+Bergstigen|283|66900:5-5:4-6
+Bergstigen|301|66600:3-3:
+Bergstomtegränden|11|02200::4-6
+Bergstomtevägen|11|02200:1-3:2-22
+Bergstrandintie|143|07750:11-31:
+Bergstrandsvägen|143|07750:11-31:
+Bergstrandsvägen|146|22630::20-22
+Bergstrandsvägen|274|20900:3-27:8-24
+Bergströmintie|88|25900:1-3:2-4
+Bergströmsvägen|88|25900:1-3:2-4
+Bergsveka|235|22430:23-23:
+Bergsviksvägen|33|00870:1-5:2-2
+Bergsvägen|109|68500:5-5:2-4
+Bergsvägen|150|22100:3-5:2-6
+Bergsvägen|174|64610:25-25:30-30
+Bergsvägen|283|66970:13-37:42-44
+Bergsvängen|216|10300:9-19:6-24
+Bergsätervägen|216|10300:17-21:4-26
+Bergtrappsgatan|33|00250::8-8,00270:1-7:2-14
+Bergtrappsgränden|33|00270::2-2
+Bergtrollsbrinken|94|02400:1-5:2-6
+Bergtrollsgränden|94|02400:1-3:2-6
+Bergtrollsvägen|33|00820:1-7:2-4
+Bergtrollsvägen|94|02400:5-21:2-14
+Bergtrollsvägen|201|06650:1-29:2-28
+Bergträsk|88|25930::
+Bergträskbacken|249|02570:15-31:56-56
+Bergträskinpolku|94|02400:31-31:24-24
+Bergträskstigen|94|02400:31-31:24-24
+Bergträskvägen|140|08680:9-57:52-52
+Bergträskvägen|249|02570:77-77:,08680:95-95:
+Bergtået|108|64100:35-35:,64460::28-28
+Bergudden|235|22430::18-18
+Bergudden Basaböle|216|10820::
+Berguddenintie|234|25500:9-33:
+Berguddsvägen|88|25700:21-21:2-22
+Berguddsvägen|216|10600:1-43:
+Berguddsvägen|234|25500:9-33:
+Berguvsgränden|248|01150:1-13:2-12
+Berguvsvägen|288|01450:5-9:2-12
+Bergvallantie|50|10270:17-17:24-24
+Bergvallantie|184|21600:27-31:6-36
+Bergvallavägen|50|10270:17-17:24-24
+Bergvallavägen|184|21600:27-31:6-36
+Bergviikintie|301|66730:49-49:
+Bergvikinpolku|184|21600:7-13:2-18
+Bergvikintie|94|02400:69-69:82-86
+Bergvikintie|108|64140:17-17:10-10
+Bergvikintie|184|21600:5-43:24-42
+Bergvikintie|201|07370:91-115:60-106
+Bergvikintie|234|25110:9-97:
+Bergviksgränd|216|10650:7-7:4-8
+Bergviksstigen|184|21600:7-13:2-18
+Bergviksvägen|33|00870:7-7:
+Bergviksvägen|94|02400::82-84
+Bergviksvägen|100|67300:1-9:2-4
+Bergviksvägen|108|64140::10-10
+Bergviksvägen|88|25700:19-61:42-60
+Bergviksvägen|184|21600:5-43:24-42
+Bergviksvägen|201|07370:91-115:60-106
+Bergviksvägen|216|10650:1-51:2-44
+Bergviksvägen|301|66730:37-49:
+Bergvikvägen|94|02400:69-69:82-86
+Bergvikvägen|108|64140:17-17:10-10
+Bergvägen|11|02330:5-15:8-16
+Bergvägen|15|22410:1-11:4-18
+Bergvägen|17|22710:81-81:6-72
+Bergvägen|288|01390:1-23:2-16
+Bergvägen|94|02880:3-9:2-8
+Bergvägen|100|67100::18-18,67300:1-21:2-20
+Bergvägen|108|64300::2-4
+Bergvägen|88|25900:111-171:94-180
+Bergvägen|143|07955:3-5:2-4
+Bergvägen|147|68580:3-19:4-12
+Bergvägen|184|21600:1-21:2-20
+Bergvägen|149|66100:17-71:8-80
+Bergvägen|160|66520:1-11:2-10
+Bergvägen|187|68600:1-5:6-6
+Bergvägen|201|06750:3-9:2-10
+Bergvägen|248|04240:39-63:46-58
+Bergvägen|249|02580:37-37:2-50
+Bergändavägen|216|10300:5-5:4-10
+Bergängsvägen|15|22310:25-55:40-40
+Bergåsa Vårholmen|216|10710::
+Bergåsantie|248|01150:7-91:
+Bergåsavägen|248|01150:7-91:
+Bergåsgränden|11|02330:3-7:2-18
+Bergåsparken|11|02330:1-23:2-32
+Bergåsvägen|11|02330:7-51:6-44
+Bergåsvägen|33|00930:1-11:2-8
+Bergö|88|25830::,25900::
+Bergö|132|22610::
+Bergö|216|10570::
+Bergö|235|22550::
+Bergö|300|22550::,22630::
+Bergö Fiskehamnsväg|149|66220:125-475:38-478
+Bergö Fiskehamnsvägen|149|66220::478-478
+Bergö Flakaholm|11|02380::4-46
+Bergö Järsö|132|22160::
+Bergö Nyvägen|149|66220:23-43:6-38
+Bergö Vänoxa|88|25910::
+Bergö Vättlax|216|10570::
+Bergö-Holmvägen|149|66220:155-227:66-220
+Bergöbrinken|11|02380:3-3:4-6
+Bergögaddarna|149|66220::
+Bergögaddarna Långstensvattnet|149|66220::
+Bergögaddarna Revom|149|66220::
+Bergögatan|286|65350:1-9:2-10
+Bergön|88|25830::,25900::,25910::
+Bergön|187|68530:33-177:
+Bergön|216|10520::,10570::
+Bergön Flakaholm|11|02380::4-46
+Bergön Vänoxa|88|25910::
+Bergön Ånholmssundet|88|25910::
+Bergön, Västanfjärd|88|25830::
+Bergönkatu|286|65350:1-9:2-10
+Bergönrinne|11|02380:3-3:4-6
+Bergöntie|11|02380:23-23:12-40
+Bergöntie|149|66210:277-277:,66220:1-329:26-332
+Bergöntie|187|68910::76-76
+Bergöraudden|235|22430::6-22
+Bergöravägen|235|22430:11-11:18-18
+Bergören|132|22610:21-21:20-20
+Bergören|160|65920::,66540::
+Bergörsgrynnorna|160|65920::32-32
+Bergövägen|11|02380:23-23:12-40
+Bergövägen|15|00000::66-66,22220:21-997:4-970,22310:841-929:
+Bergövägen|149|66210:277-277:,66220:1-329:26-332
+Bergövägen|187|68910::76-76
+Berits gränd|274|20880:1-3:2-4
+Berkullantie|50|10210::44-44
+Berliininkatu|33|00560:5-9:4-6
+Berliininkuja|33|00560:1-5:2-6
+Berlingatan|33|00560:5-9:4-6
+Berlingränden|33|00560:1-5:2-6
+Bermudagatan|33|00220:1-5:2-2
+Bermudagränden|33|00220:1-3:2-4
+Bermudankatu|33|00220:1-5:2-2
+Bermudankolmio|33|00220:1-1:2-4
+Bermudankuja|33|00220:1-3:2-4
+Bermudatriangeln|33|00220:1-1:2-4
+Bernasvägen|174|64200:1-83:28-68
+Bernerinkuja|23|49420:1-5:
+Bernerintie|23|49400::22-22,49420:1-19:4-20
+Bernhardinkatu|33|00130:1-7:4-6
+Bernhardintie|109|68500:1-7:6-10
+Bernhardsgatan|33|00130:1-7:4-6
+Bernhardsvägen|109|68500:1-7:6-10
+Bertaksenkuja|288|01730:1-3:
+Bertaksentie|288|01730:1-1:8-8
+Bertanpolku|88|25820:5-11:10-10
+Bertanpolku|295|03250:19-41:
+Bertantie|274|20810:1-3:2-4
+Bertantie|304|39340:155-155:34-138
+Bertasgränden|288|01730:1-3:
+Bertastigen|88|25820:5-11:10-10
+Bertasvägen|33|00210::2-10
+Bertasvägen|288|01730:1-1:8-8
+Bertavägen|274|20810:1-3:2-4
+Bertby|235|22430::
+Bertby Hamnsundsv|235|22430:589-589:
+Bertby Skogsbilväg|235|22430:29-29:80-80
+Bertby Vik|235|22430::
+Bertby-Lålaxvägen|301|66600:51-935:10-938,66660:741-953:350-926
+Bertbyvik|235|22430::
+Bertbyvik Skatan|235|22430::146-146
+Bertdby By|235|22430::
+Bertel Gardbergin tie|216|10420:17-55:12-30
+Bertel Gardbergs väg|216|10420:17-55:12-30
+Bertel Jungin aukio|11|02600:1-7:4-4
+Bertel Jungin tie|33|00570:1-9:2-12
+Bertel Jungs Plats|11|02600::4-4
+Bertel Jungs plats|11|02600:1-7:
+Bertel Jungs väg|33|00570:1-9:2-12
+Bertelgatan|274|20720:1-3:,20740::2-10
+Bertelsholmen|184|21760:51-61:32-34
+Bertgränden|33|00740:1-11:
+Bertha Pauligin katu|33|00980:9-9:,00990:1-7:2-6
+Bertha Pauligs gata|33|00980:9-9:,00990:1-7:2-6
+Bertholmintie|160|66540:1-9:2-6
+Bertholmsvägen|160|66540:1-9:2-6
+Bertilinkierros|283|66970:17-27:10-28
+Bertilsbacken|301|66800:1-13:2-2
+Bertilsinmäki|301|66800:1-13:2-2
+Bertilsrundan|283|66970:17-27:10-28
+Bertilsvägen|201|06400:9-17:20-20
+Bertlininkuja|301|66600:1-1:4-6,66640:99-99:
+Bertlinsgränd|301|66600:1-1:4-6,66640:99-99:
+Bertlot|147|68570:9-289:,68600:95-299:
+Bertlot|194|68570::,68600:41-321:
+Bertlot|187|68530:145-203:
+Bertlotsgrundet|187|68530:7-7:
+Bertrakan|33|00740::2-14
+Bertåkerstået|33|00740:1-9:2-10
+Bertåkersvägen|33|00740:1-5:2-10
+Beryllipolku|265|31230::12-64,31250::46-46,31300::28-58
+Berättarvägen|33|00730:1-17:4-20
+Berättelsegränden|288|01390:1-7:2-12
+Besame|140|03850::
+Beslagfabriksgatan|33|00700:1-3:2-12
+Beslagplatsen|33|00700:1-3:2-4
+Besmansstigen|33|00440:1-1:2-2
+Besmansvägen|11|02230:3-7:2-4
+Besmansvägen|33|00440:1-1:
+Bessman|109|68500:19-49:66-92
+Best-Hall Oy|215|92160::
+Besökarstigen|33|00750:1-1:
+Betaniagatan|274|20810:1-25:2-18
+Betaniankatu|274|20810:1-25:2-18
+Betaniantie|201|07110:1-1:2-4
+Betaniavägen|201|07110:1-1:2-4
+Betel|255|22720::
+Betesbackagränden|140|09220::8-58
+Betesbacken|11|02330:1-19:2-32
+Betesbranten|11|02330:1-11:2-12
+Betesgränd|88|25700:3-3:6-6
+Betesgränd|150|22100::4-4
+Betesgränden|11|02330:3-11:2-10
+Betesgränden|33|00700:1-5:2-4
+Betesmarken|11|02330:7-7:2-8
+Betesmarksstigen|11|02300:1-1:
+Betesnäsintie|184|21660:31-107:16-78
+Betesnäsvägen|184|21660:31-107:16-78
+Betesstigen|33|00700:3-5:4-4
+Betesstigen|288|01360:5-5:
+Betesvägen|50|10210:3-3:8-8
+Betesvägen|100|67700:1-21:2-14
+Betesvägen|194|68600:17-17:,68630:1-15:
+Betesvägen|201|07110:5-15:2-20
+Betgränden|94|02400:1-15:2-16
+Betingsgränden|33|00680:3-7:2-6
+Betingsvägen|33|00680:1-21:2-22
+Betingvägen|100|67900:1-39:2-42
+Betlehem-polku|81|62420:45-45:42-50
+Betleheminkatu|274|20400:1-13:2-16
+Betleheminkuja|164|04740::22-22
+Betleheminkuja|274|20400:1-1:
+Betlehemintie|80|61850:1-15:2-8
+Betlehemintie|199|28900:1-5:2-10
+Betlehemsgatan|274|20400:1-13:2-16
+Betlehemsgränden|274|20400:1-1:
+Betongblandargränden|11|02150:3-7:2-2
+Betonggatan|140|08150::4-4
+Betonggränd|184|21600:1-9:2-6
+Betongvägen|33|00390:3-5:
+Betonikatu|74|69150:1-1:
+Betonikatu|140|08150:21-21:4-4
+Betonikuja|184|21600:1-9:2-6
+Betonimiehenkatu|66|20780:1-19:2-24
+Betonimiehenkatu|179|90530:1-19:
+Betonimiehenkuja|11|02150:3-7:2-2
+Betonimyllärinkatu|215|92100:1-1:2-6
+Betonimyllärintie|70|36100:15-15:
+Betonimyllärintie|199|28800:1-33:2-20
+Betonitehtaantie|62|40320:1-3:
+Betonitie|33|00390:3-5:
+Betonitie|39|05840:7-23:
+Betonitie|62|40340:9-13:2-14
+Betonitie|68|87500:1-1:2-2
+Betonitie|99|32830::4-28
+Betonitie|118|43700:1-1:
+Betonitie|227|96300:1-7:,96320:1-9:4-4,96500::
+Betonitie|304|33470:3-7:8-10
+Betonitie Pl|118|43701::14-14
+Betorantie|284|23500:1-37:2-46
+Betselgränden|288|01200:1-1:2-6
+Betselstigen|274|20880:1-13:4-14
+Betselvägen|33|00750:1-17:4-18
+Betslegränden|288|01200::2-2
+Betstigen|94|02400:5-5:4-10
+Bettaskär Vänö|88|25900::
+Bettgränden|33|00700:1-1:2-4
+Bettgränden|288|01650:5-9:2-10
+Bettvägen|288|01650:1-31:2-24
+Beväringsvägen|11|02660:1-19:2-16

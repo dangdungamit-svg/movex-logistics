@@ -1,0 +1,92 @@
+Edebontie|187|68940:17-33:8-30
+Edebovägen|187|68940:17-33:8-30
+Edegatan|216|10300:1-7:2-6
+Edelfeltbulevarden|201|06100:1-23:2-6
+Edelfeltin Bulevardi|201|06100:1-23:2-6
+Edelfeltinkatu|106|48200:5-13:2-6
+Edelfeltinkuja|11|02610:1-5:2-6
+Edelfeltinpolku|201|06400:3-7:2-10
+Edelfeltintie|33|00150:1-19:2-14
+Edelfeltsgränden|11|02610:1-5:2-6
+Edelfeltsstigen|201|06400:3-7:2-10
+Edelfeltsvägen|33|00150:1-19:2-14
+Edelsintie|94|02550:11-15:
+Edelsintie|249|02550::8-18
+Edelsvägen|94|02550:11-15:
+Edelsvägen|249|02550::8-18
+Edendalsvägen|235|22320:33-137:
+Edenkatu|216|10300:1-7:2-6
+Edentilan saari|13|27170:1-1:
+Edesbacken|11|02200:1-11:
+Edesbyntie|143|07750:3-5:12-12
+Edesbyvägen|143|07750:3-5:12-12
+Edeshemsvägen|216|10360:23-23:10-36
+Edesholmen|94|02480:175-175:
+Edesjärventie|3|63300:25-885:10-572,63360:763-885:
+Edesniementie|64|42100:29-29:404-404
+Edesniemi|64|42100:15-399:16-504
+Edesnäsintie|216|10600:63-63:24-72
+Edesnäsvägen|216|10600:63-63:24-72
+Edesporten|11|02300:1-5:2-2
+Edessalmentie|64|42100:199-199:100-650
+Edessalmentie 170 Edessalo|64|42100::
+Edessalo|64|17800::1244-1244,17850::880-1106,42100:265-265:296-1564
+Edesstigen|288|01610:3-3:2-2
+Edesvägen|288|01610:1-7:2-10
+Edet|184|21600::22-56
+Edgränden|11|02770:1-1:2-10
+Edgången|33|00690::2-6
+Ediksentie|94|02460:3-5:2-2
+Edisvägen|94|02460:3-5:2-2
+Edisöntie|94|02480:43-95:10-94
+Edisövägen|94|02480:43-95:10-94
+Editsgränden|11|02360:1-3:2-6
+Editskog|94|02480::
+Edjanmäki|94|02400:5-5:
+Edjas backe|94|02400:5-5:
+Edlasgränden|160|65710:1-1:2-6
+Edsbackvägen|174|64220:11-217:2-230
+Edsbådan|104|66280::,66290::
+Edsevö|187|68870::
+Edskalla|17|22710:45-45:
+Edstigen|11|02770:9-15:
+Edsvikintie|104|66200:53-159:36-152
+Edsvikintie|109|68700:7-21:16-22
+Edsvikintie|147|68570::56-80
+Edsvikpottintie|104|66290:127-127:
+Edsvikpottvägen|104|66290:127-127:
+Edsviksjöntie|104|66290:65-67:68-86
+Edsviksjövägen|104|66290:65-67:68-86
+Edsviksvägen|147|68570::56-80
+Edsvikvägen|104|66200:53-159:36-152
+Edsvikvägen|109|68700:7-21:16-22
+Edsvägen|174|64220:1-241:8-18
+Eduskunnankatu|80|61800:3-5:2-6
+Eduskuntakatu|33|00100:1-1:2-4
+Edusluhdantie|285|88340:51-169:162-162
+Edusluhdantie 126|285|88340::
+Edusluhdantie 162|285|88340::
+Edusluhdantie 169|285|88340::
+Edusmiehentie|54|80230:1-33:2-16
+Edussaari|231|82310:1-1:
+Edussaari A|193|72400::
+Edussaari B|193|72400::
+Edussaari C|193|72400::
+Edussaari D|193|72400::
+Edustantie|284|23930:7-73:
+Edustavankatu|187|68910:1-5:6-6
+Edustuvankatu|187|68910:1-5:4-4
+Edvardinlaakso|50|10250:9-33:2-40
+Edvardintie|201|07110:43-59:24-58
+Edvardsdalsvägen|50|10250:9-33:2-40
+Edvardsvägen|201|07110:43-59:24-58
+Edvartintie|55|31600:3-3:
+Edvin Wide vägen|88|25700:5-5:6-8
+Edvin Widen tie|88|25700:5-7:6-8
+Edvin Widesvägen|88|25700:7-7:6-8
+Edvininkuja|149|66100::8-8
+Edvinsgränd|149|66100::8-8
+Edväinen|284|23930::
+Edväistentie|284|23930:7-21:20-20
+Edöntie|143|07750:25-305:20-294
+Edövägen|143|07750:25-305:20-294

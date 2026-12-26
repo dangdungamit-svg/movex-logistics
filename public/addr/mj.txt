@@ -1,0 +1,89 @@
+Mjobergintie|100|68550:17-35:
+Mjobergsvägen|100|68550:17-35:
+Mjosund|100|68550::
+Mjosundintie|100|68550:15-189:92-200
+Mjosundsberget|100|68550::
+Mjosundsvägen|100|68550:15-189:92-200
+Mjovikintie|100|68550:13-15:
+Mjoviksvägen|100|68550:13-15:
+Mjoösundintie|184|21680:5-199:14-218
+Mjoösundsvägen|184|21680:5-199:14-218
+Mjälagränden|140|08500:1-3:4-4
+Mjälan|274|20740:1-1:2-2
+Mjälgränden|140|08500:1-1:
+Mjärdgränden|274|20900:1-5:2-10
+Mjärdvägen|11|02230:1-3:2-10
+Mjärdvägen|201|07110:23-23:
+Mjödgränd|201|06400:3-7:2-6
+Mjödgränden|33|00750:1-5:2-8
+Mjödgränden|288|01420::2-2
+Mjödporten|11|02780:1-11:2-8
+Mjölbollstad|216|10300::
+Mjölbollstad Näsbacka|216|10300::
+Mjölbolsta|216|10300::
+Mjölbolsta Knuts|216|10300::
+Mjölbolsta Sjukhus|216|10350::
+Mjölbolstad|216|10350::
+Mjölgränden|33|00920:3-3:4-4
+Mjölkaregränd|143|07900:5-5:,07920:1-9:2-8
+Mjölkbacka|216|10710::
+Mjölkbackavägen|17|22710:51-53:30-50
+Mjölkdahlsvägen|56|22120::58-58
+Mjölkdalsvägen|56|22120:21-95:24-100
+Mjölkdalsvägen|150|22100::34-34
+Mjölkerskegatan|274|20400:1-17:2-20
+Mjölkfatsgatan|11|02630:11-11:
+Mjölkgatan|274|20400:1-9:2-2
+Mjölkhamnsvägen|194|68620:45-55:2-54
+Mjölknäsintie|143|07780:47-55:44-44
+Mjölknäsintie|184|21710:1-89:
+Mjölknäsvägen|143|07780:47-55:44-44
+Mjölknäsvägen|184|21710:1-89:
+Mjölknäsvägen|286|65410:7-23:12-22
+Mjölkstigen|216|10470:7-7:4-4
+Mjölksundintie|216|10710:27-27:2-16
+Mjölksundsvägen|216|10710:27-27:2-16
+Mjölkuddsvägen|112|22820::2-4
+Mjölkviken|248|06880::
+Mjölkvikintie|248|06880:33-51:14-52
+Mjölkviksvägen|248|06880:33-51:14-52
+Mjölkvägen|100|67900:1-37:2-36
+Mjölkvägen|194|68620:11-43:10-30
+Mjöllårsgatan|274|20380::12-12,20540:1-5:2-12
+Mjölnarbackavägen|11|02810:1-1:
+Mjölnarbacken|216|10660:1-23:2-18
+Mjölnarby|216|10360::
+Mjölnarby Äppelvillorna|216|10360::
+Mjölnarbyntie|216|10360::10-10
+Mjölnarbyvägen|216|10360::10-10
+Mjölnaregatan|286|65100:1-21:8-26
+Mjölnaregränden|274|20810:1-3:4-6
+Mjölnarens väg|201|06400:1-13:2-12
+Mjölnargatan|140|08100:1-33:2-28
+Mjölnargatan|274|20810:1-7:2-10
+Mjölnargränd|150|22100:3-9:4-14
+Mjölnars|184|21660::
+Mjölnars strandväg|184|21660:9-15:14-22
+Mjölnarsin rantatie|184|21660:9-15:14-22
+Mjölnartået|33|00920:1-1:2-6
+Mjölnarvägen|11|02820:1-33:2-20
+Mjölnarvägen|33|00920:3-39:4-48
+Mjölnarvägen|143|07970:1-1:
+Mjölnarvägen|216|10600::2-2,10660:3-7:2-10
+Mjöltullen|11|02940:5-9:
+Mjölvackantie|194|68620:11-51:42-54
+Mjölvackavägen|194|68620:11-51:42-54
+Mjölvägen|194|68600:1-1:4-4
+Mjölvägen|187|68910:1-13:2-20
+Mjölö|33|00860::
+Mjölö Byggn|33|00860:5-55:6-8
+Mjölögränden|33|00840::4-4
+Mjölövägen|33|00840:3-3:2-18
+Mjönarvägen|143|07970:3-3:
+Mjöskäret|160|65920::
+Mjösund|88|25700::
+Mjösundintie|88|25700:41-521:162-864,25730:265-1101:760-1060
+Mjösundsvägen|88|25700:41-521:162-864,25730:265-1101:760-1060
+Mjösundsvägen|160|65760:3-3:40-40
+Mjöträsketin metsätie|109|68500::568-568
+Mjöträskets skogsväg|109|68500::568-568

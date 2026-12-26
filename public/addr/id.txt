@@ -1,0 +1,97 @@
+Ida Aalbergin tie|33|00400:1-9:2-8
+Ida Aalbergintie|53|12380::6-8
+Ida Aalbergs väg|33|00400:1-9:2-8
+Ida Ekmanin tie|33|00400:1-13:2-8
+Ida Ekmans väg|33|00400:1-13:2-8
+Idankuja|12|27500:1-1:4-4
+Idankuja|36|32700:1-3:2-2
+Idankuja|53|12380:1-3:
+Idankuja|62|40100:3-3:2-6
+Idankuja|234|24260:3-9:4-10
+Idankurvi|53|12380:1-9:2-8
+Idantie|128|54100:1-3:2-4
+Idas Stuga Rangsbyvägen|235|22430::174-174
+Idasvägen|160|65710:1-7:2-8
+Idavägen|140|08680:3-3:
+Idbergintie|109|68500:49-49:2-30
+Idbergsvägen|109|68500:49-49:2-30
+Idbäckintie|108|64300:5-19:2-16
+Idbäckvägen|108|64300:5-19:2-16
+Ideakuja|179|90410::4-4
+Idealinja|179|90410:1-21:
+Ideaparkinkatu|133|37570:11-27:2-4
+Idegransvägen|143|07750:3-7:6-16
+Idestaminkatu|170|37120:29-29:
+Idgrund|108|64480::
+Idgrundintie|88|25700:27-27:,25830:49-93:
+Idgrundsvägen|15|22220::12-20
+Idgrundsvägen|88|25700:27-27:,25830:49-93:
+Idgränd|187|68870:3-5:2-8
+Idgränden|11|02170:3-3:4-4
+Idgränden|33|00560:1-1:4-4
+Idholm Sandö|300|22550::
+Idlax|143|07750::
+Idmaninkatu|194|68600:3-31:4-28
+Idmanintie|179|91300::12-18
+Idmansgatan|194|68600:3-31:4-28
+Idnäs Dånö|18|22340::
+Idrotsstigen|187|68810::10-10
+Idrottsbågen|201|06100::2-10
+Idrottsgatan|26|10900::2-2,10960:3-7:2-10
+Idrottsgatan|33|00250:5-15:2-56
+Idrottsgatan|100|67100:5-9:2-16,67200:17-19:10-36
+Idrottsgatan|140|08150:1-11:2-6
+Idrottsgatan|150|22100:1-13:2-14
+Idrottsgatan|201|06100::6-8
+Idrottsgatan|216|10300:1-5:
+Idrottsgatan|283|66900:1-11:2-2
+Idrottsgatan|286|65200:1-13:2-10
+Idrottsgränd|50|10210::4-4
+Idrottsgränd|216|10300::8-8
+Idrottsgränd|283|66900:3-5:6-6
+Idrottsgränden|140|09810::6-6
+Idrottsgränden|160|65450:3-3:2-6
+Idrottsgränden|274|20360:1-5:2-6
+Idrottshall|79|64260::
+Idrottsmansvägen|140|08500:1-33:8-38
+Idrottsparken|150|22100::
+Idrottsparken|274|20810::
+Idrottsparksvägen|11|02200:1-3:2-2
+Idrottspaviljongen|216|10600::
+Idrottsplanen|150|22100::
+Idrottsplansvägen|11|02970:3-3:2-12
+Idrottsstigen|187|68810::6-6
+Idrottsstigen|286|66500::4-6
+Idrottstigen|187|68810::12-12
+Idrottsvägen|288|01370:1-29:4-22
+Idrottsvägen|50|10210:1-7:4-8
+Idrottsvägen|104|66200:3-3:10-10
+Idrottsvägen|109|68500:3-9:2-10
+Idrottsvägen|88|25870:1-5:2-12
+Idrottsvägen|143|07900:25-25:20-20
+Idrottsvägen|149|66100::2-2
+Idrottsvägen|248|04130:7-17:2-4
+Idrottvägen|149|66100::2-2
+Idskärsvägen|132|22160:3-3:4-4
+Idula|116|23360::
+Idvikenintie|26|10900:11-11:
+Idviksvägen|7|22920::16-30
+Idviksvägen|26|10900:11-11:
+Idviksvägen|33|00560:1-5:2-20
+Idviksvägen|201|06200:3-37:
+Idvägen|11|02170:1-11:2-14
+Idvägen|288|01490:3-23:4-16
+Idvägen|150|22100:3-7:6-12
+Idvägen|194|68600:9-9:
+Idänkulmantie|37|31640:5-65:
+Idänpuolentie|46|60800:153-507:176-508
+Idänpuolentie|261|27740:27-405:44-432
+Idänpää|199|28900:27-27:
+Idänpääntie|41|13210:1-5:6-12
+Idänpääntie|65|04430:1-7:4-8
+Idänpääntie|304|33430:1-9:2-10
+Idäntie|37|31640:5-5:
+Idäntie|301|66800:1-9:2-14
+Idäntie|304|33480:3-25:24-24
+Idören|160|65970:31-145:64-74
+Idören Grevö|216|10600::

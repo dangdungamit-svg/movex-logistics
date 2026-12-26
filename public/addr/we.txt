@@ -1,0 +1,81 @@
+Weberinpisteentie|213|36910:19-23:8-8
+Wechterinkuja|274|20100:1-1:
+Wechtersgränd|274|20100:1-1:
+Weckjärvi Skogstorp|201|06150::20-20
+Weckmanintie|179|90810:1-1:
+Wecksellintie|33|00150::2-8
+Wecksellsvägen|33|00150::2-8
+Weemannintie|42|95100:5-11:2-2
+Weener-tie|13|27100:1-3:2-4
+Wefvarsvägen|100|67600:5-11:2-16
+Wegeliuksenkatu|45|39500:1-105:90-122,39530::118-118
+Wegeliuksenkuja|54|80100:1-1:
+Wegeliuksenkuja|241|60100:3-13:6-18
+Wegeliuksentie|91|42700:1-5:4-6
+Wegeliuksentie|109|68500:1-7:4-8
+Wegeliuksentie|250|99600::2-10
+Wegeliusvägen|109|68500:1-7:4-8
+Wehmaan kartano Pieksämäentie|61|51900::234-234
+Weichselgatan|140|08200:1-11:4-16
+Weimarinkatu|41|13500::2-10
+Wekaransaarentie|256|58700:21-131:8-32
+Weledi|97|74700::
+Wellamontie|273|95560:11-75:
+Wellansbrinken|140|08700:35-35:64-64
+Wellingintie|163|07565:101-101:8-84,07690::8-8
+Wellingsvägen|163|07565:101-101:84-84
+Wembergintie|199|28580:59-97:4-94
+Wendelinintie|23|49490::12-16
+Wennströms gränd|150|22100:1-7:2-6
+Wennstömmintie|135|69420::26-26
+Wenäjänkartano|37|31650:11-11:
+Wenäjänkartanontie|37|31650::50-50
+Werlanderintie|140|09220:15-257:22-224
+Werlandersvägen|140|09220:63-63:60-170
+Werner Söderströmin katu|201|06100:3-3:4-24,06150:23-23:
+Werner Söderströms gata|201|06100:3-3:4-24,06150:23-23:
+Werner Wirénin tie|33|00570:1-3:2-6
+Werner Wiréns väg|33|00570:1-3:2-6
+Wervinginkuja|179|90130:3-9:2-2
+Wesmannintie|116|23360:25-35:20-20
+Wessmanninkatu|307|44100::2-6
+West-Side|174|64200::
+Westanbergintie|88|25730::62-64
+Westanbergsvägen|88|25730::62-64
+Westasintie|301|66640::20-48
+Westasvägen|301|66640::20-48
+Westendallén|11|02160:1-13:2-14
+Westendgatan|11|02160:1-7:
+Westendgränden|11|02160:3-29:
+Westendin Puistotie|11|02160:1-13:
+Westendin puistotie|11|02160:11-11:2-14
+Westendinkatu|11|02160:1-7:
+Westendinkuja|11|02160:3-29:
+Westendinpolku|11|02160:3-3:2-2
+Westendintie|11|02160:1-113:2-66
+Westendstigen|11|02160:3-3:2-2
+Westendvägen|11|02160:1-113:2-66
+Westerby|249|02570::
+Westergårdintie|243|29810:13-161:96-96
+Westergårdsvägen|150|22100:3-35:2-20
+Westerholminkatu|274|20320:3-3:6-6
+Westerholmintie|184|21660:87-87:,21670:87-87:64-86
+Westerholmsgatan|274|20320:3-3:6-6
+Westerholmsvägen|184|21660:87-87:,21670:87-87:64-86
+Westerillo|88|25830::
+Westerkulla gård|288|01280::
+Westerkullan kartano|288|01280::
+Westerkullantie|94|02510:57-159:60-202
+Westerkullavägen|94|02510:57-159:60-202
+Westerlundintie|108|64300:3-23:6-6
+Westerlundintie|199|29700:59-59:38-38
+Westerlundvägen|108|64300:3-23:6-6
+Westerretais|184|21710::
+Westervik|216|10600::
+Westeråsa|216|10520::
+Westlax|88|25820::
+Westlaxintie|88|25820:991-991:
+Westlaxvägen|88|25820:991-991:
+Wetterhoffinkatu|41|13100::2-4
+Wevarsintie|100|67600:5-11:2-16
+Wewar|100|67600:11-11:

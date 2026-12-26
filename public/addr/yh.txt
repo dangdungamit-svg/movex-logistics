@@ -1,0 +1,158 @@
+Y-Hovin tie|274|20100::10-10
+Y-Hovin tie 10/1|274|20100::
+Y-Hovin tie 10/10|274|20100::
+Y-Hovin tie 10/12|274|20100::
+Y-Hovin tie 10/14|274|20100::
+Y-Hovin tie 10/2|274|20100::
+Y-Hovin tie 10/3|274|20100::
+Y-Hovin tie 10/4|274|20100::
+Y-Hovin tie 10/5|274|20100::
+Y-Hovin tie 10/6|274|20100::
+Y-Hovin tie 10/7|274|20100::
+Y-Hovin tie 10/8|274|20100::
+Y-Hovin tie 10/9|274|20100::
+Y-Hovivägen|274|20100::10-10
+Yhdensolmuntie|286|65410:21-21:26-26
+Yhdentähdentie|173|05200::8-8
+Yhdenvyöntie|287|37740:85-85:6-42
+Yhdistelmäväylä|241|60100::2-6
+Yhdistyksentie|304|39160:1-9:4-10
+Yhdistystie|33|00320:1-9:4-10
+Yhdyskatu|16|30100:1-13:2-10,30420::6-6
+Yhdyskatu|27|29200:1-3:2-8
+Yhdyskatu|31|18150:1-7:6-6
+Yhdyskatu|74|69100:1-3:
+Yhdyskatu|122|15170:1-25:2-26,15200:27-37:36-36
+Yhdyskatu|128|53100:1-1:2-10
+Yhdyskatu|170|37120:1-7:4-6
+Yhdyskatu|185|59410::20-20
+Yhdyskuja|58|19650:3-3:
+Yhdyskuja|94|02430::2-8
+Yhdyskuja|107|45360:1-7:2-4
+Yhdyskuja|157|91500:3-5:2-4
+Yhdyskunnantie|33|00640:1-5:2-4,00670::82-82,00680:7-55:6-72
+Yhdysmaa|250|99690::
+Yhdyspolku|107|46900:1-1:2-2
+Yhdyspolku|122|15540::4-4
+Yhdyspolku|155|49700:3-3:2-4
+Yhdyspolku|157|91500:1-3:
+Yhdyspolku|274|20900:1-3:4-4
+Yhdysraitti|157|91500:5-5:
+Yhdyssuon Metsätie|12|27510::
+Yhdyst|220|27310::
+Yhdystie|1|62830:1-5:4-4
+Yhdystie|4|17450:11-23:8-18
+Yhdystie|5|06100::16-16,07500:327-327:276-282,07510::,07590:9-183:12-16
+Yhdystie|12|27400:99-99:74-96,27430::,27510::2-2
+Yhdystie|13|29100:13-43:
+Yhdystie|28|19600:3-19:2-30
+Yhdystie|29|13720:1-9:4-10
+Yhdystie|35|16800::2-10
+Yhdystie|36|32610:67-185:6-180
+Yhdystie|49|99800:1-3:4-16
+Yhdystie|57|79660:63-63:28-62
+Yhdystie|58|19650:1-9:2-12
+Yhdystie|61|51900:3-5:8-8
+Yhdystie|66|20660:29-45:12-18,21500:39-39:20-20
+Yhdystie|68|87830:33-33:6-48
+Yhdystie|70|36420:1-13:2-6
+Yhdystie|71|51200:1-15:2-8
+Yhdystie|72|38950:17-17:20-20,38970::8-8
+Yhdystie|81|62420:5-5:
+Yhdystie|95|82395::10-10,82500:3-11:2-10
+Yhdystie|99|32810:1-3:6-6
+Yhdystie|100|68300:1-7:
+Yhdystie|103|81100:1-1:
+Yhdystie|104|66290:17-33:32-32
+Yhdystie|106|49340:25-27:22-26
+Yhdystie|107|47200:1-7:2-2
+Yhdystie|110|88930:151-665:90-90
+Yhdystie|111|17780:9-25:4-28
+Yhdystie|115|61220:27-95:62-156,61230:229-229:296-298
+Yhdystie|122|15540:3-21:2-34
+Yhdystie|123|66400:3-3:4-24
+Yhdystie|129|62290:1-73:12-100
+Yhdystie|139|83100:1-1:2-2
+Yhdystie|141|32210:1-3:2-4,32440::
+Yhdystie|142|12700:1-5:4-8
+Yhdystie|140|09220:25-25:22-22
+Yhdystie|155|49700::
+Yhdystie|156|50150:1-11:2-8
+Yhdystie|157|91500:7-17:8-20
+Yhdystie|163|07600:1-1:2-2
+Yhdystie|164|04600:1-3:
+Yhdystie|165|35990::4-4
+Yhdystie|168|29250:3-7:2-10
+Yhdystie|175|16320:3-3:2-8
+Yhdystie|176|32500:1-9:18-18
+Yhdystie|182|21530:1-35:
+Yhdystie|185|59410:27-91:20-84
+Yhdystie|197|83700:1-5:2-4
+Yhdystie|214|21870::4-4
+Yhdystie|220|27310:1-11:2-16
+Yhdystie|228|56210:21-21:10-18
+Yhdystie|230|21290:3-5:4-4
+Yhdystie|216|10680:1-13:2-8
+Yhdystie|234|25460:149-371:134-342,25540::390-700
+Yhdystie|239|57200:25-25:,57210:1-31:4-46
+Yhdystie|241|60100:1-11:2-6,60510:7-7:
+Yhdystie|256|58700::110-110
+Yhdystie|260|19310:127-127:100-118
+Yhdystie|261|27710::32-118
+Yhdystie|265|31300:1-13:2-14
+Yhdystie|278|28400:1-1:
+Yhdystie|279|31760:1-1:4-6
+Yhdystie|297|62800:3-11:2-40
+Yhdystie|298|49900:3-7:6-10
+Yhdysvuorentie|230|21290::8-22
+Yhdysväylä|227|96900:3-7:2-4,96910:1-5:6-6
+Yhelmyksentie|61|51820::34-148
+Yhelmyksentie|128|54490:141-141:4-118
+Yhivuorentie|205|31900::12-12
+Yhteisahontie|73|43300:19-447:16-498
+Yhteiset Saaret|231|82335:1-1:
+Yhteiskoulunaukio|33|00320:1-1:
+Yhteiskouluntie|33|00320:1-3:
+Yhteiskouluntie|65|04400:3-17:2-22
+Yhteiskouluntie|107|46900:3-47:6-36
+Yhteiskouluntie|122|16100:1-43:6-76
+Yhteiskouluntie|279|31700:7-35:6-10,31760:11-11:
+Yhteislaiduntie|115|61300:1-17:2-22
+Yhteislaitumentie|279|31760::
+Yhteismetsäntie|10|99400:157-329:152-174,99450:339-339:
+Yhteismetsäntie|97|74700::6-6,74940:75-75:188-226
+Yhteismetsäntie|210|74700::250-250,74940::250-250,86800::484-484
+Yhteismetsäntie|239|58360:137-139:226-248
+Yhteismäentie|253|74490:23-75:
+Yhteismäki|73|43300::
+Yhteisrannantie|116|23360:5-37:20-20
+Yhteisrannantie|260|19230:15-29:16-16
+Yhteistalontie|51|64900:3-3:
+Yhteistie|164|04500:1-5:2-2
+Yhteistuvankuja|33|00660:1-5:2-8
+Yhteistuvantie|11|02730:1-17:2-14
+Yhteistyönkatu|128|53300:1-15:2-8
+Yhteisvainiontie|292|37370::6-48
+Yhteystie|248|04220:43-43:
+Yhtiökatu|106|48600::2-16
+Yhtiönkatu|16|30100::8-20
+Yhtiönkatu|39|05800:1-7:2-10
+Yhtiönkatu Tehtaanmyymälä|16|30100::
+Yhtiönkatu Uusi Kutomo|16|30100::
+Yhtiönkatu Vanha Kutomo|16|30100::
+Yhtiönkatu Vesilaitos|16|30100::
+Yhtiönkatu Viimeistely|16|30100::
+Yhtiönkuja|288|01610:1-5:2-2
+Yhtiönkuja|82|02700:1-3:2-4
+Yhtiönkuja|160|65610::2-2,66530:1-1:6-6
+Yhtiönsaari|256|58700::
+Yhtiöntie|3|63600::440-440,63680:43-351:76-222
+Yhtiöntie|47|82900:5-11:4-14
+Yhtiöntie|82|02700:1-33:2-26
+Yhtiöntie|160|66530::12-12
+Yhtiöntie|240|98800::2-8
+Yhtiöntie|306|63680:363-363:,63700:363-363:
+Yhtiösaari|256|58700::
+Yhtyläntie|97|74700:1-23:6-42
+Yhtymäntie|239|58200:1-5:2-4
+Yhtyneet Pap Teht Olkkolan Saha Mekaanin Puu|64|42220::

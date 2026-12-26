@@ -1,0 +1,5 @@
+A 612 Ahola|68|88270::
+A 652 Heinolanperä|244|92430::
+A 653 Yli-Rankinen|244|92450::
+A 672 Relletti|244|92140::
+A660 Kassakangas|203|93187::

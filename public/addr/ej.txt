@@ -1,0 +1,17 @@
+E.J. Nyströmin polku|33|00650:1-3:2-2
+E.J. Nyströms stig|33|00650:1-3:2-2
+Ejdentie|187|68940:217-217:
+Ejdergränden|288|01450:1-3:
+Ejdergränden|216|10640:3-5:2-10
+Ejdervik|17|22710:9-27:8-8
+Ejdervägen|149|66100:15-15:
+Ejdervägen|286|65280:1-3:2-6
+Ejdetie|187|68940:9-215:12-216
+Ejdevägen|194|68600:9-45:2-56
+Ejdevägen|187|68940:9-217:12-216
+Ejskär|88|25900::
+Ejskäret|88|25940::
+Ejskäret, Hiittinen|88|25940::
+Ejskäret, Hitis|88|25940::
+Ejskäret, Rosala|88|25950::
+Ejskärsgrunden|88|25940::

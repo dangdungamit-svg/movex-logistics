@@ -1,0 +1,4 @@
+VPK:n kuja|33|00320:1-1:
+Vpk-N Autotalli|281|99980::
+Vpk-N Talo|173|01810::
+Vpk:n tie|60|35500:1-17:2-20

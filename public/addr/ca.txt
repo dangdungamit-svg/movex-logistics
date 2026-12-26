@@ -1,0 +1,63 @@
+Caccubackavägen|140|09810:15-21:26-38
+Caireniuksenkuja|234|24800:7-7:4-4
+Cajanuksentie|89|90440:5-21:10-24,90450::22-22
+Caloniagränden|274|20500:3-3:
+Caloniankuja|274|20500:3-3:
+Caloniuksenkatu|33|00100:1-9:2-10
+Caloniuksenkatu|201|06100:3-19:6-38
+Caloniusgatan|33|00100:1-9:2-10
+Caloniusgatan|201|06100:3-19:6-38
+Camping|79|64260::
+Camping|286|65170::
+Campingområdet|286|65170::
+Campingområdet Vasklot|286|65170::
+Campingplatsen|216|10600::
+Campingvägen|79|64260::
+Campingvägen|88|25700:27-49:22-70
+Candelininkatu|216|10600:1-11:2-2
+Candelinintie|179|90570:1-5:4-4
+Candelinintie|215|92130:11-47:2-32
+Candelinsgatan|216|10600:1-11:2-2
+Canthintie|270|82600::2-4
+Capellagränden|33|00580:1-3:4-4
+Capellan puistotie|33|00540:3-7:2-14,00580:13-27:20-28
+Capellanaukio|33|00540:1-1:
+Capellankuja|33|00580:1-3:4-4
+Capellanranta|33|00580:3-3:2-10
+Capellas allé|33|00540:3-7:2-14,00580:13-27:20-28
+Capellaskvären|33|00540:1-1:
+Capellastranden|33|00580:3-3:2-10
+Caprera|286|65280::
+Caprintie|128|55330:39-39:50-58
+Capsiagatan|274|20320:3-5:2-8
+Capsiankatu|274|20320:3-5:2-8
+Caravantie|162|23100::76-76
+Carl Gustavinkuja|273|95410:7-7:6-12
+Carlanderinkuja|187|68600:3-7:2-10
+Carlanderintie|201|07110::4-12
+Carlanderintie|276|04500:3-53:4-58
+Carlandersgränd|187|68600:3-7:2-10
+Carlandersvägen|201|07110::4-12
+Carlborgintie|174|64200:1-1:4-4
+Carlborgsvägen|174|64200:1-5:2-10
+Carlinkatu|241|60200:1-13:2-12
+Carls-Ro vägen|132|22610:31-31:
+Carlsgränden|216|10620:3-3:2-4
+Carlsrontie|108|64100:1-375:80-268
+Carlsrovägen|108|64100:1-375:80-268
+Carpelanintie|216|10600:1-19:2-12
+Carpelansvägen|216|10600:1-19:2-12
+Carusolantie|239|57100:49-77:,57810:77-77:
+Castreninkatu|194|68620:3-3:,68660:1-9:2-16
+Castreninkatu|273|95420:1-29:2-26
+Castrenintie|87|94400:3-9:2-18
+Castrenintie|100|68300:3-9:4-4
+Castrenintie|179|90310:1-1:
+Castrens väg|100|68300:3-9:4-4
+Castréninkatu|33|00530:1-17:4-30
+Castréns gata|194|68620:3-3:,68660:1-9:2-16
+Castrénsgatan|33|00530:1-17:4-30
+Catilluksentie|274|20380:1-1:2-2
+Catillusvägen|274|20380:1-1:2-2
+Caveninkuja|41|14700::4-4
+Cawéninpolku|62|41880::14-14

@@ -1,0 +1,447 @@
+Praakintie|264|23310:3-49:16-68
+Praakkari|212|27340::
+Praakkarintie|212|27340:3-63:46-46
+Praava|42|91100::
+Praavantie|42|91100:7-345:42-340
+Prackstenen|88|25940::
+Praka|199|28100::6-6
+Prakantie|234|25630:169-173:134-172
+Prakholenkuja|116|23360:7-37:
+Prakholentie|116|23360:49-87:
+Prakkulankuja|87|95310:11-21:4-4
+Pramilantie|215|92140:17-57:2-68
+Pramintie|171|21270:5-31:12-90
+Prammikuja|33|00980::2-2
+Prammipolku|122|15150:3-5:6-8,15160:1-7:2-10
+Pranglintie|94|02480:7-17:2-8
+Prantikatu|36|32700::2-2
+Prantinkatu|36|32700:1-11:6-20
+Prantsunmäenkatu|266|33580:3-15:8-12
+Prasinranta|94|02540:23-55:26-56
+Prasintie|94|02540:27-55:30-52
+Prasistranden|94|02540:23-55:26-56
+Prasivägen|94|02540:27-55:30-52
+Praskintie|5|07680:19-35:34-34
+Praskintie|123|66400:155-155:176-176,66420:43-503:2-504
+Praskintie|160|66420::314-314
+Prassitie|179|90810:1-11:2-12
+Prasviikintie|143|07750:55-125:
+Prasviksvägen|143|07750:55-125:
+Pratikankuja|173|01900:5-13:2-12
+Predikantgatan|286|65380:1-7:2-8
+Predikantvägen|33|00660:7-35:2-42
+Predikaregränd|194|68600:3-5:4-8
+Predikstolen|283|66970::
+Predium|216|10680::,10820::
+Predium B|216|10820:69-71:70-70
+Predium C|216|10820:31-31:30-30
+Predium Nonus|216|10600:5-5:
+Preekinkatu|273|95450:7-7:
+Preekintie|273|95450:9-75:10-24
+Prehtuntie|171|21270:7-9:2-14
+Preiskari|215|92100:55-539:2-542
+Preiskari, Louekari|215|92100:305-451:348-450
+Preiskari, Uniletto|215|92100:81-281:242-292
+Preitiläntie|182|21540:77-167:28-202
+Preiviiki|199|28660::
+Preiviikin rantakuja|199|28660:3-97:16-160,28900:31-31:
+Preiviikintie|199|28660:365-555:358-562
+Prelaatinpolku|286|65380:1-5:2-2
+Prelatstigen|286|65380:1-5:2-2
+Prellinsaarentie|83|69600:25-39:22-22
+Prellintie|83|69600:11-29:
+Prelluntie|141|32210:113-189:100-222
+Prempakantie|81|62310::46-80
+Prepulantie|241|61470:23-33:86-120
+Presidentinkatu|113|70100:1-3:2-20,70620:23-37:22-40
+Presidentinkatu|167|21100:3-21:6-24
+Presidentinpolku|33|00570:1-1:2-2
+Presidentinpuistokatu|199|28130:1-31:6-32
+Presidentstigen|33|00570:1-1:2-2
+Pressukuja|87|94450:3-3:2-2
+Pressvikintie|88|25830:1-221:190-230
+Pressviksvägen|88|25830:1-221:190-230
+Prest|100|67410::
+Prestbacka|56|22150:5-9:
+Prestbackagränd|56|22150:1-3:2-4
+Prestegård|88|25700::
+Prestgården|56|22150::
+Prestgården|184|21660::
+Prestgården|235|22430::
+Prestgården Björkholm|184|21660::
+Prestgården By|56|22150::
+Prestgården Furön|235|22430::
+Prestgårdsvägen|208|49270:7-45:10-28
+Presthamnsvägen|7|22920:9-9:
+Prestinpolku|100|67410:11-25:14-14
+Prestintie|100|67100::,67410::16-18
+Prestkullantie|234|24800:3-3:2-2
+Prestonkari|184|21760:43-91:92-92
+Preststigen|100|67410:11-25:14-14
+Prestsvägen|100|67410::16-18
+Prestvägen|100|67410::16-16
+Presukarintie|198|29630:43-43:10-36
+Presvägen|100|67100::
+Prianviken|301|66730::
+Priarviken|301|66730::
+Prickvägen|11|02330::2-16
+Prihantie|107|45100:3-11:
+Prihtin metsätie|199|29570::
+Prihtinkuja|12|27400:1-1:2-10
+Prihtinkulmantie|205|31900:117-117:6-130
+Priikoolinnokka|133|37500::38-66
+Priitunpolku|278|28450:1-5:
+Priitunranta|278|28450:11-39:36-50
+Prikaatinkatu|156|50100:1-3:2-10
+Prikaatintie|68|87300:1-3:,87500:97-97:2-134
+Prikaatintie|107|45100::2-12
+Prikaatintie|148|54500:9-9:
+Prikaatintie|179|91310::80-80
+Prikaatintie 122/10|68|87500::
+Prikaatintie 122/9|68|87500::
+Prikaatintie 134/5|68|87500::
+Prikaatintie 134/6|68|87500::
+Prikaatintie 134/7|68|87500::
+Prikaatintie 134/8|68|87500::
+Prikaatintie 164 rak 1|68|87500::
+Prikaatintie 164/1|68|87500::
+Prikaatintie 164/2|68|87500::
+Prikaatintie 164/4|68|87500::
+Prikaatintie 210/3|68|87500::
+Priki|100|67300:1-47:2-44
+Priki Johannan kuja|33|00540:1-5:2-6
+Priki Venuksen kuja|33|00540:1-5:2-4
+Prikikatu|26|10940:3-3:4-8
+Prikikuja|33|00850:1-3:2-4
+Prikintie|194|68620:1-13:2-36
+Prikitankatu|167|21100:5-11:2-12
+Prikitie|33|00850:1-13:2-14
+Prikitie|116|23360:1-9:2-12
+Primatie|81|62200:7-7:4-4
+Primavera|288|01340:3-3:2-6
+Primorna|88|25950::
+Primulastigen|33|00930:1-5:2-8
+Primulavägen|88|25700:3-11:2-8
+Pringari|69|85100::
+Prinkkiläntie|78|39965:85-187:16-180,39990:351-587:402-570
+Prins Eriks gata|79|64260:25-25:14-14
+Prins Eriksgatan|79|64260:1-27:8-30
+Prinsasvägen|174|66270:7-45:10-10
+Prinsessankatu|286|65380:1-5:2-6
+Prinsessankuja|288|01260:1-3:4-4
+Prinsessankuja|89|90450:1-9:2-10
+Prinsessantie|33|00820::2-4
+Prinsessantie|288|01260:1-13:
+Prinsessapuistontie|144|19910:27-111:96-148,19950:55-121:
+Prinsessgatan|286|65380:1-5:2-6
+Prinsessgränden|288|01260:1-3:4-4
+Prinsessvägen|33|00820::2-4
+Prinsessvägen|288|01260:1-13:
+Prinssessapuistontie|144|19910::96-96
+Prinssi Eerikin katu|79|64260:25-25:14-14
+Prinssi Eerikinkatu|79|64260:1-27:8-30
+Prinssijärventie|154|29700::82-96,29750::16-16
+Prinssijärventie|199|29700:115-115:
+Prinssinkuja|89|90450:1-9:2-8
+Prinssinkuja|137|21420::2-4
+Prinssinniementie|70|36200:59-143:14-14,36270:87-89:
+Prinssintie|33|00820:1-1:2-6
+Prinssintie|288|01260:3-5:2-10
+Prinssintie|278|28450:1-7:
+Prinsvägen|33|00820:1-1:2-6
+Prinsvägen|288|01260:3-5:2-10
+Printtivaarantie|227|96190::20-20,96460:3-17:4-20
+Printuntie|12|27430:21-55:2-56
+Printuntie|199|38600:1-5:2-2
+Priskintie|292|37350::76-76
+Prismantie|100|67700:1-1:4-4
+Prismantie|234|24800:1-1:2-2
+Prismasvägen|100|67700:1-1:
+Prismatie|220|26100:1-1:2-2,26510:5-5:
+Prismavägen|100|67700::4-4
+Pritkontie|292|37370::2-10,37470::10-10
+Prittisentie|100|00000:7-7:,68320:1-9:4-10
+Privatvägen|50|10210:11-87:14-100
+Produktionsvägen|286|65380::12-12
+Professori Räsäsentie|117|93600:1-1:2-4
+Professorin polku|248|01120:11-17:8-26
+Professorinaukio|33|00330:1-1:2-2
+Professorintie|33|00330:1-3:2-14
+Professorintie|54|82140:27-85:
+Professorintie|58|41710:7-7:2-14
+Professorintie|89|90440:5-11:2-20
+Professorintie|105|31500:3-11:2-12
+Professorintie|173|01820:1-23:2-2
+Professorintie|179|90220:9-9:,90250::
+Professorintie|199|28600:5-5:
+Professorinväylä|179|90220:7-7:
+Professorns stig|248|01120:11-17:8-26
+Professorsplatsen|33|00330:1-1:2-2
+Professorvägen|33|00330:1-3:2-14
+Prokonkuja|227|97140:41-41:
+Prokonojantie|227|97140:27-27:8-28
+Proksintie|10|99410:7-7:6-80
+Promenadgränd|26|10820:3-5:8-8
+Promenadiaukio|82|02700::2-4
+Promenadplatsen|82|02700::2-4
+Pronssikatu|122|15340:1-5:2-4
+Pronssikaudenpolku|274|20460:3-3:
+Pronssikausi|277|91800::2-14
+Pronssikuja|288|01610:1-1:2-2
+Pronssikuja|113|70150::4-6
+Pronssikuja|137|21410:1-9:2-8
+Pronssikuja|156|50600:1-5:2-6
+Pronssikuja|292|37500::4-4
+Pronssitie|11|02750:1-11:2-32,02810:5-5:
+Pronssitie|23|49490::4-4
+Pronssitie|33|00440:1-1:2-8
+Pronssitie|171|21270:1-13:2-12
+Pronssitie|175|16300:1-13:2-14
+Pronssitie|179|90250::8-14
+Pronssitie|241|60510:1-3:2-4
+Pronssitie|304|33470::16-26
+Proolinkuja|163|07690::2-14
+Proomukari|100|68320:77-77:6-20
+Proomukatu|122|15140:1-7:2-24
+Proomukuja|4|17200:5-9:4-4
+Proomukuja|216|10660:5-5:4-4
+Proomuluodontie|143|07910::2-6
+Proomutie|62|40800:13-15:12-14
+Prooterinmäentie|301|62395:19-71:66-84
+Propellervägen|100|67900:1-3:2-4
+Propsgränd|201|06750:3-5:4-6
+Propsikatu|241|60200:1-11:2-20
+Propsikuja|201|06750:3-5:4-6
+Propsikuja|287|37630:1-9:2-10
+Propsilankuja|199|28300:3-3:2-4
+Propsipolku|90|04220::
+Propsitie|179|90420:1-15:2-14
+Propsitie|201|06750:1-11:2-12
+Propsvägen|201|06750:1-11:2-12
+Prosessikatu|167|21100:1-27:2-10
+Prosessitie|182|21530:1-15:6-6
+Prosiuksentie|75|64350:3-145:10-146
+Prospektorintie|49|99830::2-12
+Prostgatan|140|08100:1-11:
+Prostgatan|274|20900:1-21:2-12
+Prostgränd|50|10210:3-7:
+Prostgränden|100|68300:3-3:4-4
+Prostinnegränden|100|68300:3-3:4-4
+Proststigen|286|65380:3-23:2-30
+Prostvik|184|21650::,21660::
+Prostvikintie|184|21650:45-257:46-240
+Prostvikvägen|184|21650:45-257:46-240
+Prostvägen|208|49270:15-31:2-2
+Prostvägen|201|06100:1-15:2-22
+Prostängsvägen|160|65610:9-33:16-36
+Prostöstigen|160|65610:17-53:6-6
+Prostövägen|160|65610:1-9:2-2
+Prottitie|154|29940:17-159:82-186
+Provastinkatu|266|33250:1-43:14-38
+Provastintie|195|44800:1-1:2-2
+Proventinpolku|167|21110:1-11:2-2
+Proviantgatan|33|00980:1-3:4-4
+Provianttikatu|33|00980:1-3:4-4
+Proviisorinraitti|33|00790:1-5:
+Provisorstråket|33|00790:1-5:
+Prunkila Ojansuu|151|21480::
+Prunkkalantie|137|21450:1-235:2-240
+Prunnilankatu|236|38200:3-5:6-6
+Prunnilantie|72|38950:89-127:14-160
+Prunnilantie|167|21140:3-145:2-136
+Prunninpolku|83|69600:1-5:2-6
+Prunnintie|45|39500:25-25:8-16
+Prunnintie|92|39820::6-6
+Prunnintie|196|33960:1-9:2-14
+Prunnintie|261|27710:1-5:
+Prunnintie|236|32740:3-5:
+Pruntinkatu|27|29200:1-3:2-6
+Prunttimäentie|241|60100::,60320:205-225:
+Prunttiniementie|92|39810:11-25:20-38
+Prusigatan|274|20380:11-25:12-34
+Prusilantie|176|32500:19-125:68-182
+Prusinkatu|274|20380:11-25:12-34
+Prusinpolku|274|20380::32-32
+Prusistigen|274|20380::32-32
+Prustintie|87|95310:11-11:6-6
+Prustintie|241|60640:29-59:
+Prutikankaantie|100|68300:27-47:28-68
+Pruuentaalintie|100|68210::8-28
+Pruukinmäki|199|29600::
+Pruukinraitti|279|31160:7-27:2-24
+Pruukinraitti 15 Kivimuuri|279|31160::
+Pruukinrauma|264|23310::56-56
+Pruukintie|72|38910::64-64
+Pruukintie|115|61280:23-61:4-4
+Pruukintie|199|28600:1-13:4-10,28900:9-9:
+Pruukintie|234|25570:1-29:4-30
+Pruukintie|284|23600:1-7:6-18
+Pruukintuvantie|241|60200:7-7:2-4
+Pruuningintie|116|23360:9-45:22-46
+Pruunintie|261|27800:3-3:2-24
+Prykinkuja|274|20360::
+Prykintie|99|32800:1-15:
+Prykyntie|241|61400::2-4
+Pryssgatan|274|20320:9-13:4-12
+Pryssgränden|274|20320:1-1:
+Pryssinkatu|274|20320:9-13:4-12
+Pryssinkuja|274|20320:1-1:
+Pryypriutan saari|13|29100:1-1:
+Präikäntie|12|27400:49-233:2-236,29200:239-239:
+Pränholma|154|29900::
+Pränikkälä|137|21420:5-5:
+Pränkärinpolku|109|68410:17-27:14-16
+Pränkärintie|109|68410:31-45:6-96
+Pränniementie|154|29900:45-53:8-40
+Prännikatu|66|20780:1-1:4-8
+Prännikatu|217|21260:3-21:4-18
+Pränninkuja|276|04500:1-1:4-4
+Prännäistenmäki|140|10360:11-75:6-70
+Prännärintie|80|61800:7-21:2-20
+Prännärintie|273|95450:1-33:2-4
+Pränsö|83|69600::
+Pränsöntie|83|69600:115-115:116-136
+Präntoora|116|23360::80-118
+Präskinmäki|168|29250::
+Präskintie|168|29250:1-57:6-60
+Prässikankaantie|190|69980::
+Prässääjänkuja|137|20660:3-15:2-12
+Prässääjäntie|278|28400:1-5:2-6
+Prästasgrundintie|194|68620:23-27:
+Prästasgrundsvägen|194|68620:23-27:
+Prästasholmen|100|68550::
+Prästasintie|283|66850:5-143:6-70
+Prästasstacken|147|68570:1-1:
+Prästasvägen|283|66850:5-143:6-70
+Prästbackagränden|248|04130:5-17:4-10
+Prästbackankuja|248|04130:5-17:4-10
+Prästbackantie|248|04130:13-13:4-16
+Prästbackavägen|33|00630:3-45:4-56
+Prästbackavägen|109|68500:1-21:2-20
+Prästbackavägen|216|10360:9-61:24-50
+Prästbackavägen|248|04130:13-13:4-16
+Prästbordsgränden|33|00340:1-5:2-10
+Prästbranten|274|20900:1-15:2-18
+Prästgatan|201|06100:1-23:6-14
+Prästgatan|274|20540:1-1:2-4
+Prästgrund|160|65800::40-40
+Prästgrunden|187|68530::
+Prästgrundet|160|66540::10-10
+Prästgränd|33|00530:1-1:2-2
+Prästgränd|149|66100:7-7:2-8
+Prästgård|15|22310::
+Prästgård|88|25700::
+Prästgård|125|07800::
+Prästgård Rånäs|249|02570::
+Prästgården|17|22710::418-418
+Prästgården|24|22240::
+Prästgården|50|10210::
+Prästgården|56|22150::
+Prästgården|112|22820::
+Prästgården|132|22610::
+Prästgården|184|21710::
+Prästgården|216|10300::,10520::,10710::
+Prästgården|235|22320::,22430::
+Prästgården|249|02570::
+Prästgården By|56|22150::
+Prästgården By|235|22430::
+Prästgårdsbacken|94|02400:1-5:2-8
+Prästgårdsgatan|24|22240:41-41:32-34
+Prästgårdsgatan|216|10300:7-13:8-24
+Prästgårdsgatan|286|65380:3-39:2-2
+Prästgårdsgränd|201|06100::4-4
+Prästgårdsgränd|283|66900:1-9:2-8
+Prästgårdsgränd|301|66640::2-2
+Prästgårdsgränden|11|02770:1-5:4-4
+Prästgårdsgränden|288|01510:3-7:4-10
+Prästgårdsgränden|100|67700::4-6
+Prästgårdsstigen|301|66640:5-5:
+Prästgårdsviken|184|21600::4-64
+Prästgårdsvägen|11|02770:5-17:2-22
+Prästgårdsvägen|94|02400:1-11:4-10
+Prästgårdsvägen|100|67700:3-17:4-20
+Prästgårdsvägen|112|22820:7-7:16-16
+Prästgårdsvägen|88|25900:1-3:2-2
+Prästgårdsvägen|146|22630:1-9:2-6
+Prästgårdsvägen|184|21600:1-5:4-10
+Prästgårdsvägen|160|65800:7-9:2-2
+Prästgårdsvägen|174|66270::4-4
+Prästgårdsvägen|208|49270:35-35:
+Prästgårdsvägen|249|02570:29-109:4-54
+Prästgårdsvägen|301|66640:5-45:32-32
+Prästhagenintie|174|66270:3-5:4-6
+Prästhagsvägen|174|66270:3-5:4-6
+Prästholm|216|10710::
+Prästholmen|248|01120:1-1:
+Prästholmen|301|66640:19-253:14-164
+Prästholmgatan|274|20900::4-4
+Prästholmintie|187|68930:11-29:
+Prästholmintie|216|10600:143-143:226-226,10710:15-187:34-250
+Prästholmsgatan|274|20900:1-57:2-60
+Prästholmsvägen|187|68930:11-29:
+Prästholmsvägen|216|10600:143-143:226-226,10710:15-187:34-250
+Prästisgrund|149|66100::
+Prästkilsvägen|17|22710::76-80
+Prästkragegränd|150|22100:1-7:2-8
+Prästkragsgränden|274|20740:1-5:2-2
+Prästkragsvägen|11|02270:1-13:2-10
+Prästkragsvägen|33|00900::2-2,00950:3-9:4-8
+Prästkragsvägen|288|01300:1-15:2-18
+Prästkulla|216|10520::,10600::
+Prästkulla Gårds väg|216|10520:3-5:
+Prästkulla gård|216|10520::,10600::
+Prästkulla gårds väg|216|10520:5-5:2-2
+Prästkullan Kartanon tie|216|10520:3-5:
+Prästkullan kartano|216|10520::,10600::
+Prästkullan kartanon tie|216|10520:5-5:2-2
+Prästkullantie|216|10520:811-811:,10600:95-989:160-944,10660:89-95:128-128
+Prästkullavägen|216|10520:811-811:,10600:95-989:160-944,10660:89-95:128-128
+Prästmossegatan|216|10300:1-3:4-10
+Prästplan|274|20900:1-5:2-2
+Prästskären|88|25900::
+Prästskäret|160|65760:47-47:6-680
+Präststigen|163|07600:3-7:2-2
+Prästströmsvägen|194|68600:3-47:4-40
+Prästsundsgatan|274|20900:1-35:6-32
+Prästsundsgtan|274|20900:33-33:
+Prästträsksvägen|201|06500:1-225:2-210
+Prästträskvägen|201|06500:39-127:70-130
+Prästvikintie|216|10600::4-8
+Prästviksvägen|216|10600::4-8
+Prästvägen|216|10520:3-21:2-12
+Prästängen|143|07700:3-3:6-8
+Prästängsgatan|216|10600:1-23:2-46,10650:25-31:32-44
+Prästängsstigen|201|07110::14-28
+Prästängsvägen|201|07110:25-25:100-122
+Präståkern|160|65450:1-7:2-12
+Präståkersvägen|248|04130:1-19:2-22
+Prästö|26|10900::
+Prästö|216|10570::
+Prästö|257|22530::
+Prästö Hamnväg|257|22530:7-11:18-18
+Prästö tornet|257|22530::46-46
+Prästögatan|26|10900:3-3:2-4
+Prästön|216|10570::88-430
+Prästönkatu|26|10900:3-3:2-4
+Prästösundintie|216|10570:65-139:38-168
+Prästösundsvägen|216|10570:65-139:38-168
+Prästötornet|257|22530::16-62
+Prästövägen|174|64200:305-305:32-100
+Prättä-Maijantie|261|27710:5-21:
+Prättä-Maijatie|261|27710::2-2
+Prättäkittintie|305|32100::2-2
+Prättämaijantie|261|27710:5-5:
+Prätäntie|234|25330:47-93:
+Prålsbacka|50|10160::
+Prålsbackantie|50|10160:103-111:24-114
+Prålsbackavägen|50|10160:103-111:24-114
+Prålsbrinken|50|10160:5-99:16-100
+Prålsgränden|163|07690::2-10
+Prålsinpolku|50|10160:27-27:22-28
+Prålsinrinne|50|10160:5-99:16-100
+Prålsstigen|50|10160:27-27:22-28
+Pråmgränd|216|10660:5-5:4-4
+Pråmörsvägen|143|07910::2-6
+Prömpsintie|129|62290:1-1:2-4
+Prönsö|83|69600::
+Pröstgården|112|22820::

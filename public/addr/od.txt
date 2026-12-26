@@ -1,0 +1,69 @@
+Odalgatan|216|10600::6-6,10650:1-15:2-20
+Odalgränd|150|22100::2-6
+Odalvägen|150|22100:3-3:10-12
+Odalvägen|160|66530:1-5:2-6
+Oddaksentie|143|07955:51-51:38-38
+Oddasvägen|143|07955:51-51:38-38
+Odemarksvägen|33|00730:3-3:
+Odensaari|152|21250::
+Odensdalintie|216|10600::34-70
+Odensdalsvägen|216|10600::34-70
+Odensgränd|24|22240::2-4
+Odensholmsbrinken|94|02480:1-9:4-4
+Odensholmsgränden|33|00980:1-1:
+Odensholmsgränden|94|02480:1-9:2-8
+Odensholmssvängen|94|02400:25-25:,02480:3-23:10-20
+Odensholmsvägen|94|02480:13-31:10-24
+Odensö|216|10600::
+Odensö Bastholm|216|10600::
+Odensö Bastholmen|216|10600::
+Odensö Bredvik|216|10600::
+Odensö Stormars|216|10600::
+Odensö gård|216|10600::
+Odensönsalmi|216|10600:39-39:18-162
+Odensöntie|216|10600:511-745:40-502
+Odensösundet|216|10600:39-39:18-162
+Odensövägen|216|10600:511-745:40-502
+Odibranten|11|02970:3-3:2-6
+Odigränden|11|02970:3-3:4-4
+Odikuja|11|02970:3-3:4-4
+Odilammenkaarre|11|02970::2-2
+Odilammentie|11|02970:3-23:2-52
+Odilammentie|288|02970::60-62
+Odilampibågen|11|02970::2-2
+Odilampivägen|11|02970:3-23:2-52
+Odilampivägen|288|02970::60-62
+Odirinne|11|02970:3-3:2-6
+Odlaregatan|216|10300::
+Odlarvägen|33|00410:3-3:4-8
+Odongränd|216|10650:3-5:2-6
+Odongränden|288|01690:1-15:4-8
+Odongränden|248|01150:1-11:2-8
+Odonskären|88|25900::
+Odonstigen|184|21600:1-5:2-6
+Odonstigen|163|07600:3-7:6-6
+Odonstigen|201|06100:3-5:4-4
+Odonvägen|143|07955:3-13:2-16
+Odonvägen|194|68600:3-3:,68620:1-1:
+Odonvägen|274|20720:37-57:36-48
+Odonvägen|286|65320:1-17:4-14
+Ödanböle|56|22130::,22150::
+Ödanböle By|56|22130::
+Ödanbölevägen|56|22130:31-31:
+Ödegård|50|10210::,10360::
+Ödegårdintie|50|10210:111-111:,10360:3-135:102-102
+Ödegårdsvägen|50|10210:111-111:,10360:3-135:102-102
+Ödemarksbrinken|11|02330:3-11:2-4
+Ödemarksgatan|140|08150:1-11:2-12
+Ödemarksgården|11|02330:3-3:
+Ödemarksvägen|11|02330:1-15:2-16
+Ödemarksvägen|33|00730:1-13:2-8
+Ödemarksvägen|208|49220:107-107:30-118
+Ödemarksvägen|274|21340:13-13:2-2
+Ödesgårdintie|50|10360:213-213:
+Ödesgårdsvägen|50|10360:213-213:
+Ödesängsvägen|94|02420:21-87:14-98
+Ödkarby|235|22320::
+Ödkarby Hjortä|235|22320::
+Ödkarby Hjortö|235|22320::
+Ödkarbyvägen|235|22320:7-169:8-120

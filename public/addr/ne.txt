@@ -1,0 +1,777 @@
+NETORINTIE|116|23360:19-19:
+Neder Purmo|187|68930::
+Nederbacken|11|02760:3-3:2-4
+Nederbacksvägen|11|02760::
+Nederbergsvägen|11|02760:1-1:2-8
+Nederbrinken|100|67400:1-13:
+Nederbrunnsvägen|160|65610:3-5:2-6
+Nederbyntie|283|66950:7-75:8-92
+Nederbyvägen|283|66950:7-75:8-92
+Nederdalintie|26|10900:69-85:30-140
+Nederdalsvägen|26|10900:69-85:30-140
+Nedergård|216|10820::
+Nedergårdintie|50|10230:5-31:18-48
+Nedergårdsgränden|11|02360:1-3:2-2
+Nedergårdsgränden|94|02880:1-5:2-10
+Nedergårdsvägen|11|02360:7-35:2-20
+Nedergårdsvägen|15|22310:9-19:
+Nedergårdsvägen|50|10230:5-31:18-48
+Nedergårdsvägen|94|02880:7-107:2-122
+Nedergårdsvägen|234|25640:1-11:2-12
+Nederhagen|11|02620::2-10
+Nederkirjalavägen|184|21610:3-341:4-324
+Nederkällan|11|02620:1-11:4-8
+Nederlappfors|187|68840::
+Nedernäsgränden|11|02970:1-13:2-12
+Nedernässtigen|11|02970:1-3:2-4
+Nedernäsvägen|11|02970:3-17:2-14
+Nederporten|11|02210:1-1:2-4
+Nederpurmo|187|68930::
+Nederstostigen|286|65280:1-19:2-24
+Nederstunpolku|286|65280:1-19:2-24
+Nedervetilvägen|109|68410::124-472
+Nedervägen|184|21610::2-4
+Nederängsbacken|11|02760:1-1:2-4
+Nederängsgränden|11|02760:3-5:
+Nederängsvägen|11|02760:5-9:2-10
+Nedförsbacken|274|20810:1-5:2-10
+Nedrantie|283|66840:7-29:20-20
+Nedranvägen|283|66840:7-29:20-20
+Nedre Bondevägen|33|00790::4-4
+Nedre Gloms|11|02740:1-1:
+Nedre Loppet|11|02920:7-9:8-8
+Nedre Malms stråk|33|00700:1-3:2-2
+Nedre Malms torg|33|00700:1-5:2-4
+Nedre Nybondaksentie|143|07900:115-115:,07930:11-127:98-118
+Nedre Nybondasvägen|143|07900:115-115:,07930:11-127:98-118
+Nedre Pulkus|94|02400::14-30
+Nedre Säterigatan|201|06100:1-35:2-34
+Nedre fortet|11|02160:1-5:2-4
+Nedre kvarnstigen|11|02740:3-5:
+Nedre loppet|11|02920:1-17:2-24
+Nedre ringvägen|88|25860:1-13:2-10
+Nedre terrassvägen|11|02820::4-14
+Nedre torget|286|65100:1-3:
+Nedre vägen|11|02360:3-7:2-22
+Nedre vägen|274|20810:1-25:2-20
+Nedsjö|108|64100::
+Neeronkuja|289|78850:5-29:
+Neerontie|36|32710:55-55:
+Neerontie|236|32730::20-50
+Neerontie|289|78850:5-39:38-50
+Neevuorentie|266|34260:43-95:18-128
+Nehentie|158|42600:1-7:2-6
+Nehvonniementie|47|82900:3-67:52-66
+Nehvonniemi|47|82900::
+Neidonkaari|87|94400:1-5:2-8
+Neidonkaari|94|02400:11-39:6-6
+Neidonkalliontie|94|02400:1-27:2-22
+Neidonkehä|89|90450:1-11:2-22
+Neidonkengänkierros|85|94600:1-17:2-22
+Neidonkorennontie|70|36240::2-10
+Neidonkorento|161|40950:1-1:2-8
+Neidonkuja|89|90450:1-9:2-16
+Neidonkuja|94|02400:1-5:2-6
+Neidonkuja|194|68620:1-3:2-4
+Neidonkuja|225|11120:1-5:2-6
+Neidonlaakso|94|02420:27-27:8-22
+Neidonpolku|4|17200:1-15:
+Neidonpolku|23|49460:7-7:
+Neidonpolku|94|02400:1-7:4-6
+Neidonpolku|107|45370:1-3:2-12
+Neidonpolku|140|08680:1-13:2-14
+Neidonpuistonkuja|94|02400:1-3:2-2
+Neidonpuistontie|94|02400::4-10
+Neidonrinne|288|01260:1-7:4-8
+Neidonsalmentie|130|41325::30-150,41340::114-152
+Neidonsolki|89|90450:1-5:2-6
+Neidontie|140|08680:1-11:2-16
+Neidontie|304|34140:21-37:22-140
+Neihtyenmäentie|62|41800:241-253:84-244
+Neijonsalmi|130|41325::
+Neikankuja|89|90440:3-7:2-6
+Neikontie|107|47150:245-357:206-360,47200:5-249:120-174
+Neilikankuja|48|55800:1-7:4-8
+Neilikantie|0|37830:1-5:2-6
+Neilikantie|129|62100:1-5:2-6
+Neilikantie|236|38460:145-187:
+Neilikkakatu|65|04420:1-37:2-38
+Neilikkakuja|288|01300:5-9:2-6
+Neilikkakuja|184|21600:1-5:2-2
+Neilikkakuja|179|90460:1-9:2-10
+Neilikkakuja|234|24130::4-8
+Neilikkakuja|266|33710:3-3:2-4
+Neilikkapolku|3|63610:1-5:2-4
+Neilikkapolku|288|01300:3-3:12-14
+Neilikkatie|288|01300:3-29:4-26
+Neilikkatie|64|42100:1-3:2-4
+Neilikkatie|179|90580:5-13:2-10
+Neilikkatie|199|28610:9-17:2-24
+Neilikkatie|228|56100:1-5:2-10
+Neiliköntie|240|98800:3-25:6-24
+Neiniläntie|141|32410::2-2
+Neitamontie|49|99800:3-3:2-2
+Neitaranta|240|98810::
+Neiteläntie|303|84100:1-15:2-16
+Neiterinsaari|62|41450:1-1:
+Neiterintie|62|41450::32-32
+Neitharjunpolku|228|56310:15-33:44-44
+Neiti Miilin tie|248|01150::2-2
+Neitiaavantie|49|99800::4-4
+Neitijärventie|86|98230:11-415:18-322
+Neitijärventie|136|81650:13-73:10-86
+Neitikoskentie|136|81750:47-47:
+Neitikoski|96|97470::
+Neitikoski|136|81750::
+Neitikäinen|250|99645:791-791:,99665:791-791:
+Neitiniemen Pl|96|97470::
+Neitiniementie|96|97420::42-42,97470:81-81:44-60
+Neitiniementie|136|81750:37-37:
+Neitiniemi Pl|96|97470::
+Neitisaari|202|97900::380-380
+Neitisuvanto|96|97470::
+Neitivirrantie|172|75500:501-501:576-622,75710:35-519:94-544
+Neitjoentie|201|06500:73-185:14-208,07220::208-208
+Neitjokivägen|201|06500:73-185:14-208,07220::208-208
+Neitniementie|25|41520:81-91:58-100
+Neitojenpolku|33|00810:1-23:2-22
+Neitojenranta|33|00810:1-1:2-2
+Neitokurjentie|107|45740:3-15:
+Neitoniementie|260|19700:3-123:52-126,19730::136-136,19740::126-136
+Neitoperhonen|138|91900::10-10
+Neitoperhonkuja|35|15860:3-5:2-6
+Neitoperhonkuja|48|55100:1-1:
+Neitoperhonkuja|266|33400:1-5:2-6
+Neitoperhonkuja|276|04330:1-5:2-2
+Neitoperhontie|276|04330:1-35:2-26
+Neitoperhosentie|33|00410:1-9:4-10
+Neitosaarentie|13|29100:5-21:20-20,29180:7-7:
+Neitosalmentie|192|77330:19-27:
+Neitsaarentie|237|21570:101-101:,21590:101-101:
+Neitsaari|262|54920::,54960:31-159:12-78
+Neitsyt Marian katu|274|20400:1-9:2-18,20460::16-16
+Neitsytkalliontie|279|31760:9-9:8-8
+Neitsytkatu|239|57100:1-15:2-16
+Neitsytkorventie|179|90420::20-20
+Neitsytkuja|288|01510:1-5:4-14
+Neitsytlammentie|182|21530:3-19:4-26
+Neitsytlinnagatan|140|08150:1-11:2-10
+Neitsytlinnankatu|140|08150:1-11:2-10
+Neitsytmäentie|12|27500:3-7:4-8
+Neitsytmäentie|216|10440:5-13:4-10
+Neitsytniemenkuja|48|55400:7-13:12-12
+Neitsytniementie|139|83330:5-5:2-8
+Neitsytniementie|242|85320::86-318,85340:149-149:
+Neitsytniemi|291|72300::
+Neitsytpolku|12|27500:3-5:2-4
+Neitsytpolku|33|00140:1-9:2-12
+Neitsytpolku|40|39200:5-15:2-14
+Neitsytpolku|50|10210:37-37:16-52
+Neitsytpolku|94|02400::
+Neitsytpolku|141|32300:1-11:10-14
+Neitsytpolku|184|21670:7-23:10-22
+Neitsytpolku|199|28100:1-5:2-6
+Neitsytpolku|201|06100:3-3:
+Neitsytpolku|274|20700::6-6,20800:1-1:
+Neitsytpolku|286|65300:3-11:4-12
+Neitsytpolku-Vääksyn Kesä|4|17200:9-9:
+Neitsytsaarentie|33|00960:1-9:2-8
+Neitsytsaarentie|39|05720:109-109:110-122
+Neitsytsaari|33|00860::
+Neitsytsaari/Loppijärvi|142|12630::
+Neittaanmäentie|232|43240:29-143:44-58
+Neittamo|12|27510::
+Neittamo|220|27260::
+Neittamojärventie|220|27250::2-152
+Neittamontie|12|27510:39-483:12-458
+Neittamontie|199|28220:3-23:2-20
+Neittamontie|220|26510:1-3:2-2
+Neittenkalliontie|234|25170:7-27:10-42
+Neittessuontie|230|21310:13-13:
+Neittyentie|244|92400:1-19:2-16
+Neittäväntie|285|91700:103-147:2-190,91780:7-875:528-994,92830:1595-1595:1510-1612
+Neiturintaipale|102|44350::
+Neitvuorentie|156|52100:215-857:92-846
+Neitvuorentie 553a Kapritsaari|156|52100::
+Neitvuorentie 846b Siikasaari|156|52100::
+Neitvuorentie 846c Siikasaari|156|52100::
+Neitvuorentie 846d Siikasaari|156|52100::
+Neitvuorentie 846e Siikasaari|156|52100::
+Nejlikgränd|184|21600:1-5:2-2
+Nejlikgränden|288|01300:5-9:2-6
+Nejlikstigen|288|01300:3-3:12-14
+Nejlikvägen|288|01300:3-29:4-26
+Nejonögsgränden|288|01480:1-3:2-6
+Nejonögsvägen|288|01480:15-69:4-66
+Nejonögsvägen|100|67400:5-19:2-12
+Nekalankulma|266|33800:1-5:4-20
+Nekalantie|266|33100:5-41:4-42,33800::48-100
+Nekkakuja|65|04460:1-9:2-10
+Nekkilänahontie|103|80850:1-11:2-6
+Nektarbacken|11|02780:5-19:4-28
+Nektarstigen|11|02780:1-1:2-6
+Nektarvägen|288|01420:1-1:
+Neliapila|227|96100:3-3:6-6,96190:1-3:2-8
+Neliapilankatu|45|39500:1-13:2-22
+Neliapilankuja|41|13100:3-9:2-6
+Nelihaukan Saaret|213|36760::
+Nelikannanahontie WTG|203|93390:9-23:
+Nelikarin saari|13|27170:1-1:
+Nelikatu|122|15830:1-9:2-6
+Nelikkokuja|11|02230:1-5:2-12
+Nelikkokuja|33|00430:1-3:2-4
+Nelikkotie|11|02230:3-3:2-22
+Nelikkotie|179|90630:9-9:2-8
+Nelikontie|152|21230::2-2
+Nelikuja|35|16730:7-7:6-10
+Nelikuja|65|04410:1-3:2-4
+Nelikuja|80|61800:1-5:2-6
+Nelikuja|90|04220:3-3:4-4
+Nelilammintie|228|55910:1-17:4-16
+Nelivaljakonkuja|276|04300:1-7:2-12
+Nelivaljakontie|11|02940:3-15:10-16
+Neliökuja|276|04300:1-9:2-10
+Neljän Tuulen Tupa|49|99910::
+Neljän Tuulentupa|49|99910::
+Neljän tammen tie|88|25730:9-425:
+Neljänkaivonkatu|122|15100:47-47:38-40,15700:29-29:
+Neljänneskuja|149|66100:1-1:2-2
+Neljännesniementie|254|88490::28-68
+Neljänpolku|101|95980:3-7:
+Neljänrinne|175|16300:1-3:2-4
+Neljänsavuntie|113|71150:39-49:,71160:39-39:
+Neljäntammenkuja|167|21110:1-1:
+Neljäntie|256|58700::10-16
+Neljäntuulen Tupa|49|99910::
+Neljäntuulenkuja|26|10960:1-1:
+Neljäntuulentie|211|92930:1-3:2-2
+Neljäntuulentie|266|34240:13-27:12-28
+Neljäntuulentupa Var|49|99910::
+Neljäs Avenjuu|38|89400:5-9:6-6
+Neljäs Avenjuu 3A|38|89400::
+Neljäs Avenjuu 3B|38|89400::
+Neljäs Avenjuu 3D|38|89400::
+Neljäs Avenjuu 3E|38|89400::
+Neljäs Avenjuu 3F|38|89400::
+Neljäs huvilatie|11|02730:1-11:2-14
+Neljäs järvikuja|11|02730:3-3:4-4
+Neljäs linja|33|00530:1-17:2-28
+Neljäs linja|274|20100:1-7:4-8
+Neljäskatu|122|15610:3-17:2-14
+Neljäskatu|239|57210:1-11:2-12
+Neljäskuja|11|02620:1-11:2-6
+Neljästie|11|02620:1-19:6-32
+Neljästie|288|01520:1-9:2-10
+Nellim|49|99860::
+Nellimintie|49|99800:305-4705:294-4260,99860:2941-5075:3944-4778,99870:4705-4705:
+Nellimjärventie|49|99800::160-196,99860:221-221:58-250
+Nellimjärvi|49|99860::
+Nellimlompolo|49|99860::
+Nellintie|276|04370:1-45:2-2
+Nellyntie|115|66300:1-3:2-2
+Neloskuja|289|78200:3-5:4-6
+Nelosraitti|307|44100::16-22
+Nelostie|12|27650:13-29:30-30
+Nelostie|99|32810:21-269:40-200
+Nelostie|100|68210:63-63:26-66
+Nelostie|111|17780:47-721:108-652,17800:291-2483:298-3470,17840:2701-3281:2650-3134,42100:3283-3335:3400-3422
+Nelostie|130|41180:1727-1857:1744-1976
+Nelostie|181|17470:199-607:394-602,17500:1083-1761:1118-2110
+Nelostie|268|95300:3079-3237:1982-4176,95325:309-597:284-498,95330:1117-1461:1458-1982,95340:2135-3547:1982-2656,95350:3079-3079:,95355:3237-4283:3312-4274
+Nelosvaltaus|241|60320:1-3:2-10
+Nelpekankuja|210|86800:1-1:
+Nelsonintie|109|68700:1-3:2-4
+Nelsonvägen|109|68700:1-3:2-4
+Nelssonintie|241|60510:1-1:2-2
+Nemlahdenranta|11|02940::,02970:7-21:6-6
+Nemlahdentie|11|02970:5-17:6-20
+Nemlaxstranden|11|02940::,02970:7-21:6-6
+Nemlaxvägen|11|02970:5-17:6-20
+Nenola|267|72210:43-67:70-70
+Nenolantie|192|77570::56-56
+Nenonen|177|35300:13-99:70-236
+Nenonniementie|256|58610:95-123:124-124
+Nenonpellontie|192|76850::40-40,76940:1-17:40-56
+Nenosenkaari|229|35740::12-50,35750:33-33:
+Nenosenlammentie|270|82660:71-81:94-94
+Nenosenrinne|62|40800::2-2
+Nenosensillantie|270|82660:65-65:84-84,82685::26-26
+Nenosentie|229|34600:41-65:8-96
+Nenye|41|14300::
+Nenä|247|95230::
+Nenäksenkuja|122|15540:23-23:24-34
+Nenämäenkuja|137|21410:1-7:
+Nenämäentie|137|21410:3-5:2-2
+Nenämäentie|290|23210:3-45:
+Nenäniemenpolku|238|54950:7-7:4-12
+Nenäniementie|238|54940::20-20,54950:55-225:20-218
+Nenäniementie|239|57230:41-395:
+Nenäniityntie|234|25460:3-91:90-90
+Nenänkärki|35|16730:15-141:88-88,17120::88-88
+Nenänmaantie|304|34150:5-47:40-42
+Nenänmutka|273|95590:1-1:
+Nenännokka|179|90460:83-121:110-110,90470:39-131:
+Nenänperä|138|91910::
+Nenänperäntie|138|91910:1-5:2-4
+Nenäntie|247|95220::8-10,95230:1-11:4-10
+Nenäntie|273|95590:1-1:
+Nenäpellontie|62|41820::6-100
+Nenäpolku|135|69440::58-58
+Nenäpääntie|213|36600:1-9:6-14
+Nenärengas|137|21410:1-9:4-26
+Nenäsaari|47|82960:1-5:2-2
+Nenäsaari|59|83940::
+Nenäsaari|70|36200::
+Nenäsyvänniementie|156|51420:11-15:2-16
+Nenättömänsaari Sianniemi|148|54500::30-30
+Nenävainiontie|179|90470:17-37:4-28
+Nenävainiontie|284|23450:7-65:24-100
+Neonpolku|33|00750:1-1:2-2
+Neonstigen|33|00750:1-1:2-2
+Neoviuksenkatu|201|06100:1-53:2-34
+Neoviusgatan|201|06100:1-53:2-34
+Nepenmäenkatu|54|80200:1-15:2-12
+Nepo|274|20900:1-13:4-14
+Nepoilantie|152|21240:5-29:32-32
+Nepontie|156|52340::2-62
+Nepontie|274|20900:21-75:4-68
+Nepovägen|274|20900:21-75:4-68
+Nepparikuja|54|80230:1-9:2-12
+Nepsinkaari|234|25500:1-1:2-6
+Neptunigatan|150|22100:1-63:2-56
+Neptunintie|286|65200:3-15:4-16
+Neptunsvägen|286|65200:3-13:4-16
+Neptunuksenkatu|184|21600:1-7:2-10
+Neptunuksentie|288|01480:3-3:4-6
+Neptunusgatan|184|21600:1-7:2-10
+Neptunusvägen|288|01480:3-3:4-6
+Neptunvägen|286|65200:11-15:4-4
+Nerbyvägen|208|49240:15-123:8-268
+Nerdrumintie|208|49270:1-41:2-34
+Nerdrumsvägen|208|49270:1-41:2-34
+Neribyvägen|143|07980:23-119:20-68
+Nerkoo|92|39810::,39820::
+Nerkoon Kanava|126|73120::
+Nerkoon koulu|126|73120::
+Nerkoonjärven Aittosaari|43|74520::124-158
+Nerkoonjärven Laaninsaari|43|74520::34-70
+Nerkoonjärven Lehtosaari|43|73120::2-188
+Nerkoonjärven Luhtasaari|43|74150::6-104
+Nerkoonjärven Luodonsaari|43|74150::14-14
+Nerkoonjärven Peltosaari|43|74520::32-32
+Nerkoonjärvi|92|39820::
+Nerkoonkylä|92|39820::
+Nerkoonniementie|43|74100::1322-1322,74150:1157-1585:1166-1472
+Nerkoonniementie|126|73100:7-1011:6-826,73120::412-778,74150:973-1111:1000-1026
+Nerkoonniemi|126|73100::
+Nerkoontie|92|39810:21-541:20-1086,39820::,39880:727-1243:820-1240
+Nerkoontie|126|73120:5-303:2-284
+Nerkoontie|186|39810::336-336
+Nermusansaari|208|49290:1-1:
+Nerohvirrantie|43|74150:7-93:18-236
+Nerohvirta|126|73120::,74100::
+Nerolantie|89|90450:1-7:4-4
+Neronpäänpolku|41|16900::6-56
+Neronpääntie|41|16900:51-53:10-56,17610:51-51:
+Neronsaarentie|71|51270:15-15:
+Nerosaarentie|71|51270:15-129:
+Neroskulma|41|16900::,17610::
+Neroskulmantie|41|16900:21-507:44-468,17610:525-527:
+Neroskulmantie|181|17500::12-230,17610:107-501:12-528
+Nerosrannantie|41|16900:83-83:52-84
+Nerostie|41|16900:9-81:70-272
+Nerstavägen|208|49270:33-47:30-70
+Nervanderinkatu|33|00100:1-13:2-12
+Nervanderinkatu|284|23500:3-9:4-10
+Nervanderinkiventie|27|29200:1-27:4-6
+Nervanderinpuistikko|33|00100::
+Nervandersgatan|33|00100:1-13:2-12
+Nervandersskvären|33|00100::
+Nervägen|208|49200:95-111:2-114
+Nessebar|134|79100::
+Nesslinginkatu|216|10300:17-17:,10320:15-17:2-18
+Nesslingsgatan|216|10300:17-17:,10320:15-17:2-18
+Neste Oy|167|21100::
+Neste Oy Naantalin Jalostamo|167|21100::
+Neste Oy Nlin Jalostamo|167|21100::
+Neste Oy Vierasmaja|167|21100::
+Nesteentie|3|63340:85-169:
+Nesteentie|107|45910::2-4
+Nesteentie|201|06830::98-98,06850:473-473:226-422
+Nesteentie|217|21200::36-36
+Nesteentie|299|34800:35-35:78-78,34910:97-151:
+Nestekaasukatos|239|58220::
+Nestekaasuvarasto|215|92160::
+Nestekaasuvaraston Valvomo|215|92160::
+Nesterinsaarentie|54|81200::28-160
+Nestevägen|201|06830::98-98,06850:473-473:226-422
+Nestontie|53|12400:3-3:2-4
+Nestori|99|32800::
+Nestori Sarrin katu|266|33720:1-5:2-6
+Nestorinkatu|122|15320:1-5:2-6
+Nestorinkuja|80|61800:3-3:2-10
+Nestorinkuja|81|62420:3-5:8-8
+Nestorinkuja|177|35100::2-2,35300:3-3:2-2
+Nestorinkuja|192|76120:1-7:4-8
+Nestorinkuja|266|33710:1-17:2-18
+Nestorinniemi|9|58180:1-1:
+Nestorinnousu|282|41210:23-23:22-22
+Nestorinpolku|181|17510:15-17:12-20
+Nestorinpolku|213|36760::30-66
+Nestorinsaari|45|39410::4-4
+Nestorintie|4|17150:11-43:
+Nestorintie|288|01400:1-17:2-12
+Nestorintie|182|21530:1-5:2-6
+Nestorintie|203|93280:3-21:8-24
+Nestorintie|232|43100:1-3:2-4
+Nestorintie|277|91800:3-21:4-16
+Nestorintie|279|31110::14-56,31140::56-56
+Nestorintie|299|34800:1-3:2-8
+Nestorsvägen|17|22710::4-28
+Nestorvägen|288|01400:1-17:2-12
+Nestvedinkatu|220|26100:1-29:2-28
+Netaksentie|201|07310:43-61:44-62
+Netakullantie|249|02580:5-17:16-22
+Netasvägen|201|07310:43-61:44-62
+Netintie|48|55910:53-63:
+Netkutie|256|58700:3-3:2-4
+Netorintie|116|23360:17-29:
+Nettalankuja|142|12520:17-37:20-46
+Nettalanraitti|142|12520:15-79:20-106
+Nettalantie|142|12520:115-193:44-106
+Neuhanniementie|156|51720::24-24,51740:9-25:4-4
+Neuhanniemi|156|50100::
+Neuhantie|156|51740:9-111:
+Neula|154|29900:1-1:
+Neulajoentie|62|41940:5-61:16-26
+Neulajärventie|62|41930:9-19:8-18
+Neulakankaantie|25|41940:203-203:
+Neulakankaantie|62|41930:281-281:,41940:1-203:202-236
+Neulakatu|65|04410::4-6
+Neulakatu|66|20660:3-3:2-4
+Neulakuja|217|21200:3-3:
+Neulalahdentie|156|52300:43-43:126-134
+Neulalahdentie|166|19410:55-55:56-56
+Neulalammentie|113|70100::16-16,70780:9-17:2-28,70800::18-18
+Neulalantie|203|93100::38-52
+Neulaluomantie|78|39930:85-85:4-102
+Neulamaakarinkuja|194|68600:3-5:
+Neulamäentie|113|70150:3-27:8-36,70700::2-2
+Neulamäki|113|70600::
+Neulamäki|195|44860::
+Neulaniemen Emäntä|113|70210:1-1:,70700:1-1:
+Neulaniemen Haapasaari|113|70210:1-1:,71520:1-1:
+Neulaniemen Halkosaari|113|70210::14-136
+Neulaniemen Iso Kalliosaari|113|71520::12-84
+Neulaniemen Iso Lampisalo|113|71520::106-178
+Neulaniemen Iso-Näre|113|70210::76-208
+Neulaniemen Iso-Telkko|113|70210::164-180
+Neulaniemen Kaatio|113|70210::2-108,70700::26-26
+Neulaniemen Kaijansaari|113|70210::244-256
+Neulaniemen Kalmukkisaari|113|70210::130-130,71520::2-170
+Neulaniemen Kaunissaari|113|71520:1-1:
+Neulaniemen Lokki|113|70210:1-1:
+Neulaniemen Lotteinen|113|71520:1-1:
+Neulaniemen Maikonsaari|113|70210::2-44,70700::4-4
+Neulaniemen Palosaari|113|70210::4-24
+Neulaniemen Penkkisaari|113|70150:1-1:
+Neulaniemen Pienet Kalliosaaret|113|70210:1-3:2-4
+Neulaniemen Pieni-Lampisalo|113|70210:1-1:,71520:1-1:
+Neulaniemen Pieni-Salomon|113|71520:1-1:
+Neulaniemen Pieni-Telkko|113|70210:1-1:48-48
+Neulaniemen Pilpanranta|113|70700::2-8
+Neulaniemen Pilppa|113|70700::2-24
+Neulaniemen Raiskio|113|70210:1-1:
+Neulaniemen Saunasaari|113|70210::2-130
+Neulaniemen Sauvonsaari|113|71520::34-62
+Neulaniemen Sirkka|113|70210:1-1:
+Neulaniemen Tervaruukinlahti|113|70150:1-1:
+Neulaniemen Vaivanen|113|70210:1-1:2-46
+Neulaniemen Varpasaari|113|70210:1-1:,70700:1-1:
+Neulaniemen Vuoriperänsaari|113|70150:1-1:
+Neulaniemenraitti|70|36340::2-40
+Neulaniementie|1|62640::90-90,62710:45-95:52-88,62900:51-51:
+Neulaniementie|34|52550:9-85:80-80
+Neulaniementie|61|51760::86-160,51780::34-132
+Neulaniementie|95|82580::2-8
+Neulaniementie|113|70150:5-5:,70210:1-477:2-482,70600:3-5:,70700:407-433:
+Neulaniementie|166|52700:17-49:
+Neulaniementie|177|35100:35-351:2-142,35300:37-37:58-58
+Neulaniementie|179|90820:27-49:
+Neulaniementie|213|14960::2-26
+Neulaniementie|285|91730:171-275:62-376
+Neulaniementie|269|61840::580-580
+Neulaniemi|70|36200::,36340::
+Neulaniemi|113|70150::,70700::
+Neulaniemi Onnisoppi|113|70700::
+Neulaniemi Palosaari|113|70700::
+Neulaniemi Var|113|70700::
+Neulantie|156|52320:31-69:16-20
+Neulapadontie|33|00920:1-7:2-12
+Neularanta|113|70780:1-1:2-6
+Neulasaarenranta|287|37600:15-15:,37700:19-29:
+Neulasaarentie|283|66900::
+Neulasaarentie|287|37700:81-83:92-92
+Neulasaari|113|70100::
+Neulasenkuja|179|90940:1-5:2-10
+Neulasepänkatu|128|53100:5-13:4-12
+Neulaskaari|216|10620:1-13:6-18
+Neulaskaarre|53|14200:1-17:2-22
+Neulaskatu|122|15300:3-11:2-14
+Neulaskatu|266|33820:1-5:2-2
+Neulaskuja|23|49420:3-3:2-4
+Neulaskuja|26|10900:7-7:2-10,10960:3-11:2-10
+Neulaskuja|30|12100:1-5:2-4
+Neulaskuja|55|31600:3-7:2-12
+Neulaskuja|69|85100:1-1:4-8
+Neulaskuja|90|04260:5-5:2-2
+Neulaskuja|86|98720:5-5:
+Neulaskuja|129|62100::4-6
+Neulaskuja|131|54850:1-5:2-6
+Neulaskuja|142|12540:3-5:
+Neulaskuja|167|21110:1-5:2-4
+Neulaskuja|199|28580:3-9:12-12
+Neulaskuja|241|60100:1-9:2-10
+Neulaskuja|246|71850:1-5:4-6
+Neulaskuja|248|04240:27-33:10-32
+Neulaskuja|273|95410:1-7:2-8
+Neulaskuja|289|78850:1-3:2-6
+Neulaskuja|295|03100:1-3:2-4
+Neulaskuja|304|39200:1-3:2-4
+Neulaspiha|234|24260:1-13:2-26
+Neulaspolku|11|02110:1-1:2-2
+Neulaspolku|288|01200:3-3:4-10
+Neulaspolku|41|13300:1-7:2-6
+Neulaspolku|54|80230:3-7:2-10
+Neulaspolku|65|04460:1-5:2-12
+Neulaspolku|99|32910:13-13:2-6
+Neulaspolku|106|48400:1-3:2-8
+Neulaspolku|114|63100:3-5:2-4
+Neulaspolku|164|04600:1-7:2-8
+Neulaspolku|177|35100:3-3:2-4
+Neulaspolku|179|90940:3-13:2-2
+Neulaspolku|286|65280:1-5:2-10
+Neulastie|13|29100:7-11:12-12
+Neulastie|33|00410:3-3:2-8
+Neulastie|288|01200::6-20
+Neulastie|31|18120:3-17:4-14
+Neulastie|54|81280:3-5:2-2
+Neulastie|62|40800:1-9:4-10
+Neulastie|68|88270::2-2
+Neulastie|69|85100:1-11:2-4
+Neulastie|87|94450:5-5:2-4
+Neulastie|100|67700:1-9:4-10
+Neulastie|107|45200:1-1:2-10
+Neulastie|113|70150:5-17:2-30
+Neulastie|128|54120:1-35:6-20
+Neulastie|156|50600:1-17:2-12
+Neulastie|177|35100:1-7:2-6
+Neulastie|179|90800:1-11:2-12
+Neulastie|214|21870:1-9:4-8
+Neulastie|227|96910:1-1:2-4
+Neulastie|237|21570:3-3:2-2
+Neulastie|241|60510:1-9:2-10
+Neulastie|248|04240:1-35:6-32
+Neulastie|250|99555:3-29:10-24
+Neulastonkuja|166|52700:15-15:
+Neulasuontie|113|70780:3-13:2-26
+Neulasvuori|140|09810::72-72
+Neulatammentie|43|74595:45-151:52-152
+Neulatie|122|15540::4-6
+Neulatie|158|42600:3-3:2-4
+Neulatie|185|59510:1-3:2-2
+Neulatie|275|71200:1-1:6-8
+Neulavahe|220|26100:1-3:2-4
+Neulekatu|48|55120:1-3:4-12
+Neuletie|177|35300:3-5:2-4
+Neulojankatu|273|95450:1-9:2-16
+Neulojantie|236|32730:1-3:2-4
+Neulomotie|81|62300:1-9:4-14
+Neulomotie|175|16300:5-5:2-2
+Neutralointiasema|79|64260::
+Neuvarinmäentie|232|43100:5-21:8-8
+Neuvoinen|162|23100::
+Neuvoistentie|162|23100:33-113:52-82
+Neuvojankuja|130|41340:1-5:2-4
+Neuvoksenkatu|72|38700:3-7:2-30
+Neuvoksenkuja|65|04400:3-3:
+Neuvoksenkuja|130|41340:1-3:4-4
+Neuvoksenkuja|179|90460:5-7:2-6
+Neuvoksentie|107|47150:7-13:6-12
+Neuvoksentie|217|21280:1-15:2-18
+Neuvoksentie|234|25410::14-62
+Neuvoksentie|241|60550:1-9:2-2
+Neuvoksentie|265|31300:3-3:4-6
+Neuvokuja|276|04500:1-5:2-6
+Neuvolantie|25|41520:3-7:4-4
+Neuvolantie|107|46710:1-3:4-4
+Neuvolantie|239|58520:41-127:32-64
+Neuvontatie|157|91500:1-1:
+Neuvosenniementie|183|88300:9-21:42-54
+Neuvosentie|185|59510:3-11:
+Neuvosmiehenkatu|199|28120:5-47:4-48
+Neuvosura|261|27800:17-17:,27920:13-19:
+Neuvoton|23|49490::
+Neuvottomanlahdentie|23|49490:7-7:2-2
+Neva-Keturinkuja|80|61980:35-63:68-68
+Neva-Kokontie|80|61800:15-15:2-2
+Nevaharjuntie|239|57710:1-5:2-2
+Nevainahontie|61|51850:61-263:86-86
+Nevainlampi|148|54530:45-55:
+Nevainniementie|61|51850::92-98
+Nevainrannantie|61|51850::32-32
+Nevainsivuntie|61|51850:1033-1533:1010-1518,51900:11-803:164-752
+Nevaintaus|61|51850::
+Nevajankuja|168|29250::2-2
+Nevajärventie|245|92700::70-76
+Nevakalliontie|46|60720:1-11:2-10
+Nevakatu|62|40340:1-1:2-6
+Nevakatu|122|15340:1-9:4-12
+Nevakatu|192|76120:1-17:
+Nevakatu|217|21120:1-1:2-6
+Nevakatu|266|33730:1-21:2-20
+Nevakorventie|57|79600:115-157:140-140
+Nevaksentie|248|01150:71-317:174-328,01180:291-295:340-340,01190:17-55:12-56
+Nevakuja|40|39100:1-7:2-6
+Nevakuja|107|45720:1-1:2-14
+Nevakuja|108|64300:15-83:10-72
+Nevakuja|241|61400:1-9:2-20
+Nevakuja|286|66510:1-1:
+Nevakuja|306|63700:9-39:2-20
+Nevala|42|95100::
+Nevala|93|43940::
+Nevala|117|93830::
+Nevala|195|44950::
+Nevala|258|89730::
+Nevala Pj A|183|88300:611-611:
+Nevalahdentie|91|42700:21-21:
+Nevalahdentie|158|42660:51-67:44-44
+Nevalahdentie|195|44800::28-48
+Nevalahti|58|41770::
+Nevalanaho|103|81160::
+Nevalankankaantie|244|92430:125-125:50-50,92440:65-65:80-206
+Nevalankankaantie|245|92440::450-450,92500::132-132,92530:79-145:78-368
+Nevalankuja|269|64760:1-25:
+Nevalanmaantie|115|61630:9-235:30-30,61730:601-601:
+Nevalanmäentie|3|63210:13-71:10-70
+Nevalanmäentie|20|86600::14-14,86650:3-71:4-70
+Nevalanmäentie|46|61330::82-132
+Nevalanmäki|20|86650::
+Nevalanpääntie|59|83910:79-341:38-594
+Nevalantie|20|86600:59-59:58-58
+Nevalantie|25|41540:105-105:88-94
+Nevalantie|40|39380:1-73:12-54
+Nevalantie|43|74120:79-79:,74160:23-159:30-122
+Nevalantie|45|39530::200-200
+Nevalantie|72|38700:97-101:8-150
+Nevalantie|78|39940:45-181:120-134
+Nevalantie|80|61960::36-104
+Nevalantie|91|42700:21-433:228-402
+Nevalantie|93|43900:5-5:,43940:59-117:100-100
+Nevalantie|103|80710:3-21:4-26
+Nevalantie|117|93700::32-32,93800:1-47:24-48
+Nevalantie|128|54100:3-7:6-6
+Nevalantie|156|77380:115-201:100-204
+Nevalantie|157|91500::70-120
+Nevalantie|192|77330:65-65:,77380:35-65:28-60
+Nevalantie|199|38600:217-217:,38650:137-195:54-206
+Nevalantie|210|86800:15-35:24-24
+Nevalantie|226|88400:3-9:
+Nevalantie|244|92320:25-25:30-30
+Nevalantie|253|74360:21-21:14-20
+Nevalantie|245|92500:3-3:4-32
+Nevalantie|266|34270:7-131:88-100
+Nevalantie|274|21330:5-35:42-42
+Nevalantraitti|91|42910::48-48
+Nevalanvaarantie|59|83855:17-37:,83900:17-17:
+Nevalavägen|274|21330:5-35:42-42
+Nevaniemen metsätie|19|85710::
+Nevaniementie|45|39590::
+Nevaniementie|61|51850::98-98
+Nevaniityntie|288|01200:1-1:6-6
+Nevankuja|269|64720:5-115:4-170
+Nevanlasku|241|61100::68-68
+Nevanlinnanpolku|274|20250::6-6,20320::4-4
+Nevanmaantie|236|32730:311-311:134-134,32740::308-308,38300::226-226
+Nevanmäentie|246|71820::76-76,71910::76-246
+Nevanniementie|61|51850:21-79:92-98,51900:83-83:
+Nevanokka|265|31300:47-47:70-130
+Nevanperä|236|38360::
+Nevanperäntie|1|62900:11-11:16-18
+Nevanperäntie|100|68210::12-12
+Nevanperäntie|117|93700:1-7:
+Nevanperäntie|153|86220:1-45:12-32
+Nevanperäntie|236|38360:7-595:12-564
+Nevanperäntie|269|64760:17-129:2-144
+Nevanperäntie|303|84100:15-115:18-130
+Nevanperävägen|100|68210::12-12
+Nevanpääntie|19|85800::20-28
+Nevanpääntie|243|29880:3-49:26-40
+Nevanpääntie|236|38360:91-91:10-138
+Nevanrannantie|61|51850:79-79:32-32
+Nevanrannantie|129|62100:1-1:4-4
+Nevanreuna|62|40800:5-23:2-28
+Nevansivuntie|113|71380:25-33:50-50
+Nevantakasentie|1|63510:21-171:10-236
+Nevantauksentie|77|43500:79-79:80-100
+Nevantaus|61|51850::
+Nevantaustantie|245|92610::210-210
+Nevantie|53|12450::10-30
+Nevantie|95|82380::2-2,82500:1-1:2-2
+Nevantie|107|45200:9-67:2-58
+Nevantie|108|64140:33-53:16-16
+Nevantie|120|86710:15-47:18-74
+Nevantie|154|29790:49-221:66-352,29900::126-126
+Nevantie|187|68600:1-3:2-2
+Nevantie|225|11130:1-15:2-14
+Nevantie|246|71820::150-150
+Nevantie|253|74340:3-3:4-10
+Nevantie|254|88600:1-15:2-16
+Nevantie|236|38510:35-91:
+Nevantie|277|91950:15-15:
+Nevantie|303|84100:57-143:42-86
+Nevantie|304|39160:1-57:2-52
+Nevapellonkatu|216|10320:1-7:2-6
+Nevapellontie|199|28760:3-23:4-24
+Nevaperäntie|1|62900::16-16
+Nevapolku|227|96910:1-5:2-8
+Nevapurontie|246|71800::14-186
+Nevarannankuja|236|38360:75-75:34-76
+Nevasaarentie|303|84880:13-41:20-46
+Nevasalontie|71|51460:5-37:86-86
+Nevasalontie|91|42700::214-256,42800::214-258
+Nevasentie|271|69310:7-49:4-110
+Nevastie|70|36110:5-41:2-38
+Nevastintie|283|66900:37-37:36-36
+Nevastvägen|283|66900:37-37:36-36
+Nevasvägen|248|01150:71-317:174-328,01180:291-295:340-340,01190:17-55:12-56
+Nevatanhua|69|85140:5-5:18-50
+Nevatie|288|01380:1-11:2-18
+Nevatie|46|61330:3-27:2-90
+Nevatie|75|64350:1-3:
+Nevatie|80|61800:5-7:2-8
+Nevatie|94|02880:5-21:2-22
+Nevatie|100|67100:1-9:2-8
+Nevatie|115|66340:11-25:
+Nevatie|198|29630:1-1:2-2
+Nevatie|234|25390:39-111:90-140
+Nevatie|247|95200::4-4
+Nevatie|285|91700:1-7:2-6
+Nevatie|282|41230:1-1:2-2
+Nevatie|286|65280:9-137:8-126
+Nevatie|293|69700:3-3:2-4
+Nevavägen|288|01380:1-11:2-18
+Neverbacka|100|68380::
+Neverbackantie|100|68380:7-131:22-110
+Neverbackavägen|100|68380:7-131:22-110
+Neverkärrin Rantatie|143|07970:3-23:2-18
+Neverkärrintie|143|07970:3-85:
+Neverkärrs Strandväg|143|07970:3-23:2-18
+Neverkärrs Strandvägen|143|07970::8-8
+Neverkärrsvägen|143|07970:3-85:
+Nevilä|41|14300::
+Nevilän Mylly|41|14300::
+Nevo|236|38300::
+Nevontie|236|32740:1-331:2-360,38300::358-404
+Newalankatu|217|21200:1-3:2-6
+nerstavägen|208|49270::56-56

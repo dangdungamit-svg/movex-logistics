@@ -1,0 +1,230 @@
+Gebbelby|216|10300::,10600::
+Gebbelbyntie|216|10300:1-77:20-172
+Gebbelbyvägen|216|10300:1-77:20-172
+Gebhardinaukio|33|00510:1-1:,00550:1-1:
+Gebhardsplatsen|33|00510:1-1:,00550:1-1:
+Geenikatu|66|20780:1-3:2-8
+Gejsbyvägen|108|64440::66-66
+Gelperintie|199|28660:5-29:10-34
+Gelssvedvägen|174|64510::14-30
+Genasinpolku|160|65450:5-5:6-6
+Genasstigen|160|65450:5-5:6-6
+Genböle|88|25870::
+Genböle strandväg|88|25870:9-69:22-100
+Genbölen rantatie|88|25870:9-69:22-100
+Generalens väg|274|20960:17-19:6-52
+Generalsgränden|288|01730:5-11:
+Generalsvägen|288|01700::6-16
+Gengatan|26|10900:3-3:2-10
+Gengatan|33|00170:1-15:2-6
+Gengatan|100|67100:3-9:4-10
+Gengränd|201|06100:1-3:
+Gengränd|216|10300:1-3:2-4
+Gennarby|216|10520::,10600::
+Gennarby Gårds väg|216|10520:11-11:14-14
+Gennarby gårds väg|216|10520::20-20
+Gennarbyn Kartanon tie|216|10520:11-11:14-14
+Gennarbyn kartanon tie|216|10520::20-20
+Gennäs|216|10470::
+Gennäsintie|216|10470:41-541:116-540
+Gennäsvägen|216|10470:41-541:116-540
+Gennäsörsinpolku|147|68555:17-47:
+Gennäsörsintie|147|68555:31-31:60-98
+Gennäsörsstigen|147|68555:17-47:
+Gennäsörsvägen|147|68555:31-31:60-98
+Genomgången|274|20460:1-3:2-6
+Genstigen|163|07600:1-1:
+Gentoftegatan|26|10900:3-13:6-14
+Gentoftenkatu|26|10900:3-13:6-14
+Genvägen|33|00140:1-1:2-2
+Genvägen|288|01350:1-5:4-6
+Genvägen|94|02880:1-11:4-4
+Genvägen|143|07880:5-45:
+Genvägen|147|68570::4-4
+Genvägen|184|21600:1-15:2-2
+Genvägen|150|22100:1-11:2-14
+Genvägen|160|65520:3-7:2-10
+Genvägen|194|68620:1-1:2-10
+Genvägen|208|49290:5-47:8-8
+Genvägen|216|10600::2-2,10650:7-7:4-8
+Genvägen|274|20300:1-11:6-12
+Genvägen|283|66950::14-14
+Genvägen|301|66800:1-117:6-90
+Geodeetinrinne|94|02430:21-21:2-2
+Geodetbrinken|94|02430:21-21:2-2
+Geologinen Tutkimuslaitos|142|12600::
+Geologintie|179|90540::6-6,90570:1-5:2-8
+Geologisen Tutkimuslaitoksen Tutk asema|250|99690::
+Georgingränden|11|02940::4-10
+Georginvägen|11|02920:5-5:,02940::2-8
+Georgios Voittajan tie|57|79690:49-49:
+Georgsgatan|33|00100:19-31:24-38,00120:1-17:2-22
+Georgsgatan|274|20810:3-3:4-4
+Georgsgränden|140|08700:1-5:2-6
+Georgsvägen|125|07800:3-13:6-8
+Georgsvägen|160|65610:1-1:4-4
+Gerberantie|276|04330::12-72
+Gerby|286|65230::,65280::,65320::,65410::
+Gerby Långskär|286|65280::
+Gerby Skärgård|286|65280::
+Gerby Strandväg|286|65280::
+Gerby Strandvägen|286|65280:319-395:12-380
+Gerby Suomalaiskylä|286|65280::
+Gerby skärgård|286|65280::
+Gerby strandvägen|286|65280:1-375:10-78
+Gerbybergsvägen|286|65280::
+Gerbyn Pitkälaari|286|65280::
+Gerbyn Rantatie|286|65280:319-395:12-380
+Gerbyn rantatie|286|65280:1-375:10-78
+Gerbyn saaristo|286|65280::
+Gerbynmäentie|286|65280::
+Gerbyntie|143|07740:35-39:
+Gerbyntie|286|65100::,65230:7-91:14-110,65280:27-91:
+Gerbyvägen|143|07740:35-39:
+Gerbyvägen|286|65100::,65230:7-91:14-110,65280:27-91:
+Gerda Knaapinens gränd|216|10420:1-1:2-4
+Gerda Knaapisen kuja|216|10420:1-1:2-4
+Gerhardin väylä|23|49460:5-7:4-8
+Gerkgården|11|02750::2-6
+Gerkinkartano|11|02750::2-6
+Gerknäs gård|140|08800:15-139:120-132
+Gerknäsgatan|140|08150:1-13:4-16
+Gerknäsvägen|140|08800:5-7:2-30
+Germundby|216|10520::
+Germundby Näsevägen|216|10520:3-9:66-108
+Germundbyn Näsintie|216|10520:3-9:66-108
+Germundbynkaari|216|10520:17-35:2-26
+Germundbyntie|216|10520:3-243:2-232
+Germundbysvängen|216|10520:17-35:2-26
+Germundbyvägen|216|10520:3-243:2-232
+Germundsvidjantie|234|25610:61-181:140-188
+Germundö|235|22320::
+Gernyn saaristo|286|65280::
+Gersbäcksvägen|235|22430:125-125:112-252
+Gersfenan|11|02170:1-1:2-2
+Gersvägen|11|02170:1-5:
+Gerterbyvägen|94|02400::388-388
+Gertruds|147|68560::
+Gertrudsgatan|274|20500:1-15:2-16,20520:17-19:18-24
+Gertrudsgränden|33|00810:1-3:4-4
+Gertrudsintie|147|68560:3-51:4-46
+Gertrudsinvirrantie|147|68560:1-37:,68570:21-21:
+Gertrudsströmvägen|147|68560:1-37:,68570:21-41:
+Gertrudsvägen|147|68560:3-51:4-46
+Gestans|249|02570::
+Gesterborgintie|94|02410:1-5:2-4
+Gesterborgsvägen|94|02410:1-5:2-4
+Gesterby|248|04130::
+Gesterbybågen|94|02400:3-3:8-10
+Gesterbyn koulukeskus|94|02410::
+Gesterbynkaari|94|02400:3-3:8-10
+Gesterbynpolku|94|02400:1-1:,02410:5-9:4-14
+Gesterbyntie|94|02400:41-465:204-442,02410::104-204
+Gesterbyntie|248|04130:15-163:12-208
+Gesterbystigen|94|02400:1-1:,02410:5-9:4-14
+Gesterbyvägen|94|02400:41-465:204-442,02410::104-204
+Gesterbyvägen|248|04130:15-163:12-208
+Gesterbyvägen|257|22520:37-93:8-100,22550:93-93:
+Gesällgatan|26|10960:1-9:2-8
+Gesällgatan|150|22100:1-1:4-6
+Gesällgränden|33|00640:1-1:2-2
+Gesällgränden|140|08800:3-5:4-6
+Gesällgränden|286|65320:3-9:4-8
+Gesällvägen|33|00640:1-9:2-10
+Gesällvägen|288|01730:3-13:6-12
+Gesällvägen|143|07970:1-3:4-4
+Gesällvägen|201|06150:9-9:4-10
+Gesällvägen|216|10600:5-7:4-10
+Geta Bergen|18|22340::
+Geta Hällö|24|22340::
+Geta Reningsverk|18|22340::
+Geta Öjväg|18|22340:231-345:
+Geta Öjvägen|18|22340:73-225:98-182
+Getaberg|18|22340::
+Getabergsvägen|18|22340:7-13:16-122
+Getavägen|15|22310::196-196,22330:1081-1569:1042-1412,22410:43-373:142-1304
+Getavägen|18|22340:1781-2121:1728-1996
+Getavägen|235|22320:807-1027:818-882
+Getaöjen|18|22340::
+Getaöjvägen|18|22340:57-233:176-176
+Getaön|18|22340::
+Getaövägen|18|22340::
+Getbackantie|288|01760:5-7:4-28
+Getbackantie|143|07880:13-13:38-46
+Getbackavägen|288|01760:5-7:4-28
+Getbackavägen|143|07880:13-13:38-46
+Getberget|11|02860:1-13:2-16
+Getbergsvägen|94|02460:91-177:148-176,02480:67-67:
+Getbrinken|288|01480:1-13:2-20
+Getbrovägen|194|68600:3-49:18-46
+Getbådan|104|66210::
+Getbådan|149|66100::,66220::
+Getgrund|149|66100::
+Getgränden|33|00780:1-3:2-2
+Getgränden|288|01480:1-9:2-14
+Getholmen|201|06750::40-40
+Getholmen|301|66560:27-135:20-136,66640:1-1:
+Getinggränden|33|00730::4-4
+Getingsandintie|283|66970:5-185:14-180
+Getingsandsvägen|283|66970:5-185:14-180
+Getingsgränden|288|01490:3-7:6-8
+Getingsvägen|288|01490:1-5:2-6
+Getingsvägen|286|65230:1-11:2-14
+Getklobben|88|25940::
+Getnäsintie|184|21650:25-25:,21660:67-101:16-16
+Getnäsintie|201|06950:43-103:
+Getnäsintie|248|01150::20-36
+Getnäsvägen|184|21650:25-25:,21660:67-101:16-16
+Getnäsvägen|201|06950:43-103:
+Getnäsvägen|248|01150::20-36
+Getporsberget|11|02860::6-8
+Getporsgatan|274|20320:1-23:2-20
+Getporsgränden|11|02860:1-15:2-14
+Getporsgränden|140|08500:1-7:2-8
+Getporsgränden|248|01150:1-7:2-10
+Getporsvägen|11|02860:1-11:
+Getporsvägen|288|01300:3-11:4-12
+Getporsvägen|100|67400:1-15:2-24
+Getporsvägen|184|21600:1-25:2-12
+Getporsvägen|194|68620:11-11:8-8
+Getporsvägen|201|06450:3-13:4-18
+Getporsvägen|286|65280:1-13:2-20
+Getramsvägen|248|01150:1-1:2-2
+Getskogintie|283|66950::
+Getskogsvägen|283|66950::
+Getskär|79|64260::
+Getskär|88|25930::
+Getskär|132|22610::
+Getskär|216|10600::
+Getskär Getskär|216|10600::
+Getskär Homanholmen|216|10600:1-1:
+Getskär Julö|216|10600::
+Getskär Skabban|216|10600::
+Getskär Stora Sölvskär|216|10600::
+Getskär Yttre gölpan|216|10600::
+Getskäret|88|25930::,25940::
+Getskärsvägen|79|64260:37-79:22-60
+Getskärsvägen|160|65760:263-297:
+Getskärsören|160|65760::10-62
+Getstigen|288|01480:1-7:
+Gettasgrundintie|154|28200::2-2,29900:3-33:2-44
+Getuddenintie|184|21600:59-105:76-86
+Getuddsvägen|184|21600:59-105:76-86
+Getungbådan|149|66220::
+Getvikintie|201|06950:5-5:6-12
+Getviksvägen|146|22630:19-103:72-114
+Getviksvägen|201|06950:5-5:6-12
+Getvägen|288|01480:1-15:2-14
+Getören|88|25900::
+Getören|201|01180::2-2
+Getörsvägen|7|22920:7-7:
+Getövägen|17|22710:17-21:
+Gevaldigergränden|33|00640:5-5:4-8
+Gevaldigerstigen|33|00640:3-3:
+Gevaldigervägen|33|00620:3-21:2-20,00640:1-25:22-22
+Gezeliuksen tie|216|10420:1-11:22-22
+Gezeliuksenkatu|201|06100::4-6
+Gezeliuksenkatu|274|20500::2-2
+Gezelius vägen|216|10420:1-11:22-22
+Gezeliusgatan|201|06100::4-6
+Gezeliusgatan|274|20500::2-2

@@ -1,0 +1,79 @@
+Adalmiinankatu|33|00960:1-3:2-18
+Adalmina|156|50970:1-7:2-6
+Adalminas gata|33|00960:1-3:2-18
+Adamasvägen|160|65710:5-47:12-54
+Adams Och Evas gränd|163|07600:3-21:
+Adams och Evas gränd|163|07600:17-17:
+Adamsfall|283|66950::
+Adamsfallintie|283|66950::
+Adamsfallsvägen|283|66950::
+Adamsvägen|100|67700:1-25:4-28
+Adamsvägen|160|65610:3-11:2-8
+Adantpolku|94|02460:3-19:2-16
+Adantstigen|94|02460:3-19:2-16
+Adelcrantzgränd|286|65380:5-5:
+Adelcrantzgränden|286|65380:1-5:
+Adelcrantzinkuja|286|65380:1-5:
+Adelenpolku|33|00590:1-1:2-2
+Adeles stig|33|00590:1-1:2-2
+Adeleskröken|18|22340:3-7:2-4
+Adelsgränden|288|01520:1-1:
+Adelsvägen|288|01520:3-7:6-14
+Adertonbackagränd|201|06100:3-5:4-4
+Adjutantinkatu|11|02650:1-5:2-8
+Adjutantinkuja|11|02650:1-3:
+Adjutantinpolku|33|00570::2-2
+Adjutantsgatan|11|02650:1-5:2-8
+Adjutantsgränden|11|02650:1-3:
+Adjutantstigen|33|00570::2-2
+Adlercreutzgatan|194|68600:1-9:4-14
+Adlercreutzgatan|201|06100:1-43:6-22
+Adlercreutzinkatu|194|68600:1-9:4-14
+Adlercreutzinkatu|201|06100:1-43:6-22
+Adlerintie|3|63600:1-5:
+Adolf Lindfors väg|33|00400:1-11:2-2
+Adolf Lindforsin tie|33|00400:1-11:2-2
+Adolfintie|143|07900:7-7:,07940:1-9:2-10
+Adolfsgatan|33|00500:1-17:2-10
+Adolfsvägen|143|07900:7-7:,07940:1-9:2-10
+Adventinkuja|88|25700:1-1:10-10
+Adventsgränd|88|25700:1-1:10-10
+Adventsgränden|274|20400:1-9:2-14
+Adventtikuja|274|20400:1-9:2-14
+Ädelstensgränden|11|02750:1-3:2-6
+Ädelvägen|216|10660:11-17:
+Ådal|249|02590::
+Ådalintie|187|68820::34-34
+Ådalintie|249|02590:65-65:14-56
+Ådalsvägen|50|10120:63-63:,10160:55-71:
+Ådalsvägen|88|25710:1-1:
+Ådalsvägen|149|66240:7-75:
+Ådalsvägen|187|68820::34-34
+Ådalsvägen|248|04130:1-1:
+Ådalsvägen|249|02590:65-65:14-56
+Ådbådavägen|174|66295:13-123:22-144
+Åddans svedlandet|146|22630::44-58
+Åddas|184|21760:5-9:4-34
+Ådgrund|108|64100:1-1:2-268,64300:1-11:2-2
+Ådgrundsfjärden|108|64100::
+Ådgrundsgrynnan|108|64300:1-1:
+Ådgränd|150|22100:1-13:2-12
+Ådgränden|33|00200:1-7:
+Ådholmen|88|25950::
+Ådholmen|248|06880::2-92
+Ådskär|50|10210::,10270:1-1:2-2
+Ådskär|88|25930::
+Ådskär|146|22630::
+Ådskär Svinö|146|22630::
+Ådskärsörarna|146|22630::
+Ådstigen|33|00200:1-3:2-2
+Ådvägen|33|00200:1-17:2-18
+Ådvägen|201|06100:1-9:2-8
+Ådö Fiskehamn|147|68560::
+Ådön|147|68600::
+Ådöntie|147|68620::470-470
+Ådöntie|194|68600::470-470,68620:143-389:126-434
+Ådösandintie|194|68620::48-48
+Ådösandvägen|194|68620::48-48
+Ådövägen|147|68620::470-470
+Ådövägen|194|68600::470-470,68620:143-389:126-434

@@ -1,0 +1,4 @@
+Cneffinpolku|79|64260::
+Cneiff's stig|79|64260::2-12
+Cneiffinpolku|79|64260:5-5:2-12
+Cneiffs stig|79|64260:5-5:2-2

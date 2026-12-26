@@ -1,0 +1,1121 @@
+SYNDERSKERINTIE|154|29900:43-43:
+SYVÄJÄRVENTIE|163|07600:159-159:
+Sydbranten|11|02710:3-5:4-6
+Sydbrantsvägen|216|10300::12-44
+Sydenpolttajankuja|288|01400:1-3:2-8
+Sydgränd|100|67100:1-3:2-4
+Sydlandintie|216|10520::296-380,10570:143-347:40-380
+Sydlandsvägen|216|10520::296-380,10570:143-347:40-380
+Sydmo|184|21600::
+Sydmo Saari|184|21600::
+Sydmonpolku|184|21600:123-123:6-96
+Sydmontie|184|21600:111-927:54-914
+Sydmostigen|184|21600:123-123:6-96
+Sydmovägen|184|21600:111-927:54-914
+Sydobackagränden|94|02480:7-7:8-8
+Sydobackankaari|94|02480:9-15:28-36
+Sydobackankuja|94|02480:7-7:8-8
+Sydobackantie|94|02480:23-143:20-88
+Sydobackasvängen|94|02480:9-15:28-36
+Sydobackavägen|94|02480:23-143:20-88
+Sydostpassagen|288|01480:3-7:4-8
+Sydoststigen|201|06400:1-3:2-8
+Sydpricken|11|02330:5-15:
+Sydpricksgränden|11|02330::4-4
+Sydremmarvägen|33|00980:9-9:
+Sydvallantie|184|21650:55-55:42-72
+Sydvallavägen|184|21650:55-55:42-72
+Sydvägen|11|02710:1-49:2-46
+Sydvägen|160|65930:49-65:48-48
+Sydvästgränden|286|66510:1-3:
+Sydvästpassagen|33|00200:1-19:2-12
+Sydvästpassagestigen|33|00200:21-21:20-20
+Sydän-Saurun tie|234|25520:43-109:84-110
+Sydänkankaankatu|122|15340:1-5:
+Sydänkankaankuja|122|15340::2-14
+Sydänkankaantie|155|49730:11-139:80-132
+Sydänkari|199|28900::8-8
+Sydänkorventie|303|84540:9-75:10-66
+Sydänkylä|298|49860::,49900::
+Sydänkylä As Oy Sepänkorpi|298|49860::
+Sydänkyläntie|298|49860:9-409:78-420
+Sydänlehdonkatu|122|15340:1-21:2-20
+Sydänlehdontie|130|41325::42-44
+Sydänmaa|13|27130::
+Sydänmaa|32|79860::
+Sydänmaa|41|14810::
+Sydänmaa|53|14200::12-24
+Sydänmaa|57|79600::
+Sydänmaa|71|51200::
+Sydänmaa|120|86710::
+Sydänmaa|156|52100::
+Sydänmaa|177|35220:73-73:4-82
+Sydänmaa|193|72710::
+Sydänmaa|237|21570::,21590::
+Sydänmaa|261|27800::
+Sydänmaa Var|13|27130::
+Sydänmaanahontie|306|63900::196-196
+Sydänmaanjärvi|213|36600::
+Sydänmaankylä|3|63300::
+Sydänmaanlakka|148|46530::
+Sydänmaanmäentie|113|73810:301-301:
+Sydänmaanniityntie|179|90820::14-14
+Sydänmaanpolku|41|14810:3-3:38-38
+Sydänmaanraitti|107|45370:55-381:122-140,45700:55-55:,45910::140-140
+Sydänmaantie|3|61150:65-1525:1248-1594,61170:441-1487:378-1080,63300:799-799:,63350:1215-1215:,63370:15-137:88-154
+Sydänmaantie|13|27100:1-467:34-418,27130:451-939:324-1106,27510:1131-1193:1170-1170
+Sydänmaantie|14|62500:19-667:46-484
+Sydänmaantie|23|49420::302-302,49540:261-263:302-336
+Sydänmaantie|25|41520:59-283:120-200,41580:215-215:200-200,77120:505-555:200-334
+Sydänmaantie|32|79860:15-23:10-16
+Sydänmaantie|34|50670:115-325:352-352,52520:79-287:120-166,52550:173-173:120-120
+Sydänmaantie|35|15880:1-5:
+Sydänmaantie|41|14810:1-249:22-236
+Sydänmaantie|31|19210:131-165:152-176
+Sydänmaantie|57|79600:681-775:468-786
+Sydänmaantie|58|19920:67-67:98-130
+Sydänmaantie|64|42440:21-721:114-760
+Sydänmaantie|70|36270:15-63:18-50
+Sydänmaantie|71|51200:7-715:170-700
+Sydänmaantie|99|38360:207-207:
+Sydänmaantie|106|48750:11-81:2-2
+Sydänmaantie|107|45200:3-13:2-12
+Sydänmaantie|111|42100:223-223:222-236
+Sydänmaantie|120|86710:47-853:24-754
+Sydänmaantie|156|52100:37-347:34-650
+Sydänmaantie|166|19430::88-298,19470:21-277:14-124
+Sydänmaantie|167|21150:51-107:
+Sydänmaantie|178|86300:155-155:250-580
+Sydänmaantie|185|59720:23-23:82-82
+Sydänmaantie|214|21900::636-720
+Sydänmaantie|218|58940:115-115:246-402,79600::364-364
+Sydänmaantie|232|43440:85-235:6-274
+Sydänmaantie|237|21570:25-159:
+Sydänmaantie|239|58770:5-271:20-228
+Sydänmaantie|241|61100:71-445:2-672,61140:483-1131:480-908,61150:507-803:590-1026
+Sydänmaantie|261|27800:45-447:18-590
+Sydänmaantie|285|88340::18-54
+Sydänmaantie|276|04500:5-169:164-184
+Sydänmaantie 124 Sorsalampi|34|52520::
+Sydänmaantie 146 Riutanniemi|34|52520::
+Sydänmaantie 18|285|88340::
+Sydänmaantie 20|285|88340::
+Sydänmaantie 28|285|88340::
+Sydänmaantie 282c Sammakkosaaret|71|51200::
+Sydänmaantie 48|285|88340::
+Sydänmaantie 50|285|88340::
+Sydänmaantie 674b Iso Tähtisaari|71|51200::
+Sydänmaantie 674c Iso Tähtisaari|71|51200::
+Sydänmaantie 674f Iso Tähtisaari|71|51200::
+Sydänmaantie 675b Pieni Tähtisaari|71|51200::
+Sydänmaantie 676a Iso Tähtisaari|71|51200::
+Sydänmaantiee|34|52520:109-109:
+Sydänmerenkarta|212|27340::
+Sydänmetsänkuja|122|15340:1-1:
+Sydännevantie|115|66330:13-13:46-72
+Sydännummenkatu|122|15340:1-11:2-8
+Sydänojantie|214|21900:27-171:,21930:1-369:2-412
+Sydänojantie|234|25240::208-208
+Sydänperä|184|21660::
+Sydänperäntie|184|21600:145-145:,21660:115-293:90-282,21670:145-145:
+Sydänperäntie|162|23140:43-187:126-288
+Sydänperäntie|274|20960:1-15:8-84
+Sydänperävägen|184|21600:145-145:,21660:115-293:90-282,21670:145-145:
+Sydänperävägen|274|20960:1-15:8-84
+Sydänpuro|61|51900::
+Sydänpuunkatu|266|33870:9-9:12-12
+Sydänsaari|287|37600::2-176,37850::176-176,37860::32-32
+Sydäntie|288|01400:7-7:2-12
+Sykekatu|122|15850::4-18
+Sykekuja|172|75700::2-2
+Sykelenkki|179|90670:3-21:2-22
+Sykepolku|89|90450:1-9:2-10
+Sykeraitti|62|40630:5-9:6-8
+Sykerötie|128|54110:7-9:12-14
+Syketie|68|88270:5-19:
+Sykkeentie|120|86710::40-66
+Sykkäläntie|279|31700:21-275:100-100
+Syksylänperäntie|167|21130:39-55:6-6
+Syksyläntie|167|21130:31-85:20-34
+Sykärinmäentie|30|12100:5-5:6-10
+Sykärintie|39|05950:23-67:84-100
+Sykärintori|30|12100:1-1:2-4
+Sykäräisentie|271|69300:29-889:60-888,69340:915-1383:8-1318,69410:1223-1725:1482-1862
+Sykäräistentie|271|69300:243-243:274-274,69340::1242-1242
+Sykönaho|47|82900::
+Sykönmäentie|68|74390::120-132
+Sykönsaarenpolku|54|82210::24-46
+Syköntie|13|27100::214-214,27170:57-57:2-214
+Sykönvaarantie|54|82140:31-255:48-462,82200::462-462
+Sylgränd|150|22100:1-5:8-8
+Sylgränden|33|00740:1-13:2-8
+Syli|184|21600:3-3:
+Syliheitontie|129|62100:5-5:6-6
+Sylinterikuja|216|10620:1-3:2-4
+Sylitie|179|90800:3-7:2-6
+Sylitie|286|66510:1-3:
+Sylkkiäntie|53|14200:117-139:20-114
+Sylkkiöntie|142|12750:27-29:,12920:59-59:
+Sylkkytie|41|16900:1-3:2-4
+Sylkynranta|239|58410:1-15:
+Sylkyntie|239|58410:105-125:12-52
+Syllöda|235|22430::
+Sylttyläntie|217|21200:1-21:2-10
+Sylventie|49|99800:1-7:2-12
+Sylvenvaarantie|49|99800:1-15:8-18,99830:5-5:
+Sylvestergränden|33|00370:1-3:2-14
+Sylvesterinkuja|33|00370:1-3:2-14
+Sylvesterinraitti|106|48600::6-6
+Sylvesterintie|33|00370:1-7:2-10
+Sylvesterintie|34|52510::52-52
+Sylvestervägen|33|00370:1-7:2-10
+Sylvi Saimon tie|130|41400:7-7:6-6
+Sylvi Saimontie|130|41400:1-1:4-4
+Sylviagränden|100|68300:5-5:2-6
+Sylviankuja|100|68300:5-5:2-6
+Sylviankuja|225|11120:1-9:2-12
+Sylvianpolku|184|21710:3-3:4-4
+Sylviastigen|184|21710:3-3:4-4
+Sylvinkuja|179|90460:1-7:2-10
+Sylvinkuja|192|76130:1-5:
+Sylvinpolku|236|32740::4-4
+Sylvintie|97|74700:1-9:2-8
+Sylvintie|289|78850:41-41:2-4
+Sylväjäntie|110|88900::22-28
+Sylvänä|252|31410::
+Sylväänkatu|236|38200:1-3:4-6
+Sylvötie|122|15560::20-26
+Symminki|177|35300:67-109:262-324,36120:65-65:
+Syndalen|26|10820::
+Synderskerintie|154|29900:31-31:
+Synderstholmen|88|25910::
+Synderstö|112|22820::
+Synderstöntie|88|25830:21-275:10-484
+Synderstövägen|88|25830:21-275:10-484
+Syndertsholmen|88|25910::
+Syndeskerintie|154|29900:9-315:2-314
+Synimossintie|301|66830:115-115:64-64
+Synimossvägen|301|66830:115-115:64-64
+Synkeälahdentie|1|63500:29-385:,63530:25-155:106-106,63540:39-151:122-122
+Synkkäsentie|204|07560:43-43:6-140
+Synnernäs|216|10600:87-201:58-190,10710::80-80
+Synnerskäret Rönnskären|149|66220::
+Synnerstören|149|66220::
+Synnerstörsgrund|149|66220::
+Synninlukontie|64|42100:199-199:
+Synnynsaari|131|54710:5-23:
+Synsiänlahden Heinäsaari|62|41880:1-1:
+Synsiäntie|71|51380::40-40
+Synsiö|71|51380::
+Synsiö Ruotalahti|71|51200::
+Synsiöntie|71|51380:43-111:20-110
+Syntistentie|78|39960:21-21:4-22
+Syntylahdentie|4|17240::70-150
+Syntymäniementie|131|54710:47-97:144-180
+Sypressikuja|94|02540:7-7:2-20
+Syrakasgränden|288|01690:3-21:8-18
+Syrakasstigen|288|01690:3-7:2-8
+Syreenikatu|122|15300:1-7:4-4
+Syreenikatu|217|21260:1-23:2-24
+Syreenikuja|107|45610:1-3:20-38
+Syreenikuja|129|62100:5-23:6-6
+Syreenikuja|143|07945:5-5:6-14
+Syreenikuja|140|08150:1-13:2-16
+Syreenikuja|274|20720::2-2
+Syreeninkuja|269|64700:5-7:2-6
+Syreenintie|199|28660:1-15:2-24
+Syreenintie|267|72210:81-81:
+Syreenipiha|107|45100:1-5:2-4
+Syreenipolku|11|02210:1-11:2-12
+Syreenipolku|140|08150:1-5:2-6
+Syreenitie|41|13210:1-7:2-18
+Syreenitie|122|15540:9-9:6-18
+Syreenitie|215|92140:1-7:2-10
+Syreenitie|216|10360:9-91:2-90
+Syreenitie|267|72210:37-81:4-34
+Syrengatan|33|00270:3-11:2-8
+Syrengränd|150|22100:1-7:2-8
+Syrengränd|201|06100:3-9:2-8
+Syrengränden|288|01390:1-5:2-4
+Syrengränden|143|07945:5-5:6-14
+Syrengränden|140|08150:1-13:2-16
+Syrengränden|274|20720::2-2
+Syrenstigen|11|02210:1-11:2-12
+Syrenvägen|288|01390:1-25:2-38
+Syrenvägen|216|10360:9-91:2-90
+Syrgasverk|26|10900::
+Syri|135|69410::,69420::,69440::
+Syriagatan|33|00560:1-9:4-18
+Syrinharju|135|69410::
+Syrinraumantie|290|23210:37-37:24-34
+Syrintie|107|46430:109-137:
+Syrintie|135|69420::2-24
+Syririnnantie|13|29100::34-34,29180:31-35:
+Syrjä|142|12750::
+Syrjä|203|91240::
+Syrjä|289|79700::
+Syrjä-Honkanen|177|35300:1-1:
+Syrjä-Keyrityntie|222|73900:25-81:
+Syrjäharjunpolku|192|77460::18-40
+Syrjäharjuntie|31|19110:17-35:22-24
+Syrjäharjuntie|191|41900:5-115:2-20
+Syrjäharjuntie|265|30100:225-225:,31300:5-223:2-156
+Syrjäharjuntie|272|41660:3-43:2-2
+Syrjäintie|0|37800:21-405:244-296,37960::100-100
+Syrjäjoentie|126|73200:3-45:72-72
+Syrjäjoki|126|73200::
+Syrjäjärventie|254|88600:5-45:30-30
+Syrjäjärvi|31|19250::
+Syrjäjärvi|190|69980::
+Syrjäjärvi Maarianvaara|67|73670::
+Syrjäkankaankuja|20|86600:11-11:
+Syrjäkankaantie|156|51540:1-19:16-16
+Syrjäkankaantie|203|93100::12-12
+Syrjäkatu|106|48600:5-39:2-34
+Syrjäkatu|180|83500:1-13:2-8
+Syrjäkatu|122|15340:1-11:6-16
+Syrjäkatu|165|35800::6-8,35820:3-3:2-8
+Syrjäkatu|179|90130:1-23:2-16
+Syrjäkatu|192|76120:9-13:2-16
+Syrjäkatu|225|11100:3-23:2-24,11710:19-35:18-40
+Syrjäkatu|284|23500:7-15:2-14
+Syrjäkatu|307|44200:1-15:
+Syrjäkatu 12as33|277|91800::
+Syrjäkeyrityn Saari|222|73900::
+Syrjäkeyrityn ranta|222|73900::
+Syrjäkiventie|228|56310::28-32
+Syrjäkoivuntie|81|62435:149-189:130-144
+Syrjäkorventie|173|05100::2-30
+Syrjäkuja|11|02760:3-9:2-8
+Syrjäkuja|29|13880:3-15:4-30
+Syrjäkuja|46|61330:1-15:4-18
+Syrjäkuja|239|58420:19-39:24-24
+Syrjäkuja|241|60100::2-6
+Syrjälahdentie|166|19430:53-53:
+Syrjälä|25|41490::
+Syrjälä|29|14620::30-30
+Syrjälä|42|95130::
+Syrjälä|93|43900::,43940::
+Syrjälä|97|74740::,74840::
+Syrjälä|98|43800::
+Syrjälä|142|12600::
+Syrjälä|161|40950::
+Syrjälä|215|86400::
+Syrjälä|221|77930::
+Syrjälä|285|91740::
+Syrjälä|281|99980::
+Syrjälä|282|41210::
+Syrjälägränden|274|21330:41-41:60-60
+Syrjälän teollisuusalue|22|69510::
+Syrjälänkatu|27|29200:1-15:2-12
+Syrjälänkatu|62|40700:1-41:2-44
+Syrjälänkatu|234|24100:1-1:
+Syrjälänkuja|35|15700::10-26
+Syrjälänkuja|166|52740:69-69:
+Syrjälänkuja|186|39700:21-31:10-20
+Syrjälänkuja|225|11120:5-5:8-12
+Syrjälänkuja|265|31340:3-3:2-8
+Syrjälänkuja|274|21330:41-41:60-60
+Syrjälänranta|179|90660::14-14
+Syrjäläntie|4|17150:157-185:82-182,17220:73-185:82-180
+Syrjäläntie|5|07510:5-5:
+Syrjäläntie|13|29100:1-11:2-2
+Syrjäläntie|20|86650:35-51:42-52
+Syrjäläntie|22|69510:1-5:
+Syrjäläntie|39|05470:55-55:8-8
+Syrjäläntie|31|19110:55-113:
+Syrjäläntie|42|95130:19-79:
+Syrjäläntie|47|82900:5-5:2-4
+Syrjäläntie|59|83900:1-21:2-12
+Syrjäläntie|64|35600:21-111:
+Syrjäläntie|68|87910:9-23:2-40
+Syrjäläntie|69|85160:15-27:20-24
+Syrjäläntie|73|43300:55-55:20-30
+Syrjäläntie|76|03710:69-69:60-60
+Syrjäläntie|80|61850:5-47:10-10
+Syrjäläntie|81|62200:15-15:
+Syrjäläntie|102|44370:15-61:110-110
+Syrjäläntie|107|47710:31-163:
+Syrjäläntie|113|71480:1-23:2-24
+Syrjäläntie|115|61280:3-3:2-14
+Syrjäläntie|117|93900:1-1:
+Syrjäläntie|180|83500:3-5:8-8
+Syrjäläntie|118|43700::2-6
+Syrjäläntie|86|98100:21-55:70-106
+Syrjäläntie|122|15820:21-53:18-22
+Syrjäläntie|125|07800:23-31:42-42
+Syrjäläntie|141|32270:59-81:12-82
+Syrjäläntie|142|12600:61-61:26-50
+Syrjäläntie|144|19910:13-13:4-24
+Syrjäläntie|140|03810:51-129:
+Syrjäläntie|152|21250:17-29:38-38
+Syrjäläntie|153|86230::68-68
+Syrjäläntie|156|51420:27-27:,51450:1-29:2-2
+Syrjäläntie|161|40950:63-63:90-90
+Syrjäläntie|164|04740:23-75:24-90
+Syrjäläntie|166|19420:39-39:,52700:37-37:
+Syrjäläntie|172|75500:1-9:2-16
+Syrjäläntie|173|01840:21-61:2-54
+Syrjäläntie|177|35100:1-13:2-14
+Syrjäläntie|179|90800:1-31:2-28
+Syrjäläntie|181|17710:11-11:
+Syrjäläntie|182|21530:51-155:136-136,25240:61-61:
+Syrjäläntie|193|72710:5-59:10-170
+Syrjäläntie|203|93100:209-209:24-134
+Syrjäläntie|206|89200:7-11:4-4
+Syrjäläntie|211|92930:3-15:
+Syrjäläntie|214|21890:7-7:2-120
+Syrjäläntie|218|58900:17-35:
+Syrjäläntie|222|73900::22-54
+Syrjäläntie|225|11120:1-11:2-20
+Syrjäläntie|232|43270:95-95:36-36
+Syrjäläntie|233|98995::2-4
+Syrjäläntie|234|25240:157-157:
+Syrjäläntie|237|21590::90-90
+Syrjäläntie|251|63880::30-76
+Syrjäläntie|254|88610::4-10
+Syrjäläntie|258|89920:5-5:
+Syrjäläntie|260|19740:35-35:2-2
+Syrjäläntie|285|91700:89-111:124-124
+Syrjäläntie|265|31350:9-201:32-248
+Syrjäläntie|273|95590:11-17:
+Syrjäläntie|274|20900:13-45:18-54
+Syrjäläntie|277|90450::112-158
+Syrjäläntie|278|28400:15-15:
+Syrjäläntie|280|91640:65-65:
+Syrjäläntie|291|72310:23-23:8-22
+Syrjäläntie|294|74270:105-173:66-66
+Syrjäläntie|303|84100:3-11:2-12
+Syrjälävägen|125|07800:23-31:42-42
+Syrjälävägen|274|20900:13-45:18-54
+Syrjämäenpolku|241|60100::4-34
+Syrjämäentie|62|41880::12-70
+Syrjämäentie|77|43500:41-429:12-364
+Syrjämäentie|113|73350:97-219:174-288
+Syrjämäentie|241|60100:59-59:28-204
+Syrjämäentie|251|63800:55-55:22-80
+Syrjämäentie|265|31300:9-127:10-48
+Syrjämäentie|274|21340:75-75:40-134
+Syrjämäki|77|43500::
+Syrjämäkivägen|274|21340:75-75:40-134
+Syrjämönlenkki|241|60200:5-33:2-46
+Syrjänalasentie|158|42600:131-131:116-166,42660::136-136
+Syrjänalunen|41|16970::
+Syrjänen|305|32140::
+Syrjänharjuntie|16|30100:151-151:10-194
+Syrjänharjuntie|41|14690:85-115:30-72
+Syrjänharjuntie|213|36600:1-11:2-14
+Syrjäniementie|98|43800:3-41:66-80
+Syrjäniementie|202|97900::16-16,97925:7-27:6-18
+Syrjänjärventie|32|79700::12-34
+Syrjänjärventie|110|88900::12-36
+Syrjänkatu|16|30420:1-13:8-14
+Syrjänkuja|55|31600:27-29:8-8
+Syrjänkuja|128|53400:7-7:6-16
+Syrjänlahdentie|246|71800:115-115:
+Syrjänmäentie|77|43500:225-225:
+Syrjänmäentie|111|17800:5-5:6-6
+Syrjänmäentie|287|37850:7-7:4-12
+Syrjänmäki|41|14820::
+Syrjänmäki|77|43500::
+Syrjänniementie|113|71160::36-36
+Syrjänniitty|177|35300:5-123:114-114
+Syrjänpääntie|70|36270:1-13:
+Syrjänpääntie|175|16300::146-146,16450:79-159:26-226
+Syrjäntaantie|41|14820:1-121:2-182
+Syrjäntaantie|181|17500:15-145:10-150
+Syrjäntaka|41|14820::,14840::,16900::
+Syrjäntakanen|91|42800:71-71:
+Syrjäntauksentie|4|17200:51-209:64-138
+Syrjäntausta|41|16900::
+Syrjäntaustantie|41|16900:43-475:8-414
+Syrjäntie|30|11120:131-341:14-390
+Syrjäntie|32|79700:9-111:4-118
+Syrjäntie|41|14820:1-1:2-4
+Syrjäntie|53|14200:45-141:20-114
+Syrjäntie|67|73670:43-43:
+Syrjäntie|110|88900:25-81:298-298
+Syrjäntie|113|71160:11-53:6-46
+Syrjäntie|142|12750:91-325:70-356
+Syrjäntie|165|35700::,35740:45-45:
+Syrjäntie|169|85560::18-18,85580::58-58
+Syrjäntie|179|90820::2-16
+Syrjäntie|181|17630::40-66
+Syrjäntie|192|77460:229-531:104-502
+Syrjäntie|213|36720:61-69:40-132,36760:79-79:
+Syrjäntie|224|85930:17-117:90-110
+Syrjäntie|225|11120:1-19:
+Syrjäntie|229|35740:65-251:228-710,35750:849-849:
+Syrjäntie|234|25460:219-281:190-264
+Syrjäntie|246|71800:15-15:10-152
+Syrjäntie|236|38250:1-23:
+Syrjäntie|265|31300::
+Syrjäntie|279|31700:37-157:50-170
+Syrjäntie|299|34800:5-39:20-86
+Syrjänvaara|67|73670::
+Syrjänvuorentie|229|34600:5-29:4-32
+Syrjäpellontie|181|17500::6-24
+Syrjäpolku|106|48600:7-11:4-20
+Syrjäpolku|276|05400:3-3:
+Syrjäpurontie|91|41900:77-77:66-66
+Syrjäpurontie|97|74670:51-109:6-80,74700:19-19:6-202
+Syrjäpurontie|158|41900:29-29:24-24
+Syrjärannantie|134|79330::34-110
+Syrjärannantie|267|71640:21-35:,72210:29-29:
+Syrjäranta|91|42520::
+Syrjäranta|267|71640::
+Syrjärinne|185|59130::
+Syrjärinne Särkijärvi|207|58720::
+Syrjärinteentie|185|59130:1-291:8-136
+Syrjärinteentie|228|56120:65-65:86-86
+Syrjärinteentie|239|58300:83-83:102-102
+Syrjärvi|31|19210:151-151:86-152
+Syrjäsaarentie|113|71160::18-110
+Syrjäsaari|207|52200::
+Syrjäsaari|267|72210::
+Syrjäsalmentie|95|82430:1-17:4-4
+Syrjäsalmi|207|52200::
+Syrjäsenkatu|76|03600:3-51:2-52
+Syrjäsentie|41|14690::50-106
+Syrjäsuontie|117|93800:1-29:12-34
+Syrjäsuontie|137|21360:51-51:
+Syrjäsuontie|203|93100:9-17:10-10
+Syrjätie|0|37830:1-3:
+Syrjätie|35|15880:1-3:2-2
+Syrjätie|63|38860:27-35:26-32
+Syrjätie|117|93830::6-6
+Syrjätie|119|16670:11-11:10-10
+Syrjätie|122|15560::2-10
+Syrjätie|133|37560:3-5:2-10
+Syrjätie|152|21220:51-51:2-24,21250::22-22
+Syrjätie|156|51130:5-13:
+Syrjätie|165|35700:1-13:
+Syrjätie|173|05200:11-11:
+Syrjätie|182|21540:3-3:4-8
+Syrjätie|192|77110:27-115:34-70
+Syrjätie|217|21220:7-15:
+Syrjätie|230|21310:1-5:6-8
+Syrjätie|245|92700::2-2
+Syrjätie|276|05400:3-9:
+Syrjätie|286|65200:3-5:2-8
+Syrjävaara|67|73670::
+Syrjävaarantie|47|82870:1-1:,82880::4-8,82900:19-19:2-10
+Syrjävaarantie|54|82880:27-41:36-40
+Syrjävaarantie|258|89660:7-13:10-10
+Syrjävainiontie|81|62220:23-41:26-56
+Syrjävuorentie|61|51820:25-119:80-226,51900:213-213:
+Syrkäräisentie|271|69300::752-752
+Syrminiemi|49|99870:345-1613:66-700,99910::70-560
+Syrsegränden|274|20810:1-5:2-6
+Syrénsvägen|149|66140:3-69:20-78
+Sysihautointie|228|56140:13-29:82-82
+Sysihiilenpolku|276|04300::2-10
+Sysihiilentie|276|04300:7-9:10-10
+Sysikallio|11|02740:3-15:2-10
+Sysikallionkuja|276|04300:3-11:2-6
+Sysikalliontie|276|04300:1-29:6-38
+Sysikatu|122|15320:3-3:2-4
+Sysikuja|3|63300:1-3:
+Sysikuja|288|01400:1-7:2-8
+Sysikuja|65|04440:1-3:2-8
+Sysikuja|81|62200:1-9:2-8
+Sysikuja|91|42700:1-1:2-4
+Sysikuja|129|62100:3-9:2-8
+Sysikuja|140|08500:1-9:2-6
+Sysikuja|304|33470::2-2,33480::4-4
+Sysilahden teollisuusalue|184|21600:1-7:2-4
+Sysilahdenpolku|184|21600:9-13:4-12
+Sysilahdentie|184|21600:5-143:10-190
+Sysilammentie|114|63100:1-143:4-196
+Sysilampi|190|69980::
+Sysilax industriområde|184|21600:1-7:2-4
+Sysilaxstigen|184|21600:9-13:4-12
+Sysilaxvägen|184|21600:5-143:10-190
+Sysiläntie|75|64350::130-270
+Sysimaa|11|02740:1-9:2-12
+Sysimetsäntie|100|68210:3-15:4-14
+Sysimiehenkatu|216|10300:1-3:2-12
+Sysimiehenkuja|33|00670:1-5:
+Sysimiehenkuja|216|10300:1-1:2-2
+Sysimiehenpolku|33|00670:1-25:2-20
+Sysimiehentie|33|00660:1-15:4-22,00670:15-69:24-64
+Sysimiehentie|86|98120:1-7:14-14
+Sysimiilunkuja|276|04300:1-3:2-6
+Sysimiiluntie|133|33870:5-15:6-6
+Sysimiiluntie|216|10660:17-49:
+Sysimiiluntie|276|04300:1-19:6-18
+Sysimäenkuja|137|21350:1-3:2-10
+Sysimäentie|77|43490:19-49:38-38,43500::
+Sysimäentie|137|21350:1-7:6-8
+Sysimäentie|187|68970:11-19:32-32
+Sysimäentie|230|21310:3-111:6-132
+Sysimäentie|232|43270:11-189:10-100
+Sysimönkatu|85|94700:5-5:,94720:1-5:2-6
+Sysinevantie|299|34930:77-79:
+Sysiperäntie|21|90480:9-9:8-12
+Sysipolku|80|61800:3-3:4-4
+Sysipolku|100|67600:1-7:2-12
+Sysipolku|114|63100:3-15:2-14
+Sysipolku|198|29630::4-4
+Sysipolku|199|28360:1-7:2-2
+Sysipolku|201|06450:1-5:2-4
+Sysipolku|216|10470:5-5:
+Sysisaari|229|34600:1-15:40-40
+Sysiseläntie|239|58360:7-47:
+Sysitie|35|15270:3-7:4-6
+Sysitie|46|60760:3-17:14-14
+Sysitie|54|80170:1-3:2-4
+Sysitie|62|41800::6-6
+Sysitie|69|85100::4-4
+Sysitie|76|03620:1-9:2-12
+Sysitie|90|04220:1-17:4-14
+Sysitie|92|39820:1-7:
+Sysitie|107|46910:1-3:2-2
+Sysitie|114|63100:1-53:22-34
+Sysitie|140|09120:53-81:4-6
+Sysitie|202|97900:5-13:2-8
+Sysitie|223|56730:9-11:
+Sysitie|224|85900:1-7:2-6
+Sysitie|241|60200:3-5:2-6
+Sysitie|244|92400:1-5:6-10
+Sysitie|258|89600:1-5:
+Sysitie|245|92500:5-5:2-2
+Sysitie|278|28450:1-3:4-4
+Syskonvägen|33|00430:7-19:2-12
+Syskonvägen|88|25830::24-40
+Syskonvägen|140|03850::32-90
+Sysmäentie|128|54300:29-67:4-60
+Sysmägränd|33|00510::
+Sysmäjärven 3|180|83500::
+Sysmäjärventie|180|83500:1-13:4-6
+Sysmäjärvi|180|83500::
+Sysmälänmutka|62|40530:1-9:2-8
+Sysmälänniementie|34|52550:1-19:4-8
+Sysmälänperä|62|40530:1-17:2-10
+Sysmäläntie|34|52550:1-5:2-2
+Sysmäläntie|62|40530:1-31:2-28
+Sysmän Mäntysaari|47|82980:1-1:
+Sysmänkuja|33|00510::
+Sysmänrannantie|57|77460:5-657:20-214,77480:657-657:292-632,79600::,79620:289-289:
+Sysmänrannantie Käpysaari|57|77460::
+Sysmänranta|57|77460::
+Sysmänsärkäntie|47|82980:9-19:
+Sysmäntie|4|17240:31-83:76-76,17320::76-76
+Sysmäntie|28|19600:3-229:4-198
+Sysmäntie|180|83500:1-9:2-6
+Sysmäntie|144|19950:43-1655:24-1606
+Sysmäntie|260|19700:1-57:4-48
+Sysmärannantie|57|77460:657-657:,77480::348-348
+Syssävuorentie|66|21500:25-31:18-48
+Syster Ellens väg|94|02480:19-19:2-2
+Systersgränden|274|20900:1-9:6-14
+Sysymäentie|232|43270:87-87:
+Sysärniementie|34|52620:35-89:96-96
+Syteläntie|3|63340:5-43:
+Syteläntie|306|63700:85-121:
+Sytkorventie|124|23800:7-221:6-138
+Syttyä|124|23800::
+Syttyäntie|124|23800::20-22
+Sytytintie|13|27150:1-1:
+Sytönkulmantie|141|32410:319-319:
+Syvelax|184|21710::,21720::
+Syvelax strandväg|184|21710:17-69:32-144,21720::116-116
+Syvelaxin rantatie|184|21710:17-69:32-144,21720::116-116
+Syvelaxintie|184|21710:31-43:18-92
+Syvelaxvägen|184|21710:31-43:18-92
+Syvingin venerantatie|229|34640:45-45:36-40
+Syvinkisalmentie|229|34600:3-161:,34640:1-471:52-480
+Syvä Leppilampi|117|93800::
+Syvä Vuontisjärvi|250|97370::236-236,99760::
+Syvä Vuontisjärvi Kotaselkä|250|99760::
+Syvä-Sarkasenpolku|238|54770:21-21:30-30
+Syvä-Sarkasentie|238|54770:15-33:
+Syväharju|267|71640::
+Syväharju|291|72330::
+Syväharjuntie|57|79600:7-405:2-390,79680::276-276
+Syväharjuntie|267|71640:139-233:50-250
+Syvähiekantie|34|52550:59-59:64-64
+Syvähiekantie|113|71310:5-13:
+Syväjoentie|38|89400:5-15:10-26
+Syväjoentie|251|63890::66-70
+Syväjoki|136|81860:5-25:20-26
+Syväjoki|172|81860::22-22
+Syväjärvenkuja|94|02480:9-11:2-8
+Syväjärvenranta|130|41180::
+Syväjärvenranta|156|52830:69-85:
+Syväjärventie|3|63300::,63340::156-156
+Syväjärventie|4|17150::16-18
+Syväjärventie|10|99470:3-113:8-430
+Syväjärventie|14|62500:171-201:170-200
+Syväjärventie|38|89400:1-23:8-18
+Syväjärventie|41|16970::46-46
+Syväjärventie|47|82967::12-12
+Syväjärventie|61|51820:47-159:106-106
+Syväjärventie|62|41800:7-35:4-4
+Syväjärventie|64|35610:9-257:82-390
+Syväjärventie|70|36200::2-40
+Syväjärventie|73|43300:1-1:10-18
+Syväjärventie|81|62420:31-365:80-344
+Syväjärventie|83|69600::130-130
+Syväjärventie|96|99120:9-109:30-90
+Syväjärventie|109|68700::,69600:131-133:130-130
+Syväjärventie|128|54430:387-387:
+Syväjärventie|130|41160::32-32,41180:147-187:30-432
+Syväjärventie|156|50100::8-10,52110:5-5:4-10,52830::76-76
+Syväjärventie|163|07600:47-333:12-302,07820::338-354
+Syväjärventie|179|90660:7-7:6-22
+Syväjärventie|213|36720:7-365:270-430
+Syväjärventie|221|77700:1-27:2-702
+Syväjärventie|224|85980:225-259:260-260
+Syväjärventie|228|56100:127-127:52-128
+Syväjärventie|234|25110:43-123:128-172
+Syväjärventie|243|29810:17-17:
+Syväjärventie|250|99740:3-115:6-108
+Syväjärventie|256|58720::140-140
+Syväjärventie|285|91780:39-39:38-110
+Syväjärventie|236|38300:139-139:140-142
+Syväjärventie|266|33680:3-231:14-234,34240::14-168
+Syväjärventie|275|71280:19-19:
+Syväjärventie|280|91670::56-64
+Syväjärventie|299|34800::50-52,41230::52-52,42870:81-81:4-120
+Syväjärvi|10|99470::
+Syväjärvi|130|41180::
+Syväjärvi|163|07600::
+Syväjärvi|177|35300:73-79:90-90
+Syväjärvi|221|77700::
+Syväjärvi|256|58700::
+Syväjärvivägen|100|68300:95-101:
+Syväjärvivägen|163|07600:47-333:12-210,07820::338-354
+Syväkaari|216|10300:1-9:4-16
+Syväkaarre|156|50800:1-3:
+Syväkankaanpolku|192|76850::18-38
+Syväkankaantie|192|76850::28-60
+Syväkankaantie|210|86850:55-63:
+Syväkankaisentie|222|73900::,73990:165-165:84-170
+Syväkari|154|29900:3-3:
+Syväkiventie|288|01700::6-6
+Syväkiventie|179|90240:1-3:2-4
+Syväkorventie|62|41800:65-163:130-176
+Syväkorventie|234|25470:29-45:10-120
+Syväkoskentie|148|54500:345-345:
+Syvälaaksonpolku|94|02480:13-13:2-30
+Syvälaaksontie|94|02480:3-25:4-20
+Syvälaaksontie|88|25700::46-50
+Syvälahdenkatu|194|68600:1-71:2-68
+Syvälahdennokka|266|34260::30-60
+Syvälahdenpohja|106|48300::
+Syvälahdenpolku|142|12820:31-83:,12920:23-47:56-56
+Syvälahdensuunsaari|239|57100:1-1:
+Syvälahdentie|28|19600:19-19:20-20
+Syvälahdentie|32|79700:1-7:2-6
+Syvälahdentie|34|52150:115-115:,52510:115-115:,52550:9-223:194-230
+Syvälahdentie|31|18130:1-1:2-12
+Syvälahdentie|47|81470::4-10
+Syvälahdentie|59|83900:83-95:82-104
+Syvälahdentie|62|40270:17-49:60-60
+Syvälahdentie|64|42100::54-180
+Syvälahdentie|71|51200:1-331:20-324
+Syvälahdentie|95|58350:5-7:2-14
+Syvälahdentie|103|80510:5-15:
+Syvälahdentie|125|07820:79-79:68-116
+Syvälahdentie|143|07900:91-103:92-98,07910::96-96
+Syvälahdentie|144|19950::116-148
+Syvälahdentie|140|09220:9-27:
+Syvälahdentie|158|42600::18-40,43430::18-94
+Syvälahdentie|166|52700:3-9:8-12
+Syvälahdentie|165|35800:107-107:,35820:5-111:78-78
+Syvälahdentie|181|17710:101-101:242-242
+Syvälahdentie|183|88300:15-15:
+Syvälahdentie|185|59720:3-87:110-110
+Syvälahdentie|193|72400::14-54
+Syvälahdentie|197|80100:49-49:8-8,83460:7-43:8-8,83700:1-49:46-46,83720:49-49:,83750:1-43:6-46
+Syvälahdentie|207|52200:57-123:
+Syvälahdentie|201|06950:273-349:198-350
+Syvälahdentie|218|58940:7-83:34-88
+Syvälahdentie|227|97220:31-183:28-198,97240:181-185:150-180
+Syvälahdentie|231|82290:79-79:94-94
+Syvälahdentie|237|21590:129-131:
+Syvälahdentie|239|58200::176-176,58300:211-887:408-720
+Syvälahdentie|253|74300:35-35:22-44,74490::22-44
+Syvälahdentie|262|56350:21-31:40-82
+Syvälahdentie|265|31380::26-48
+Syvälahdentie|266|34260::46-92
+Syvälahdentie|274|20900:31-31:2-2
+Syvälahdentie|276|04500:1-13:6-18
+Syvälahdentie|291|72330:89-89:70-100
+Syvälahdentie|294|74200::72-72,74240:31-31:4-136
+Syvälahdentie|299|34800:21-377:268-376,42870:377-377:342-342
+Syvälahdentie|304|34140::16-16
+Syvälahdentie|307|44200:1139-1139:,44220:1079-1135:1010-1140,44260:183-863:242-896,44280:245-245:
+Syvälahdentie (Lehtisensaari)|34|52550::238-238
+Syvälahdentie 15 kato|71|51200::
+Syvälahdentie 242 Pukkisaari|34|52550::
+Syvälahdentie 84B Tuussaari|218|58940::
+Syvälahdentie 84C Tuussaari|218|58940::
+Syvälahdentie Katossaari|71|51200::
+Syvälahti|58|19650::
+Syvälahti|71|51200::
+Syvälahti|98|43840::
+Syvälahti|102|44300::
+Syvälahti|113|71650::6-122
+Syvälahti|136|81820:3-35:6-28
+Syvälahti|166|52700::
+Syvälahti|207|52200::
+Syvälahti|210|86800:33-101:58-96,86810::58-58
+Syvälahti|221|77770::
+Syvälahti|237|21590::
+Syvälahti|239|58300::
+Syvälahti|285|91720::
+Syvälahti Himahuuha|207|52200::
+Syvälahti Vihijärvi|307|44260::
+Syvälahtivägen|274|20900:31-31:2-2
+Syvälaiturintie|100|67900::
+Syvälammentie|28|19230:57-93:
+Syvälammentie|54|82120:21-107:120-120
+Syvälammentie|140|09810::96-232
+Syvälammentie|156|50670:29-31:2-30
+Syvälammentie|197|83750::
+Syvälammentie|249|02570::22-48
+Syvälammentie|253|74300::76-76
+Syvälammintie|117|93800:15-15:14-14
+Syvälammintie|227|97670::78-78
+Syvälampivägen|249|02570::22-48
+Syväletto|85|94100:3-79:
+Syväluodontie|108|64100:7-37:74-74
+Syvälä|91|42800::
+Syvälähdentie|125|07820::58-58
+Syvälähteenkatu|122|15160:3-9:14-24
+Syväläntie|91|42700::102-102,42800:43-121:4-102
+Syväläntie|141|32200:49-93:116-116
+Syväläntie|165|42850::80-148
+Syväläntie|299|42850:19-47:18-72
+Syvämaisentie|128|54310:187-325:
+Syvämäentie|32|79700:1-45:8-52
+Syvän Valkjärventie|128|54490:19-49:82-380
+Syvänhiekantie|298|49860::28-82
+Syväniemen metsätie|186|39700:205-205:
+Syväniemenranta|103|81100:1-7:
+Syväniementie|23|49780:9-23:
+Syväniementie|59|83910:67-67:30-30
+Syväniementie|60|35500:25-63:64-168
+Syväniementie|103|81100:13-23:
+Syväniementie|110|88900:125-221:48-48
+Syväniementie|111|35270::40-54
+Syväniementie|115|61300:57-63:44-64
+Syväniementie|116|23360:175-265:190-256
+Syväniementie|144|19950:121-127:134-134
+Syväniementie|156|50600::2-18
+Syväniementie|166|19460:91-91:12-92
+Syväniementie|179|90900:67-69:
+Syväniementie|186|39700:53-215:
+Syväniementie|210|86800:67-193:170-170
+Syväniementie|221|77770:43-57:34-56
+Syväniementie|239|58300:89-143:138-138
+Syväniementie|260|19700:77-91:36-100
+Syväniementie|291|72300::126-126,72330::126-126
+Syväniementie|304|34300:17-59:
+Syvänjoentie|32|79700:1-9:
+Syvänjärvenmäentie|62|41800::40-126
+Syvänjärventie|100|68300:95-101:
+Syvänjärventie|128|54430:281-387:32-34,54460:371-371:
+Syvänjärventie|258|89600:3-7:
+Syvänkalliontie|166|19410:65-87:44-44
+Syvänkarintie|306|63700:83-83:,63770:63-103:
+Syvänkoskentie|148|54500:3-345:6-440
+Syvänlahdentie|71|51200:53-79:120-120
+Syvänlahdentie|139|83100:5-7:2-6
+Syvänlahdentie|155|49730:33-47:
+Syvänlammintie|128|54410:77-441:226-458
+Syvänlammintie|227|97670::12-78
+Syvännekatu|122|15340:1-3:2-4
+Syvännesaari|33|00930:1-1:
+Syvänniementie|43|74100:131-131:152-208,74150:63-131:130-230,74510::220-220
+Syvänniementie|59|83910:43-77:30-72
+Syvänniemi|106|48310::
+Syvännivantie|227|97240:19-19:2-12
+Syvännorontie|239|57230:137-137:138-138
+Syvänoja|204|07560:167-167:
+Syvänoja|252|31450::
+Syvänojankatu|266|33580::14-14
+Syvänojankuja|227|97625:29-29:6-6
+Syvänojanlahdentie|61|51900:53-63:
+Syvänojantie|30|12100:9-15:18-34
+Syvänojantie|173|05450:5-197:12-230
+Syvänojantie|204|07560:19-285:24-300
+Syvänojantie|227|97625:27-177:74-166
+Syvänojantie|252|31400::30-406,31450:471-681:660-660,31530:7-269:44-404
+Syvänotkontie|32|79700:7-9:12-30
+Syvänotkontie|304|34300:1-5:4-20
+Syvänsaarentie|97|74640:85-209:4-150,74700::76-150
+Syvänsaari|97|74700::
+Syvänsaartentie|97|74640:95-95:
+Syvänsalmenkatu|11|02260:1-9:2-10
+Syvänsalmensaari|106|48810::24-88
+Syvänsi|192|77460::,77570::
+Syvänsuntinkarit|154|29900:9-9:
+Syväntauksentie|32|79700:23-33:
+Syvänteentie|28|19600:21-103:
+Syvänteentie|70|36200:7-7:6-6
+Syvänteentie|201|06750:3-5:2-8
+Syväntie|13|27170:17-65:
+Syväntie|32|79700::14-18
+Syväntie|43|74100:105-105:24-24,74150::24-68
+Syväojankatu|68|87700:1-19:2-12
+Syväojankatu|122|15700:3-29:4-14
+Syväojankuja|62|40270:1-3:2-4
+Syväojankuja|227|97625::6-6
+Syväojanpolku|62|40270:1-17:2-20
+Syväojanpolku|106|48720:11-27:6-26
+Syväojantie|10|99400:5-5:6-6
+Syväojantie|23|49660:13-13:6-262
+Syväojantie|35|15700:97-143:
+Syväojantie|62|40270:1-1:12-20
+Syväojantie|68|87800:15-15:
+Syväojantie|91|42700:133-133:
+Syväojantie|115|61300:29-265:30-286,61360:303-591:386-524
+Syväojantie|123|66460::,66470::20-114
+Syväojantie|179|90830:1-5:
+Syväojantie|203|93140:79-267:26-286
+Syväojantie|227|97625::44-166
+Syväojantie|229|34600:1-155:18-116,34640:143-143:
+Syväojantie|304|34110::8-22
+Syväonnentie|128|54410:185-573:234-572
+Syväperä|166|52920:9-13:20-20
+Syväpohjantie|47|82900::4-12
+Syväpuro|67|73600::
+Syväpuronkatu|216|10300:1-23:2-24
+Syväpurontie|67|73600:1-1:2-4
+Syväpurontie|222|73990:125-137:2-166
+Syväpurontie|216|10330:1-5:2-8
+Syväpääntie|213|36720::54-54
+Syvärannankuja|276|04310:1-11:2-12
+Syvärannantie|47|81430:3-3:2-2
+Syvärannantie|64|35610::82-82,42100:13-125:30-118
+Syvärannantie|73|43300::2-6
+Syvärannantie|156|51670::82-86
+Syvärannantie|167|21150::46-52
+Syvärannantie|192|77570::46-56
+Syvärannantie|208|49240:9-21:4-22
+Syvärannantie|218|58940::72-124
+Syvärannantie|241|61470:1-47:4-4
+Syväranta|73|43300::
+Syväranta|221|77700::
+Syväraumankatu|220|26100:3-41:2-44
+Syväri|70|36880::78-78
+Syväriläntie|113|73810:73-285:30-406
+Syvärin Aho-Karttunen|113|73810:1-1:
+Syvärin Ahosaari|113|73320::44-44
+Syvärin Autio|113|73300::16-706
+Syvärin Hakulinsaari|113|73810::140-140
+Syvärin Harava-Kauttio|113|73310::60-60
+Syvärin Heikari|113|73300:1-1:
+Syvärin Hietasalo|113|73300::110-708
+Syvärin Hirsisaari|113|73320:1-1:
+Syvärin Horsma|113|73300::8-8
+Syvärin Iso Lapiasaari|113|73300::130-130
+Syvärin Iso-Myhkyri|113|73300::26-26
+Syvärin Iso-Mynni|113|73810::8-8
+Syvärin Jänissaari|113|73320::6-20
+Syvärin Kaipaanluoto|113|73300:1-1:
+Syvärin Kalkkisaari|113|73300::138-196
+Syvärin Kallio-Kauttio|113|73310:1-1:
+Syvärin Kalliosaari|113|73320:1-1:
+Syvärin Karttusensaari|113|73320::102-428
+Syvärin Kattilasaari|113|73810:1-1:
+Syvärin Keinolansaari|113|73300:441-511:36-672
+Syvärin Kenkä|113|73300::76-76
+Syvärin Ketunhäntä|113|73300:1-1:
+Syvärin Kirkkoluoto|113|73830:1-1:
+Syvärin Kirnusaari|113|73300:1-1:
+Syvärin Kirvesluoto|113|73810:1-1:
+Syvärin Koirasaari|113|73810::2-132
+Syvärin Kokki|113|73300::2-2
+Syvärin Kokkoluoto|113|73310:1-1:
+Syvärin Konttiluoto|113|73810:1-1:
+Syvärin Kotasaari|113|73300:1-1:
+Syvärin Lapinsaari|113|73300::118-118
+Syvärin Lehto-Kauttio|113|73310::186-256
+Syvärin Lehtosaari|113|73810::10-10
+Syvärin Lokkiluoto|113|73300:1-1:
+Syvärin Louhisaari|113|73810::200-200
+Syvärin Martti|113|73300::36-186
+Syvärin Mökkisaari|113|73320:1-1:
+Syvärin Orava|113|73300:1-1:
+Syvärin Pajukkoluoto|113|73300:1-1:
+Syvärin Palosaari|113|73300::72-260
+Syvärin Pekkala|113|73310:1-1:
+Syvärin Peräluoto|113|73360:1-1:
+Syvärin Peurasaaret|113|73300::2-2,73810:1-1:
+Syvärin Pieni Kotasaari|113|73320:1-1:
+Syvärin Pieni-Jänis|113|73300:1-1:
+Syvärin Pieni-Myhkyri|113|73300::38-38
+Syvärin Pikku-Honka|113|73810:1-1:
+Syvärin Pökkelö|113|73810:1-1:
+Syvärin Rajaluoto|113|73300:1-1:
+Syvärin Riitasaari|113|73300::46-148
+Syvärin Ristisaari|113|73310::2-300
+Syvärin Röngönsaari|113|73300::104-342
+Syvärin Sammalsaari|113|73300::80-80
+Syvärin Selkäsaari|113|73810::218-352
+Syvärin Sikki|113|73300::6-82
+Syvärin Sikosaari|113|73300::206-206
+Syvärin Teeriluoto|113|73320:1-1:
+Syvärin Tiirinluoto|113|73810:1-1:
+Syvärin Tuliluodot|113|73300:1-3:
+Syvärin Väliluoto|113|73300:1-1:
+Syvärinkaari|113|73310:1-11:2-14
+Syvärinkuja|113|73310:1-5:2-6
+Syvärinlahdentie|113|73810:5-117:6-126
+Syvärinpää|126|73230::
+Syvärinpääntie|126|73230:35-69:42-182
+Syvärinteentie|94|02480:1-17:10-10
+Syvärintie|61|51900::108-108,51940:99-99:108-108
+Syvärintie|113|73300:15-93:2-100
+Syväsaarentie|207|52200:105-251:48-252
+Syväsaari|95|59800:1-1:2-2
+Syväsaari|126|73100::
+Syväsaari|191|41925:31-31:
+Syväsaari|207|52200::
+Syväsaari|304|34550::
+Syväsaari Liimattala|207|52200::
+Syväsalmen rantatie|9|58175:23-163:186-186
+Syväsalmenkari|284|23500::4-112
+Syväsalmensaaret|275|73600:1-1:
+Syväsalmensaari|106|48810:53-131:18-112,48910::24-24
+Syväsalmentie|32|79910::6-8
+Syväsalmentie|41|14700:55-69:
+Syväsalmentie|42|91100:21-21:26-34,91110::26-26
+Syväsalmentie|47|82900:3-3:2-2
+Syväsalmentie|61|51760:55-67:
+Syväsalmentie|71|51200:5-89:32-90
+Syväsalmentie|156|51670::120-120
+Syväsalmentie|161|40950:3-197:144-218
+Syväsalmentie|166|52700:39-59:70-70
+Syväsalmentie|239|58200:31-31:4-30
+Syväsalmentie|246|71800::36-36,73360:37-39:36-38
+Syväsalmentie|298|49980:39-79:64-76
+Syväsalmentie|299|34800:11-29:
+Syväsalmi|54|81270:55-133:
+Syväsalmi|161|40950::
+Syväsalontie|228|56100:239-239:86-86
+Syväsatama|23|49460::
+Syväsatama|50|10210::
+Syväsatama|54|80220::
+Syväsatama|79|64260::
+Syväsatama|106|48310::
+Syväsatama Varasto|79|64260::20-20
+Syväsatamantie|23|49460:11-69:8-38
+Syväsatamantie|100|67900:25-25:
+Syväsatamantie|108|64100::4-4
+Syväsatanma|79|64260::
+Syväsenrantatie|41|14700:9-59:10-10
+Syväsentie|156|50100:3-3:4-4,50800:1-5:2-4
+Syväsentie|227|96300::24-24,96900::10-14,96910:1-17:4-24
+Syväsillantie|175|16300:9-135:24-24
+Syväsilmäntie|156|52300::42-42,52420::30-56
+Syväsmäentie|34|50670:401-411:,52520:33-411:44-410
+Syväsmäentie 389b Kieluvainen|34|52520::
+Syväsmäki|34|52520::,52550::
+Syväsniementie|34|52620:5-101:110-110
+Syvästatama|79|64260::
+Syväsuontie|107|46800:1-19:2-10
+Syväsuontie|88|25870:29-65:20-60
+Syvävaarantie|47|81350:17-17:18-18
+Syvävaarantie|250|99740:235-359:210-210
+Syväveteinen|128|53850:19-41:
+Syvävirrantie|94|02480:9-15:18-24
+Syvävuopajasaari|49|99800::38-310
+Syvävuorentie|148|54580::40-40
+Syvävuori|148|54500::26-70,54590:23-23:24-24
+Syväyksenkatu|258|89600:1-25:6-22
+Syväyksentie|47|81450::34-60
+Syväyksentie|157|91500::2-20
+Syybynkuja|182|21530::4-6
+Syybyntie|182|21530:1-1:68-68
+Syylärikatu|170|37150:1-11:4-12
+Syylöö|154|29900:91-107:
+Syymäntie|142|12750:45-47:36-58
+Syyniementie|58|19650:1-37:26-26
+Syynimaantie|81|62310:11-93:48-184
+Syynimaantie|179|90810:3-39:2-56
+Syynimaanväylä|179|90570::4-4
+Syynitie|69|85100::78-78
+Syyrakinkuja|288|01690:3-21:8-18
+Syyrakinpolku|288|01690:3-7:2-8
+Syyrakkipolku|49|99800:11-27:20-30
+Syyriagatan|33|00560:3-3:
+Syyriankatu|33|00560:1-9:4-18
+Syyrikintanhua|12|27510:11-17:16-18
+Syyryntie|224|85470:921-921:924-926
+Syysjärventie|156|50700:1-3:2-10
+Syysjärvi|49|99910::
+Syyskatu|54|80140:1-13:2-14
+Syyskatu|122|15340:1-5:2-8
+Syyskatu|234|24130:1-5:2-4
+Syyskatu|241|60120:1-7:2-8
+Syyskesäntie|66|20780:3-15:2-18
+Syyskuja|11|02200:1-7:2-4
+Syyskuja|41|13210:3-5:2-6
+Syyskuja|48|55910:1-5:4-8
+Syyskuja|62|40270:1-5:2-10
+Syyskuja|143|07955:1-1:
+Syyskuja|286|66510:3-5:2-2
+Syyslahdentie|156|50100:13-13:16-16,50600:5-27:2-28
+Syysleimukatu|65|04420::2-6
+Syysmäentie|58|41710:47-47:72-72
+Syysmäentie|66|20780:1-15:6-8
+Syysniementie|28|19600:19-119:
+Syysniementie|58|19650::26-26,41710:71-71:34-274,41730::208-274,41770::34-34
+Syyspolku|287|37600:1-9:
+Syyspuuntie|179|90420:1-37:2-34
+Syyssaarentie|28|19600::30-48
+Syyssaari|28|19600::
+Syyssaari Jääsjärvi|28|19600::
+Syystie|33|00700:17-17:,00780:1-15:2-36
+Syystie|62|40270:1-21:2-16
+Syystie|80|61800:1-23:2-14
+Syystie|100|67200:3-7:4-22
+Syystie|133|37560:5-5:2-4
+Syystie|201|06150:1-5:6-6
+Syystuulenkuja|288|01760:1-7:4-6
+Syystuulenpolku|288|01760:1-3:4-4
+Syystuulentie|288|01760:1-5:4-8
+Syysviirunkuja|33|00990:1-1:2-2
+Syytinkikatu|66|20780::2-6
+Syyttäjänkatu|66|20780:1-3:2-4
+Syänmaantie|3|61150:1311-1311:
+Syökari|21|90480::
+Syökari-Tömppä|21|90480::
+Syökova|69|85180:11-13:
+Syöksynsuu|41|13500:27-27:2-4
+Syökärinpolku|33|00750:1-1:
+Syölätti|209|86100:7-331:22-336,86110:301-301:
+Syölätti Luoto Jouko|209|86100::
+Syömäjärventie|61|51820:9-21:
+Syönlehdontie|68|87950:39-43:60-80
+Syöperintie|252|31400:17-17:,31460:11-21:38-38
+Syöstäväkatu|66|20660:1-7:2-10
+Syöstäväojantie|220|27260::274-324
+Syötehuipunkuja|203|93280::2-6
+Syötehuipuntie|203|93280::2-8
+Syötekeskuksentie|203|93280:1-1:8-126
+Syötekeskus|203|93280::
+Syötekeskus Syötekylä|203|93277::
+Syötekuja|232|43250:1-3:2-4
+Syötekylä|203|93277::
+Syötekyläntie|203|93277::1232-1232,93280:21-1263:22-1232
+Syöteojantie|203|93280:1-15:2-14
+Syötesuontie|203|93280::8-14
+Syötesuvannontie|203|93280:103-259:
+Syötetie|203|93280::
+Syötetie|263|93400:1-31:4-32
+Syötteen kansallispuisto|203|93280::
+Syötteentie|42|97785:247-251:
+Syötteentie|219|97700:7-249:2-256,97780:107-179:106-176,97785:219-251:220-268
+Syöttentie|219|97780:169-169:
+Syöttäjä|225|11100::2-2
+Syöttäjänkatu|62|40520:1-1:2-6
+Syöttötie|199|28240:1-7:2-10
+Syötönkulmantie|141|32200:9-185:48-814,32410:223-447:178-178
+syväsalmentie|246|71800::38-38
+syötönholmantie|141|32410:447-447:

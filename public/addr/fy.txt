@@ -1,0 +1,21 @@
+Fyndvägen|248|04130:1-1:4-4
+Fyra ekars väg|88|25730:9-425:
+Fyravindarnasgränd|26|10960:1-1:
+Fyrbacksstigen|100|68550:3-13:10-10
+Fyrgränd|33|00890:1-1:
+Fyrgränden|33|00890:1-5:2-6
+Fyrspannsvägen|11|02940:3-15:10-16
+Fyrsteninkuja|277|91800::8-10
+Fyrstigen|184|21600:1-17:30-30
+Fyrsvängen|184|21600:9-45:10-44
+Fyrvaktarbostäderna|160|65870::
+Fyrvaktargatan|33|00980::6-6
+Fyrvaktarvägen|88|25950:3-7:12-12
+Fyrvaktarvägen|150|22100:1-13:2-10
+Fyrvallsvägen|17|22710:3-5:
+Fyrverkerivägen|33|00930:1-15:4-20
+Fyrvägen|143|07910:1-9:4-8
+Fyrvägen|184|21600:33-33:4-62
+Fyrvägen|201|07410::4-16
+Fysiikanpolku|266|33720:1-15:2-4
+Fyysikontie|179|90570:1-5:2-8

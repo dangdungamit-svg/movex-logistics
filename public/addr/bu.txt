@@ -1,0 +1,120 @@
+Bubbiksentie|248|04130:1-9:2-10
+Bubbisvägen|248|04130:1-9:2-10
+Budbärarvägen|33|00620:1-5:2-12
+Buddavägen|15|22310:17-29:
+Budkavlestigen|201|06100:3-3:2-2
+Budörsvägen|160|66560:19-27:102-102
+Buffalontie|122|15540:3-13:4-14
+Buguholm|11|02230::8-8
+Buguholmen|143|07750:1-1:
+Bukbölentie|237|21570:13-13:28-86
+Bukten|108|64100:21-21:
+Buktriskan|11|02730:1-19:2-20
+Bulderbackantie|187|68600:1-11:4-6
+Bulderbackavägen|187|68600:1-11:4-6
+Buldeskeri|154|29900:13-93:
+Bulevarden|33|00100:1-1:,00120:3-19:2-56,00180:21-33:
+Bulevarden|216|10300:1-21:2-26
+Bulevardi|26|10900:1-19:6-20
+Bulevardi|33|00100:1-1:,00120:3-19:2-56,00180:21-33:
+Bulevardi|179|90900:11-19:
+Bulevardi|216|10300:1-21:2-26
+Bulevardi|234|25410::10-10
+Bullerbacka|201|06200:19-23:14-30
+Bullerbasiusgränden|33|00960:3-15:2-2
+Bullerberg Langansböle|216|10600::
+Bullerbådan|160|65800::32-32
+Bullergrund|160|65760::90-90
+Bullergrund|286|65410::
+Bullergrynnan|160|65970::18-58
+Bullerinkuja|241|60200:1-11:2-8
+Bullerinlenkki|241|60200:3-49:12-32
+Bullerintie|241|60200:3-7:2-60
+Bullersintie|143|07900::26-26
+Bullerstensgränd|286|65300::
+Bullerstensgränden|286|65300::2-2
+Bullersvägen|143|07900::26-26
+Bullervarp|301|66600::22-22,66640:33-33:22-22
+Bullerås|160|65930::
+Bulleråsvägen|160|65930:77-305:2-330
+Bullerörintie|100|68550:15-45:
+Bullerörsgrunden|100|68550::
+Bullerörsvägen|100|68550:15-45:
+Bultarna|286|65280::
+Bulten|160|66540::54-54
+Bulten|174|64550::
+Bultgatan|274|20880::2-2
+Bultskatvägen|174|64530::128-128
+Bultvägen|33|00880:1-17:2-20
+Bultvägen|108|64100:1-7:2-10
+Bultvägen|174|64530:1-1:354-356
+Bumlingestigen|286|65410:1-51:6-52
+Bumlingsgränden|33|00940:1-3:2-2
+Bumlingsstigen|286|65410::48-48
+Bunkergränden|33|00220:1-1:
+Bunkkerikuja|183|88300:3-3:2-2
+Bunkkerinkuja|33|00220:1-1:
+Bunkkeripolku|236|38100::2-4
+Buntgränden|33|00730:1-11:2-12
+Buntmakaregatan|201|06100:3-41:2-36
+Buoddobohki|281|99980::
+Buordnajohka|49|99800::
+Buraksentie|94|02400:11-31:78-120
+Burasvägen|94|02400:11-31:78-120
+Burburnäset|112|22830::
+Burentie|283|66910:15-31:
+Burevägen|283|66910:15-31:
+Burintie|187|68920:11-61:12-136
+Burkholmen|201|07370::16-16
+Burmaninkuja|94|02520:19-19:2-18
+Burmanintie|11|02820:1-11:2-12
+Burmanintie|189|95700:1-1:2-2
+Burmannintie|62|41450:1-7:4-8
+Burmansgränden|94|02520:19-19:2-18
+Burmansvägen|11|02820:1-11:2-12
+Burrenkuja|173|05200:3-3:
+Burskatsvägen|56|22130:39-147:38-174
+Burvadsvägen|56|22130:41-41:
+Burvägen|187|68920:11-61:12-136
+Busanluoto|199|28190:83-323:98-298
+Busholmantie|143|07900:37-65:54-58
+Busholmen|143|07750:103-103:
+Busholmsgränden|33|00220:3-13:10-16
+Busholmskajen|33|00180:1-3:,00220:5-7:
+Busholmsvägen|143|07900:37-65:54-58
+Buskgrund|174|64250::
+Buskgränden|33|00750:1-7:2-8
+Buskisholm|50|10210::,10270::
+Buskskvättan|33|00730:1-1:2-2
+Buskvägen|33|00750:1-7:2-8
+Buskvägen|140|08700::8-8,08800:1-11:4-4
+Buskvägen|201|06830:1-21:12-26
+Buskåkersgränd|283|66850::,66900:1-5:2-12
+Buskören|109|68500:103-345:116-332
+Bussaksentie|160|65450:1-3:4-4
+Bussasvägen|160|65450:1-3:4-4
+Bussgrynnan|104|66200::
+Bussö|300|22630::
+Bussö Lumparland|300|22630::
+Busö|88|25950::
+Busö|216|10600::
+Busö Brännskär|216|10600::
+Busö Busö|216|10600::
+Busö Fjärdskär|216|10600::
+Busö Hansören|216|10600::
+Busö Jussarö|216|10600::
+Busö Korsholmen|216|10600::
+Busö Krokan|216|10600::
+Busö Marskär|216|10600::
+Busö Moderholmen|216|10600::
+Busö Skrivargrunden|216|10600::
+Busö Träskön|216|10600::
+Busö Östra Nätigårdsön|216|10600::
+Busörintie|201|07370:55-97:,07390:57-57:
+Busörsvägen|201|07370:55-97:,07390:57-57:
+Butiksgränden|140|08500:3-3:4-4
+Butikstorget|18|22340::
+Buusintie|11|02940:9-13:4-34
+Buusvägen|11|02940:9-13:4-34
+Bülowintie|208|49270::2-8
+Bülowvägen|208|49270::2-8

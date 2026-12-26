@@ -1,0 +1,26 @@
+Uhanperäntie|179|90810:1-31:2-48
+Uhkala|203|93225::
+Uhkoilantie|53|12400:109-299:44-326
+Uhkoilantie|148|12400::44-44
+Uhkolankatu|225|11130::2-2
+Uhkurintie|217|21120::16-40
+Uhkurintie|250|99600:3-5:
+Uhlu|290|23200::
+Uhluntie|290|23200:9-305:32-300
+Uhralammintie|236|38220:59-59:
+Uhratuntie|12|27640:7-7:,27650:29-29:68-68
+Uhrikirkonkuja|179|90460::2-10
+Uhrikivenkatu|41|13130:3-15:4-20
+Uhrikuja|48|55800::6-6
+Uhrilähteenkatu|16|30100:1-19:2-14
+Uhrilähteenkatu|234|24240::4-8
+Uhrilähteenkatu|274|20250:1-17:2-8,20520:13-13:
+Uhrilähteentie|63|38800:133-133:68-108
+Uhrimäenkuja|274|20540::2-4
+Uhripolku|227|96100::2-4
+Uhritie|35|16800:3-11:2-22
+Uhtsa Tsahppesjavri|281|99990::
+Uhtsa Tsapperjauri|281|99990::
+Uhtuankuja|33|00920:3-3:
+Uhtuankuja|70|36200:7-27:4-28
+Uhtuantie|193|72400::32-100

@@ -1,0 +1,355 @@
+E Nelonen|38|89400:11-11:2-4
+E.N. Setälän katu|65|04400:1-7:2-8
+Enanniementie|95|82430:1-57:14-68
+Enantie|187|68810:7-21:
+Enantie|239|58500:89-645:20-390
+Enaregränden|33|00550:1-1:2-2
+Enarevägen|33|00550:3-35:2-28
+Enavägen|187|68810:7-21:
+Enbacka|50|10270::
+Enbacka Skåldö|216|10600::
+Enbackagatan|216|10300:13-15:2-14
+Enbackankatu|216|10300:13-15:2-14
+Enbackantie|50|10210:17-17:,10230:17-33:
+Enbackantie|88|25870::16-60
+Enbackavägen|50|10210:17-17:,10230:17-33:
+Enbackavägen|88|25870::16-60
+Enbackavägen|248|04130:5-105:28-84
+Enbacksvägen|288|01260::4-14
+Enbacksvägen|286|65280:1-15:2-26
+Enberginkuja|94|02400:15-15:30-30
+Enbergsgränden|94|02400:15-15:30-30
+Enbergsvägen|248|01120::2-22
+Enbjörken|283|66900::
+Enbolstad|15|22330:57-113:12-106
+Enbrinken|288|01740:3-9:2-6
+Enbrinken|184|21600:7-9:8-8
+Enbuskgrundet|109|68500::2-2
+Enbusklandet|147|68555:315-315:74-350
+Enbusksgrundet|147|68560::12-12
+Enbuskön|147|68560:97-113:10-180
+Enbärsgatan|216|10300::4-14
+Enbärsgränden|100|68320:13-15:
+Enbärsstigen|201|06100:1-7:2-6
+Enbärsvägen|88|25730:31-63:56-62
+Enbågen|248|01150:1-11:4-24
+Endalen|11|02330:1-11:2-16
+Endtbacka|187|68820:225-225:
+Endtbackantie|187|68820::196-200,68840:173-245:20-234
+Endtbackavägen|187|68820::196-200,68840:173-245:20-234
+Enebackantie|143|07945:25-45:16-46
+Enebackavägen|143|07945:25-45:16-46
+Enebacken|26|10900::
+Enebovägen|15|22220:21-29:14-14
+Enegränd|216|10300:1-7:2-8
+Enegårdinkuja|143|07980:1-9:
+Enegårdsgränd|143|07980:1-9:
+Enehjelmintie|125|07800:11-11:,07810:3-13:8-14
+Enehjelmsvägen|125|07800:11-11:,07810:7-13:8-10
+Enehjelmvägen|125|07810:3-13:14-14
+Energiakatu|33|00180:1-3:2-10
+Energiakatu|227|96300::,96320:3-5:
+Energiakuja|33|00180:3-3:
+Energiakuja|43|74120:1-3:2-2
+Energiakuja|209|86110:1-3:
+Energiankatu|266|33400:5-13:8-10
+Energiatie|94|02450::4-4
+Energiatie|100|67100::2-2,67800::2-2
+Energiatie|115|61380:151-359:30-274
+Energiatie|130|41400:1-1:
+Energiatie|136|81700:1-1:2-2
+Energiatie|160|66530:5-5:
+Energiatie|168|29250::10-10
+Energiatie|182|21530:9-9:
+Energiatie|284|23500:1-1:2-4
+Energiavägen|94|02450::4-4
+Energiavägen|100|67800::2-2
+Energiaväylä|107|45360:1-1:
+Energigatan|33|00180:1-3:2-10
+Energigränden|33|00180:3-3:
+Energivägen|100|67100::2-2
+Energivägen|160|66530:5-5:
+Engelin Puistotie|11|02810:1-1:
+Engelin puistotie|11|02810:1-1:2-2
+Engelinaukio|33|00150:1-21:2-8
+Engelintie|130|41340:1-1:2-4
+Engelplatsen|33|00150:1-21:2-8
+Engelsallen|11|02810::
+Engelsallén|11|02810:1-1:2-2
+Engelsby|88|25700::6-6,25710::
+Engelsbyntie|88|25700:3-15:6-26
+Engelsbyvägen|88|25700:3-15:6-26
+Engelsgränd|15|22410:3-3:
+Engelsmanni|199|29700:1-1:
+Engelsmanninkarta|284|23500:1-1:
+Engesby|249|02580::
+Engesbyvägen|249|02580:21-409:70-400
+Engesvägen|18|22340:45-97:10-86
+Engisholminriutta|116|23360:1-1:
+Engisholmintie|116|23360:7-143:28-170
+Englandsbacken|301|66800::
+Englandsbron|301|66830::
+Englandsgatan|143|07900::,07920:1-13:2-12
+Englandsskvären|33|00580::10-18
+Englanninkatu|143|07900::,07920:1-13:2-12
+Englantilaisaukio|33|00580::10-18
+Englundinpolku|100|67410:11-33:
+Englundintie|100|67410:5-21:4-56
+Englundsstigen|100|67410:11-33:
+Englundsvägen|100|67410:5-21:4-56
+Engmaninsaari|194|68600:31-31:
+Engmansgrundet|194|68600:31-31:
+Engrund|160|66540::38-38
+Engränd|104|66200:5-5:
+Engränd|150|22100:1-1:2-2
+Engränden|286|66510:5-5:
+Engsholminkuja|13|29100:11-11:2-18
+Enharu|88|25900::
+Enholmen|301|66640::
+Enholmintie|88|25940:255-255:194-246,25950::140-140
+Enholmskläppen|17|22710:1-1:
+Enholmsskatan|283|66900::
+Enholmsvägen|7|22920:25-47:
+Enholmsvägen|100|67700:3-23:2-18
+Enholmsvägen|88|25940:255-255:194-246,25950::140-140
+Enhörningsgränden|33|00590::2-2
+Enijärventie|86|98100:1275-1275:1378-1398
+Enijärvi|86|98100::
+Enkelikuja|274|20400:1-15:2-10
+Enkelintie|201|07110:7-17:8-30
+Enkelistöntie|39|05720:47-47:12-74
+Enkelparventie|25|41520:13-13:,41580:15-25:
+Enklaavintie|58|41710:39-95:70-90
+Enklinge|112|22830::
+Enklinge Åland|112|22830::
+Enklingevägen|112|22830:25-379:28-572
+Enklobbsvägen|112|22830:69-69:78-142
+Enklubb|112|22830::
+Enknopsvägen|286|65410:21-21:26-26
+Enkullantie|201|07450:53-53:40-44
+Enkullavägen|33|00780:1-27:2-36
+Enkullavägen|201|07450:53-53:40-44
+Ennankarin saari|13|29100:1-1:
+Ennekuja|11|02270:1-1:2-8
+Enneläntie|205|31850:35-35:50-54
+Ennenkuja|91|42800::4-4
+Ennetie|41|13430:1-3:,13500:3-3:
+Enninkuja|289|78310:7-19:6-6
+Enninpolku|62|41800:1-15:2-10
+Ennintie|111|17840::10-42
+Ennula|282|41240::
+Ennunkatu|72|38700:1-1:
+Ennustajantie|199|28220:3-9:2-8
+Ennyinen|290|23200::
+Ennyistentie|290|23200:7-73:
+Ennäsvägen|17|22710:13-13:52-124
+Eno-Joensuuntie|54|81200:421-595:4-580,81210:351-351:414-418
+Enoantintie|127|62600:5-5:2-8
+Enoharjuntie|107|45200:1-23:4-40
+Enojoentie|57|79660:15-23:62-62
+Enojoentie|77|43500:1-3:2-2
+Enojoentie|102|44370:31-39:26-38
+Enojoki|102|44370::
+Enojärventie|77|43660::72-80
+Enojärventie|111|42100:137-137:
+Enojärventie|177|35480:37-75:
+Enojärventie|260|19320:21-259:66-180,19700::98-98
+Enokunnantie|177|35300:309-1205:310-1298,35320::642-642
+Enolahdentie|166|52970:117-777:524-764
+Enolahti|166|52970::
+Enolankatu|234|24100:3-17:2-20
+Enolankuja|212|23950::2-4
+Enolantie|35|16800::64-124
+Enolantie|246|70900::,71800:55-55:36-50
+Enon-Helmensaari|177|35300:1-1:
+Enonjoki|102|44370::
+Enonjärven Aniansaari|54|81260:7-7:
+Enonjärventie|77|43340::58-76,43610::58-68
+Enonjärvi|77|43660::
+Enonkoskentie|9|58150::1620-1620,58170:1699-2275:1910-2090,58175:1-3619:2-3710,58180:3837-3907:3710-4300,58300:4041-4041:
+Enonkoskentie|239|57210:51-83:,57310:217-1005:220-968,58150:1095-1545:1078-1304,58300:6511-6827:6650-6726
+Enonkoskentie 11 T|9|58175::
+Enonkoskentie 24 T|9|58175::
+Enonkoskentie 4 T|9|58175::
+Enonkoskentie 9 T|9|58175::
+Enonkuja|77|43340:13-37:,43610:7-33:
+Enonkuja|179|90850:3-3:4-4
+Enonkuja|199|28760:3-3:2-2
+Enonkulmantie|236|38220:9-545:6-36,38270:437-549:474-522
+Enonkylä|285|91760::
+Enonkylä Syrjälä|285|91760::
+Enonlahden Haapasaari|113|71310:1-1:
+Enonlahden Halmesaari|113|71310::2-50
+Enonlahden Mänty-Kukkari|113|71310::334-334
+Enonlahden Paskosaari|113|71310:1-1:
+Enonlahden Tattarsaari|113|71310:1-1:
+Enonlahden Vuori-Kukkari|113|71310:369-369:360-360
+Enonlahden Ääristensaari|113|71310::2-46
+Enonlahdenranta|285|88340:83-83:,91760:41-85:
+Enonlahdenranta 41|285|91760::
+Enonlahdentie|58|19600::68-68,19650::20-66
+Enonlahdentie|113|71310:211-1197:70-1204
+Enonlahdentie|156|52110:3-7:
+Enonlahdentie|229|35750:9-71:
+Enonlahti|73|43340::
+Enonlahti|113|71310::
+Enonmäentie|113|71310::60-152
+Enonmäki|54|81200::
+Enonniementie|9|58170:23-23:14-44
+Enonpelto|41|13430::4-4
+Enonpinnantie|134|79100:99-99:210-210
+Enonpolku|41|13430:1-1:
+Enonpääntie|73|43300:5-5:,43340:1-5:20-20
+Enonraitti|260|19370:55-59:
+Enonrannankuja|166|52970:49-57:
+Enonranta|77|43660::
+Enonsaari|77|43500::,43610:103-429:96-450
+Enonsaari|122|15950:85-331:6-370
+Enonsalo|275|71280::
+Enonsalontie|47|81430:11-41:44-44
+Enonsalontie|275|71280:5-233:40-320,71380:551-759:
+Enonsivu|177|35100::160-160,35300:229-329:28-466
+Enontekiön Lentoasema|10|99440::
+Enontekiön Pienlentokenttä|10|99401::
+Enontie|47|81350:191-191:168-184,82900:7-63:2-60,82915:123-159:112-162
+Enontie|54|81200:3-43:10-56
+Enontie|80|61850:3-231:2-166
+Enontie|123|66450:3-3:2-4
+Enontie|179|90850:3-7:4-8
+Enontie|256|58700:65-131:30-30
+Enonvaara|54|81200::,81260::
+Enonvedentie|9|58175::6-10
+Enorannantie|166|52980:37-47:34-118
+Enoseläntie|166|52980:39-63:
+Enosivuntie|61|51780:27-113:
+Enotaipaleentie|304|34320:13-23:4-26
+Enovesi|166|52700::,52960::,52970::,52980::
+Enovesi Risuniemi|31|52980::
+Enqvistinkatu|266|33400:1-7:6-6
+Enqvistvägen|174|64210:11-17:2-2
+Enrisbrinken|274|20100:1-5:4-4
+Ensamgrund|160|65730::4-64
+Ensanpolku|102|44300:3-3:4-4
+Ensbackavägen|201|06100:1-33:2-30
+Ensfyrsgränden|33|00180:1-3:2-4
+Ensi linja|33|00530:1-3:2-8
+Ensi parvi|33|00960:1-5:2-2
+Ensi-Kodin tie|33|00510:1-5:4-8
+Ensi-Kotivägen|33|00510:1-5:4-8
+Ensikatu|239|57210::2-4
+Ensikuja|216|10300:1-33:2-10
+Ensilä|285|92810::
+Ensiläntie|68|87200:1-3:6-6
+Ensiläntie|110|88730:479-565:,88900:403-405:74-536
+Ensiläntie|179|91300::40-48
+Ensiläntie|206|89210:3-7:
+Ensimmäinen Avenjuu|38|89400:1-3:4-6
+Ensimmäinen huvilatie|11|02730:1-11:2-8
+Ensimmäinen järvikuja|11|02730:1-5:2-2
+Ensimmäinen linja|274|20100:1-1:8-8
+Ensimmäinen poikkikatu|274|20100:1-3:
+Ensimmäinenkatu|122|15610:1-19:2-20
+Ensimmäinenmäki|241|60640:7-11:2-18
+Ensimmäinensavu|288|01510:1-1:2-2
+Ensimmäinentie|288|01520:1-9:2-8
+Ensintie|177|35100:1-3:4-6
+Ensio Miettinens gata|201|06150::2-2
+Ensio Miettisen katu|201|06150::2-2
+Ensio Rislakin tie|140|08800:17-21:6-20
+Ensio Rislakkis väg|140|08800:17-21:6-20
+Ensiobacken|94|02440:17-19:6-26
+Ensionkatu|122|15900:1-3:4-4
+Ensionmäki|94|02440:17-19:6-26
+Ensiontie|123|66400:1-9:2-6
+Ensiontie|179|91300:13-19:
+Ensiontie|252|31400:1-17:2-16
+Ensipuistikko|33|00150::
+Ensiskvären|33|00150::
+Ensitaival|68|87700:3-11:2-8
+Ensitie|11|02300:1-7:2-14
+Ensitie|266|33520::2-8
+Ensitorppa|11|02740:1-9:18-18
+Enskanpolku|99|32920:17-19:
+Enskeri|154|29900:65-163:24-116
+Enskär|112|22820::
+Enskär|88|25900::
+Enskär|149|66100::,66140::,66240::
+Enskärintie|184|21740:13-45:10-46
+Enskärs Sb-Station|24|22101::
+Enskärsbådan|149|66100::
+Enskärsskatan|174|64510:43-269:
+Enskärsudden|15|22310::48-56
+Enskärsvägen|15|22310:27-69:60-180,22410::166-166
+Enskärsvägen|112|22820:7-79:26-90
+Enskärsvägen|184|21740:13-45:10-46
+Enskärsvägen|160|65970:15-15:
+Enskärsvägen|174|64510:11-25:
+Ensogränden|11|02140:3-9:4-6
+Ensokuja|136|81750::2-4
+Ensolantie|103|80710:1-19:2-10
+Ensolantie|239|57810:1-15:6-10
+Ensonkatu|54|80200:1-11:4-10
+Ensonkuja|11|02140:3-9:4-6
+Ensonkuja|136|81750:7-7:
+Ensonpolku|107|45360::2-2
+Ensonrannantie|48|55800:57-73:126-234
+Ensontie|23|49420:1-3:
+Ensontie|48|55610:13-411:4-494
+Ensontie|54|81280:13-17:10-26
+Ensontie|107|46900:1-3:6-6
+Ensontie|136|81750:3-11:4-20
+Ensontie|156|52100:27-65:,52110:27-27:
+Enspännarvägen|33|00620:1-15:2-18
+Enssintie|296|44500:91-169:60-88,44760:149-149:
+Enstigen|26|10960:3-23:2-24
+Enstigen|33|00780:1-15:2-22
+Enstigen|50|10160:5-7:6-56
+Enstigen|201|06100:1-7:2-6
+Enstigen|248|04130:7-7:
+Enstigen|286|65380::6-6
+Enstintie|1|62900:7-9:6-6
+Enstrandsvägen|184|21600::18-50
+Ent Puistomestarin As|94|02510::
+Ent Puutarhurin As|94|02510::
+Ent Sepän Asunto|94|02510::
+Ent. Lääkärintalo B|78|39930::
+Entinen Satamakonttori|286|65170::
+Entreprenörsvägen|143|07900::2-4
+Entreprenörsvägen|201|06450:1-15:4-12
+Entreprenörvägen|143|07900::2-2
+Enträdsskärintie|147|68570:99-101:106-130
+Enträdsskärsvägen|147|68570:99-101:106-130
+Enträskholm|100|68550::
+Enträskholmen|100|68550::
+Enträskintie|199|29600:15-15:18-18
+Entuntie|37|31640:35-35:2-24
+Enuddsvägen|108|64440::8-120
+Envallinkuja|173|01900:3-3:4-4
+Envallinkuja|276|04300::6-6
+Envallintie|173|01900:3-23:8-30
+Enviikinsaari|208|49240::64-84
+Enviikinsaari -|208|49240::
+Envikinsaari|208|49240::
+Envägen|11|02360:3-19:8-22
+Envägen|288|01400:1-13:2-16
+Envägen|94|02880:1-9:2-2
+Envägen|100|67200:3-5:6-6
+Envägen|132|22160:15-29:
+Envägen|143|07955:3-13:4-12
+Envägen|140|08500:3-5:4-4
+Envägen|149|66100:3-7:2-8
+Envägen|201|06400:1-21:2-18
+Envägen|248|04130:1-13:2-12
+Enäjärven Ala-asteen koulu|199|28800::
+Enäjärven Mussaari|140|09220::
+Enäjärvenkuja|295|03100:1-3:
+Enäjärvenraitti|107|46450:9-25:10-40
+Enäjärvenranta|199|28800:9-95:8-22
+Enäjärventie|107|46450:11-275:14-468,46710:151-351:
+Enäjärventie|199|28800:5-39:2-40
+Enäjärventie|212|23950:53-123:
+Enäjärventie|295|03100:3-5:8-10
+Enäjärvi|199|28800::
+Enängsgränden|274|20380:1-3:2-6
+Enätie|295|03250:1-45:8-32
+Enåsvägen|33|00200:1-29:2-22

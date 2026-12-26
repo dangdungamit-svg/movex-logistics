@@ -1,0 +1,8 @@
+Nmt-Tukiasema|41|16960::
+Nmt-Tukiasema|173|01940::
+Nmt-Tukiasema|249|02580::
+Nmt-Tukiasema Huuvari|5|07590::
+Nmt-Tukiasema Isojärvi Ppa Kirinmylly|53|14200::
+Nmt-Tukiasema Läyliäinen|142|12600::
+Nmt-Tukiasema Söderby|143|07900::
+Nmt-tukiasema|44|19160::

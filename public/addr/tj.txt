@@ -1,0 +1,139 @@
+Tjockskatvägen|160|65760::30-60
+Tjockuddsvägen|100|67300:31-49:28-28
+Tjuda|88|25700::
+Tjudaksenkaari|50|10270:7-21:
+Tjudaksentie|50|10270:11-105:114-114
+Tjudassvägen|50|10270:7-7:
+Tjudassvängen|50|10270:7-21:
+Tjudasvägen|50|10270:11-105:114-114
+Tjudergatan|274|20380:1-7:2-4
+Tjudnäsvägen|257|22520:21-209:140-216
+Tjudö|15|22330::
+Tjudöholmsvägen|15|22330:49-61:
+Tjudöholmvägen|15|22330:49-71:76-78
+Tjudövägen|15|22330:101-655:20-702
+Tjudövägen 116|15|22330::
+Tjufö|184|21760::
+Tjurgränden|194|68600:3-3:,68630:1-5:2-6
+Tjurholmen|33|00930:1-1:
+Tjurholmen|248|01120::6-6
+Tjusterby|201|07110::
+Tjusterby|249|02570::
+Tjusterby gård|143|07740:5-67:40-100
+Tjusterby gård|249|02570::12-22
+Tjusterby skolväg|143|07740:11-11:28-44
+Tjusterby skolvägen|143|07740:43-43:10-28
+Tjusterbyberget|249|02570:1-15:2-8
+Tjusterbybrinken|249|02570:13-19:6-6
+Tjusterbyn koulutie|143|07740:11-43:10-44
+Tjusterbyvägen|201|07110:65-253:36-264
+Tjusterbyvägen|249|02570:1-51:
+Tjuvholmen|143|07780::12-48
+Tjuvskyttegatan|286|65370:1-13:2-20
+Tjuvskär|184|21650::
+Tjuvö|143|07900::
+Tjuvö Stenudd|143|07900:89-159:72-74
+Tjuvön Kiviniemi|143|07900:89-159:72-74
+Tjuvön kiviniemi|143|07900::72-72
+Tjuvönlahti|143|07900:5-19:36-36
+Tjuvönpolku|143|07900::40-50,07930::30-30
+Tjuvöntie|143|07900:197-197:58-340
+Tjuvören|147|68570::
+Tjuvörsgrundet|147|68570:1-1:
+Tjuvörsvägen|147|68580::24-24
+Tjuvöstigen|143|07900::40-50,07930::30-30
+Tjuvöviken|143|07900:5-19:36-36
+Tjuvövägen|143|07900::58-340
+Tjyckan|149|66220::
+Tjyckan Bergis Svanören|149|66220::
+Tjyckgrunden|149|66220::
+Tjycklandet Söderstenarna|149|66220::
+Tjäderbacksvägen|288|01260:3-5:2-18
+Tjädergatan|274|20610:1-21:2-24
+Tjädergatan|286|65230:1-5:2-6
+Tjädergränd|100|67800:1-43:2-20
+Tjädergränd|187|68600:1-3:2-8
+Tjädergränd|216|10320:3-5:2-6
+Tjädergränd|248|01150:7-7:
+Tjädergränden|140|08500:3-3:
+Tjädergränden|248|01150:1-7:2-8
+Tjäderholmarna|50|10210::
+Tjäderholmen|50|10210::
+Tjädermossvägen|286|65410:5-25:6-6
+Tjäderstigen|288|01450:1-1:4-4
+Tjäderstigen|94|02880:3-3:
+Tjädervägen|288|01450:1-27:4-24
+Tjädervägen|94|02880:1-15:2-10
+Tjälgränden|11|02970:1-3:2-6
+Tjälgränden|33|00760:1-3:
+Tjälvägen|33|00760:1-29:2-32
+Tjänarinnestigen|88|25710:1-3:2-4
+Tjänstemannavägen|201|06750:1-13:2-12
+Tjänstevägen|288|01510:1-7:2-16
+Tjänstevägen|94|02400:1-5:2-4
+Tjärbacken|11|02810:1-3:2-4
+Tjärblomstergränden|288|01350:1-13:2-20
+Tjärblomsterstigen|288|01350:1-9:2-10
+Tjärblomstervägen|288|01350:1-33:4-26
+Tjärbranten|11|02810::2-8
+Tjärbruksvägen|184|21630:13-145:146-146
+Tjärbrännaregatan|100|67100:1-13:2-18
+Tjärbrännargränden|11|02330:1-9:2-6
+Tjärbrännarvägen|11|02330:1-5:2-14
+Tjärbrännarvägen|100|68300:9-9:
+Tjärdalen|11|02330:1-7:2-6
+Tjärdalen|301|66600::2-2
+Tjärdalsvägen|288|01400:1-31:2-30
+Tjärdalsvägen|100|68300:3-17:4-12
+Tjärdalsvägen|249|02570:21-21:,03150::12-54
+Tjärdalsvägen|283|66950:45-155:
+Tjärfläcksvägen|24|22240:89-111:70-110
+Tjärgränd|100|67100::2-16
+Tjärgränden|11|02810:3-3:2-6
+Tjärgränden|288|01400:3-7:4-10
+Tjärhamnsvägen|100|67300:1-13:2-12
+Tjärholmen (Vårdö)|33|00830:1-1:2-6
+Tjärholmsnäset|33|00170:1-3:
+Tjärhovsgatan|79|64260:1-19:2-20
+Tjärhovsgatan|274|20810:1-19:2-20
+Tjärhovsgatan|286|65200:1-1:
+Tjärhovsgränden|286|65200:1-1:
+Tjärhovsvägen|100|67100:1-1:2-4
+Tjärhovsvägen|108|64100:1-41:4-34
+Tjärkullavägen|201|07110:23-167:104-186
+Tjärlax|174|64210::
+Tjärlax camping|174|64210::
+Tjärlax-Tallholmen|174|64210::
+Tjärlaxvägen|174|64200::244-244,64210:13-613:4-630
+Tjärmagasinsstråket|100|67300:11-15:2-2
+Tjärmilevägen|94|02400:17-29:4-4
+Tjärnen|94|02520:7-37:12-40
+Tjärnvägen|50|10230::58-58
+Tjärnvägen|143|07910:1-5:2-20
+Tjäronäsvägen|301|66800:19-19:
+Tjärporten|11|02330:1-5:
+Tjärstranden|201|06200:1-11:2-34
+Tjärträsksvägen|201|06200:15-19:24-24
+Tjäru|100|68550::
+Tjärubackavägen|216|10360:9-59:44-60
+Tjärubergsvägen|208|49220:141-293:
+Tjärubådan|149|66100::
+Tjärudalsvägen|208|49240:71-225:78-230
+Tjäruholmintie|88|25940:1-97:2-84,25950:29-29:
+Tjäruholmsstigen|100|67700:1-7:2-10
+Tjäruholmsvägen|100|67700:3-41:2-56
+Tjäruholmsvägen|88|25940:1-97:2-84,25950:29-29:
+Tjäruntie|100|68550:9-125:52-112
+Tjäruskatavägen|160|65760:67-67:46-46,66540::46-46
+Tjäruskärintie|88|25940:51-71:54-58,25950:71-71:
+Tjäruskärsvägen|88|25940:51-71:54-58,25950:71-71:
+Tjäruviken|286|65410:35-71:
+Tjäruviksvägen|160|65760:23-111:72-72
+Tjäruvägen|100|68550:9-125:52-112
+Tjäruåsvägen|208|49220:55-55:8-8
+Tjäruören|160|65760::,66540::
+Tjäruöuren|160|66540::
+Tjärvedsvägen|33|00670:1-13:2-16
+Tjöckvägen|75|64370::52-130
+Tjöckvägen|108|64100:1-233:2-278,64140:17-409:222-436
+Tjöckön|108|64140::

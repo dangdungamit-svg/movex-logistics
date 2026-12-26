@@ -1,0 +1,498 @@
+ITIKKAPERÄNTIE|296|44610::614-614
+ITÄRANNANTIE|246|71800:141-141:92-92
+Italiankuja|164|04940:9-11:4-4
+Italiantie|57|79620:159-175:66-196
+Itara|21|90480::
+Itikankuja|19|85800:1-5:2-6
+Itikanmäenkatu|241|60100:1-3:
+Itikka|43|74150:1-147:2-2
+Itikka-Aho|221|77910::
+Itikka-ahontie|113|70800:9-11:6-12
+Itikkaharjuntie|179|91300:31-31:4-32
+Itikkakorpi|93|43900::
+Itikkakorventie|172|75700:1-5:
+Itikkalantie|291|72310:283-283:70-268
+Itikkamäentie|54|80140:1-7:2-2
+Itikkaniementie|95|82460:9-9:12-12
+Itikkaperäntie|296|44610:569-721:590-614,44640:35-283:214-544
+Itikkapurontie|67|73620:51-51:20-20
+Itikkasaari|62|40800:1-1:
+Itikkasalmentie|113|73300:61-139:,73320::10-290
+Itikkatie|96|99120:5-5:
+Itikkatie|179|90550:1-31:2-18
+Itikkatie|280|91600::34-34
+Itimenkärjentie|70|36570:39-39:42-42
+Itisvägen|33|00600::2-10
+Itketyssuontie|16|31170:37-135:132-132
+Itkiinpohjantie|136|81650:21-79:4-80,81660:105-105:78-78
+Itko|37|31650::
+Itkolantie|246|70900:21-21:,70910:1-271:62-290
+Itkoniementie|156|52360:57-61:38-38
+Itkonlahdentie|156|52700:15-15:14-34,52830::16-34
+Itkonlahdentie|210|86800:149-157:170-170
+Itkonmäki|183|88350::
+Itkonniemenkatu|113|70100:3-3:2-2,70500:5-81:4-44
+Itkonniemenkuja|156|52700:109-109:14-104,52830::110-110
+Itkonniementie|134|79130::36-42
+Itkonniementie|262|54920:25-33:6-6
+Itkonniemi|113|70460::
+Itkonniemi|210|86800::38-46
+Itkonnimenkuja|156|52700::14-14
+Itkonsalo|180|83500::
+Itkonsalontie|180|83500:13-41:12-32,83630:15-15:
+Itkontie|287|37770:1-197:14-202
+Itkosentie|49|99800::,99870:1-9:4-16
+Itkosentie|278|28260:3-19:4-10
+Itkosentie|280|91600:19-37:
+Itkuharjunpolku|1|62900:1-1:4-16
+Itkäkalliontie|246|71820::
+Itraluodot|289|79520::14-14
+Itsalontie|116|23360:119-119:4-120
+Itsehallintokuja|11|02600:1-3:4-6
+Itsehallintotie|11|02600:1-3:2-12
+Itsellisenkuja|258|89800:3-7:2-22
+Itsenäisyydenaukio|274|20800::2-2
+Itsenäisyydenkatu|45|39500:3-13:2-16
+Itsenäisyydenkatu|128|53300:1-19:2-20
+Itsenäisyydenkatu|141|32200:17-21:4-14
+Itsenäisyydenkatu|199|28100:3-63:62-74,28130::28-54
+Itsenäisyydenkatu|220|26100:5-27:6-20
+Itsenäisyydenkatu|266|33100:1-7:2-2,33500:13-27:6-18
+Itsenäisyydentie|148|54530:121-833:640-812
+Itsenäisyydentie|236|38200:1-53:2-66
+Itteliinintie|273|95450:1-65:2-66
+Ittemäentie|299|34800:9-13:20-56
+Ittolantie|258|89760:23-31:
+Itu|62|40530:1-1:2-2
+Itukuja|122|15300:3-3:2-6
+Ituniementie|236|38360:43-89:82-84
+Itupolku|70|36200:3-11:10-10
+Itusaari|142|12700::
+Itusaari / Loppijärvi|142|12700:9-9:
+Itusaari/ Loppijärvi|142|12700:9-9:
+Itutie|30|12310:1-5:2-14
+Itutie|41|13500:1-1:2-2
+Itutie|70|36200:1-9:4-6
+Itutie|128|54110:1-9:2-10
+Ituvaarantie|54|82865:5-11:2-14
+Itä-Ahturintie|130|41325::74-98,41400::90-90
+Itä-Aure|304|34550::
+Itä-Aureentie|304|34510:3-551:2-412,34550:715-2293:946-2266
+Itä-Hakkilan tie|288|01260:3-35:4-42
+Itä-Hakkolantie|241|60200:3-3:,60420:3-3:
+Itä-Hankiala|41|14700::
+Itä-Houtsalantie|184|21710::72-230,21750:23-221:18-230
+Itä-Iivari|215|92100::8-8,92130:1-3:2-8
+Itä-Jervis|184|21760:13-27:32-82
+Itä-Kaija|253|74300::
+Itä-Kaija Lähdenotko|253|74300::
+Itä-Korpijärvi|166|52850::
+Itä-Korpijärvi Väliniemi|166|52850::
+Itä-Kotka|23|49400:85-85:
+Itä-Kyynäröntie|41|14870::42-146
+Itä-Luokki|192|77220::
+Itä-Mensaksenpolku|201|06750:1-5:
+Itä-Mensaksentie|201|06750:1-1:2-4
+Itä-Muuttosaari|223|56730:1-1:
+Itä-Oinasjoentie|295|03100:47-207:52-210,03400::194-194
+Itä-Peränteentie|306|63700:525-1129:92-878,63770::798-798,63780:917-1357:158-1352
+Itä-Punelia|142|12750:65-65:146-202
+Itä-Pyhitty|192|76100::
+Itä-Pyhityntie|192|76100:71-291:200-200,76620:71-407:156-472,76780::184-184
+Itä-Päijänteentie|62|40320:45-63:42-52
+Itä-Päijänteentie|260|19230:623-623:620-620
+Itä-Rotimontie|294|74250:5-351:272-272
+Itä-Rotimotie|294|74250::
+Itä-Saamaisentie|113|71330:69-71:30-30
+Itä-Saamaisentie|134|71330:373-373:402-402,79100:735-1015:,79150:373-989:726-726,79160:725-725:
+Itä-Tenkkelintie|71|51200::66-66,51270:85-523:12-584
+Itä-Valkeisentie|222|73900::104-104
+Itä-Villinki|33|00850::
+Itä-Vilppu|215|92130:1-17:4-14
+Itä-Ähtäri|251|63700::
+Itä-Ähtärintie|1|63700:2601-2729:2576-2610
+Itä-Ähtärintie|251|63700:401-2779:2310-2540,63800::122-122,63880:17-399:98-256
+Itä-Ähtärintie|306|63700:213-2225:90-2210
+Itäahontie|191|41900:5-89:
+Itäahontie|210|86980:65-161:162-162
+Itäahontie|222|73900:5-77:64-64,73990::158-158
+Itäalhonkatu|65|04430:1-7:6-10
+Itäasemantie|107|46800:1-49:6-40
+Itähaantie|301|66600:3-3:4-10
+Itähalmeentie|78|39920:83-285:94-286
+Itähalsintie|167|21140:55-55:12-54
+Itäharju|291|72330::
+Itäharjunkatu|274|20540:1-43:2-46
+Itähaudantie|3|63320::2-2
+Itähiedantie|100|67300::40-46
+Itähieta|302|95600:51-51:
+Itäiivari|215|92130::10-10
+Itäinen Aitakatu|286|65380:5-25:2-20
+Itäinen Alppirinne|33|00530:1-1:2-2
+Itäinen Baröntie|50|10210::,10270:81-229:82-220
+Itäinen Brahenkatu|33|00510:13-15:2-2
+Itäinen Bölentie|94|02480::44-206
+Itäinen Degeröntie|50|10160:131-381:78-368
+Itäinen Hangelbyntie|248|01150:7-123:10-168
+Itäinen Harjutie|35|16730:1-55:14-54
+Itäinen Harjutie|143|07900:1-23:2-16
+Itäinen Holmmossantie|108|64300:103-275:28-28
+Itäinen Hällanintie|194|68620:15-21:16-30
+Itäinen Härkäkuja|249|02580:1-13:2-16
+Itäinen Hålgrundintie|104|66290:37-37:
+Itäinen Iiluoto|33|00980:1-1:
+Itäinen Jepuantie|283|66850:5-619:8-586,66900::634-634
+Itäinen Jokitie|11|02770:1-9:
+Itäinen Jokitie|283|66900:3-877:28-854
+Itäinen Järvitie|249|02570:45-65:
+Itäinen Kanavatie|128|53420:5-9:4-8
+Itäinen Kasarmintori|286|65100:1-7:
+Itäinen Kehätie|252|31400:1-23:4-20
+Itäinen Kirkkokatu|100|67100:1-71:2-72
+Itäinen Koivusaari|208|49290::16-16
+Itäinen Koulupolku|82|02700:1-5:2-2
+Itäinen Kuninkaansilta|249|02580:3-125:
+Itäinen Kuninkaantie|249|02400:287-467:314-430,02580:163-309:96-182
+Itäinen Källvikintie|94|02480:85-91:38-102
+Itäinen Lammassaarentie|194|68660:33-69:64-68
+Itäinen Lammassaari|194|68660::
+Itäinen Lammastie|194|68660::24-44
+Itäinen Libeckinkatu|100|67100:7-15:
+Itäinen Linjapuisto|107|45700:5-15:
+Itäinen Neitsytsaari|33|00980::2-2
+Itäinen Papinkatu|33|00530:1-5:
+Itäinen Pihlajasaari|33|00150::2-2
+Itäinen Pitkäkatu|108|64100:1-75:4-78
+Itäinen Pitkäkatu|201|06100:1-27:2-52
+Itäinen Pitkäkatu|274|20500:11-17:,20520:1-11:2-20,20700:19-43:22-66,20810:45-53:68-90
+Itäinen Pitkäkatu|286|65380:3-7:4-8
+Itäinen Pohjoismetsäntie|194|68600::4-4,68620:1-31:18-28
+Itäinen Puistotie|26|10960:11-11:
+Itäinen Puistotie|33|00140:1-15:2-16
+Itäinen Puistotie|148|54500:7-15:8-18
+Itäinen Puistotie|248|04130:1-5:2-8
+Itäinen Pukkisaari|33|00250:1-1:
+Itäinen Pukkisaari|213|36600::
+Itäinen Rantakatu|216|10600:1-9:4-22
+Itäinen Rantakatu|274|20100:15-15:,20500::2-2,20700:19-19:2-10,20800:23-23:14-20,20810:77-77:38-80
+Itäinen Rantapromenadi|201|06100:3-19:
+Itäinen Rantatie|50|10360:3-13:
+Itäinen Rantatie|205|31850::180-180,31900::24-148
+Itäinen Rengastie|194|68600:31-31:26-30
+Itäinen Runsorintie|160|65520::418-418
+Itäinen Runsorintie|286|65380:19-375:258-368
+Itäinen Ruusasholmantie|194|68660::6-14
+Itäinen Rötikönsaari|207|52200::
+Itäinen Sandön|201|07370::266-294
+Itäinen Satama|26|10900::
+Itäinen Storvikintie|100|68550:21-21:
+Itäinen Suursuonkuja|248|04130:3-5:
+Itäinen Teatterikuja|33|00100:1-5:2-2
+Itäinen Teollisuusalue|26|10900::,10960::
+Itäinen Torrhästklobben|248|01120:7-85:
+Itäinen Tullikatu|143|07900:1-27:4-24
+Itäinen Tussun saari|13|29100:1-1:
+Itäinen Valkoisenlähteentie|288|01260:21-21:,01380:27-27:14-18
+Itäinen Vanhatie|39|05820:27-63:32-68
+Itäinen Venevajantie|100|67300:1-121:4-86
+Itäinen Venjärventie|201|07280:25-75:
+Itäinen Viertotie|284|23500:1-15:2-18
+Itäinen huoltotie|288|01530::
+Itäinen lammastie|194|68660::22-42
+Itäinen puistotie|26|10960:7-7:
+Itäinen rantatie|11|02230:1-27:2-30
+Itäinen rantatie|205|31850::18-220,31900::18-18
+Itäinenkatu|266|33210::2-8
+Itäinenkuja|201|06100:3-3:2-2
+Itäinentie|201|06100:1-35:2-52
+Itäisen Jokipuiston tie|248|04130::12-12
+Itäjoentie|113|73990:33-83:
+Itäjoentie|222|73990:89-89:
+Itäjärventie|193|72430:5-239:56-374
+Itäjärventie|243|29810:43-43:118-180,29860::88-266
+Itäkaari|6|21380:1-13:10-14
+Itäkaari|34|52550:3-21:6-16
+Itäkaari|90|04220:1-1:2-14
+Itäkaari|248|06880:29-45:4-18
+Itäkaari|274|20730::20-20,20750::28-30
+Itäkaarre|130|41400::8-24
+Itäkaita|140|03850:37-73:,03870:37-37:
+Itäkalliontie|134|79100:5-17:2-16
+Itäkalliontie|246|71820:11-331:4-390
+Itäkangastie|179|90500:9-9:
+Itäkankaantie|83|69600:143-143:
+Itäkankaantie|258|89920:5-13:66-160
+Itäkankareentie|237|21570:99-99:22-130,21590::6-6
+Itäkankareentie 128|237|21570::128-128
+Itäkatu|33|00930:1-11:
+Itäkatu|106|48100:1-7:2-16
+Itäkatu|122|15500::2-2
+Itäkatu|185|59310:1-1:
+Itäkatu|192|76120::8-24
+Itäkatu|220|26100:1-11:2-14
+Itäkeskuksenkaari|199|28100:1-11:,28130:3-13:2-8
+Itäkirkonkylä|208|49270::
+Itäkorventie|186|39700:85-85:88-160
+Itäkoskentie|126|74470:211-759:2-818
+Itäkuja|14|62500::10-10
+Itäkuja|29|13720:1-1:2-2
+Itäkuja|107|46810:1-3:2-4
+Itäkuja|166|52700::
+Itäkuja|174|64200:3-9:2-8
+Itäkuja|187|68910:3-5:
+Itäkummuntie|216|10300:65-75:44-110
+Itäkunnaantie|194|68660:1-13:2-12
+Itäkyläntie|25|41520:189-189:2-206
+Itäkyläntie|61|51900:59-171:56-116
+Itäkyläntie|71|51460:39-589:16-608
+Itäkyläntie|127|62600:41-329:62-420,62660:441-1101:420-972,62800:253-253:
+Itäkyläntie|192|76100::250-250,77140:271-811:40-660,77330::44-72
+Itäkyläntie|221|77140:829-895:
+Itäkyläntie|297|62660:1101-1101:,62800:1101-1101:
+Itälaaksontie|194|68660:13-13:2-10
+Itälahdenkatu|33|00210:1-27:2-26
+Itälahdenkuja|179|90800:1-5:4-8
+Itälahdenniemi|248|06880:13-37:10-32
+Itälahdenpolku|33|00210:1-1:2-2
+Itälahdenranta|266|33680:13-19:
+Itälahdentie|23|49420:1-9:2-14
+Itälahdentie|115|61680:27-77:
+Itälahdentie|135|69440::,69450:81-831:36-1036
+Itälahdentie|166|19430::88-88,19470::
+Itälahdentie|172|75500:161-161:180-180,75710::58-200
+Itälahdentie|179|90800:1-9:2-10
+Itälahdentie|192|76850:15-15:40-40
+Itälahdentie|193|72710:43-43:8-42
+Itälahdentie|194|68660:5-59:2-24
+Itälahdentie|195|44970:47-47:164-164
+Itälahdentie|199|29600:9-27:166-166
+Itälahdentie|219|97765:1-3:2-2
+Itälahdentie|226|88400:7-25:
+Itälahdentie|243|29810::18-54
+Itälahdentie|246|71800:33-33:6-68
+Itälahdentie|248|06880::40-112
+Itälahdentie|258|89600:1-47:4-50
+Itälahdentie|259|77600::14-24
+Itälahdentie|267|72210:5-5:34-54
+Itälahdentie|275|71280:71-95:
+Itälahdentie|280|91600:1-1:2-14
+Itälahdentie|291|72310::122-128
+Itälahdeontie|222|75680:123-123:
+Itälahti|25|41520::
+Itälahti|113|71150:95-95:
+Itälahti|126|73250::
+Itälahti|135|69450::
+Itälaituri Kantasatama|106|48200::
+Itälammentie|126|74470:7-119:144-144
+Itälammentie|192|77460:239-239:,77570:101-191:178-192
+Itälammentie|219|97665:9-9:
+Itälehdontie|152|21250:19-45:8-28
+Itälehdontie|222|75680:123-401:160-296
+Itälinja|54|80140:3-3:2-2
+Itälinjakatu|199|28100:1-9:2-24
+Itälinnake|11|02160:1-13:4-18
+Itäloukkaantie|207|52200:85-85:,52230:35-85:100-100
+Itäluomantie|243|29830:7-423:10-410
+Itäluoto|177|35300:1-1:
+Itälä|102|44320::
+Itälä|283|66900:1-3:2-8
+Itälänkuja|164|04600::18-18
+Itälänkuja|241|61400:7-27:6-10
+Itäläntie|107|46710:21-21:50-50
+Itäläntie|156|51600:11-117:30-146
+Itäläntie 115vv1|156|51600::
+Itämerenkatu|33|00180:1-25:2-34
+Itämerenkatu|140|08200:1-11:4-12
+Itämerenkuja|33|00180:1-1:2-2
+Itämerensola|33|00180:1-1:2-4
+Itämerentie|299|34980:1173-1839:846-1882,42870:7-943:16-844
+Itämerentori|33|00180:1-1:2-2
+Itämetsäntie|269|64700::6-16
+Itämluoto|167|21195::
+Itämyllykylä|208|49220::
+Itämäenkatu|266|33400:1-19:2-18
+Itämäentie|126|73110:81-129:138-138
+Itämäentie|192|77320:27-27:44-46
+Itämäentie|241|60420:3-11:2-4
+Itämäki|211|92930::
+Itänenä|21|90480::
+Itänevantie|269|61840:13-155:
+Itäniementie|14|62500:11-11:18-60
+Itäniementie|102|44300::58-58,44350::54-126
+Itäniementie|135|68660::,69440:235-235:,69450::122-246,85800::138-138
+Itäniementie|156|51460:33-35:36-36
+Itäniementie|253|74300::80-104
+Itäniementie|254|88600:3-7:4-4
+Itäniementie|266|33680:25-301:24-240
+Itäniementie|296|44670:7-231:126-126
+Itäniemi|83|69600:1-1:
+Itäniemi|135|69450::
+Itäniitynpolku|33|00840:1-5:2-4
+Itäniityntie|33|00840:1-9:2-16
+Itäniityntie|88|25710:19-19:
+Itäniityntie|217|20320:9-13:,21280:11-15:14-16
+Itäniityntie|298|49900:15-31:
+Itänotko|62|40900:1-3:2-4
+Itänummenkatu|194|68600:3-31:2-42
+Itänurkankuja|297|62800:21-21:18-18,62860:21-51:
+Itänurkantie|73|43300::8-70
+Itänurkantie|127|62660::238-238
+Itänurkantie|297|62800:1-1:2-34,62860:1-53:2-220
+Itänurkka|73|44580::
+Itäojantie|263|93540::2-8
+Itäpalontie|215|92120:11-21:16-24
+Itäpellontie|288|01690:3-19:2-14
+Itäpellontie|34|52550:17-41:
+Itäpellontie|184|21600:23-23:2-14
+Itäpellontie|156|50180:1-17:2-12
+Itäpellontie|237|21570:11-11:
+Itäpellontie|259|77600::88-100
+Itäpellontie|274|20300:1-49:2-46
+Itäperäntie|203|93290:17-169:72-248
+Itäperäntie|258|89600::10-10,89770::2-14
+Itäpirtintie|31|18300:9-53:48-48
+Itäpitkäkatu|199|28200:3-27:6-32
+Itäpolku|33|00930:7-7:
+Itäpolku|51|64900:3-3:4-4
+Itäpolku|135|69440:13-13:
+Itäportintie|41|13430:1-5:2-4
+Itäportti|11|02210:1-1:4-4
+Itäpuisto|199|28100:1-13:2-14
+Itäpuisto|284|23500:1-1:
+Itäpuneliantie|142|12750::
+Itäpuolentie|23|49400:1-35:36-44,49840:1-33:
+Itäpuolentie|159|99360:91-91:70-280
+Itäpuolentie|250|99540:13-117:12-106
+Itäpuolentie|268|95300:139-4373:350-4298,95325:121-121:,95340:3321-3321:,95375:1-669:302-640,97170:4463-4521:
+Itäpuolentie|189|95770:15-49:2-54,95780::64-72,95790::72-72
+Itäpuoli|108|64100::
+Itäpuoli Ryynänen|268|95355::
+Itäpäänkuja|23|49400:33-33:,49840:7-33:4-62
+Itäpääntie|92|39820:151-1471:52-190
+Itäpääntie|273|95530::2-10
+Itäraitti|34|52550:1-21:2-2
+Itärajantie|11|02680:1-15:2-42
+Itärajantie|62|41140:17-21:
+Itärajantie|282|41140::32-112
+Itärannan Kansakoulu|285|91750::
+Itärannankatu|106|48600::,48910:31-71:18-52
+Itärannanpolku|23|49840::18-38
+Itärannanrinne|23|49840:13-15:
+Itärannantie|3|63300:203-203:,63410:25-551:22-548
+Itärannantie|23|49840:265-357:
+Itärannantie|26|10820::6-40
+Itärannantie|44|19160::2-6
+Itärannantie|57|78880:87-99:58-86
+Itärannantie|84|72600::30-66
+Itärannantie|97|74700:61-75:,74840:61-631:64-582
+Itärannantie|107|47900:27-45:
+Itärannantie|115|61630:13-41:
+Itärannantie|116|23360:3-13:4-12
+Itärannantie|86|98230:1-365:8-286
+Itärannantie|126|73250:7-117:8-554,74470:195-247:22-436
+Itärannantie|139|80400::,83430:3-9:2-6
+Itärannantie|140|09120:61-173:70-218,09220::70-108
+Itärannantie|156|50100::12-12
+Itärannantie|158|42600:95-95:370-770
+Itärannantie|166|52980::56-56
+Itärannantie|194|68600:67-79:,68630:93-93:,68660:13-155:12-132
+Itärannantie|200|07150:35-67:,07170:45-67:100-100
+Itärannantie|206|89210::18-18
+Itärannantie|208|49220::20-90,49270::60-70
+Itärannantie|210|86800:107-825:106-1052
+Itärannantie|227|97510:287-665:
+Itärannantie|234|25430:3-161:10-30
+Itärannantie|246|71800:141-141:40-138
+Itärannantie|254|88600:15-15:
+Itärannantie|263|93400:3-31:6-6
+Itärannantie|267|72210:3-9:4-4
+Itärannantie|298|49840:359-371:,49860:397-397:
+Itärannantie Rantala|267|72220::,77600::
+Itäranta|3|63400::,63410::
+Itäranta|11|02110:1-13:2-28
+Itäranta|54|80100:1-1:18-18
+Itäranta|62|41120:13-13:,41160::
+Itäranta|108|64480:25-45:12-32
+Itäranta|113|71150:19-19:14-14
+Itäranta|86|98230::,98360::
+Itäranta|179|90910::4-28
+Itäranta|195|44800::18-26
+Itäranta|239|58200:17-17:2-2,58410:5-21:2-2
+Itäranta|273|95400:1-1:4-10
+Itäranta|284|23930:31-33:6-32
+Itäranta Kasarmirakennus|62|41160:9-9:
+Itäranta Päävartio|62|41160::
+Itäranta Ruokalarakennus|62|41160::
+Itärantakatu|199|28200:1-13:
+Itäreimarinkuja|33|00980::2-14,00990:1-1:
+Itäreimarintie|33|00980:21-25:
+Itäreitti|187|68930:41-55:,68940:41-179:12-188,68970::122-122
+Itärinne|31|18100:3-9:2-8
+Itärinne|53|12400:1-1:2-4
+Itärinne|140|08700:1-9:2-8
+Itärinne|156|50190:1-9:2-4
+Itärinne|175|16300:1-1:2-6
+Itärinne|213|36450:5-13:4-6
+Itärinne|239|57210:1-5:
+Itärinne|273|95450:1-5:4-6
+Itärinteentie|12|27500:3-7:2-8,27510::4-4
+Itärinteentie|35|16730:1-11:
+Itärinteentie|54|80140:1-27:2-18
+Itärinteentie|86|98720:9-9:10-10
+Itärinteentie|179|90620::2-52
+Itärinteentie|221|80140:29-29:
+Itärinteentie|233|98900:1-1:
+Itäsaaarentie|127|62600::76-76
+Itäsaarentie|127|62600:15-499:4-458,62800::12-12
+Itäsaaret saari|291|72360::
+Itäsalonkuja|232|43420:7-27:,43440:9-21:
+Itäsatama|26|10900::
+Itäseläntie|61|51900:5-185:44-116
+Itäsentie|284|23600:5-5:
+Itäsuontie|57|79620:63-65:2-82
+Itäsuontie|280|91620:25-25:
+Itätalontie|156|50100:3-3:,51540:3-11:2-12
+Itätalontie|237|21570:11-23:26-172
+Itätauvontie|244|92320:303-325:70-80
+Itätenkkelintie|71|51270::66-92
+Itätie|11|02300:19-19:
+Itätie|29|13720:1-9:4-6
+Itätie|30|12240:1-13:2-14
+Itätie|34|52550::4-26
+Itätie|67|73670::16-42
+Itätie|113|72100::4-4
+Itätie|135|69450::64-68
+Itätie|147|68580:5-9:2-8
+Itätie|140|03600:1-13:2-10,03850::8-8
+Itätie|156|51600:3-7:4-18
+Itätie|170|37200:11-93:,37210:89-89:
+Itätie|192|77520:91-187:68-234
+Itätie|298|49900:1-27:6-22
+Itätorikatu|165|35800::2-10
+Itätullinkatu|199|28100:3-29:8-30
+Itätuulenkuja|11|02100:1-7:2-10
+Itätuulenkuja|94|02880:1-5:2-6
+Itätuulenpiha|11|02100:1-1:
+Itätuulentie|33|00850:1-21:2-26
+Itätuulentie|54|80140:1-21:2-12
+Itätuulentie|58|41710:223-223:114-114
+Itätuulentie|62|40530:3-43:2-36
+Itätuulentie|113|70840:1-35:
+Itätuulentie|115|66300::50-50
+Itätuulentie|179|90910:87-101:78-78
+Itätuulentie|192|77330:3-301:30-312
+Itätuulentie|199|28190::2-14
+Itätuulentie|201|06150:1-9:4-6
+Itätuvantie|71|51200:33-33:56-88
+Itätörmäntie|88|25870::26-38
+Itäupolentie|268|95300:1879-1879:
+Itävaarantie|136|81860:7-21:
+Itävaarantie|254|88600:3-81:14-100
+Itävalkeisentie|222|73850::84-104
+Itäviitta|11|02330:1-5:2-6
+Itävuorenkuja|301|66800:3-3:2-4
+Itävuorentie|301|66800:3-9:4-16
+Itäväylä|13|29100:3-7:2-12
+Itäväylä|33|00950:47-47:,00970::90-90
+Itäväylä|203|93280::4-4
+Itäväylä|239|58200:5-37:34-52

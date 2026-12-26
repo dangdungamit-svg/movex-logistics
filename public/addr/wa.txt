@@ -1,0 +1,112 @@
+Wadenströminkuja|201|06100:3-37:2-36
+Wadenströmsståget|201|06100:35-35:
+Wadenströmståget|201|06100:3-37:2-36
+Wahalagatan|274|20900:1-29:4-16
+Wahalankatu|274|20900:1-29:4-16
+Wahlbergintie|42|95100::14-14
+Wahlbäckintie|286|65380:15-15:18-18
+Wahlbäcksvägen|286|65380:15-15:18-18
+Wahlforsintie|3|63300::18-118
+Wahlforssinkatu|54|80100:1-27:4-20
+Wahlinkatu|289|78250:3-5:2-10
+Wahlintie|134|79100:5-7:6-6
+Wahlmanska|249|02570::
+Wahlqvistintie|220|26740:69-69:
+Wahlsbacka|132|22160::6-12
+Wahreninkatu|16|30100:3-11:2-12
+Wahrmanintie|270|82600::2-2
+Wahrs|50|10230::
+Waldeenintie|12|27500:1-1:,27510:1-9:2-12
+Waldemarinkuja|216|10300::2-2
+Waldemarinpolku|88|25830:3-3:4-10
+Waldemarintie|143|07900:33-89:14-58
+Waldemarsgränd|216|10300::2-2
+Waldemarsstigen|88|25830:3-3:4-10
+Waldemarsvägen|143|07900:33-89:14-58
+Waleentie|81|62310:1-13:6-40
+Walininkuja|230|21290:13-13:
+Walkamantie|295|03300:31-123:2-110,03400:31-31:
+Walkialahdentie|258|89760::8-8
+Walleniuksenkatu|60|35500:1-11:
+Walleniuksenkatu|239|57810:9-9:
+Walleniuksenväylä|227|96100::2-10
+Wallenkatu|54|80140:3-7:4-12
+Wallgreninkatu|201|06100:1-25:2-26
+Wallgrensgatan|201|06100:1-25:2-26
+Walliksentie|100|67600:1-3:
+Wallininkatu|33|00530:1-11:2-16
+Wallininkuja|33|00530:1-7:2-6
+Wallinintie|278|29340:11-11:10-52
+Wallinpolku|160|65630::30-70,65650::20-20
+Wallinsgatan|33|00530:1-11:2-16
+Wallinsgränd|33|00530:1-7:2-6
+Wallisvägen|100|67600:1-3:
+Wallstigen|160|65630::30-70,65650::20-20
+Waltarinkuja|200|07150:9-9:10-10
+Walteenintie|12|27500::4-4
+Walterintie|39|05620:3-17:2-10
+Walterintie|143|07970:1-5:2-12
+Waltersvägen|143|07970:1-5:2-12
+Walvägen|174|64510::12-18
+Wanantaantie|53|12380:265-265:252-294
+Waneenrinne|266|33710:1-1:2-2
+Wanha Meijerintie|84|72600:1-3:2-6
+Wanha-Sirkantie|130|41370:9-73:8-106
+Wanhan amiksen polku|175|16300:3-3:6-6
+Wanhankartanontie|0|37800:11-17:10-14
+Wansår|184|21660::,21670::
+Wanséninkuja|301|66600:1-1:
+Wansénsgränd|301|66600:1-1:
+Wareliuksenkatu|274|20380:3-9:2-22
+Wareliusgatan|274|20380:3-9:2-22
+Warhaisentie|20|86600:15-21:20-20
+Warissaari|62|40520:1-1:
+Warman tie|234|25470:15-111:
+Wartiamäentie|41|13130::2-2
+Wasaborginkuja|286|65100::4-4
+Wasaborgsgränden|286|65100::4-4
+Waseniuksen puistotie|33|00560:1-1:
+Waseniuksentie|53|12400:1-1:
+Waseniusallén|33|00560:1-1:
+Wassböle|235|22430::
+Wattikuja|13|27150:1-3:2-4
+Wattikuja|81|62200:3-7:
+Wattipolku|70|36100:29-29:
+Wattipolku|103|80710:1-3:2-2
+Wattitie|160|65480::2-2
+Wattitie|182|21530:1-5:2-6
+Wattitie|270|82660:45-49:6-38
+Wattkast|184|21660::,21710::
+Wattkast Lillholmen|184|21710:1-1:
+Wattkastintie|184|21600::58-58,21710:57-427:22-434
+Wattkastvägen|184|21600::58-58,21710:57-427:22-434
+Wattsvedja|235|22320::136-136
+Wattvägen|160|65480::2-2
+Waurionkatu|141|32200::2-6
+Wavulininaukio|33|00210::2-2
+Wavulinintie|33|00210:1-5:2-10
+Wavulinsplatsen|33|00210::2-2
+Wavulinsvägen|33|00210:1-5:2-10
+Waxlaxintie|286|65380:83-83:
+Waxlaxvägen|286|65380:83-83:
+Wähäjärvenkatu|41|13200:1-7:6-6
+Wäinö Aaltonens skolväg|274|20900:1-7:4-6
+Wäinö Aaltonens väg|33|00570:1-13:2-10
+Wäinö Aaltosen koulutie|274|20900:1-7:4-6
+Wäinö Aaltosen tie|33|00570:1-13:2-10
+Wäinö Aaltosentie|214|21800:1-73:4-66
+Wäinögränden|33|00570:1-3:4-4
+Wäinönkatu|128|53810:1-3:2-10
+Wäinönkuja|33|00570:1-3:4-4
+Wärtsilägatan|216|10600:1-29:
+Wärtsilänkatu|65|04400:7-31:8-8,04410:7-31:2-100,04440:35-99:54-100
+Wärtsilänkatu|216|10600:1-29:
+Wärtsiläntie|303|84100::4-4
+Wätterosväg|132|22610:49-49:28-88
+Wättlax|216|10570::
+Wättlax Alören|216|10570::
+Wättlax Kuggholm|216|10570::
+Wättlax Råberga|216|10570::
+Wäxar|216|10600::
+Wäxär Lillö|216|10600::
+Wäxär Pbb|216|10600:1-1:

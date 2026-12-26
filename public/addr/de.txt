@@ -1,0 +1,118 @@
+De Gamlas Hem|88|25900::
+De La Gardiegatan|194|68600:7-25:8-10
+De La Gardienkatu|194|68600:7-25:8-10
+De la Gardiegatan|194|68600:3-25:8-16
+De la Gardienkatu|194|68600:3-25:8-16
+Deccatie|164|04480:7-111:4-110
+Decembergränden|286|66510:3-3:4-4
+Deermossvägen|174|64610:25-25:2-38
+Degelkil|184|21770:33-81:
+Degelstacksvägen|7|22930::28-60
+Degerbergintie|248|04130:9-11:2-40
+Degerbergsvägen|248|04130:9-11:2-40
+Degerby|17|22710::
+Degerby|50|10160::
+Degerby|216|10300::
+Degerby Grandboda|17|22710::
+Degerby Skråvsö|17|22710::
+Degerby Sliper|17|22710::
+Degerbygatan|143|07900:1-27:4-16
+Degerbynkatu|143|07900:1-27:4-16
+Degerbyntie|11|02600:3-23:2-16
+Degerbyntie|50|10160:3-469:4-408
+Degerbyntie|216|10300:5-57:8-50
+Degerbyvägen|11|02600:3-23:2-16
+Degerbyvägen|50|10160:3-469:4-408
+Degerbyvägen|216|10300:5-57:8-50
+Degerdal|88|25700::,25710::
+Degerdalintie|88|25700:3-131:60-260
+Degerdalsvägen|88|25700:3-131:60-260
+Degergård|216|10520::
+Degergård Stora Lappö|216|10600::
+Degergård Storstrand|216|10520::
+Degerhamnsvägen|149|66100:17-29:
+Degermarsvägen|149|66220:41-41:20-74
+Degermosantie|33|00890:3-67:18-50
+Degermosantie|288|01760::4-6
+Degermoss Skogsväg|104|66200::
+Degermossastigen|201|06200:13-25:2-30
+Degermossavägen|33|00890:3-67:18-50
+Degermossavägen|201|06200:21-107:4-100
+Degermossin metsätie|104|66200::
+Degermossvägen|288|01760::4-6
+Degermyrplatsen|33|00320:1-1:
+Degermyrsvägen|24|22240:17-29:
+Degermyrvägen|33|00320:1-35:2-40
+Degernäs|184|23390:31-141:10-140
+Degernäs|216|10470::
+Degernäsinte|187|68690::114-114
+Degernäsintie|187|68690:1-99:26-420
+Degernäsintie|216|10470::56-56
+Degernäsvägen|187|68690:1-99:26-420
+Degernäsvägen|216|10470::56-56
+Degersand|8|22270::
+Degersand simstrand|8|22270:1-1:
+Degersandsvägen|8|22270:23-333:44-390
+Degerstensvägen|235|22430:79-79:62-62
+Degerviksvägen|149|66100:111-139:10-164
+Degervärsvägen|300|22550::54-54
+Degervärvsvägen|300|22550:47-57:54-54
+Degeräng|112|22820::
+Degeräng|121|22730::
+Degerängintie|216|10600:17-109:4-90
+Degerängsvägen|216|10600:17-109:4-90
+Degerö|50|10160::180-180
+Degerö Hälludden|50|10160::
+Degerö Itäinen|50|10160::
+Degeröbågen|33|00840:1-61:2-44
+Degerölandet Tuulonen|50|10160::
+Degeröntie|50|10160:9-411:36-374
+Degeröntie|216|10600:29-411:16-442
+Degerören|149|66220::
+Degerörsbådan|149|66220::
+Degerösund|17|22710::
+Degerövägen|33|00840:39-49:12-68,00870:51-73:72-90
+Degerövägen|50|10160:9-411:36-374
+Degerövägen|216|10600:29-411:16-442
+Degören|94|02480:3-3:
+Deiskerintie|154|29900::30-30
+Dejagatan|286|65370:3-13:2-18
+Dekenholm|50|10270::
+Dekenskär|201|07370::64-64
+Dekoratörstigen|33|00400:1-1:2-2
+Del av Tvegata|146|22630::
+Delfiinitie|288|01480:1-1:2-4
+Delfinens väg|288|01480:1-1:2-4
+Delholmen|201|07370::54-456
+Delholmsvägen|17|22710:103-121:52-108
+Deltaväylä|213|36450:5-7:6-10
+Delviksvägen|257|22530:1-1:
+Delvikvägen|257|22530:5-29:16-20
+Delängsvägen|11|02780:5-9:
+Delängsvägen|257|22530:27-27:10-46
+Demasholmsören|201|07370::2-2
+Demaskär|201|07370::10-10
+Demasöörintie|154|29900:13-243:12-226
+Den fiskande kattens gränd|184|21600:1-9:2-34
+Den fiskande kattens gränd 9as1|184|21600::
+Den fiskande kattens gränd 9as3|184|21600::
+Dens Eva|209|86110::
+Depågatan|194|68600:5-13:8-10
+Depågatan|274|20380:5-11:
+Depågatan|286|65380:1-1:2-2
+Depågränden|33|00880:3-5:6-6,00920:5-5:
+Depåsvängen|288|01700:7-7:2-4
+Depåvägen|33|00880:3-9:2-2,00900::4-8,00920::2-2
+Depåvägen|201|06100:3-3:4-4,06150::2-2
+Dermossvägen|174|64610:23-271:2-188
+Dersträsk villaväg|149|66240:5-13:6-24
+Dersörarna|149|66220::
+Dersören|149|66220::,66240::
+Dersörs Grund|149|66220::
+Dersörsgrundet|149|66220::
+Dersörsgrynnan|149|66240::
+Designergatan|33|00560:1-3:2-20
+Designergränden|33|00560:1-3:4-4
+Designergården|33|00560::2-6
+Detmarinkuja|274|20610:3-3:
+Detmars gränd|274|20610:3-3:

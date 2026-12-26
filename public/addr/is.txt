@@ -1,0 +1,1790 @@
+ISO-RIPATINTIE|34|52550:83-83:
+ISOAHONTIE|296|44500:9-9:
+ISOLANTIE|225|11710::
+ISONIEMENTIE|296|44580::100-100
+ISONMÄENTIE|296|44760:177-177:
+ISONOKANTIE|66|21500:57-57:54-54
+ISONPALONTIE|268|95300:23-23:
+ISSAKANTIE|47|82915::90-90
+Isafjordinkatu|54|80140:1-9:2-10
+Isak Pistokosken kuja|273|95410:15-31:14-30
+Isakasgrund|160|65760::22-22
+Isakasgrundet|109|68500:9-9:30-44
+Isakosholmarna|160|66540::
+Isaksgränden|160|65610:3-3:
+Isaksonintie|199|29720:21-31:
+Isaksvägen|160|66530:3-3:4-4
+Isaksö|18|22340::
+Isaksö Björkholm|18|22340::
+Isaksö Hällö|18|22340::
+Isaksö Lökö|18|22340::
+Isalantie|260|19700::90-90
+Isanniityntie|97|74740:11-11:
+Isbackavägen|33|00970:1-21:2-36
+Isbergsgatan|140|08200:1-11:2-10
+Isbillsgränden|288|01600::2-4
+Isborrsgränden|33|00580::2-2
+Isdansstigen|33|00900:1-1:
+Ishockeyvägen|201|06100::2-2
+Isidorintie|216|10470:5-9:2-4
+Isidorsvägen|216|10470:5-9:2-4
+Isio-Pirisholmi|116|23360::
+Iskantie|179|90830:1-3:2-10
+Iskmo|160|65760::
+Iskmo Grannvägen|160|65760::
+Iskmo Lillön|160|65760::
+Iskmo Skogsväg|160|65760:645-645:524-524
+Iskmontie|160|65730:205-205:,65760:7-201:4-178
+Iskmovägen|160|65730:205-205:,65760:7-201:4-178
+Iskoisgatan|274|21330:3-23:4-32
+Iskoistenkatu|274|21330:3-23:4-32
+Iskoistentie|6|21380:17-17:24-38
+Iskola|167|21160::
+Iskola|253|74345::
+Iskolantie|167|21160:9-739:40-726
+Iskolantie|239|58430:23-51:22-46
+Iskolantie|253|74340:53-111:,74345:51-111:
+Iskomovägen|160|65760::
+Iskonkuja|169|85500:3-13:2-12
+Iskonsaari|215|86400:73-73:10-72
+Iskontie|72|38720:3-21:2-6
+Iskontie|169|85500:21-21:28-28
+Iskontie|179|90570:1-29:4-32
+Iskontie|239|57220:1-21:14-18
+Iskoskatu|122|15680:1-1:2-6
+Iskoskuja|288|01600:1-3:
+Iskoskuja|70|36270:1-5:4-6
+Iskospolku|288|01600:1-1:2-4
+Iskostie|288|01600::2-8
+Isku|69|85180::10-10
+Iskulahdentie|128|54430:119-177:
+Iskunurkka|245|92600:3-5:4-4
+Iskurikatu|66|20660:1-7:2-12
+Iskutie|62|40320:1-9:2-10
+Islandsgatan|274|20740:1-5:2-6
+Islanninkatu|225|11130:3-9:4-12
+Islanninkatu|274|20740:1-5:2-6
+Islantie|162|23100:11-11:32-32
+Ismogränden|288|01420:3-3:
+Ismonkuja|288|01420:3-3:
+Ismontie|288|01420:1-13:2-16
+Ismovägen|288|01420:1-13:2-16
+Ismuksentie|281|99980::26-36
+Ismus|281|99980::
+Isnäs|143|07750::
+Isnäsintie|143|07750:81-263:12-206
+Isnäsvägen|143|07750:81-263:12-206
+Iso Aakarin saari|13|29100:1-1:
+Iso Aitasalo|111|17800:1-223:80-312
+Iso Frouvankarin saari|13|27170:1-1:
+Iso Haapasalo|239|58520:1-1:2-2
+Iso Hakokarinriutta|116|23360:1-1:
+Iso Hangasjärvi|136|81750::
+Iso Haukisaari|239|57230::4-4,58520:1-9:2-10
+Iso Hirsisaari|292|37470::
+Iso Hirvasjärvi|227|97520::
+Iso Hirvisaari|239|58500:1-1:
+Iso Hovisaari|193|72400::
+Iso Huilkarin saari|13|29100:1-1:2-2
+Iso Huuhtisaari|156|52100::
+Iso Huutsaari|296|44760::50-50
+Iso Iiluoto|33|00980::2-2
+Iso Immolansaari|289|79480::
+Iso Juurikkalampi|139|83400::16-16
+Iso Juusluoto|116|23360::30-270
+Iso Jänissaari|239|58550:5-7:6-6
+Iso Jänissalo|287|37770:5-75:40-50
+Iso Kaitasaari|62|41800:159-217:48-170
+Iso Kalholmantie|283|66970:89-101:100-100
+Iso Kalliosalo|70|36420::66-66
+Iso Kallokarin saari|13|29100:1-1:2-2
+Iso Karhunkorventie|295|03400:289-289:,03430:121-449:132-444
+Iso Karhusaari|14|62500:1-7:4-6
+Iso Karhusaari|260|19700:167-167:
+Iso Karjusaari|260|19700:1-1:
+Iso Karttusaari|307|44460::
+Iso Kettulampi|166|52700::
+Iso Kettumaa|179|91260:1-1:
+Iso Kihtiluoto|116|23360::180-310
+Iso Kirkkokatu|216|10600:1-25:2-20
+Iso Kivijärvi|186|39700::
+Iso Koiraluoto|180|83500:1-1:
+Iso Koivusaari|33|00930:3-15:2-2
+Iso Koivusaari|307|44460::
+Iso Koivusalo|307|44460::
+Iso Korpijärventie|91|42910::66-72
+Iso Korpilahti|228|56310:105-173:1040-1040
+Iso Korppiluoto|289|79480::2-2
+Iso Kotsamojärvi|49|99800::66-160
+Iso Kuusikari|116|23360::20-80
+Iso Kylätie|248|04130:1-51:6-38
+Iso Lammassaari|239|57810:1-3:2-4
+Iso Lamujärvi|211|92930::
+Iso Langholmi|116|23360::2-112
+Iso Lapinsaari D|193|72400::
+Iso Lauttajärventie|251|63800:91-95:
+Iso Lavalampi|179|90900:63-105:96-96
+Iso Lehissaari|296|44670:1-1:
+Iso Lehtisaari|11|02380::
+Iso Lehtosaari|239|57100:1-1:
+Iso Lehtosensaari|289|79480::246-322
+Iso Leikosaari|33|00980::68-92
+Iso Lemuri|100|68320::
+Iso Leposaari|239|57230:5-5:
+Iso Leppisalo|304|34180:35-145:20-140
+Iso Leppäkari|212|23960::
+Iso Leppäkarvo|69|68100::170-170
+Iso Louekarvo|69|68100:2745-2771:
+Iso Luhanka-saari|144|19950::
+Iso Luosmajärvi|49|99870::240-240
+Iso Lyytykänsaari|307|44460::4-4
+Iso Maalatkari|116|23360:1-1:
+Iso Maisaari|167|21140::,21150:1-1:
+Iso Majasaari|64|42440::16-54
+Iso Majasaari|156|51130:3-3:2-4
+Iso Marjaniementie|167|00000:7-7:,21140:7-113:120-120
+Iso Marjosaari|107|47900:225-239:214-220,47910:9-239:2-264
+Iso Marsaari|234|25630:139-535:392-490
+Iso Martansaari|213|36450::,36600::
+Iso Matiskarin saari|13|29100:1-1:2-2
+Iso Mustajärvenkuja|304|34550:5-5:32-46
+Iso Mustajärventie|304|34550:29-1347:18-1238
+Iso Mustasaari|33|00190::
+Iso Mustassaari|181|17200::164-164,17470::164-186
+Iso Myhkysaari|221|77700::18-18,77770::18-18
+Iso Mäntyluoto|243|29880:1-5:2-4
+Iso Mäntysaari|62|40900:1-1:
+Iso Mäntysaari|207|52200::
+Iso Oritsaari|207|52200::
+Iso Paastojärvi|142|12750::
+Iso Pajuperä Simojärvi|219|97700::
+Iso Papaluoto|239|58140:1-3:2-2
+Iso Parkinsaari|289|79520::64-64
+Iso Paskaletto|42|95100::
+Iso Paskosaari|239|57310:1-1:2-2
+Iso Perkausjärvi|98|43800::
+Iso Petäjäjärvi|177|35320::6-28
+Iso Pihlajasaari|254|88610:25-25:
+Iso Pirisholma|116|23360::
+Iso Pirkholma|284|23500::
+Iso Pirttisaari|203|93390::40-186
+Iso Pitkäkari|116|23360:1-1:
+Iso Puistotie|33|00140:1-1:2-2
+Iso Pukkisaari|31|18300::
+Iso Pyynösaari|13|29100::
+Iso Pyysaari|207|52200::
+Iso Pyysalo|221|77700::28-28
+Iso Rapasalo|131|54710:15-437:
+Iso Riihiluoto|184|21650::,21660::
+Iso Riihisaari|165|35800:9-245:2-264,35820::248-248
+Iso Riihisaari|198|29630::
+Iso Ristikari|264|23310::44-54
+Iso Ristisaari|111|17850:1-1:40-40
+Iso Ristluoto|167|21150::
+Iso Ritasaari|239|57810:1-1:
+Iso Roobertinkatu|33|00120:1-43:2-52
+Iso Ruissaari|218|58900::
+Iso Ruissaari|239|57810:1-5:2-6
+Iso Ruokojärventie|41|16900:393-393:10-384,16970:387-387:
+Iso Saksamankari|167|21140:5-65:28-28
+Iso Salankijärvi|96|99340::
+Iso Sammalkari|116|23360::20-20
+Iso Sammalsaari|239|57100:3-9:4-8,57170:1-3:2-2
+Iso Saunasaari|239|58520:1-1:
+Iso Savisaari|31|18100::
+Iso Selkäkari|199|28900::12-40
+Iso Selkäsaari|70|36570::18-18
+Iso Selkäsaari|130|41310::,41340::
+Iso Selkäsaari|161|40950:1-1:2-2
+Iso Selkäsaari|307|44260::2-206
+Iso Siikajärvi|256|58620::
+Iso Siikasaari|213|14960::,36760::
+Iso Sikosaari|64|42100::74-94
+Iso Sunikari|21|90480::
+Iso Suolasaari|113|71310::2-134,71360::68-68
+Iso Suursaari|207|52200::
+Iso Särkijärvi|233|98790::
+Iso Tahkosaari|40|39170:1-1:2-2
+Iso Tahkosaari|239|58520:1-3:2-2
+Iso Tahkosaari|254|88490::82-82
+Iso Tektari|143|07900::
+Iso Tervasaari|207|52200::
+Iso Tossanvaara|86|98230::
+Iso Totovaara|96|99100::
+Iso Truutikari|154|29900:19-19:
+Iso Tuulisaari|91|42700::
+Iso Urttimenjärvensaari|177|35540:25-25:
+Iso Uuniniemi|258|89600::4-4
+Iso Varaissaari|260|19700::2-2
+Iso Varpanen|32|79700::
+Iso Vasikkaluoto|167|21140::,21150::
+Iso Vasikkasaari|11|02230::
+Iso Vehkaluoto|167|21150::
+Iso Vihtajärven Isoniemi|117|93700:5-5:
+Iso Viitajärvi|206|89200::
+Iso Villasaari|33|00980::14-142
+Iso Virkasaari|218|58900::
+Iso Vironsaari|304|39310:3-7:
+Iso Ylimensaari|307|44460::
+Iso Ylimensaari, Niemenpää|307|44460::
+Iso kumpusaari|275|71200::2-2
+Iso lehtisaari|11|02380::
+Iso maantie|11|02770:35-39:16-18
+Iso silakkaluoto|243|29810:1-1:
+Iso-Aho|77|43500::,43560::
+Iso-Aho|222|73900::
+Iso-Aho|258|89920::
+Iso-Ahvenaistentie|181|17500:59-59:
+Iso-Ahvenisto|304|33480::
+Iso-Aitasalo|111|17800:1-95:6-308
+Iso-Aituantie|177|35320::204-204
+Iso-Anosin|167|21140::
+Iso-Ansiontie|30|12100:33-47:42-50
+Iso-Antti Saari|140|08800::
+Iso-Anttilankuja|157|91500:1-9:2-6
+Iso-Anttilantie|41|14810::6-40
+Iso-Anttilantie|157|91500:7-9:2-10
+Iso-Arajärvi Maivalahti|0|37830::
+Iso-Arpaistentie|306|63900:129-129:
+Iso-Attilantie|177|35270::16-104
+Iso-Enskeri|199|28900::230-230
+Iso-Eskontie|214|21800:1-3:2-10
+Iso-Espeoora|116|23360:5-5:70-76
+Iso-Evo|41|16900::
+Iso-Evonpolku|41|16960:1-1:2-20
+Iso-Evonraitti|41|16960:27-111:2-126
+Iso-Haapaniementie|193|72400::64-130
+Iso-Haavasen saari|13|29100:1-9:4-6
+Iso-Haidus|284|23500::90-90
+Iso-Haikarajärvi|177|35320:221-393:340-356
+Iso-Haisisaari|218|58830::
+Iso-Hakonen|134|79140::400-400
+Iso-Hakoniementie|28|19610:65-65:4-18
+Iso-Hakunintie|220|26100:1-13:2-10
+Iso-Hangasjärvi|136|81750::
+Iso-Hanhisaari|91|42700::
+Iso-Hanikko|239|57100::2-2,57310:1-5:4-4
+Iso-Harvastentie|12|27500:3-9:4-4
+Iso-Hatti|70|36420::20-20
+Iso-Haukisentie|91|42520::86-104,42700::86-100
+Iso-Haukkasaari|221|77770::
+Iso-Heikkilä|191|41980::16-16
+Iso-Heikkiläntie|152|21250:5-35:2-14
+Iso-Heikkiläntie|274|20200:11-23:4-22
+Iso-Heikoistentie|182|21530:77-205:64-250
+Iso-Heinäjärventie|62|41800::68-68
+Iso-Heinänen|29|13880::
+Iso-Heinänen|284|23500::38-292,23600::140-140
+Iso-Helsontie|200|07150:19-19:20-70
+Iso-Hepo|152|21230::
+Iso-Hertukainen|284|23500::40-64
+Iso-Hervannantie|133|33870:145-145:2-4
+Iso-Hervannantie|266|33870:159-159:140-160
+Iso-Hiekantie|181|17500:49-49:
+Iso-Hiidentie|53|14200:1-1:2-16
+Iso-Hiue|179|90810:155-155:100-100,90820:133-225:
+Iso-Hiukantie|239|58520:15-75:
+Iso-Hoikantie|73|43300:139-139:
+Iso-Hoikantie|206|89110:1-1:2-30
+Iso-Hoivasentie|236|38460:93-93:,38510:113-113:
+Iso-Hollonkuja|90|04200:3-3:8-8
+Iso-Holsti|62|40820:1-1:
+Iso-Hongistonjärvi|271|69300::
+Iso-Honkasaari|307|44280::
+Iso-Hossantie|258|89920:5-15:10-18
+Iso-Hunkeri|111|17800:37-81:48-56
+Iso-Hunkerin Koivusaari|111|17800:1-1:
+Iso-Huovilan kuja|175|16510:5-31:12-18
+Iso-Huppiontie|61|51540::74-74
+Iso-Huttulantie|91|41970:43-173:34-98,42700:47-47:
+Iso-Huukainen|284|23450::2-312
+Iso-Hylkimys|284|23450:1-1:50-214,23500::10-10
+Iso-Hyyne|284|23930::30-56
+Iso-Hyyppi|284|23450::50-50
+Iso-Häkkö|95|82430:1-1:2-2
+Iso-Härkäsäikkä|21|90480::
+Iso-Häähkiäinen/Vilkonpääntie|34|52550::138-138
+Iso-Iivarintie|182|21530::12-72
+Iso-Ikamo|239|57100:1-3:2-2
+Iso-Itikka|239|58500:1-1:
+Iso-Jaakko|221|77770::
+Iso-Jaakko Sapeli|221|77770::
+Iso-Jaakkolantie|205|31900:3-7:4-26
+Iso-Jalma|117|93800::
+Iso-Jouhtenon Mökkisaari|296|44530::10-10
+Iso-Jurvontie|307|44200:9-13:10-26
+Iso-Jussilantie|64|35820:11-75:62-64
+Iso-Juures|260|19700::208-972
+Iso-Juurikkalampi|139|83500::16-16
+Iso-Jylhäntie|70|36810:133-133:
+Iso-Kaakkurintie|179|90860:33-33:10-10
+Iso-Kaari|113|70420:1-51:2-44
+Iso-Kaarni|227|97625::
+Iso-Kaarnijärvi|227|97630::
+Iso-Kaija|198|29630::
+Iso-Kailasen Järvi|31|19250::
+Iso-Kaita|167|21150::
+Iso-Kaita|289|79480::150-346
+Iso-Kaitamo A|193|72710::
+Iso-Kaitamo B|193|72710::
+Iso-Kaitamo C|193|72710::
+Iso-Kaitamo D|193|72710::
+Iso-Kaitamo N|193|72710::
+Iso-Kalajärvi|45|39450::
+Iso-Kalkku|167|21150::
+Iso-Kalliojärvenkuja|304|34300:1-5:
+Iso-Kalliojärventie|304|34300::38-44
+Iso-Kankainen|239|57230:1-3:2-2
+Iso-Kankinen|260|19700:1-1:
+Iso-Kantturi|287|37720:35-35:
+Iso-Karhuntie|59|83900:219-311:382-382
+Iso-Karilainen|284|23500::44-270
+Iso-Karilampi Pyyniemi|166|52700::
+Iso-Karjalainen|264|23310::10-10
+Iso-Karppajärvi|45|39430::
+Iso-Karttiontie|271|69300::128-128
+Iso-Karvia|60|35530::
+Iso-Karvia-Järvi|60|35530::
+Iso-Karviankuja|60|35530::26-52
+Iso-Karvianpolku|60|35530::4-40
+Iso-Karviantie|60|35530::8-374
+Iso-Karviapolku|60|35530::
+Iso-Kaskinen|274|20100:1-1:2-2
+Iso-Kastkoivisto|100|67100::
+Iso-Kauppi|62|41860::50-50
+Iso-Keisari vägen|234|25630:5-5:6-52
+Iso-Keisarin tie|234|25630:5-5:6-52
+Iso-Kekontie|38|89400:15-19:
+Iso-Kello|62|41870:167-167:136-144
+Iso-Kemppi|161|40950:1-1:2-2
+Iso-Kines|58|19650::
+Iso-Kinnes|58|19650::
+Iso-Kiperkari|284|23500::2-56
+Iso-Kiskon Isoholma|234|25470:1-1:
+Iso-Kiuskeri|284|23500::22-44
+Iso-Kivijärventie|229|34600:147-149:
+Iso-Kivijärvi|157|91410::
+Iso-Koikkuri|219|97765::
+Iso-Koiluoto|284|23450::8-208
+Iso-Koirajärventie|251|63800:247-247:244-246
+Iso-Koiraniemi|73|43300:65-65:40-80
+Iso-Koiranluoto|284|23500::8-196
+Iso-Koivistontie|181|17470:45-45:50-50
+Iso-Kokkansentie|251|63800:9-9:
+Iso-Kokkasentie|251|63800:9-9:30-30
+Iso-Kontio|239|58140:1-1:
+Iso-Kopatti|117|93600::
+Iso-Korkia|234|25470:33-101:
+Iso-Kraaseli|215|92100:15-65:8-118
+Iso-Krena|116|23360:1-1:
+Iso-Kuhmon tie|266|34260:21-79:150-200
+Iso-Kuikkasaari/Aittorannantie|34|52550::58-58
+Iso-Kumpusaari|32|79700::
+Iso-Kumpusentie|156|52830:167-197:52-52
+Iso-Kuona|59|83900:1-39:
+Iso-Kuoran Heiskalansaari|136|81700:57-87:98-98
+Iso-Kuorresaari|98|43800::
+Iso-Kusiainen|243|29880:1-9:2-10
+Iso-Kuukkasentie|130|41330:179-327:60-62
+Iso-Kuusinen|165|42850:101-101:112-112
+Iso-Kuusinen|167|21140::,21150::
+Iso-Kuusisaari|227|96100::
+Iso-Kähtävä|303|84100::
+Iso-Kärvänen|167|21160:1-1:
+Iso-Köykänkuja|41|14700:7-7:8-12
+Iso-Laakkalantie|4|17200:5-29:34-34
+Iso-Laakko|220|26200::
+Iso-Laamanen|206|89200::
+Iso-Lahnasentie|226|88460::2-16
+Iso-Lammassaari|239|58690:1-1:
+Iso-Lampsin Isosaari|62|41930:1-1:2-2
+Iso-Lamu|211|92930::
+Iso-Lamujärvi|211|92930::
+Iso-Lamujärvi Tölppä|211|92930::
+Iso-Lamujärvi Viikinmökki|211|92620::
+Iso-Lanholmi|284|23500::100-100
+Iso-Lankon Isoluoto|199|29600::2-10
+Iso-Lankon Korkealuoto|199|29600::30-30
+Iso-Lankon Lehtiluoto|199|29600::36-36
+Iso-Lankon Viitaluoto|199|29600::34-34
+Iso-Lapinjärven Lapinsaari|43|74140::2-2
+Iso-Lapinjärvi|54|82750::
+Iso-Latokari|100|67410:1-1:48-126
+Iso-Lattio|236|38210::
+Iso-Lattion tie|236|38210:61-485:
+Iso-Lehmämaa|284|23450::10-636
+Iso-Lehtosentie|19|85820:51-57:
+Iso-Lehtosentie|169|85580::66-138
+Iso-Lemmistö|135|69440::
+Iso-Lemmistöntie|135|69440:71-71:
+Iso-Lemuri|100|67410:3-3:38-88,68320::
+Iso-Lemuri saari|100|68320::
+Iso-Lemurin saari|100|68320::
+Iso-Liesinpisto|64|35530::14-28
+Iso-Liesintie|60|35530:9-123:94-94
+Iso-Liesintie|64|35530::26-30,35610::26-26
+Iso-Liikken tie|212|23960:9-123:22-138
+Iso-Liikkentie|212|23960::60-60
+Iso-Liirin tie|266|34240:47-47:38-50
+Iso-Lokki|193|72810::
+Iso-Loupinki|116|23360::44-90
+Iso-Loutti|220|26100::
+Iso-Louttu|220|26100::
+Iso-Lummukantie|81|62240:45-131:44-50
+Iso-Löysäkkä|86|98100::
+Iso-Maijalantie|70|36840:5-131:20-124
+Iso-Majajärventie|181|17610::90-110
+Iso-Majamaa|284|23500::
+Iso-Malvantie|142|12750:81-83:108-158
+Iso-Mansikka|69|68100:307-699:28-28,68230::,85100:307-307:
+Iso-Marjakari|284|23930::2-88
+Iso-Markkolantie|4|17130:25-25:18-18
+Iso-Matikka|67|73600:1-1:
+Iso-Matti|9|58180:1-1:
+Iso-Mattila|6|21380::16-230
+Iso-Miekantie|177|35300:47-57:60-60
+Iso-Mikkolantie|291|72360:3-51:18-44
+Iso-Muna|213|36600::
+Iso-Munakkaantie|41|13430:163-163:170-178,13500:163-163:152-192
+Iso-Munkkilantie|167|21140:1-11:
+Iso-Musta|95|82430:1-1:
+Iso-Mustajärventie|304|34550::626-626
+Iso-Mustajärvi|281|99990::
+Iso-Mustan tie|43|74100:265-265:132-132,74140:111-237:132-132,74420:215-237:
+Iso-Mykärö Vahvaselkä|34|52550::
+Iso-Mäkiläntie|274|20320:1-25:2-26
+Iso-Mäkilävägen|274|20320:1-25:2-26
+Iso-Mäntynen|64|42100:73-91:
+Iso-Mäntysentie|192|77110:41-43:40-42
+Iso-Mökärä a|71|51200::
+Iso-Mökärän saari|71|51200::330-330
+Iso-Mökärän saari (Puula)|71|51200:415-415:2-350
+Iso-Nainen|289|79480::146-146
+Iso-Nevilä|41|14300::
+Iso-Niinimäentie|64|35630:125-125:2-30
+Iso-Nikkari Koivujärvi|97|74700::
+Iso-Nikulantie|200|07170::,07190:7-359:2-366
+Iso-Nuolilammen Lammikko|110|88760::
+Iso-Nuutti|134|79100:1-1:
+Iso-Nyijy|154|29900::44-44
+Iso-Ohjo|181|17500::126-308
+Iso-Oriluoto|284|23500::36-70
+Iso-Otava|304|34130::2-718
+Iso-Oudon Seutu|227|97625::
+Iso-Oura|116|23360:1-1:
+Iso-Paasosentie|253|74300:5-13:18-30
+Iso-Paasto|142|12750::
+Iso-Paastontie|142|12750:139-189:
+Iso-Paatsalo a|71|51200::
+Iso-Paavolankatu|122|15100::2-2,15150::2-2
+Iso-Palijärventie|12|27650:51-147:
+Iso-Palolampi|227|97675::
+Iso-Palpasentie|31|18600:141-141:,19110:141-141:116-130
+Iso-Pappilantie|166|52700::2-2
+Iso-Para|254|88670::26-26
+Iso-Parikkaantie|295|03220:19-19:10-22
+Iso-Pauhu|273|95440::2-26
+Iso-Pekka|130|41350::
+Iso-Pekonen|193|72980::
+Iso-Pennasaari|223|56610:5-21:
+Iso-Penttilänkuja|200|07190:33-35:42-42
+Iso-Perentie|13|27100:53-53:2-100
+Iso-Periskeri|284|23500::16-86
+Iso-Perttolantie|175|16390::32-220
+Iso-Petäinen|282|41210::
+Iso-Petäisentie|282|41140::320-320,41210::300-316
+Iso-Petääjärvi|60|35540::
+Iso-Peurasaari|284|23500::18-70
+Iso-Pihlavakari|284|23450::12-20
+Iso-Pihlunen|212|27340::
+Iso-Pimee|304|34300::10-10,34320::30-30
+Iso-Pimiäsaari|228|56310::22-22
+Iso-Pirha|284|23930::40-58
+Iso-Poro|62|40930:1-101:4-88
+Iso-Poukansaari|165|35700::
+Iso-Pourunkuja|205|31900:1-5:2-10
+Iso-Pukintie|274|20100:23-53:
+Iso-Pukki|274|20100:1-13:2-12
+Iso-Pukkisaari|31|18300::
+Iso-Punsa|251|63800::
+Iso-Punsantie|251|63800:7-147:8-76
+Iso-Päiviö|195|44800:45-45:
+Iso-Pärkkö|45|39530::
+Iso-Pässi|167|21160:1-1:2-2
+Iso-Pääskyluoto|284|23930::48-94
+Iso-Rahi|116|23360::
+Iso-Rahi Leonsaari|116|23360::
+Iso-Rahkonen|307|44280::120-120
+Iso-Rajakari|284|23450:1-1:
+Iso-Rapanen|31|19210::
+Iso-Rapasalo Saarentie|148|54530::540-540
+Iso-Rauhalinnantie|66|20780::42-70
+Iso-Rautajärven tie|266|35300::66-198
+Iso-Reittu|239|57230:1-11:2-10
+Iso-Rietu|62|41860:1-3:2-2
+Iso-Rihu|31|18300::12-44
+Iso-Riihisaari|198|29630::
+Iso-Ripatintie|34|52550:33-117:22-96
+Iso-Ripatintie (Sätkysaari)|34|52550:83-83:
+Iso-Ripatintie 83a sät|34|52550::
+Iso-Ripatti|34|52550::
+Iso-Ristikari|264|23310::36-36
+Iso-Riuttantie|199|28760:33-57:48-62
+Iso-Roiro Inarinjärvi|49|99800::680-680
+Iso-Rompas|299|34710::
+Iso-Ruhmaantie|107|47710:91-93:2-90
+Iso-Ruokosentie|254|88610:3-5:2-4
+Iso-Ruuhijärvi|3|63355::
+Iso-Rytkön saari|234|25110::2-2
+Iso-Römö|181|17500::64-162
+Iso-Röyhiö|45|39410::,39500::
+Iso-Röyhkönen|177|35240::168-168,35400::50-50,35420::50-184
+Iso-Saakasaari|213|14960::
+Iso-Saarnikari|284|23450::2-142
+Iso-Saija|291|72380::
+Iso-Salmijärventie|304|34330:5-191:
+Iso-Sanskeri|154|29900:103-103:
+Iso-Sarvulin saari|71|51200:1-1:190-190
+Iso-Sarvulinsaari (Puula)|71|51200::50-1476
+Iso-Sattiala|119|16610::
+Iso-Sauko|220|26100::82-90
+Iso-Sautunpolku|284|23660::42-42
+Iso-Selkäsaari|198|29630::
+Iso-Seppäläntie|175|16450::78-78
+Iso-Siikasaari|213|14960::
+Iso-Sintiöntie|110|88900:125-125:
+Iso-Sitkiäinen|64|42100::44-66
+Iso-Soini, Äijä 3|215|92100::
+Iso-Someronjärvi|186|39750::
+Iso-Staffa|154|29900:3-3:
+Iso-Suini|167|21140::,21150::
+Iso-Suksijärventie|236|38460:69-69:44-74
+Iso-Syöte|203|93277::
+Iso-Särkijärventie|304|34300::68-68
+Iso-Särkilä|264|23310::
+Iso-Talassaari|172|75530:1-1:
+Iso-Tamminen|167|21160:1-11:2-10
+Iso-Tankkari|100|68380::
+Iso-Tarkkalantie|177|35420::10-144
+Iso-Taulantie|64|35700::42-46
+Iso-Tervi|167|21150::
+Iso-Tikka|239|58140:1-3:2-2
+Iso-Tipan saari|13|29100:1-1:
+Iso-Tulisaari|102|44300::
+Iso-Tyrniö|124|23800:63-63:
+Iso-Tyynes|167|21195::
+Iso-Tärpänä|167|21140::
+Iso-Törmänkatu|85|94600::2-2,94700::4-4
+Iso-Törmänki|227|97320::
+Iso-Uivero A|193|72710::
+Iso-Uivero B|193|72710::
+Iso-Uotilantie|175|16450:5-11:2-12
+Iso-Uurainen|282|41230::
+Iso-Vaivainen A|193|72400::
+Iso-Vaivainen B|193|72400::
+Iso-Vaivainen C|193|72400::
+Iso-Vaivainen D|193|72400::
+Iso-Valkeainen|202|97960:5-15:4-32,97965::6-6
+Iso-Valkeinen|113|70420::
+Iso-Valkiaisentie|186|39750:5-45:80-112
+Iso-Valkiaisentie 80-29-b|186|39750::
+Iso-Valkjärven Pukkisaari|44|47490:13-13:24-74
+Iso-Valvatti|135|69440::
+Iso-Varis|35|16730:1-1:
+Iso-Varis|262|54940:91-95:68-68
+Iso-Vastari|228|56330::14-14
+Iso-Vehanen|284|23500:131-131:4-870
+Iso-Vehmaisenranta|58|41660:47-47:
+Iso-Vehmaisenranta|272|41660:65-65:428-428
+Iso-Vehmansaari|213|36760::
+Iso-Vekema|213|36760::
+Iso-Vekuna|213|14960::,36760::34-34
+Iso-Vekuna (saari)|213|36720::,36760::
+Iso-Vekunan saari|213|36760::
+Iso-Venejärvi|227|97540::
+Iso-Vihtilä|274|20900:1-17:2-16
+Iso-Vilissalo|284|23500:163-163:62-182
+Iso-Villentie|47|81470:5-9:
+Iso-Vimmantie|261|27820:5-15:
+Iso-Vinnarin saari|13|29100:1-3:2-4
+Iso-Virkkajärvi|40|39230:307-307:
+Iso-Vironsaari|304|39310:1-5:2-6
+Iso-Vohli|287|37700:69-121:2-48
+Iso-Vohlinen|213|36450::
+Iso-Vuohisaari|23|49400:41-55:30-108
+Iso-Vuorinen|275|71200::
+Iso-Väkkärä|199|28100::,28900:221-393:72-348
+Iso-Vänttäläinen|135|69450::
+Iso-Värja|116|23360:1-1:
+Iso-Värjä|116|23360:1-1:
+Iso-Värkki|154|29900:23-23:
+Iso-Ylläksentie|101|95980:1-45:20-60
+Iso-ahontie|219|97700:5-5:
+Iso-heikoistentie|182|21530::48-48
+Iso-hoikantie|206|89110::24-30
+Iso-karhun korpikuja|253|74380::42-42
+Iso-konkka|275|71200:1-1:
+Iso-loukku|275|71200:1-1:
+Iso-ojantie|69|85150:249-397:224-394,85160:395-395:
+Iso-petäisentie|282|41210::268-268
+Iso-rompas|299|34710::
+Iso-sintiöntie|110|88900:113-139:
+Iso-teeriniemi|14|62500:1-1:
+Iso-toramojärvi|227|96900::
+Iso-vehmaisenranta|58|41660:47-47:
+Iso-vänttäläinen|135|69450::
+Iso-Äyri|116|23360:1-1:
+Isoaapa|233|98900:1-1:6-50
+Isoaavankatu|227|96500:1-5:2-6
+Isoaavankuja|227|96500:1-5:2-8
+Isoaavanpolku|227|96100::6-6,96500:5-11:6-6
+Isoaavantie|227|96300::6-8,96320:1-7:10-10,96500::
+Isoaho|77|43660::
+Isoaho|93|43900::
+Isoaho|221|77700::
+Isoaho|222|73900::
+Isoaho|291|72350:39-161:230-230,72360:115-131:
+Isoahonkatu|85|94700:1-29:2-30
+Isoahonkatu|266|33420:3-13:2-18
+Isoahonkuja|266|33420:1-7:2-12
+Isoahontie|3|63210::10-10
+Isoahontie|41|14770:39-63:48-48
+Isoahontie|42|95160:51-51:54-54
+Isoahontie|64|42300:47-47:,42440:45-91:10-10
+Isoahontie|93|43900:33-33:
+Isoahontie|100|68380:19-71:20-30
+Isoahontie|107|47200:9-117:38-192
+Isoahontie|111|17800:7-33:54-54
+Isoahontie|114|63210:97-291:74-424
+Isoahontie|115|61250:71-215:62-246
+Isoahontie|158|42600:233-233:
+Isoahontie|179|90900:1-5:4-4
+Isoahontie|190|69980:25-25:10-10
+Isoahontie|191|41900::154-154
+Isoahontie|219|97700:5-5:2-2
+Isoahontie|232|43170:243-259:66-66
+Isoahontie|233|98900:7-7:2-4
+Isoahontie|258|89920::150-150
+Isoahontie|280|91660:43-65:
+Isoahontie|291|72350:39-39:
+Isoahontie|296|44500:1-49:4-50
+Isoahovägen|100|68380:19-71:20-30
+Isoahteentie|199|29720:17-103:4-98
+Isoalho|290|23210::
+Isoalhontie|162|23100:37-39:30-32
+Isoarontie|220|26660:1-59:2-56
+Isoarontie|234|25180::20-50,25190::22-22
+Isoaukeentie|141|32300:1-135:2-190
+Isoaukiontie|89|90440:1-11:
+Isohaankatu|72|38710:1-17:2-22
+Isohaantie|69|85100::2-120
+Isohaantie|70|36420:47-47:,36430:47-63:54-100
+Isohaantie|199|28660:3-3:4-6
+Isohaantie|209|86100::20-20
+Isohaantie|230|21290:1-25:16-16
+Isohaantie|274|20320:1-21:2-16
+Isohaantie|276|04320:1-19:6-6
+Isohaantie|293|69820::
+Isohaaragatan|274|20360:1-21:2-18
+Isohaarankatu|274|20360:1-21:2-18
+Isohaarantie|87|94400:15-15:,94450:1-19:2-24
+Isohaarlantie|274|20900:1-9:2-28
+Isohaarontie|72|38910:21-21:6-16
+Isohaavantie|4|17320::40-40,17450::38-40
+Isohaka|35|15270:1-7:2-10
+Isohakantie|278|28450:19-91:90-96
+Isohakavägen|274|20320:1-21:2-16
+Isohallintie|137|21430:25-63:10-10
+Isohalme|233|98600::
+Isohalmeentie|233|98600:55-77:40-58
+Isohankaantie|83|69600:61-61:
+Isoharjantie|246|71800:3-7:,71870::4-6
+Isohaudantie|81|62420:15-25:22-38
+Isohaukkasaari|41|16900::
+Isoheikkiläntie|152|21250:35-35:
+Isoheikkiläntie|279|31700:7-7:44-44
+Isohiedanlahti|302|95670::24-36
+Isohiedanniemi|302|95670:7-31:
+Isohiedantie|117|93800:11-13:
+Isohiedantie|165|42850:45-125:
+Isohiekankari|194|68620:9-35:
+Isohiekanranta|113|71750:7-35:
+Isohiekantie|64|42440::20-20
+Isohiekantie|91|42560:33-201:6-6,42700:201-201:
+Isohiekantie|113|71750:21-125:
+Isohiekantie|194|68620:35-35:
+Isohiekantie|210|86980:31-49:
+Isohiekantie|307|44260:119-193:146-208
+Isohietasaari|194|68600:217-233:,68620:15-271:
+Isohiidentie|234|25190:45-255:64-148,25370:215-737:184-800,25380:845-1683:858-1684
+Isoholma|88|25700::
+Isoholman saari|234|25610::
+Isoholmankuja|234|25660:3-3:
+Isoholmantie|164|04770:15-15:
+Isoholmantie|234|25660:7-17:4-22
+Isoholmintie|215|92130:1-35:6-36
+Isohongantie|181|17500:53-53:,17780:53-75:
+Isohuhdantie|234|25380:25-247:78-238
+Isohuhdantie|236|38360::106-106
+Isohärjänkatu|234|24240:5-13:
+Isohärjänkuja|234|24240:3-3:
+Isoinenkarin saari|13|29100:1-1:
+Isoistenkuja|11|02200:1-11:2-8
+Isoistentie|11|02200:1-17:2-14
+Isojaakkolantie|12|27430:143-143:8-100
+Isojaontie|179|90650:1-31:2-16
+Isojoenkatu|241|60320:1-9:10-18
+Isojoenrannantie|199|28240:37-95:34-68
+Isojoentie|1|62810:31-31:48-48
+Isojoentie|75|64350:605-605:686-688,64810::664-664
+Isojoentie|80|61980:73-761:4-982
+Isojoentie|108|64320:7-227:14-346,64350::510-550,64810:617-625:576-658
+Isojoentie|154|29900:741-741:,29940:15-1029:34-632
+Isojoentie|282|41230::32-66
+Isojussinpolku|13|27150:1-5:
+Isojuvantie|214|21880:61-99:36-66
+Isojämsäntie|179|90840:13-37:2-34
+Isojängäntie|250|99560:71-71:104-112
+Isojärvenkari|284|23930:1-1:
+Isojärvenkuja|179|90460::60-60
+Isojärvenlenkki|64|35400:29-131:66-66,35480:43-43:
+Isojärvenpolku|109|68410:31-47:
+Isojärventie|109|68410:19-125:
+Isojärventie|152|21240:29-105:30-30
+Isojärventie|158|42520:405-577:434-612,42600:17-543:76-368
+Isojärventie|178|86300:187-585:126-152,86510:713-713:
+Isojärventie|198|29630:85-405:108-378
+Isojärventie|199|29700::794-794,29720:885-887:794-794
+Isojärventie|206|89200:7-21:2-2,89210:5-15:
+Isojärventie|201|06200:37-221:2-40
+Isojärventie|251|63800::98-100
+Isojärventie|284|23930:9-137:2-140
+Isojärventie|296|44610:13-191:80-200
+Isojärventie|299|34950::334-410
+Isojärventie|304|39310::66-80
+Isojärventie|306|63800::104-104,63880::104-116
+Isojärvi|83|69600:1-1:
+Isojärvi|91|42700::
+Isojärvi|100|67800::
+Isojärvi|158|42600::
+Isojärvi|233|98790::
+Isojärvi|243|29880::
+Isojärvi Nuutamolahti|233|98790::
+Isojätintie|201|06830:11-11:44-90
+Isokaari|3|63300:3-39:2-20
+Isokaari|33|00200:1-33:2-48
+Isokaari|107|45740:1-19:2-36
+Isokaari|199|29600:1-19:2-12
+Isokaari|216|10620:3-23:2-26
+Isokaari|241|60560:1-11:2-18
+Isokaarre|184|21600:1-11:2-6
+Isokaihilanjärvivägen|100|68240:131-131:
+Isokainuntie|293|69700::2-4
+Isokallantie|66|20760:1-3:6-6
+Isokallantie|274|20760::8-8
+Isokallavägen|274|20760::8-8
+Isokallio|50|10210:1-39:
+Isokallio|83|69600::
+Isokallionkuja|124|23800:1-5:2-6
+Isokallionkuja|173|05200:13-19:16-20
+Isokallionmäki|30|11120:39-107:
+Isokalliontie|35|16500:7-77:8-76
+Isokalliontie|69|85100:11-11:
+Isokalliontie|83|69600::4-18
+Isokalliontie|100|67100:7-7:,67600:3-79:4-6
+Isokalliontie|141|32440:445-445:
+Isokalliontie|173|05200:3-217:2-70
+Isokalliontie|201|06500:1-9:
+Isokalliontie|286|65280:1-41:2-40
+Isokalliosaarentie|183|88300::6-6
+Isokangas|22|69510::
+Isokangas|83|69600::
+Isokangas|245|92700::
+Isokangas|271|69300::
+Isokangas|302|95660::50-50
+Isokankaan metsätie|303|84100::,84460::236-236
+Isokankaantie|81|62470:63-63:70-70
+Isokankaantie|83|69600:17-103:34-104
+Isokankaantie|179|90660::
+Isokankaantie|186|39700:199-199:200-200
+Isokankaantie|206|89200::48-66
+Isokankaantie|213|36600:59-59:80-120
+Isokankaantie|285|91720:55-81:
+Isokankaantie|271|69300:7-13:
+Isokankaantie|297|62800:49-279:12-590,62870:589-675:676-676
+Isokankaantie|302|95660:9-9:26-50
+Isokarhunaukio|276|04300:1-1:
+Isokarhunkierto|276|04300:1-17:2-4
+Isokarhuntie|54|80230:1-21:2-22
+Isokari|116|23360::290-580,23500::480-600
+Isokari|167|21140::10-10,21150::
+Isokari|304|39310::
+Isokari Kaurissalo|116|23360::
+Isokarin saari|290|23210:1-1:
+Isokarinkuja|175|16300:21-25:14-24
+Isokarinpolk|220|27220::184-218
+Isokarintie|100|67100::4-4,67900:1-3:4-6
+Isokarkkimalantie|160|65520:3-81:6-62
+Isokartanontie|216|10420:1-25:2-30
+Isokatava|199|28900::
+Isokatu|19|85800:1-23:8-34
+Isokatu|62|40520:1-23:4-28
+Isokatu|100|67100:1-53:2-50
+Isokatu|179|90100:1-61:4-60,90120:63-103:62-100
+Isokatu|194|68600:1-17:2-20
+Isokatu|220|26100:1-37:2-26
+Isokauhavaarantie|86|98420:43-43:136-136
+Isokerontie|86|98450::14-14
+Isoketo|1|62900::
+Isoketola|137|21420:1-1:
+Isoketolantie|261|27920::4-4
+Isokierto|38|89400:1-9:14-16
+Isokiljontie|245|92500:85-85:
+Isokirkkokatu|220|26100:1-9:2-2
+Isokirmontie|45|39530:7-127:6-106
+Isokirrintie|199|28900:29-71:8-72
+Isokiskontie|216|10470:1-25:4-14
+Isokivenkatu|215|92130:3-21:8-18
+Isokivenkuja|54|80230:3-9:4-12
+Isokivenlahdentie|198|29630::130-130
+Isokivenpolku|170|37120:1-3:
+Isokivenraitti|191|41940::34-38
+Isokiventie|29|13720::8-8
+Isokiventie|41|16900:21-197:82-148
+Isokiventie|55|31600::40-40
+Isokiventie|71|51200:205-205:60-60,51260:205-205:
+Isokiventie|152|21250:1-77:
+Isokiventie|175|16350:3-3:34-34
+Isokiventie|242|85340:13-13:10-10
+Isokiventie|259|77600:35-35:
+Isokiventie|285|91730:23-23:
+Isokiventie|286|65300:11-11:10-10
+Isokivi|35|15230:35-35:14-24
+Isokivi|41|16900::
+Isokivijärventie|47|81470:7-7:
+Isoklopan saari|13|29100:3-7:2-2
+Isoklupu|116|23360:1-1:
+Isokodantie|64|42100:75-75:10-10
+Isokoiraniemi|73|43300::40-40
+Isokoivukuja|199|29600:85-135:16-82
+Isokorkeantie|280|91630:133-311:
+Isokorpi|108|64320::
+Isokorpi|177|35320:13-13:128-128
+Isokorpi|264|23310::
+Isokorpi|284|23600::
+Isokorpivägen|108|64320:113-261:110-236
+Isokorvenmaantie|99|29340::2-2,38360:91-145:
+Isokorvenmaantie|278|38360::142-196
+Isokorventie|64|42100:21-21:10-104
+Isokorventie|75|64320:13-13:,64350:363-381:326-378
+Isokorventie|99|38360:1-3:26-26
+Isokorventie|108|64320:113-261:110-236
+Isokorventie|115|61300:35-61:36-74
+Isokorventie|133|37500::2-100
+Isokorventie|170|37150:3-3:4-6
+Isokorventie|199|29700::40-276
+Isokorventie|236|32920:231-327:368-368,38300:197-197:
+Isokoskelantie|164|12130:61-61:80-80
+Isokoskelontie|64|42100:1-11:2-10
+Isokoskelontie|286|65320:1-21:2-26
+Isokoskenpolku|241|60550::78-78
+Isokoskentie|77|43560::2-46
+Isokoskentie|100|00000:339-339:
+Isokoskentie|241|60550:17-743:50-800,60640:791-1095:734-1100
+Isokoskentie|242|85470:11-513:6-400
+Isokoskentie|297|62800::130-144
+Isokoskentie|303|84770:5-31:10-64,84880::2-64
+Isokoski Ppa 1|203|93100::
+Isokoukku|69|85100:1-31:2-32
+Isokuikantie|54|82110:61-195:110-180
+Isokuja|62|40520:1-11:2-14
+Isokuja|72|38770:15-57:22-32
+Isokuja|214|21860:9-9:2-14
+Isokuja|234|24800:5-15:2-14
+Isokuja|305|32100:3-13:2-12
+Isokujantie|200|07150::
+Isokummuntie|242|85320:29-29:18-32
+Isokumpusentie|156|52830::142-142
+Isokumpuvaarantie|117|93830::24-24
+Isokuovintie|105|31500:3-3:4-28
+Isokuovintie|179|90460:1-7:6-12
+Isokuru|188|98530:3-27:2-4
+Isokuusenkatu|266|33870:11-47:26-26
+Isokuusentanhua|266|33870::4-4
+Isokuusentie|179|91300::22-42
+Isokuusentie|199|28200:3-61:2-54
+Isokuusentie|304|34150::6-60,34180:65-65:
+Isokuusikontie|117|93900:19-41:4-36
+Isokydöntie|65|04410:1-9:4-8,04430:13-19:4-42
+Isokydöntie|234|25320:109-205:30-138
+Isokydöntie|243|29810:55-55:
+Isokylä|77|43610::,43660::
+Isokylä|100|67700::7530-7530
+Isokylä|86|98400::
+Isokylä|175|16330::2-8
+Isokylä|261|27800::
+Isokylä|293|69820::
+Isokylä Hirvijärvi|77|43500::
+Isokylä Matalamaa|100|67700::
+Isokylä Pääksy|261|27800::
+Isokyläntie|66|21620:1-53:2-2
+Isokyläntie|77|43610:25-141:26-170,43660::
+Isokyläntie|167|21100:1-29:2-10,21110:19-19:
+Isokyläntie|202|97870:1-113:34-76
+Isokyläntie|204|07560:55-55:10-22
+Isokyläntie|234|24260:101-433:2-424
+Isokyläntie|286|65280:5-37:2-20
+Isokyläntie|293|69700::486-486,69820:31-3709:4-486
+Isokytömaantie|293|69820::
+Isokäpälä|241|60510:1-1:2-2
+Isokäpälä|277|91800::2-2
+Isokäpäläntie|179|90250::4-4
+Isokärrintie|108|64480::4-30
+Isokätöntie|37|31640:1-3:
+Isokäyrä|225|11100:5-13:2-12
+Isokönkä|62|40520:1-29:4-8
+Isolahdentie|3|63360:3-167:
+Isolahdentie|62|41860:675-675:
+Isolahdentie|64|42100:25-29:112-112
+Isolahdentie|113|72100:9-13:22-32
+Isolahdentie|161|40950:9-1213:2-1038
+Isolahdentie|177|35100::24-24,35300:9-23:24-24
+Isolahdentie|179|90860::10-62
+Isolahdentie|203|93390::18-40
+Isolahdentie|213|36600:57-61:28-66
+Isolahdentie|219|97700:9-11:
+Isolahdentie|227|96100::110-110,96900:1-1:6-114,97520::
+Isolahdentie|258|89800:11-15:2-8
+Isolahdentie|286|65230:1-39:2-40
+Isolahti|161|40950::
+Isolahti|258|89800::
+Isolahti Suonsyrjä|161|40950::
+Isolahti Taka-Keljo|161|40950::
+Isolakeentie|164|04600:1-21:2-26
+Isolaki|189|95770::
+Isolammen metsätie|252|31400:265-265:22-270,31460:141-283:
+Isolammenkatu|85|94700:1-11:,94720:3-9:2-12
+Isolammenkatu|266|33710:1-17:2-8
+Isolamminpolku|122|15460:21-31:6-6
+Isolammintie|122|15460::40-130
+Isolammintie|164|04600:1-1:2-2
+Isolammintie|265|31380::244-244
+Isolamujärvi|211|92930::
+Isolankuja|280|91600:11-13:
+Isolanmäki|179|90460:19-23:16-16
+Isolantie|21|90480:15-17:16-16
+Isolantie|179|90250:335-335:,90900:225-381:,91300:137-381:
+Isolantie|225|11100::90-90,11710:1-165:60-134
+Isolatosaari|307|44280::
+Isolavikko|91|42700::
+Isolehdonkatu|86|98120:1-7:2-12
+Isolehdontie|1|63510:3-101:18-84
+Isolehdontie|135|69440:43-43:
+Isolehto|159|99300::
+Isoleikkoo|53|13330:67-75:,14200:275-275:110-110
+Isolemuri|100|68320::
+Isolerarekrök|274|20320:1-41:2-36
+Isolerarvägen|201|06400:3-13:2-16
+Isoletontie|212|23950::20-20,27340:27-27:20-152
+Isolinnankatu|199|28100:3-23:12-28
+Isolintumäentie|12|27430:3-15:8-12
+Isolompakontie|182|21530:5-33:2-32
+Isolompolo|159|99300::78-78
+Isolompolo Välimaa|159|99300::
+Isoluhdantie|115|66300::36-36
+Isoluhdantie|286|66500:61-61:
+Isoluhtavägen|286|66500:17-61:
+Isolukkarintie|41|16900:1-29:2-22
+Isolukontie|70|36220:5-11:2-8
+Isoluodonkuja|13|29100:13-17:,29180:3-15:
+Isoluodonkuja|124|23800:9-13:6-8
+Isoluodonkuja|284|23450:9-21:
+Isoluodontie|13|29100:309-403:188-418,29180::30-246
+Isoluodontie|116|23360:33-155:124-140
+Isoluodontie|124|23800:109-129:34-126
+Isoluodontie|167|21150:37-101:16-108
+Isoluodontie|199|28200:1-7:2-10
+Isoluodontie|284|23450:91-325:236-330
+Isoluomantie|80|61880:45-45:8-66
+Isoluomantie|129|62100:53-289:72-288
+Isoluomantie|293|69700:25-31:2-26,69730:25-31:2-26
+Isoluoto|116|23360:43-55:68-374
+Isoluoto|154|29900::20-20
+Isoluoto|165|35800::
+Isoluoto|167|21160::
+Isoluoto|199|29600::
+Isoluoto|237|21570::
+Isoluoto Ruona|237|21570::
+Isolähteenkatu|266|33250:7-7:2-18
+Isolähteenkuja|41|14680:9-15:8-8
+Isolähteentie|41|14680:143-143:26-158
+Isolähteentie|164|04600:1-5:4-6
+Isomaa|86|98310::
+Isomaa|233|98600::
+Isomaa Tylly|13|29100::
+Isomaan Saari|13|29100::
+Isomaan Suukarin saari|13|29100:1-1:
+Isomaan saari|13|29100:1-115:4-112
+Isomaankuja|169|85500:29-35:40-40
+Isomaanperäntie|244|92430:135-135:70-134
+Isomaantie|3|63370::46-54
+Isomaantie|129|62100::16-16
+Isomaantie|159|99300:61-65:54-54
+Isomaantie|233|98600:19-95:18-148
+Isomaantie|244|92450:49-429:38-444
+Isomajavedenpolku|199|38600:33-35:
+Isomajavedentie|199|38600:99-143:130-130
+Isomalminkatu|220|26100:1-21:2-18
+Isomarkun saari|13|29100:1-5:2-6
+Isomastokankaantie|22|69510:101-101:90-90
+Isomastontie|100|67100::28-28,67300:1-43:2-28
+Isomatala|21|90480::
+Isomestarinkatu|66|20780:1-17:2-12
+Isometsä Kinno|220|26100::
+Isometsänkari|212|26930::
+Isometsäntie|66|20660:31-31:22-36
+Isometsäntie|137|20660::40-40
+Isometsäntie|184|21600:203-203:,21630:185-241:198-218
+Isometsäntie|152|21250:23-97:36-94
+Isometsäntie|167|21180:89-93:14-112
+Isometsäntie|220|26100:3-41:2-42
+Isometsäntie|237|21570:7-245:8-140
+Isometsäntie|273|95590::12-12
+Isomettänaukio|87|94450:1-1:2-4
+Isomittarinkuja|70|36240:1-11:2-2
+Isommuksenkuja|101|95970:1-7:2-8
+Isomoisiontie|63|38800:3-3:28-28
+Isomoisiontie|137|21350:27-187:126-186
+Isomonnontie|117|93600:11-11:,93800:11-11:
+Isomosalantie|100|67400:1-15:4-14
+Isomustantie|134|79100:23-113:
+Isomutasentie|111|17930:159-159:160-160
+Isomyllyntie|35|16710:41-321:40-228
+Isomyllyntie|252|31400:41-41:,31450:17-41:2-28
+Isomäenkatu|27|29200:151-151:2-258
+Isomäenkatu|78|39930:1-1:4-4
+Isomäenkatu|122|15500:15-15:2-20
+Isomäenkatu|266|33560:5-15:4-20
+Isomäenkatu|307|44200:5-7:2-34
+Isomäenkuja|41|14500:1-7:
+Isomäenkuja|69|68100:1-1:4-4
+Isomäenkuja|196|33950:1-3:4-8
+Isomäenkuja|220|27230:1-3:
+Isomäenpolku|41|14500::4-4
+Isomäenpolku|284|23500:1-19:4-4
+Isomäentie|3|63300::4-36,63610:43-109:50-98
+Isomäentie|16|30100::2-4
+Isomäentie|39|05820:45-63:78-78
+Isomäentie|41|13270:117-123:,14300:9-9:,14500:5-41:4-98
+Isomäentie|31|19210::144-144
+Isomäentie|50|10360::
+Isomäentie|55|31610:11-47:10-40
+Isomäentie|62|41800:65-65:50-70
+Isomäentie|69|68100:1-3:4-4
+Isomäentie|91|42700::170-170
+Isomäentie|111|17800::10-26
+Isomäentie|129|62190:15-17:24-34
+Isomäentie|168|29250:19-35:18-36
+Isomäentie|171|21270:39-39:22-50
+Isomäentie|173|01860:9-31:6-6
+Isomäentie|187|68930:1-5:
+Isomäentie|196|33950:1-9:2-10
+Isomäentie|199|28500:7-7:4-4
+Isomäentie|212|27340:5-91:12-88
+Isomäentie|213|14960::76-76
+Isomäentie|232|41260::26-26
+Isomäentie|234|25410:9-85:70-78
+Isomäentie|282|41230:47-87:66-66
+Isomäentie|294|74250:65-185:88-718
+Isomäentie|299|34710:35-55:50-50
+Isomäentie|307|44200::28-28
+Isomäki|11|02970:1-27:2-22
+Isomäki|41|14300::
+Isomäki|140|03850::6-20
+Isomäki|294|74250::
+Isomäki Leirintäalue|199|28500::
+Isomäki Maauimala|199|28500::
+Isomäkipääntie|237|21570:41-43:30-160
+Isomännynkuja|74|69100:5-5:2-6
+Isomännyntie|72|38740:21-31:26-56,38750::26-26
+Isomännyntie|199|28660::6-80
+Isomäyriänjärventie|111|17800::118-118
+Ison Hangasjärven tie|136|81720:41-45:2-2
+Ison Hangasjärventie|136|81700:41-41:,81720:41-41:
+Ison Kaihilanjärven tie|100|68240:131-131:
+Ison Karhun kuja|179|90630:1-15:2-16
+Ison Kolujärven tie|266|34240:3-3:8-94
+Ison Lehtisaaren polku|11|02380:15-23:2-22
+Ison Lumojan tie|266|33680::24-32
+Ison-Antintie|33|00930:1-19:2-22
+Ison-Kuuston tie|234|25500::10-136
+Ison-Pennontie|70|36810:13-81:4-126
+Ison-Petaksen tie|288|01360::2-8
+Ison-Sutin tie|36|32760:61-61:2-18
+Ison-Sutintie|36|32760::52-52
+Ison-Vankostentie|181|17500::16-40
+Isonahteentie|140|03850:37-69:54-54
+Isonevanhaara|190|69920::58-58
+Isonevantie|115|61380:3-69:40-40
+Isonevantie|160|65710:13-171:70-144
+Isonevantie|241|60550:1-103:104-108
+Isonhaantie|140|09220::28-44
+Isonhiedanlahti|302|95670::24-36
+Isonhiekantie|181|17500::6-124
+Isoniemenkatu|266|33400:1-57:2-50
+Isoniementie|1|62710:109-581:6-774,62720:37-37:,62730:5-109:6-96,62900::56-56
+Isoniementie|31|52980:197-197:198-218
+Isoniementie|64|35600:11-11:,35630:25-25:12-30
+Isoniementie|70|36270::142-142,36420:1-581:76-580
+Isoniementie|92|39820:561-1301:456-1400
+Isoniementie|96|99110::50-50
+Isoniementie|99|32800::112-136,32830:17-189:122-202
+Isoniementie|102|44300::92-92,44370:231-273:74-266
+Isoniementie|111|17950::38-70
+Isoniementie|117|93700:23-35:10-46
+Isoniementie|122|15560:79-191:126-126
+Isoniementie|156|52420:43-63:
+Isoniementie|167|21130::50-50
+Isoniementie|177|35300:13-19:24-30
+Isoniementie|179|90820::464-510
+Isoniementie|181|17500:63-167:
+Isoniementie|205|31970:31-31:26-62
+Isoniementie|227|96900::46-46
+Isoniementie|234|25470:45-203:22-150
+Isoniementie|250|99655:1-43:
+Isoniementie|251|63800:13-75:100-100
+Isoniementie|271|69310:45-45:20-42
+Isoniementie|280|91660::30-30
+Isoniementie|296|44580:79-107:28-120
+Isoniementie|299|34770:135-419:86-312
+Isoniementie 27 Soasjoki|250|99655::
+Isoniementie 39 Soasjoki|250|99655::
+Isoniementie 5 Soasjoki|250|99655::
+Isoniemi|1|62710::
+Isoniemi|70|36420::,36430::
+Isoniemi|307|44280:3-309:44-372
+Isoniitty|6|21380::
+Isoniitty|200|07110::
+Isoniitty|291|72350:117-117:40-160
+Isoniitunkuja|284|23600:57-57:
+Isoniitunpolku|142|12750:5-31:22-24
+Isoniitunranta|142|12750::8-36
+Isoniituntie|141|32410:21-229:6-168
+Isoniituntie|142|12750:121-121:82-122
+Isoniituntie|199|29570:15-135:48-118
+Isoniituntie|252|31520:19-523:20-518
+Isoniituntie|265|31300:65-65:,31310::10-42
+Isoniituntie|305|32100:557-757:726-802
+Isoniitynkaari|6|21380:7-7:12-28
+Isoniitynkatu|122|15680:3-15:4-8
+Isoniitynkuja|173|01830:1-65:2-60
+Isoniityntie|6|21380:25-309:38-342
+Isoniityntie|0|37900:83-83:,37910:9-39:14-14
+Isoniityntie|13|27110:7-131:90-132
+Isoniityntie|16|30300:1-53:2-52
+Isoniityntie|39|05840:23-111:56-64
+Isoniityntie|41|16900:481-491:,16960:29-491:
+Isoniityntie|53|11120:35-35:,14140:131-281:42-220
+Isoniityntie|108|64460:31-53:18-28
+Isoniityntie|113|71570:55-55:50-50
+Isoniityntie|130|41350:1-21:2-20
+Isoniityntie|141|32440:277-299:,32560:145-145:4-240
+Isoniityntie|140|03850:3-77:12-100
+Isoniityntie|184|21600:1-37:6-26
+Isoniityntie|162|23100:7-9:10-10
+Isoniityntie|171|21270:5-315:4-326
+Isoniityntie|173|05100:105-141:60-62
+Isoniityntie|179|90830:1-7:2-8
+Isoniityntie|200|07110:351-815:284-854
+Isoniityntie|204|07565:129-129:128-128
+Isoniityntie|201|06400:1-7:2-10
+Isoniityntie|234|25760:3-79:96-96
+Isoniityntie|243|29810:125-151:16-100
+Isoniityntie|290|23210::16-38
+Isoniityntie|292|37370:1-1:8-8
+Isonimentie|1|62710::390-390
+Isonjänkänniemi|96|99150::
+Isonjärvenkallio|11|02940:3-3:
+Isonjärvenkuja|11|02940:3-9:2-10
+Isonjärvenkulma|11|02940::2-2
+Isonjärvenpää|11|02940:1-3:2-4
+Isonjärvenranta|11|02940:1-7:2-6
+Isonjärventie|11|02940:7-31:8-28
+Isonjärventie|163|07600:19-19:8-30
+Isonjärventie|229|34450:15-61:
+Isonkaari|31|18300:1-5:4-12
+Isonkaivonpolku|33|00720::6-6
+Isonkaivontie|33|00720:1-7:2-8
+Isonkallionkatu|39|05810::16-18
+Isonkallionkierto|39|05810:1-21:2-12
+Isonkankaantie|169|85500:137-137:,85620:449-471:350-490,85640:95-95:92-92
+Isonkankaantie|227|96600:3-29:2-28
+Isonkankaantie|245|92700:1-79:80-80
+Isonkannontie|97|74700:51-617:52-288
+Isonkarhunkuja|33|00740:1-15:4-14
+Isonkedontie|69|68100:1-3:4-4
+Isonkedontie|100|68300::14-30
+Isonkivenhaka|45|39500:5-9:2-12
+Isonkivenkaarre|53|14200:1-1:2-10
+Isonkivenkari/Leipäkarit|154|29900:21-21:
+Isonkivenkarvo|69|68100:61-61:
+Isonkivenkatu|215|92130:13-13:
+Isonkivenkierto|138|91910:9-31:8-24
+Isonkivenkuja|199|28760:1-5:
+Isonkivenkuja|276|04300:1-1:2-4
+Isonkivenkärjentie|4|17200::38-74
+Isonkivenlahdenpisto|190|69950::40-42
+Isonkivenlahdentie|198|29630::106-144
+Isonkivenlahti|41|14690::14-24
+Isonkivenniemi|41|14690::8-14
+Isonkivenranta|77|43500::24-52
+Isonkivensaari|304|34180:15-45:10-50
+Isonkivensuontie|219|97765:11-15:
+Isonkiventie|4|17200::26-50
+Isonkiventie|29|13720:11-13:4-8
+Isonkiventie|35|16630:1-75:50-50
+Isonkiventie|36|32700:183-183:48-48,32770:111-183:20-190
+Isonkiventie|48|56510:3-9:
+Isonkiventie|55|31610::36-40
+Isonkiventie|62|40420:1-15:4-14
+Isonkiventie|70|36340:45-45:2-42
+Isonkiventie|77|43640:33-33:
+Isonkiventie|90|04200:15-15:8-8,04250:5-21:4-4
+Isonkiventie|91|42700:9-15:2-14
+Isonkiventie|100|67300:1-19:2-30
+Isonkiventie|115|61310:3-7:4-12
+Isonkiventie|137|21420:25-25:6-6
+Isonkiventie|152|21250:79-79:
+Isonkiventie|166|52970:87-87:
+Isonkiventie|177|35300:1-7:4-12
+Isonkiventie|256|58700::26-38
+Isonkiventie|259|77600:31-35:14-142
+Isonkiventie|260|19700:73-75:64-80
+Isonkiventie|236|38250::12-24
+Isonkiventie|276|04300:5-5:4-4
+Isonkiventie|279|31160::14-56
+Isonkiventie|286|65300:1-9:2-10
+Isonkiventie|295|03320:27-27:,03400:1-27:2-46
+Isonkoivuntie|41|14300:1-9:2-4
+Isonkonnontie|97|74700:589-589:
+Isonkorvenrinne|11|02970:7-17:6-12
+Isonkorventie|11|02970:9-31:4-22
+Isonkorventie|70|36570::96-100
+Isonkorventie|123|66450:95-95:
+Isonkorventie|138|91900:7-9:4-10
+Isonkorventie|276|04320:79-79:88-108
+Isonkummuntie|219|97665::24-24
+Isonkuruntie|203|93280::160-160
+Isonkylän Kirkkotie|21|90480::
+Isonkylänkuja|39|05720:1-5:4-6
+Isonkyläntie|21|90480:11-147:8-144
+Isonkyläntie|52|61430:215-215:,61550:401-401:398-398
+Isonkyläntie|123|66450:7-801:2-572
+Isonkyläntie|241|61400:379-379:,61430:31-381:40-352
+Isonkyröntie|72|38950:31-215:18-18
+Isonkyvöntie|158|42600::322-322
+Isonlaajantie|208|49270:11-147:88-234
+Isonlaitumentie|248|01190:17-25:8-58
+Isonlauhantie|51|64900:19-91:6-8
+Isonluhdantie|252|31490:1-183:22-170
+Isonluhdantie|286|66500:17-61:
+Isonmaanperäntie|244|92430:21-69:22-68
+Isonmaantie|179|91300::40-40
+Isonmastonkuja|33|00980::4-6
+Isonmastontie|33|00980:1-17:2-12
+Isonmatintie|297|62800:3-17:2-18
+Isonmetsänkari|220|27310::4-4
+Isonmurrontie|179|90840::122-122
+Isonmäenkuja|11|02970:1-7:2-4
+Isonmäenkuja|107|45720:1-1:6-6
+Isonmäentie|46|61330:7-11:10-10,61350:103-287:20-274
+Isonmäentie|50|10360:51-51:66-74
+Isonmäentie|91|42700:97-109:170-170
+Isonmäentie|107|45720:1-1:4-4
+Isonmäentie|115|66340:17-43:6-6
+Isonmäentie|181|17510:15-15:2-20
+Isonmäentie|213|14960:1-13:6-84
+Isonmäentie|296|44760:43-103:102-102
+Isonmännynkuja|288|01690::2-14
+Isonmännyntie|288|01690:21-45:6-46
+Isonmännyntie|114|63150::2-40
+Isonmännyntie|204|07560:3-3:
+Isonmännyntie|213|36600::4-30
+Isonnevankuja|33|00320:1-1:4-4
+Isonnevanpolku|33|00320:1-1:
+Isonnevantie|22|69510:7-27:16-16
+Isonnevantie|33|00300::8-8,00320:1-41:2-28
+Isonnevantie|165|35700:5-5:,35800:1-11:2-8
+Isonniementie|92|39820:25-1501:260-1474
+Isonniementie|165|35800:5-25:2-20
+Isonniementie|226|89400:23-23:
+Isonniementie|227|96100::74-74,96900::32-74
+Isonniituntie|182|21540:1-5:2-6
+Isonniitynkatu|33|00520:3-9:,00610::4-6
+Isonniitynkuja|11|02270::2-2
+Isonniitynkuja|33|00890::2-16
+Isonniitynkuja|200|07110:11-135:38-50
+Isonniitynkuja|304|34180:33-33:26-40
+Isonniitynpolku|33|00890:3-5:2-18
+Isonniityntie|5|07680:9-91:
+Isonniityntie|29|13880::40-50
+Isonniityntie|33|00890:15-29:2-42
+Isonniityntie|55|31630:49-297:64-242
+Isonniityntie|94|02540:135-181:2-150
+Isonniityntie|97|74740:11-131:120-120
+Isonniityntie|119|16600:51-77:6-66
+Isonniityntie|164|04600:5-7:6-22
+Isonniityntie|174|64230:3-3:4-6
+Isonniityntie|200|07110:325-817:200-804,07150:1-371:8-284,07170:351-351:
+Isonniityntie|201|07110::614-624
+Isonniityntie|236|32740:7-123:2-4
+Isonniityntie|276|04370:23-23:34-50
+Isonniityntie|287|37600:5-15:6-18
+Isonniityntie|296|44530:65-65:18-44
+Isonojantie|227|97170::20-30
+Isonokantie|66|21500:55-63:54-56
+Isonpalontie|12|21900::176-176
+Isonpalontie|214|21900:27-27:12-218
+Isonpalontie|268|95300:5-77:10-72
+Isonpellonkuja|35|15820:3-3:
+Isonpellonkuja|94|02880:1-5:2-6
+Isonpellonpolku|94|02880:5-5:
+Isonpellonrinne|35|15820:1-1:2-6
+Isonpellontie|30|12240:49-413:2-360
+Isonpellontie|33|00720:3-11:2-6
+Isonpellontie|70|36200:29-105:106-106
+Isonpellontie|94|02880:1-7:2-8
+Isonpellontie|101|95900:1-5:6-12
+Isonpellontie|141|32560:23-23:
+Isonportintie|266|33800:1-13:2-24
+Isonpurjeentie|33|00890:3-9:
+Isonpuronkuja|11|02920::2-14
+Isonpurontie|11|02920:1-9:4-4
+Isonpyhänmaa|233|98900:23-23:
+Isonsaarentie|190|69920:177-183:
+Isonsalmenkatu|165|35800:7-11:
+Isonsarvastontie|33|00840:3-3:4-8
+Isonsiilinkuja|288|01450:1-3:2-4
+Isonsuontie|94|02400:13-131:
+Isonsuontie|141|32440::60-60,32450:43-43:60-60
+Isonsuontie|167|21110:17-137:
+Isonsuontie|181|17710:191-191:
+Isonsuontie|215|92210:9-23:4-22
+Isonsuontie|280|91640:25-25:
+Isontaalontie|96|99100:277-283:,99130:401-401:
+Isontalontie|81|62310:1-19:2-22
+Isontalontie|234|25540:9-19:8-42
+Isontalontie|236|38270:45-91:
+Isontammentie|288|01730:7-13:2-4
+Isontammentie|94|02400:3-75:12-94
+Isontarhantie|4|17320:41-41:16-44
+Isontuvantie|81|62470:21-65:
+Isonummentie|284|23600:1-143:16-212
+Isonvaarantie|136|81750::8-10
+Isonvaarantie|233|98770:3-7:
+Isonveräjäntie|305|32100::18-24,32140:9-175:4-100
+Isonviidanperäntie|154|29790:139-139:
+Isonvillasaarentie|33|00960:1-7:2-12
+Isonvuorentie|119|16670:13-35:6-170
+Isonärä|273|95500:17-45:10-10
+Isonäverrys|219|97700::
+Isoonmaantie|81|62380:3-21:18-34
+Isoorinki|81|62300:1-25:2-30
+Isopaakari|199|28900::
+Isopaasi|167|21160:1-15:4-10
+Isopahkalantie|69|85100::24-24
+Isopalolammentie|227|97675::126-134
+Isopalontie|101|95900:1-11:2-20
+Isopalontie|168|29250:1-57:28-68
+Isopalontie|188|98500::100-100
+Isopalontie|227|97580:173-173:
+Isopalontie|258|89680:5-17:4-22
+Isopalontie|268|95300:9-71:
+Isopalontie|273|95410:9-41:6-34
+Isopalontie|286|65410:15-39:4-40
+Isopalovaarantie|188|98570:193-193:
+Isopartiantie|107|45610:3-5:10-34
+Isopatanantie|293|69820:103-103:,69850:1-719:26-168
+Isopellonkuja|274|20880:1-3:
+Isopellontie|93|43900:11-11:
+Isopellontie|107|45360:1-1:
+Isopellontie|86|98100:21-21:
+Isopellontie|173|01830:41-49:
+Isopellontie|194|68600::10-10,68630:9-23:2-24
+Isopellontie|208|49200:3-57:2-42
+Isopellontie|237|21570:1-11:4-10
+Isopellontie|286|65280:17-95:2-98
+Isopeltovägen|208|49200:3-57:2-42
+Isopento|70|36810::
+Isopereenkuja|12|27400:1-3:
+Isoperheenkatu|234|24130:1-15:2-12
+Isoperkontie|199|28200:37-101:34-90
+Isoperä|116|23360::
+Isoperä|141|32300::
+Isoperäntie|116|23360:37-71:70-70
+Isoperäntie|167|21130::
+Isopohjantie|282|41220:87-87:82-82
+Isopoikkikatu|220|26100:1-29:4-38
+Isopuolentie|220|27310:5-89:88-136
+Isopurjeenkuja|100|67300:1-7:4-8
+Isopurjeentie|100|67300:1-29:2-42
+Isopurjeentie|179|90510:3-5:6-10
+Isopurnu|136|83960:1-13:2-12
+Isopurontie|226|88400:13-13:6-12
+Isoputaankuja|227|97110:1-7:2-8
+Isopyhänkangas|233|98900::2-2
+Isopyhänkumpu|233|98900:9-9:8-8
+Isopyhänmaa|233|98900:11-11:10-24
+Isopyhänrinne|233|98900:3-3:
+Isopyhänsola|233|98900:7-7:
+Isopyhäntie|157|91430:5-5:4-8
+Isopyynyntie|273|95440:17-17:
+Isopyypolku|250|99560:9-9:16-30
+Isopällinkatu|128|53300:1-15:2-4
+Isopäännokka|266|34260:15-33:
+Isopöllä|167|21150::
+Isoraastuvankatu|220|26100:1-7:2-8
+Isorahi|116|23360::
+Isorainiontie|236|38120:53-53:8-52
+Isorakantie|96|99130::
+Isorakka|96|99130:3-11:8-32
+Isorannantie|69|68100::,85100:1-15:2-12
+Isorannantie|116|23360:37-163:62-320
+Isorannantie|184|21600:35-35:140-160
+Isorannantie|209|86100:5-17:2-34
+Isorannantie|260|19310:5-193:32-272
+Isorannantie|264|23310:9-33:10-10
+Isorannantie|284|23450:7-29:2-70
+Isoranta|4|17150::44-44
+Isorauhalinnantie|66|20780::
+Isorauhanlinnantie|66|20780::
+Isoraumantie|22|69510::90-90
+Isorekontie|137|21380:27-91:72-72
+Isoriihentie|284|23450:27-31:
+Isoriihisaari|198|29630::
+Isorinnevägen|100|68230::6-20
+Isorinteentie|100|68230::6-20
+Isorinteentie|199|28200:5-27:
+Isorinteentie|286|65410:15-159:2-110
+Isoroopentie|41|14680:3-25:16-16
+Isorumpukuja|179|90670:1-5:2-6
+Isorytintie|100|67400::2-12
+Isorölli|89|90450:1-27:2-16
+Isoröyhiö|45|39410::,39450::
+Isoröyhiöntie|45|39410:5-87:10-70
+Isosaaren saari|13|27170:1-1:
+Isosaarenahde|140|09120:17-17:4-12
+Isosaarenkatu|170|37200:1-19:2-18
+Isosaarenkuja|33|00840::4-4
+Isosaarentie|14|62500:5-33:26-116,62540:35-57:92-92
+Isosaarentie|16|31110:3-73:4-8
+Isosaarentie|22|69510:189-191:,69750:193-193:
+Isosaarentie|33|00840:3-3:2-18
+Isosaarentie|35|15270:65-113:32-292
+Isosaarentie|44|19160:89-915:282-916
+Isosaarentie|58|41660::32-32,41710:47-47:38-48
+Isosaarentie|70|36200:17-73:96-138,36270:15-101:16-144
+Isosaarentie|100|68300:99-99:,68320:9-99:100-100
+Isosaarentie|140|09120:43-111:116-116,09220::116-116
+Isosaarentie|165|35700:37-73:
+Isosaarentie|186|39700:31-169:154-162
+Isosaarentie|190|69920:19-183:
+Isosaarentie|201|06880:7-7:16-40
+Isosaarentie|219|97700:1-1:
+Isosaarentie|241|60510:1-5:2-4
+Isosaarentie|260|19740:41-41:
+Isosaarentie|236|38120::22-38,38140::22-36,38200::26-26
+Isosaarentie|273|95590:11-33:
+Isosaarentie|293|69700:587-587:,69750:23-187:20-180,69830:587-587:570-588
+Isosaarentie|304|34530:3-81:8-80
+Isosaari|1|62900:39-39:30-78,63500:7-17:4-20
+Isosaari|4|17320::
+Isosaari|22|69510::
+Isosaari|33|00860::
+Isosaari|40|39200:1-23:2-24,39230:11-11:8-10
+Isosaari|58|19650::
+Isosaari|62|41840:1-1:
+Isosaari|68|88200:1-1:
+Isosaari|70|36270::,36420::16-16,36520:53-53:20-78,36570::44-44,36880::48-48
+Isosaari|92|39820::
+Isosaari|122|15560::
+Isosaari|133|37500::
+Isosaari|140|09630::
+Isosaari|159|99300::638-638
+Isosaari|173|05100:1-9:2-10
+Isosaari|177|35300:1-125:2-2
+Isosaari|179|91300::2-96
+Isosaari|181|17630::356-516
+Isosaari|195|44910::52-52
+Isosaari|196|33980:1-9:2-10
+Isosaari|213|14960:167-167:,37600::
+Isosaari|219|97700:1-1:
+Isosaari|227|97625::
+Isosaari|229|34870:185-185:282-320
+Isosaari|244|92320::
+Isosaari|250|99710::
+Isosaari|259|77600:3-3:2-2
+Isosaari|261|27800::
+Isosaari|273|95590::
+Isosaari|274|20960:1-41:2-42
+Isosaari|299|34710::
+Isosaari Aska|250|99550::
+Isosaari B Kirpistö|117|93800::
+Isosaari Loppijärvi|142|12700::
+Isosaari Orajärvi|250|99560::
+Isosaari Pa|22|69510:483-483:
+Isosaari Rak|33|00860:5-55:6-8
+Isosaari Toitinlahti|148|54500::62-62
+Isosaari, Ojajärvi|1|62940::
+Isosaari, Saaresjärvi|68|88200:1-1:
+Isosaari/ Loppijärvi|142|12700::
+Isosaari/Loppijärvi|142|12700::
+Isosaaribrinken|140|09120:17-17:4-12
+Isosalmentie|198|29630:165-165:56-322
+Isosalo|199|38600:25-151:32-162,38670:21-21:10-162
+Isosalo|296|44530:3-65:80-162
+Isosalontie|3|63370::14-34
+Isosalontie|72|38770:49-49:10-30
+Isosalontie|186|39700:119-119:38-38
+Isosalontie|213|37600::28-28
+Isosalontie|271|69410:59-317:
+Isosandsund|187|68600::
+Isosandsundinkuja|187|68600:19-19:10-34
+Isosandsundintie|187|68600:9-131:18-130
+Isosannanpuistokatu|199|28100:1-19:2-28,28190::26-26
+Isosantakarin saari|13|29100:1-1:
+Isosatamantie|108|64490::16-20
+Isosaunantie|179|90650::10-10,90660:27-71:2-104
+Isoselkä|233|98630:3-5:2-6
+Isoseläntie|41|14300:19-19:104-104
+Isoseppälä|173|01800:13-13:10-14
+Isosilkkilä|237|21570::282-282
+Isosillantie|108|64140:13-75:26-80
+Isosompintie|81|62200:1-285:4-236
+Isosorvasto|105|31500::
+Isosoukkajärventie|3|63300::44-44,63355:101-161:4-104
+Isosuntintie|142|12750:93-93:48-56
+Isosuo|173|01800:1-1:
+Isosuonkatu|266|33400:3-7:2-4
+Isosuonlaita|173|01800:95-105:24-70
+Isosuontie|0|37830:21-27:
+Isosuontie|12|27600:133-133:96-120
+Isosuontie|16|31170::44-68
+Isosuontie|41|14680:31-45:20-102
+Isosuontie|69|85180:87-87:116-116
+Isosuontie|105|31500:105-183:
+Isosuontie|127|62600:5-9:4-10
+Isosuontie|141|32450:41-41:
+Isosuontie|142|12600:39-39:24-30,12750::30-30
+Isosuontie|152|21220:5-5:,21250::18-36
+Isosuontie|167|21110:137-137:,21220:5-5:
+Isosuontie|168|28560:9-9:,29250:41-59:20-20
+Isosuontie|177|35220:89-89:150-150
+Isosuontie|179|91260::106-106
+Isosuontie|181|17500:189-189:,17710:123-191:
+Isosuontie|182|21540::168-168,25240:167-167:
+Isosuontie|198|29630:1-19:4-22
+Isosuontie|199|28560:9-113:14-56
+Isosuontie|205|31900:1-51:10-200
+Isosuontie|206|89110::2-4,89200::40-40
+Isosuontie|213|14980:21-21:74-74
+Isosuontie|201|07280::44-44
+Isosuontie|215|92210::4-4
+Isosuontie|217|21220:137-137:,21250::48-48
+Isosuontie|234|25240:23-71:12-160
+Isosuontie|277|91800:7-101:2-90
+Isosuontie|278|29320:37-37:
+Isosuontie|279|31170::50-50,31700::50-50
+Isosuontie|304|39160:15-15:2-2
+Isosuonvilejystie|209|86170::
+Isosuonviljelystie|209|86170::
+Isosyötteen Retkeilyalue Ahmatupa|203|93280::
+Isosyötteenkuja|203|93280:1-13:2-10
+Isosyötteentie|203|93280:247-247:146-246
+Isosäkylä|261|27800::
+Isosärkilä|264|23310::
+Isot Ahosaaret|213|14960::
+Isotaalontie|96|99130:1-401:98-182
+Isotahkontie|234|25110:11-179:10-118
+Isotaipaleentie|107|47900:25-49:
+Isotallontie|96|99130:285-285:
+Isotalo|93|43960::
+Isotalogatan|274|20250:1-27:4-34
+Isotalogränden|274|20250:1-3:2-4
+Isotalokröken|274|20250:1-9:2-6
+Isotalonkatu|45|39500:9-17:6-16
+Isotalonkatu|274|20250:1-27:4-34
+Isotalonkuja|6|21370:5-5:16-16
+Isotalonkuja|162|23100:3-9:2-12
+Isotalonkuja|171|21270:1-5:
+Isotalonkuja|274|20250:1-3:2-4
+Isotalonkuja|289|78200:3-5:4-4
+Isotalonmutka|274|20250:1-9:2-6
+Isotalonpolku|274|20250:1-1:2-4
+Isotalontie|6|21370::22-28
+Isotalontie|105|31500:1-5:2-6
+Isotalontie|162|23100:25-25:88-88
+Isotalontie|167|21110:1-13:2-16
+Isotalontie|182|21530:11-47:22-24
+Isotalontie|217|21200::16-16
+Isotalontie|237|21570:15-23:12-12
+Isotalontie|248|04130:3-19:6-24
+Isotalontie|290|23210:9-9:32-60
+Isotalontie|303|84460:111-271:160-192
+Isotalostigen|274|20250:1-1:2-4
+Isotalvikki|276|04300:1-11:2-12
+Isotanhu|74|69150:5-11:4-20
+Isotanhu|100|67600:1-9:2-32
+Isotarhankatu|122|15320:1-11:2-8
+Isotarhantie|4|17320::40-44
+Isotorpantie|290|23200::40-40,23260:1-73:40-40
+Isotunkaari|28|19540:195-195:
+Isotunkaari|58|19540:169-169:,52620:169-169:
+Isotuntie|58|19650:65-165:240-376
+Isotuvankatu|234|24260:1-17:2-26
+Isotuvanpolku|124|23800:3-3:
+Isotuvantie|124|23800::4-10
+Isotuvantie|286|65280:1-3:2-2
+Isotyllinkuja|48|55400:5-7:4-10
+Isouusikatu|199|28100:1-9:2-12
+Isovaara II|96|99100::
+Isovaarantie|219|97250:23-23:,97765:23-23:
+Isovaarantie|258|89600:9-9:14-14
+Isovaarantie|302|97250:37-573:112-770
+Isovaarinkuja|11|02920:5-7:
+Isovaarintie|11|02920::2-8
+Isovahe|12|27510::
+Isovainionkaari|177|35100:1-13:2-26,35300:5-5:24-24
+Isovainionkuja|170|37150:1-3:2-8
+Isovainionpolku|64|35600::12-22
+Isovainiontie|0|37830:5-5:6-6
+Isovainiontie|69|85100:5-57:10-52
+Isovainiontie|199|28200::4-4
+Isovainiontie|271|69300:3-11:2-4
+Isovainiontie|273|94430:9-9:8-18
+Isovalkeisentie|222|73850:29-41:76-88
+Isovallunen|152|21230::
+Isovallusentie|152|21230:11-31:
+Isovarttainen|290|23210::
+Isoveräjäntie|104|66210:99-171:112-170
+Isoveräjäntie|152|21250:111-153:40-154
+Isoveräjäntie|305|32140:131-131:
+Isoviidantie|72|38700:119-331:76-366
+Isoviidantie|99|32920:109-109:72-72
+Isoviidantie|198|29630:143-143:52-52,29680::24-24
+Isoviidantie|233|98995:5-29:6-6
+Isoviita|233|98995::
+Isovuojärventie|187|68840:101-101:
+Isovuorentie|13|27130::
+Isovuorentie|35|17120:7-7:4-18
+Isovuorentie|41|13210:101-131:,13270:101-131:
+Isovuorentie|46|60720::2-2
+Isovuorentie|115|61600::16-16
+Isovuorentie|124|23800:101-297:200-294
+Isovuorentie|151|21480:7-49:12-52
+Isovuorentie|165|42850::56-76
+Isovuorentie|210|86800:39-39:16-124
+Isovuorentie|217|21120:59-133:62-130,21200:7-7:4-4
+Isovuorentie|220|27310:1-89:
+Isovuorentie|230|20400::232-232,21290:3-343:44-314
+Isovuorentie|234|25370:5-395:88-306
+Isovuorentie|260|19740::56-98
+Isovuorentie|274|20400:9-13:
+Isovuorentie|279|31860:9-29:30-42
+Isovuorivägen|274|20400:9-13:
+Isovuotontie|179|91300:13-213:122-122
+Isoväljänmäentie|234|25110:85-85:104-138
+Isoväylä|100|67300:3-3:
+Isoympyräkatu|23|49400:3-33:12-42
+Isoäidintie|227|96900:1-9:2-8,96910:9-9:
+Ispinäntie|215|92230:83-83:78-78
+Ispois parkväg|274|20810::4-6,20880::
+Ispois ringväg|274|20880:1-63:2-64
+Ispoisten kiertotie|274|20880:1-63:2-64
+Ispoisten puistotie|274|20810::4-6,20880::
+Israelintie|143|07700:5-17:2-14
+Israelsbådan Bergögaddarna|149|66220::
+Israelsvägen|143|07700:5-17:2-14
+Isreelintie|273|95590:9-71:2-50
+Issakanpää|222|73900::
+Issakantie|47|82820:21-69:2-78,82900:115-115:14-14,82915:89-119:104-116
+Issakka|47|82820::
+Issakka|222|73900::
+Issakka|239|58130:1-7:4-8
+Issakkajärventie|222|73900:1-45:36-36
+Issala|222|73900::
+Issikanpolku|58|19650:51-51:
+Issjögatan|140|08200:1-9:2-14
+Isskatavägen|194|68620:17-25:8-22
+Isso|229|35700::
+Issuntie|115|61300:3-5:6-6
+Issuntie|156|50670:1-3:2-4
+Istankuja|1|62940:5-5:6-8
+Istanmäki|241|61100:1-1:
+Istantie|129|62100::,62130:247-319:236-502
+Isterintie|157|91500:11-103:2-134
+Isterintie|179|90230:1-51:2-62
+Istonkuja|273|95500:7-7:4-110
+Istonpolku|284|23450::4-4
+Istontie|38|89400::4-4
+Istosperäntie|0|37800:17-55:16-58
+Istruala|71|51200::,51310::
+Istuinkivi|225|11120:1-3:
+Istulanperä|285|91780::
+Istulanperäntie|285|91780:357-357:272-324,92830:577-585:574-610
+Istumamäentie|222|73850::60-60
+Istunnaissaari|111|35270:1-1:
+Istuttajantie|62|40340::2-2
+Istuvanukontie|207|52230::76-76
+Isvägen|88|25700::20-40
+Isä-Kustaankatu|36|32710:3-3:
+Isä-Pekantie|117|93600:1-9:4-4
+Isämatintie|62|41800:1-3:2-14
+Isänkari|116|23360:1-1:
+Isänmaantie|210|86980:39-39:8-30
+Isännänkatu|36|32700:1-13:2-14
+Isännänkatu|66|20780:1-13:2-4
+Isännänkatu|122|15700:1-11:4-10
+Isännänkatu|143|07920:1-5:2-6
+Isännänkatu|185|59100:1-9:2-8
+Isännänkatu|266|33820:1-39:2-22
+Isännänkatu|286|65320::40-40,65370:1-39:2-42
+Isännänkuja|288|01670:1-3:2-4
+Isännänkuja|53|14200:1-3:2-8
+Isännänkuja|141|32200:1-3:2-4
+Isännänkuja|157|91500:1-7:2-8
+Isännänkuja|217|21280:1-5:2-2
+Isännänkuja|266|33820:3-5:2-4
+Isännänkuja|284|23500:1-5:
+Isännänmäki|242|85410::2-2,85470:3-11:2-2
+Isännänniementie|213|36450:23-51:,36520:47-47:48-48
+Isännänpiha|11|02940:1-15:2-10
+Isännänpolku|33|00940:3-5:
+Isännänpolku|156|50600:1-1:2-2
+Isännänpolku|199|28200:5-5:2-4
+Isännänpolku|278|28450:1-3:
+Isännänraitti|106|48600:3-3:4-10
+Isännänsaari|64|42220::10-10
+Isännäntie|11|02940:1-1:2-16
+Isännäntie|39|05880:1-13:6-10
+Isännäntie|46|60800:5-7:4-10
+Isännäntie|62|40740:1-3:2-4
+Isännäntie|94|02400:1-15:2-6
+Isännäntie|113|70820:1-23:2-22
+Isännäntie|167|21100:1-5:2-6,21110::10-10
+Isännäntie|175|16300:1-15:2-18
+Isännäntie|179|90230:1-13:2-12
+Isännäntie|192|76130:5-17:6-16
+Isännäntie|241|60100::14-14,60200:1-37:2-10
+Isännäntie|304|33470:1-3:2-4
+Isännöitsijänkuja|62|40420:3-5:2-16
+Isännöitsijänkuja|216|10470:1-5:
+Isännöitsijänsilta|64|42300:1-1:2-4
+Isännöitsijäntie|62|40420:1-47:2-34
+Isännöitsijäntie|128|53200::4-100
+Isäntäläntie|54|82110:3-5:2-32
+Isäntämiehentie|106|48400:3-15:2-28
+Isäntärengintie|11|02940:1-9:2-10
+Isäntätie|297|62800:1-3:4-4
+isoniementie|296|44580::120-120
+isonniityntie|236|32740::144-144

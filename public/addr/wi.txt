@@ -1,0 +1,95 @@
+Wiasgrundsvägen|149|65410:75-183:
+Wiaskarintie|149|65410:75-183:
+Wibeliuksentie|274|20740:19-19:,20810:7-7:,20880:1-21:2-18
+Wibeliusvägen|274|20740:19-19:,20810:7-7:,20880:1-21:2-18
+Widemaninkari|194|68660:7-7:
+Widemansgrundet|194|68660:7-7:
+Widmansvägen|24|22240:15-15:2-2
+Wiertolantie|186|39770:11-21:10-16
+Wihelmintie|86|98450::114-114
+Wihtistentie|70|36200:47-47:50-84
+Wihtorintie|195|44800:7-51:
+Wihurinaukio|33|00570::2-2
+Wihurintie|116|23360:19-25:14-26
+Wihuriplatsen|33|00570::2-2
+Wiikintie|16|31110::20-72
+Wiikintie|94|02400:1-5:2-12
+Wiikintie|123|66400:1-5:6-14
+Wiiksö|154|29900:1-1:
+Wiirinaukio|33|00590::2-2
+Wiiriplatsen|33|00590::2-2
+Wijk|88|25760::
+Wijkin lehtikuja|88|25700:25-25:16-16
+Wijkintie|88|25700:47-171:64-490
+Wijkiontie|88|25700::
+Wijks gård|88|25700::
+Wijksallén|88|25700:25-25:16-16
+Wijksvägen|88|25700:47-171:64-490
+Wijkvägen|88|25700::
+Wikarinkuja|109|68500:1-1:4-14
+Wikarintie|109|68500:1-5:2-16
+Wikarsgränd|109|68500:1-1:4-14
+Wikarsvägen|109|68500:1-5:2-16
+Wikbergintie|50|10120:99-99:10-148,10230:155-181:100-170
+Wikbergsvägen|50|10120:99-99:10-148,10230:155-181:100-170
+Wikmanintie|199|28800:3-13:8-12
+Wikom Hallongrundet|184|21650::
+Wikom Tallgrund|184|21650::
+Wiksbergintie|50|10230::100-100
+Wiksbergsvägen|50|10230::100-100
+Wiksgård|88|25700::,25760::
+Wiksteninkuja|0|37800:1-1:2-4
+Wiksvedja|88|25650::,25700::
+Wiksvägen|94|02400:1-5:2-12
+Wilckingatan|216|10300::6-12
+Wilckinginkatu|216|10300::6-12
+Wilckininkatu|216|10300::8-8
+Wilenintie|216|10420:11-35:40-50
+Wilenintie|273|95440:31-31:
+Wilensvägen|216|10420:11-35:40-50
+Wilhelm Schildtin katu|62|40720:3-5:2-2,40740:7-21:10-30
+Wilhelmintie|86|98450:45-45:2-114
+Wilhelmsbergsgatan|33|00500::12-12
+Wilhelmsvikinpolku|199|28800::6-6
+Wilhelmsvikintie|199|28800:9-35:
+Wiljam Sarjalan tie|71|51200:11-11:8-18
+Wilkunankuja|173|01900:3-3:4-4
+Willa-Påvalsintie|143|07955:37-37:
+Willa-Påvalsvägen|143|07955:37-37:
+Willamonkuja|227|96100:1-3:2-10
+Willebrandinkuja|33|00840:1-3:
+Willebrandintie|33|00840:1-9:2-4
+Willebrandintie|55|31600::2-2
+Willebrandsgränden|33|00840:1-3:
+Willebrandsvägen|33|00840:1-9:2-4
+Willebrantintie|55|31600:5-11:6-8
+Willehardintie|156|52510:147-147:44-64
+William Ruthin katu|106|48600:1-11:2-14
+Willigmannintie|143|07955:25-73:14-64
+Willigmansvägen|143|07955:25-73:14-64
+Willmaninkuja|286|66510:1-5:2-4
+Willmanintie|199|28660:39-49:12-50
+Willmans|143|07750::4-14
+Willmansgränden|286|66510:1-5:2-4
+Willmansintie|143|07750:13-13:
+Willmansvägen|143|07750:13-13:
+Wilolantie|16|30100:33-33:38-46
+Wilppolantie|245|92500::2-30
+Wilskmanintie|3|63600:1-1:
+Winqvistgatan|33|00240:1-3:2-2
+Winqvistinkatu|33|00240:1-3:2-2
+Winterinraitti|266|33270:1-17:4-18
+Winterintie|128|53400:23-23:20-30
+Wipaktie|122|15550:1-1:2-2,15560::2-2
+Wiperintie|66|20760::6-8
+Wirenintie|279|31760:3-5:
+Wirkkalankuja|107|45410:37-83:86-86
+Wirmarsgränd|8|22270:5-9:6-6
+Wirrasjoenranta|48|55510:1-3:4-12
+Wirtamäentie|4|17150:27-27:32-50
+Witickvägen|100|67410:11-41:2-52
+Witiäisraitti|46|61340:93-105:
+Wittenberggatan|201|06100:1-23:4-32
+Wittenberginkatu|141|32200:1-1:4-4
+Wittenberginkatu|201|06100:1-23:4-32
+Wivi Lönnin katu|62|40100:3-7:4-4

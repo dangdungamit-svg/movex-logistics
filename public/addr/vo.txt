@@ -1,0 +1,469 @@
+V.O. Mäkisen katu|225|11120:1-15:2-16
+VOJAKKALANTIE|142|12950::254-254
+Vogulgränden|274|20750:1-1:
+Vogulinkuja|274|20750:1-1:
+Vohdeluoto|212|23960::
+Vohdenluoto|212|23960::
+Vohdensaaren Musta|284|23500::38-106
+Vohdensaarentie|284|23500:9-101:12-98
+Vohdensaari|284|23500::
+Vohla|116|23360::6-160
+Vohlaistentie|292|37500::8-18
+Vohlakari|199|28900::28-36
+Vohlakarintie|212|27340:21-21:20-50
+Vohlakuja|236|38200:1-5:2-10
+Vohlanluoto|212|23960::
+Vohlanpolku|276|04320:1-1:2-2
+Vohlantie|167|21180:35-35:4-54
+Vohlasaarentie|181|17500::50-50,17510:35-53:54-54
+Vohlasaari|64|35630::60-60
+Vohlasaari|181|17510::6-40
+Vohlaskarintie|13|27100::20-20,27150::34-34
+Vohlassaari|140|09220::
+Vohlastentie|12|27500::46-68
+Vohlastentie|167|21140::30-60
+Vohlikuja|41|14690::
+Vohlinen|213|36450::
+Vohlionsaari|70|36200::80-80
+Vohlionsaari|213|36600::44-130
+Vohlisaarentie|213|36760:1-15:2-8
+Vohlisaari|64|35400::52-182,35480::90-90
+Vohlisaari|170|37310:1-81:70-70
+Vohlisaari|177|35270:1-85:
+Vohlisaari|279|31720::
+Vohlitie|41|14690:19-19:16-16
+Vohloinen|140|08800::
+Vohloistenkuja|140|08700:1-5:2-6
+Vohloistentie|140|08700:5-123:8-272
+Vohlontie|284|23450:3-17:
+Vohlosenkaarre|53|14200:1-13:2-14
+Vohniementie|140|08800:25-167:2-172,09120:55-123:
+Vohnolantie|237|21570:1-5:2-6
+Vohonniitynpolku|219|97665::6-6,97700::6-6
+Vohonperä|219|97665::
+Vohonperänpolku|219|97665:3-3:
+Vohonpetäjäntie|219|97665:1-1:
+Vohontie|157|91510::2-2
+Vohontie|202|97815:147-163:,97900::6-84
+Vohramäentie|12|27430:31-71:14-40
+Vohtelinnantie|137|21430:61-61:8-52
+Vohtenkirkontie|213|36520::106-166
+Vohtenojantie|45|39580:25-67:52-68
+Vohtiniementie|236|38100:15-15:32-122,38140::122-122
+Voiaskintie|248|04130:47-137:84-156
+Voidekuja|89|90450:5-5:12-12
+Voiduntie|124|23800:13-331:2-308
+Voihkajantie|250|99600:3-17:2-8
+Voihuhdantie|237|21570:17-55:
+Voijärventie|107|45740:35-35:52-52
+Voikakuntie|234|24800:1-7:2-10
+Voikallio|199|28900:9-9:44-44
+Voikarintie|220|26950:67-83:76-80
+Voikkaa|107|45910::
+Voikkaan Paperitehdas|107|45910::
+Voikkaan paperitehdas|107|45910::
+Voikkaantie|107|45910:1-37:2-42
+Voikonkatu|62|40200:1-23:2-12
+Voikoskentie|107|47910:47-383:8-354,52920:341-695:10-680
+Voikukankuja|288|01300:1-3:2-2
+Voikukanpolku|33|00930:1-1:2-2
+Voikukantie|13|27100:3-13:2-20
+Voikukantie|33|00930:3-3:4-6
+Voikukantie|288|01300:1-11:2-12
+Voikukantie|107|46910:3-9:2-12
+Voikukantie|160|66530:3-3:4-4
+Voikukantie|199|28130::2-2
+Voikukantie|201|06100:1-9:2-8
+Voikukantie|216|10620:3-7:4-14
+Voikukantie|276|04300:1-97:4-72
+Voikukka|227|96190:1-15:
+Voikukkakuja|286|65230::2-4
+Voikukkapolku|241|60510:1-9:2-6,60550:7-7:
+Voikukkatie|100|67700:1-15:2-14
+Voikukkatie|179|90580:1-19:2-28
+Voilahdentie|237|21590:199-263:76-294
+Voilahti|237|21570::,21590:263-263:
+Voilammentie|306|63700:5-31:,63920:31-31:
+Voiluodon Kylätie|220|26950:1-1:26-26
+Voiluodon Leppäkarrat|220|26510::42-42,26950::6-266
+Voiluodon Pitkäkarta|220|26930::66-66,26950::32-124
+Voiluodon Ristkari|220|26100::14-14
+Voiluodon kylätie|220|26950:1-35:12-32
+Voiluoto|262|54920:5-5:
+Voimailutalo|199|28900::
+Voimakaari|128|54110:1-19:2-10
+Voimakasiini|26|10900::60-60
+Voimakatu|99|32800:3-11:2-28
+Voimakatu|107|45150:1-5:2-2
+Voimakatu|122|15170:3-3:4-16
+Voimakatu|128|53500::4-8
+Voimakatu|141|32200:1-5:2-6
+Voimakatu|184|21600:1-5:2-6
+Voimakatu|258|89600:1-5:2-6
+Voimakatu|266|33100:1-25:2-18
+Voimakatu|274|20520:3-21:14-20
+Voimakatu|286|65300:5-25:
+Voimakuja|288|01510::2-2
+Voimakuja|99|32800:1-1:
+Voimakuja|109|68700::10-10
+Voimakuja|199|29600:1-1:6-6
+Voimakuja|201|06400:1-1:
+Voimakuja|234|25360:3-3:2-2
+Voimakuja|283|66850:5-7:4-4
+Voimala|285|91710::12-12
+Voimalaitoksentie|54|81200:1-629:2-650,81210:485-651:650-650
+Voimalaitoksentie|86|98420:13-35:24-24
+Voimalaitoksentie|126|73230:3-3:2-64
+Voimalaitoksentie|128|53200:13-63:4-52
+Voimalaitoksentie|168|29200:51-61:70-70,29250::50-50
+Voimalaitoksentie|203|93290:23-51:58-58
+Voimalaitoksentie|226|88400::10-10
+Voimalaitoksentie|236|32730:29-49:2-62,32740::62-62
+Voimalaitos|25|41530::
+Voimalaitos|50|10210::
+Voimalaitos|54|81200::
+Voimalaitos|73|43300::
+Voimalaitos|226|88400::
+Voimalaitostie|79|64260::2-4
+Voimalaitostie|227|97635:123-207:176-198,97655:123-123:
+Voimalaitostie|270|82600::24-28,82660::16-28
+Voimalankatu|16|30100::,30420:1-27:2-56
+Voimalankatu|107|45130:1-1:
+Voimalankatu|225|11100::6-6,11130::2-2
+Voimalanraitti|227|97625::,97630::8-8
+Voimalantie|288|01620:7-13:2-16
+Voimalantie|50|10210::84-180
+Voimalantie|100|67900:15-17:
+Voimalantie|110|88900:57-145:200-200
+Voimalantie|86|98310:3-3:2-4
+Voimalantie|182|21530:77-103:30-116
+Voimalantie|199|28800:9-9:2-4
+Voimalantie|208|07960:5-31:44-44
+Voimalantie|227|97650::22-22
+Voimalantie|216|10330:1-17:2-16
+Voimalantie|241|61100:49-159:4-166
+Voimalatie|75|64350::60-110
+Voimalatie|179|91200:39-61:38-60,91210::20-20
+Voimalinjankuja|39|05820:19-21:
+Voimalinjantie|39|05820::10-22
+Voimankatu|165|35820:3-21:6-28
+Voimankoski|241|60200:1-7:2-8
+Voimantie|46|60720:3-17:4-70
+Voimantie|58|19650::4-4
+Voimantie|236|32740:1-3:2-4
+Voimantie|266|33680:19-29:36-36
+Voimapiha|41|13110:5-13:4-24
+Voimapolku|33|00370:1-5:2-4
+Voimapolku|117|93830:1-13:2-4
+Voimapolku|192|76850:1-3:2-2
+Voimapolku|295|03100:3-3:2-4
+Voimatie|41|13100:19-19:,13110:23-35:24-32,16900::
+Voimatie|42|91100:15-49:4-24
+Voimatie|54|80100:1-5:2-16
+Voimatie|89|90440:1-3:2-10,90450:1-1:
+Voimatie|115|61380:329-329:62-62,66300:329-329:,66360:93-383:220-422
+Voimatie|134|79100:1-1:2-2
+Voimatie|136|81700:1-1:2-12
+Voimatie|141|32210:1-3:2-2
+Voimatie|157|91430::30-30,91500:31-35:46-46
+Voimatie|160|65520:63-63:26-26
+Voimatie|172|75530:1-17:6-10
+Voimatie|179|90620:1-5:2-8
+Voimatie|201|06400:1-23:2-16
+Voimatie|270|82600:5-7:6-8
+Voimatie|286|65520:5-5:20-20
+Voimatie|289|78400:3-5:6-6
+Voimaväylä|209|86100::62-62,86110::10-142
+Voimistelijantie|140|08360:1-3:2-16
+Voiniementie|54|82200:63-63:6-70
+Voinsalmentie|218|58900:73-1209:292-1072,78400:983-983:
+Voinsalmentie Antinluoto|218|58900:1007-1007:
+Voinsalmentie Hevossaari|218|58900:1005-1009:
+Voinsalmentie Kantturasaari|218|58900:1009-1009:
+Voinsalmentie Kuokansalo|218|58900:1009-1009:
+Voinsalmentie Pitkäsaari|218|58900:1005-1007:
+Voinsalmentie Rossinsaari|218|58900::1006-1006
+Voinsalmentie, Hevossaari|218|58900:1007-1007:1006-1006
+Voionmaan Opisto|304|34130::
+Voionmaankatu|62|40700:5-29:6-34
+Voionmaankatu|266|33300:33-75:22-44
+Voipa-Ahontie|117|93800:7-7:
+Voipaalantie|287|37700:1-19:6-14
+Voipaanlahdentie|134|79100:9-87:
+Voipaansaari|134|79100::18-72
+Voipalantie|122|16330::84-84
+Voipalantie|175|16330:9-51:
+Voipiolahdentie|102|44300::102-102,44330:43-47:16-110
+Voipionlahdentie|102|44330:105-105:
+Voipionniemi|262|54915:47-47:38-38
+Voipionrinne|262|54915::20-48
+Voipiorinne|262|54915:41-41:36-36
+Voipiovuorentie|102|44330:33-33:40-50
+Voipolku|89|90450:1-11:2-12
+Voiponlahdentie|167|21195:37-37:
+Voippaantie|12|27510:47-157:52-158
+Voippaatie|12|27510::
+Voipuantie|206|89110:5-19:2-2,89200::4-4
+Voirasia|33|00960:1-1:,00980:1-1:
+Voisaarentie|266|34240:23-59:
+Voisaari|130|41310::2-2
+Voisalmentie|128|53920:1-37:2-18
+Voisalmi|218|58900::
+Voisalmi Pitkäsaari|218|58900::
+Voistetuntie|45|39530:119-119:150-168
+Voisuontie|140|03850:145-167:
+Voisuontie|252|31470:55-57:6-72
+Voit|184|21650::,21660::
+Voitatinkatu|128|53550:1-7:2-8
+Voitby|160|66520::
+Voitby Kvarnbacken|160|66520::
+Voitbyntie|160|66520:77-521:36-480,66530:535-611:536-624
+Voitbyvägen|160|66520:77-521:36-480,66530:535-611:536-624
+Voitie|30|12240::2-34
+Voitie|277|90450::2-2
+Voitila|177|35300:41-671:40-562,35320:469-671:484-714
+Voitilanjärvi|129|62100::
+Voitilantie|129|62100:3-17:4-20
+Voitka|220|26410::118-304
+Voitka Saari|220|26410::
+Voitkan Saari|220|26410::
+Voitkan Saari Sorkka|220|26410::
+Voitkantie|220|26410:1-5:2-4
+Voitoistentie|12|27400::398-398,27450:397-397:398-398
+Voitoistentie|27|29200:7-73:
+Voitoistentie|99|27400::,29200::
+Voitoistentie|261|27730:11-255:8-300,27740:321-655:304-592
+Voitonkatu|72|38700:3-7:4-4
+Voitonkuja|31|19120:3021-3027:3020-3026
+Voitonmutka|277|91800:3-5:2-8
+Voitonnevantie|241|61460::84-110
+Voitonpolku|199|29600:3-3:2-8
+Voitontie|11|02820:3-15:4-20
+Voitontie|63|38800::2-18
+Voitontie|77|43660::40-40
+Voitontie|99|32800:13-13:,32830:7-13:
+Voitontie|142|12700:9-13:8-16
+Voitontie|156|51670::20-20
+Voitontie|232|43440:3-5:
+Voitsunkuja|129|62100::26-28
+Voittajankaari|77|43500::2-2
+Voittajantie|201|06100:1-1:
+Voitto Hellstenin kuja|234|24240::2-2
+Voittolantie|31|19210:281-317:
+Voittolantie|239|58220:13-13:4-8
+Voittolantie|260|19370:81-263:124-124,19700:261-261:
+Voivakankatu|54|80230:5-11:4-24
+Voivala|66|20780::
+Voivalan Veneranta|66|20780::
+Voivalanranta|66|20780:1-17:2-20
+Voivalanrinne|66|20780:3-15:6-8
+Voivalantie|66|20780:1-43:18-40
+Voivalantie|142|12630:11-53:10-18
+Vojakkala|142|12950::
+Vojakkalan Puhelinasema|273|95500::
+Vojakkalan pysäkkitie|273|95500:5-41:8-58
+Vojakkalan vanhatie|273|95500:1-149:16-136
+Vojakkalanahontie|273|95590:71-105:80-102
+Vojakkalantie|41|14300:81-401:60-374
+Vojakkalantie|142|12950:21-399:8-276
+Vokkolankatu|289|78870:1-9:8-10
+Vokkolanniementie|113|73830:15-111:16-60
+Vokkolantie|57|78880::4-16
+Vokkolantie|134|79100:1-3:2-6
+Vokurintie|113|72100::88-90
+Volantie|157|91500:1-7:2-10
+Volkinojantie|166|52980:115-115:174-174
+Volkinsaari|62|41710:1-1:
+Volkkilantie|131|54710::20-40
+Volkovsaari|199|29600::10-10
+Volmarinkatu|62|40720:1-15:2-10
+Volmarintie|186|39700::80-118
+Volmarintie|216|10300:5-7:4-10
+Volmarsvägen|216|10300:5-7:4-10
+Volosaari|183|88300::
+Volot|184|21760::
+Volotintie|160|66540:7-111:72-72
+Volotisenkatu|186|39700:1-5:6-6
+Volotvägen|160|66540:7-111:72-72
+Volsgränden|140|08700:1-5:2-6
+Volsinniementie|140|08200:9-9:,08700:5-19:2-16
+Volsinniemivägen|140|08200:9-9:,08700:5-19:2-16
+Volsintie|94|02400:49-609:6-596,02550:653-773:634-756
+Volssaari|140|08700:3-133:
+Volsvägen|94|02400:49-609:6-596,02550:653-773:634-756
+Volsvägen|140|08700:5-123:8-272
+Volter Kilpis gata|274|20800:1-1:2-2
+Volter Kilven katu|274|20800:1-1:2-2
+Voltgatan|286|65320::2-2
+Voltgränd|109|68700:1-1:4-4
+Voltgränden|33|00380::2-2
+Voltintie|14|62500::6-6,62510:1-23:2-26
+Voltintie|41|14870::40-144,16900::108-144
+Voltintie|81|62300:47-437:66-348,62310:431-593:210-598
+Voltterintie|260|19310:17-83:40-40
+Volttikaari|276|04300:1-1:
+Volttikatu|65|04410:1-5:2-8
+Volttikatu|107|45120:1-19:2-26
+Volttikatu|113|70150:3-7:4-14,70700:1-7:4-14
+Volttikatu|122|15680:1-7:2-8
+Volttikatu|141|32200:1-7:
+Volttikatu|286|65320::2-2
+Volttikuja|33|00380::2-2
+Volttikuja|48|55100::2-2
+Volttikuja|80|61850:1-3:2-4
+Volttikuja|109|68700:1-1:4-4
+Volttiraitti|107|45120:1-1:2-4
+Volttitie|13|27150:1-5:2-4
+Volttitie|182|21530:3-3:2-2
+Volttitie|220|26100:15-25:18-18
+Volttitie|241|60510:3-5:2-6
+Volttitie|306|63700:3-3:4-4
+Vommala|161|40950::
+Von Daehnin katu|33|00790:1-25:2-32
+Von Daehns gata|33|00790:1-25:2-32
+Von Essenin katu|241|60220:5-5:4-4
+Von Julinin tie|216|10420:309-337:,10440:189-337:226-400,10470:9-169:10-204
+Von Knorringsvägen|15|22410:1-23:2-28
+Von Numers gata|11|02600:1-11:6-6
+Von Zansens gränd|11|02600:1-1:2-6
+Vonganlahdentie|68|87800:51-97:
+Vonkainkuja|203|93280:1-3:2-2
+Vonkalantie|69|85150:47-47:
+Vonkamiehenkuja|289|78500:1-7:2-10
+Vonkamiehentie|54|80170:1-15:2-8
+Vonkamiehentie|87|94450:1-29:2-12
+Vonkamiehentie|101|95900::2-2,95970::4-4
+Vonkamiehentie|227|96460:1-5:4-20
+Vonkanlahentie|273|95440:15-47:
+Vonkanmutka|38|89400:1-15:2-6
+Vonkantie|273|95540:17-43:
+Vonkaranta|227|97340:19-23:
+Vonkarintie|41|14500:1-9:4-4
+Vonkatie|59|83900::2-2
+Vonkatie|250|99555:1-5:6-10
+Vonkatie|189|95700:3-19:2-20
+Vonkatörmä|179|91200::2-8
+Vonäsholmen|184|21600::
+Vookelinkuja|179|90460:1-9:2-10
+Vookelinseläntie|272|41660:29-45:
+Vookelintie|28|19600::124-260,19850::124-262
+Voolahden Ylikylä|201|07450:21-161:2-156
+Voolahdentie|201|06200:87-523:88-542,07350:1163-1163:1130-1172,07450:553-1119:626-1088
+Voorintanhua|284|23600:21-95:10-24
+Vootpöksy|199|28100::,28900::
+Vootpöksyt|199|28900:1-1:42-42
+Vorellirannantie|179|91200:1-15:4-16
+Vorlokki Suolilammet|38|89400::
+Vorloksentie|113|71650:29-109:
+Vormistontie|236|38280::104-104
+Vormistontie|304|34110:3-13:2-4
+Vormsi|33|00980:1-1:2-2
+Vormunpolku|292|31750::38-80
+Vormö|50|02490::,02580::,10160::
+Vorna|245|92610::
+Vornankatu|136|81700:5-19:4-14
+Vornantie|245|92610:15-35:2-52,92700::
+Vornonsaari|239|57230:1-1:
+Vorokintie|62|40800:1-19:8-10
+Vorokintie|136|81720:1-3:2-10
+Vorokkikuja|179|90650:1-5:2-4
+Vorokkikuja|227|96460:3-5:4-6
+Vorokkikuja|287|37630:1-13:2-14
+Vorokkikuja|289|78500:3-7:2-2
+Vorokkipolku|262|54915:1-5:2-4
+Vorokkisaari|106|48410:1-1:
+Vorokkitie|87|94450:3-21:2-14
+Vorrinniementie|113|71570:119-147:230-260
+Vorsmannintie|12|27510:13-13:
+Vorssintie|61|51890:51-51:16-50
+Vortsantie|128|54230:35-99:74-74
+Vorttelitie|19|85820:5-19:26-26
+Vosalvägen|301|66600::16-36,66660::20-20
+Vosikkatie|53|12380:5-5:2-4
+Vosmestarinkatu|186|39700:1-13:2-18
+Vossikankuja|44|47400:9-13:2-20
+Vossikkatie|286|65230:3-3:,65280:3-3:
+Vossinniemi Sulkava|97|74700::
+Votgatan|274|20750:1-3:2-4
+Votka|267|72210::
+Voudin Asunto|94|02510::
+Voudiniementie|232|43100::6-6
+Voudinkatu|36|32700:1-7:2-10
+Voudinkatu|39|05830:3-9:4-12
+Voudinkatu|66|20780:1-5:2-6
+Voudinkatu|106|48600:1-7:
+Voudinkatu|141|32200:1-7:2-8
+Voudinkatu|217|21200:5-33:42-42
+Voudinkuja|11|02780:1-3:
+Voudinkuja|39|05830:3-5:4-6
+Voudinkuja|133|37560:3-3:2-4
+Voudinkuja|140|08200:1-5:4-8
+Voudinkuja|225|11130:1-13:2-20
+Voudinkuja|216|10440:1-1:2-6
+Voudinkuja|234|24800:1-3:2-4
+Voudinkuja|283|66900:3-5:2-8
+Voudinlahdenraitti|31|18100:3-5:
+Voudinmäentie|166|52890::68-82
+Voudinmäentie|191|41900:23-23:54-54
+Voudinniementie|77|43270::44-44
+Voudinniementie|232|43130:1-13:2-10
+Voudinpolku|23|49410:1-27:2-38
+Voudinpolku|45|39500:1-3:2-4
+Voudinpolku|61|51900:1-1:4-12
+Voudinpolku|100|68300:3-3:4-4
+Voudinpolku|128|54100:29-53:16-16
+Voudinpolku|133|37560:1-3:
+Voudinsaarentie|113|73500:7-261:114-336
+Voudinsaari|307|44260::
+Voudinsuo|139|83400:1-9:2-6
+Voudintie|33|00600::2-6
+Voudintie|288|01740:1-15:2-4
+Voudintie|41|14300:23-23:
+Voudintie|68|87200:1-9:2-10
+Voudintie|103|80710:21-21:
+Voudintie|88|25700:9-9:10-10,25710:1-11:8-20
+Voudintie|133|37560:1-9:2-8
+Voudintie|156|52300::8-10
+Voudintie|170|37120:1-5:2-2
+Voudintie|179|90400:1-7:2-8
+Voudintie|192|76850:5-5:
+Voudintie|194|68630:1-61:4-56
+Voudintie|201|06400:1-17:2-12
+Vourintie|53|12400:1-9:2-8
+Voutavaarantie Auveelampi|250|99645::
+Vouti Björnramin kuja|33|00790:1-3:4-6
+Voutila|222|73900::
+Voutila|237|21570::
+Voutilan Rantatie|71|51200::24-90
+Voutilantie|1|62940::10-24
+Voutilantie|288|01740:1-11:4-24
+Voutilantie|41|13500:3-29:4-28
+Voutilantie|71|51200:211-227:150-290
+Voutilantie|113|70780:5-5:8-20
+Voutilantie|128|54100:3-21:6-6
+Voutilantie|143|07920:1-13:2-16
+Voutilantie|221|77700:15-15:60-60
+Voutimäentie|239|58420:43-43:,58430:169-201:
+Voutintie|171|21270:1-3:2-4
+Voutisaari|95|59800:1-1:
+Vouvilantie|179|91300:11-11:16-16
+Vouvinkyläntie|54|82220:173-299:18-122
+Vouvinniemi|64|42440::42-42
+Vov|216|10360::
+Völjärintie|54|82220:1-23:2-18
+Vörkkelipiha|179|90830:1-9:2-10
+Vörstinluoto|4|17320::
+Vörstintie|25|41490::230-230
+Vörstintie|128|54260:3-93:6-82
+Vörågatan|286|65100:1-29:2-50
+Vöråvägen|301|66600:1-1181:2-1222,66710:1181-1443:1332-1410
+Vöstra Korsholmen Alglo|216|10600::
+Vöyrinkatu|65|04400::38-38,04430:3-39:12-38
+Vöyrinkatu|286|65100:1-29:2-50
+Vöyrinniementie|52|61500:7-7:4-6
+Vöyrintie|301|66600:1-1181:2-1222,66710:1181-1443:1356-1410
+Vöyryniementie|127|62600:27-27:26-82,65610::
+von Julinin tie|216|10440:189-301:,10470:11-11:102-170
+von Julins väg|216|10420:309-337:,10440:189-337:226-400,10470:9-169:10-204
+von Knorringsvägen|15|22410:23-23:2-2,22411::2-2
+von Zansens gränd|11|02600:3-3:

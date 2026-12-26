@@ -1,0 +1,168 @@
+FUILANTIE|182|21510::140-140
+Fuhrelundintie|143|07740:19-83:20-30
+Fuhrelundsvägen|143|07740:19-83:20-30
+Fuilantie|182|21510:209-289:130-312
+Fullmäktigegatan|288|01370:1-1:4-6
+Fullmäktigevägen|88|25700:1-15:10-14
+Fullmånen|11|02210:1-5:10-10
+Fullmånevägen|100|67400:1-27:2-20
+Fullmånsvägen|288|01760::2-6
+Fundia Wire Ab|26|10820::
+Fundia Wire Oy|26|10820::
+Funisbackantie|160|66530::8-8
+Funisbackvägen|160|66530::8-8
+Funkian|288|01300:1-5:
+Fuorttintie|107|47710::10-68
+Furubackagränden|11|02710:1-1:
+Furubackantie|88|25870:7-7:2-6
+Furubackavägen|11|02710:3-5:4-6
+Furubackavägen|88|25870:7-7:2-6
+Furubacksvägen|288|01260:3-17:2-20
+Furubacksvägen|56|22130:33-51:50-64
+Furubacksvägen|283|66850:3-59:18-18
+Furuberget|94|02540::30-30
+Furuberginkatu|66|20660:1-5:4-8
+Furubergintie|301|66600:1-13:2-12
+Furubergsgränden|288|01380::2-2
+Furubergsvägen|301|66600:1-13:2-12
+Furubo 2|184|21660::
+Furubo I|184|21660::
+Furubo III|184|21660::
+Furubo Stiftelsen Mellangård|184|21660::
+Furubo Stiftelsen Nedergård|184|21660::
+Furubo Stiftelsen Västergård|184|21660::
+Furubo Stiftelsen Övergård|184|21660::
+Furubo stiftelsen Västergård|184|21660::
+Furubogränd|24|22240:7-21:6-8
+Furuborginkatu|33|00980:3-5:2-8
+Furuborginkuja|50|10160:1-5:2-4
+Furuborgintie|50|10160:3-155:2-154
+Furuborgsgatan|33|00980:3-5:2-8
+Furuborgsgränd|50|10160:1-5:2-4
+Furuborgsvägen|50|10160:3-155:2-154
+Furubovägen|8|22270:17-17:
+Furubäcksvägen|248|01150:25-35:30-52
+Furueidsvägen|174|64220:403-421:372-372
+Furugatan|274|20720:1-9:2-12
+Furugatan|286|65230:1-27:2-28
+Furugrenen|288|01400:1-3:
+Furugränd|283|66900:1-5:2-6
+Furugränden|11|02770:1-7:2-6
+Furugränden|94|02880:3-5:
+Furugränden|100|68300:1-1:4-4
+Furugränden|274|20540:3-17:2-22
+Furuhedintie|94|02520:1-27:4-20
+Furuhedsvägen|94|02520:1-27:4-20
+Furuhemsvägen|146|22630:1-1:24-24
+Furuhjelminkuja|70|36110:3-5:2-8
+Furuholm|143|07780:1-1:2-2
+Furuholm|184|23390:19-149:12-160
+Furuholm Skåldö|216|10600::
+Furuholmen|50|10210::26-76
+Furuholmen|100|68550::
+Furuholmen|88|25900::,25950::
+Furuholmen|216|10570::
+Furuholmen|301|66640:61-107:
+Furuholminkuja|147|68580:1-7:2-6
+Furuholminpolku|147|68580:3-7:4-8
+Furuholmintie|100|68550::20-280
+Furuholmintie|147|68580:37-65:34-78
+Furuholmsgränden|147|68580:1-7:2-6
+Furuholmsskatan|100|68550::
+Furuholmsstigen|147|68580:3-7:4-8
+Furuholmsvägen|8|22270:63-75:
+Furuholmsvägen|100|68550::20-280
+Furuholmsvägen|146|22630:11-21:10-16
+Furuholmsvägen|147|68580:37-65:34-78
+Furuholmsvägen|160|65650:3-59:4-60
+Furuklobben|149|66100::,66140::
+Furuklobben|216|10600::
+Furukobben|149|66100::
+Furulottintie|109|68700:31-125:94-94
+Furulottsvägen|109|68700:31-125:94-94
+Furulundintie|88|25870:1-5:4-8
+Furulundintie|128|53300:1-7:2-2
+Furulundsvägen|88|25870:1-5:4-8
+Furumalmintie|88|25870:1-5:2-2
+Furumalmsvägen|88|25870:1-5:2-2
+Furumogränden|33|00990::4-4
+Furumonkuja|33|00990::4-4
+Furumontie|26|10900:3-83:10-68
+Furumossvägen|163|07690::50-50
+Furumovägen|26|10900:3-83:10-68
+Furumovägen|288|01380:13-15:
+Furunpolku|100|67700::2-6
+Furuntie|109|68750:1-87:2-88
+Furunäs|132|22610:17-17:30-30
+Furunäsintie|26|10900::104-114
+Furunäsintie|143|07750:135-135:14-32
+Furunäsvägen|17|22710:23-23:22-26
+Furunäsvägen|26|10900::104-114
+Furunäsvägen|94|02440:9-79:12-32
+Furunäsvägen|143|07750:135-135:14-32
+Furuporten|11|02770:5-11:2-6
+Furuskeri|199|29700:3-121:12-150
+Furuskogsgränden|288|01400:1-9:
+Furuskogsvägen|286|65280:3-93:2-90
+Furuskär|26|10900::
+Furuskär|33|00570:1-1:2-2
+Furuskär|50|10250::
+Furuskär|88|25870::
+Furuskär|187|68530:19-259:
+Furuskär|201|01180::48-48
+Furuskär|283|66900::
+Furuskär|301|66640::
+Furuskär Tvärminne|26|10900::
+Furuskäret|88|25900::,25940::
+Furuskäret|160|65760::
+Furuskäret|187|68530::
+Furuskäret|286|65410::
+Furuskäret|301|66640::
+Furuskärs Långgrynnan|286|65410::
+Furuskärsbrinken|33|00570:1-5:2-4
+Furuskärshällorna|283|66900::
+Furuskärsstigen|100|67800::6-16
+Furustigen|100|67700::2-6
+Furustigen|143|07955::4-6
+Furustigen|184|21660:1-1:
+Furustigen|216|10650:1-11:4-12
+Furustrand|132|22610:7-7:14-14
+Furustrandsvägen|88|25870::2-2
+Furustrandvägen|88|25870::4-4
+Furusundintie|143|07750:225-225:,07780:67-279:2-296
+Furusundsvägen|143|07750:225-225:,07780:67-279:2-296
+Furusvedintie|216|10300:21-21:4-50
+Furusvedsvägen|216|10300:21-21:4-50
+Furusvikintie|147|68570:7-27:14-14
+Furusviksvägen|147|68570:7-27:14-14
+Furusänkan|94|02540:17-49:24-70
+Furutorp|216|10570::
+Furutorp Eläkeläisasunnot|216|10570::
+Furutorp Pensionärsbostäder|216|10570::
+Furuudd|50|10270::
+Furuudd I|50|10210::
+Furuvikintie|33|00870:5-9:
+Furuviksvägen|18|22340::24-58
+Furuviksvägen|33|00870:5-9:
+Furuviksvägen|147|68570:15-15:
+Furuvägen|26|10900:1-21:8-24,10960:1-23:2-22
+Furuvägen|33|00270:1-3:2-4
+Furuvägen|288|01400:1-65:2-42
+Furuvägen|94|02880:1-19:2-22
+Furuvägen|100|67200:1-19:2-20
+Furuvägen|109|68750:1-87:2-88
+Furuvägen|88|25650:3-3:
+Furuvägen|143|07750:1-11:
+Furuvägen|140|08500:3-5:4-4
+Furuvägen|194|68600:11-37:2-46,68660::30-30
+Furuvägen|201|06100:7-15:2-22
+Furuvägen|274|20540:1-43:28-32
+Furuängen|94|02540:5-5:2-6
+Furuås|216|10570::
+Furuåsen|94|02540:7-41:6-28
+Furön|235|22430::
+Futkanrinne|27|29200:5-5:4-6
+Fuxgatan|274|20380:1-5:
+Fuxgränden|288|01200:1-7:6-10
+Fuxvägen|286|65230:1-5:2-6,65280::4-4
+furusundintie|143|07780:261-261:

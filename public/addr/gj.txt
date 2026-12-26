@@ -1,0 +1,27 @@
+Gjusberget|149|66100::
+Gjusgrund|286|65280::
+Gjusgrundet|301|66800::
+Gjutaregatan|33|00880:1-1:2-2
+Gjutaregränd|88|25900:1-7:
+Gjutarevägen|88|25900:1-7:4-4
+Gjutargatan|274|20360:1-11:2-2
+Gjutargränd|150|22100:3-7:2-8
+Gjutargränden|11|02650::2-2
+Gjuterigatan|216|10300:1-11:2-6
+Gjuterigränden|33|00380::2-2
+Gjuterimästarstigen|33|00380:1-1:2-2
+Gjuteristigen|33|00380::2-4
+Gjuterivägen|33|00380:1-27:2-22
+Gjuterivägen|283|66930:7-39:
+Gjuterivägen|286|65100:1-7:2-4
+Gjutformgränden|33|00380:1-5:2-2
+Gjutholmarna, Kastviken|160|66540::
+Gjutjärnsgränden|33|00700:1-7:2-8
+Gjutjärnsvägen|33|00700:1-25:2-20
+Gjutmästarstigen|33|00380:3-3:2-8
+Gjutonintie|201|07370:31-31:4-62
+Gjutonvägen|201|07370:31-31:4-62
+Gjutosvägen|300|22550:13-37:
+Gjutängsvägen|33|00960:1-11:2-4
+Gjölpo|88|25760::
+Gjövikinkatu|220|26100:1-25:2-16

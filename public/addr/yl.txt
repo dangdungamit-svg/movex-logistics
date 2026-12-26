@@ -1,0 +1,1347 @@
+YLIKYLÄNTIE|66|21500::18-32
+YLILAMMINTIE|186|39700:249-249:
+YLITALONTIE|110|88740:19-19:
+YLÄ-KINTAUDENTIE|191|41920::
+YLÄJALVE|281|99980::
+YLÖSTALONTIE|142|12630::180-180
+Yleisradioasema|20|86600::
+Yleisradioasema|113|70870::
+Ylekankaantie|69|85140::2-12
+Ylemmäinen|28|19600::
+Ylemmäintie|59|83900:189-189:
+Ylemmäisen Kirrinsaari|71|51260:1-1:
+Ylemmäisen Ruumissaari|71|51260:1-1:
+Ylemmäisen rantatie|59|83900:43-43:
+Ylemmäisenrannantie|71|51260:57-143:8-152
+Ylemmäisentie|43|74160:17-247:6-526
+Ylemmäisentie|59|83900:189-189:246-452
+Ylemmäisentie|61|51880::56-56,51890::34-76,51900:65-65:
+Ylemmäisjärventie|175|16300:37-37:8-136
+Ylemmäiskuja|175|16300:39-39:18-26
+Ylemmäistentie|28|19600:83-803:46-810
+Ylenjoentie|252|31400:13-191:70-180,31460:65-65:
+Ylenjoentie|287|37850:29-137:94-144
+Ylenlahti|71|51270::
+Ylentie|202|97900:15-17:
+Ylentie|209|86170:57-57:34-62
+Ylermigränden|33|00760:1-7:4-4
+Ylerminkuja|33|00760:1-7:4-4
+Ylerminpolku|33|00760::2-4
+Ylermintie|33|00760:1-3:2-14
+Ylermintie|288|01420:1-33:4-22
+Ylermintie|199|28330:1-7:2-6,28360:1-9:2-8
+Ylermistigen|33|00760::2-4
+Ylermivägen|33|00760:1-3:2-14
+Ylermivägen|288|01420:1-33:4-22
+Yletinsaari|179|90900::8-8
+Ylettyläntie|239|58300:21-21:8-8
+Ylhäinen|141|32440::
+Ylhäisinpolku|66|21500:1-5:2-6
+Ylhäisintie|66|21500:1-15:2-16
+Ylhäisintie|105|31500:31-91:26-36
+Ylhäisintie|137|21450:37-121:22-80
+Ylhäistentie|0|37830:3-15:6-18
+Ylhäistentie|41|16900:15-199:120-206
+Ylhäistentie|122|15560:3-95:4-6
+Ylhäistentie|152|21250:27-27:36-36
+Ylhäistentie|171|21250::
+Ylhäistentie|234|24130:1-361:2-358
+Ylhän metsäautotie|140|09120::
+Ylhänkuja|140|09120::54-90
+Ylhänrinne|140|09120::6-10
+Ylhäntie|140|09120:1-3:2-12
+Ylhäntie|278|29350:3-17:18-44
+Yli|70|36120::20-20
+Yli- Utoksentie|206|89200::80-80
+Yli- portimojärvi|268|97680::
+Yli-Airolantie|119|16600:17-17:
+Yli-Antilantie|115|61310:7-7:8-16
+Yli-Anttilantie|39|05830:5-29:2-40,05840:3-3:
+Yli-Anttilantie|157|91500:3-3:2-2
+Yli-Eerolantie|35|15880:1-23:2-16
+Yli-Eskolantie|164|04680:13-21:16-16
+Yli-Haakkointie|295|03100:1-39:2-28
+Yli-Hannulantie|199|28660:13-95:58-58
+Yli-Heikkilänkatu|266|33560:3-7:2-8
+Yli-Heikkilänkuja|266|33560:1-9:4-24
+Yli-Hinkan polku|287|37860::20-20
+Yli-Hinkan tie|287|37600:105-105:,37860:101-105:8-8
+Yli-Hinkanpolku|287|37860::8-56
+Yli-Houhalan tie|236|38250:3-3:24-62
+Yli-Houhalantie|236|38250::34-34
+Yli-Huhkaantie|304|34140:29-37:
+Yli-Huikkaantie|266|33530:1-39:2-14,33560:9-63:16-70
+Yli-Härrintie|234|25330::10-92
+Yli-Iin Kutkunsaari|117|93900::12-12
+Yli-Iin tie|42|91110:23-23:
+Yli-Iintie|42|91110:23-709:26-560,91210:701-1255:688-1130
+Yli-Iintie|203|93100:459-459:,93140:99-1069:58-666
+Yli-Immolantie|140|09430:45-215:136-150
+Yli-Jaakkolantie|214|21900::4-16
+Yli-Jaaran kuja|236|38360::2-2
+Yli-Jaarantie|236|38360:11-11:4-8
+Yli-Juholantie|173|01860:37-37:30-30
+Yli-Junttilantie|169|85500::26-40
+Yli-Jurvankatu|39|05440:5-7:2-2
+Yli-Jussilantie|70|36810:21-21:
+Yli-Juumajärven Talassaari|117|93900::2-2
+Yli-Kaivolankuja|167|21100:1-5:6-6
+Yli-Kannuksentie|74|69170:47-47:130-290
+Yli-Kariojan tie|245|92700::50-50
+Yli-Kariojantie|245|92700::50-50
+Yli-Kaukoilankuja|295|03100:23-59:60-80
+Yli-Kerpuan Jokivarsi|96|97470::
+Yli-Kieri|220|27220::
+Yli-Kitkan Akansaari|117|93900::10-10
+Yli-Kitkan Haaposaari|117|93900::6-6
+Yli-Kitkan Hautasaari|117|93600::8-8,93900::12-18
+Yli-Kitkan Hirvassaari|117|93800::20-20
+Yli-Kitkan Huvikumpu|117|93900::2-2
+Yli-Kitkan Iso Konkkisaari|117|93900::4-4
+Yli-Kitkan Jäkäläsaari|117|93900::10-10
+Yli-Kitkan Kantokari|117|93830::2-2
+Yli-Kitkan Kivisaari|117|93900::2-4
+Yli-Kitkan Kotasaari|117|93600::14-14,93900::6-14
+Yli-Kitkan Kumpusaari|117|93900::18-18
+Yli-Kitkan Kutkunsaari|117|93900::2-10
+Yli-Kitkan Lososaari|117|93900::2-114
+Yli-Kitkan Miehinkisaari|117|93800::2-28,93900::28-28
+Yli-Kitkan Naatikansaari|117|93900::2-4
+Yli-Kitkan Naatikkalahden Pikkusaari|117|93800::2-2
+Yli-Kitkan Palosaari|117|93900::2-2
+Yli-Kitkan Pikku Akansaari|117|93900::4-4
+Yli-Kitkan Pikkusaari|117|93800::4-4
+Yli-Kitkan Pilamasaari|117|93900::4-22
+Yli-Kitkan Pitkäsaari|117|93800::4-4,93900::6-6
+Yli-Kitkan Pyöreäsaari|117|93800::2-2
+Yli-Kitkan Raatosaari|117|93900::8-8
+Yli-Kitkan Raitiosaaret|117|93900::2-2
+Yli-Kitkan Ruumissaari|117|93830::
+Yli-Kiviniementie|115|61640::80-80
+Yli-Kiviniementie -|115|61640::
+Yli-Knuutilantie|37|31640:1-1:,31650:1-1:
+Yli-Knuutilantie|99|32910:17-17:6-6,32920::8-8
+Yli-Kohtamäentie|115|61640:49-49:16-76
+Yli-Kolantie|83|69600:51-51:54-54
+Yli-Korpilahti|100|67700::
+Yli-Kurentie|203|93270:27-1793:2-1956,93290::1556-1556,93420::2324-2506
+Yli-Kurki|203|93270::
+Yli-Kyrö|10|99340::
+Yli-Kätkäjärvi|227|97290::
+Yli-Labbartintie|173|01830::10-20
+Yli-Laukantie|157|91500:5-9:
+Yli-Lemuntie|66|20760:85-85:82-86
+Yli-Lepsämäntie|173|01830:43-279:16-254,01860:305-663:396-574
+Yli-Lesti|135|69450::
+Yli-Liekkojärvi|86|98230::
+Yli-Livo|203|93225::
+Yli-Lommilan kuja|11|02740:1-1:2-18
+Yli-Luostontie|250|99555:351-351:350-414
+Yli-Maariankatu|274|20400:7-25:4-32
+Yli-Matkuntie|173|05200:5-5:
+Yli-Moisiontie|66|21500:13-57:
+Yli-Mustajärventie|186|39750::46-70
+Yli-Mylly|142|12820::
+Yli-Myllynranta|142|12820::16-42
+Yli-Mäkelänkatu|122|15680:1-5:4-12
+Yli-Mäkeläntie|164|04680::34-50
+Yli-Nahamaantie|76|03600:157-157:6-6
+Yli-Nahamantie|76|03600::6-6
+Yli-Neitijärventie|86|98230::458-458
+Yli-Neitijärvi|86|98230::
+Yli-Nikkiläntie|70|36120:5-49:20-28
+Yli-Nikkiläntie|227|96100::20-20
+Yli-Nikkiläntie 5 ja 7|70|36120::
+Yli-Nissin tie|287|37800::12-12,37860:7-11:4-14
+Yli-Olhava|42|91140::,91150::
+Yli-Ollilantie|164|04600::2-50
+Yli-Paasto|142|12750:7-35:12-86
+Yli-Paila|140|08700:15-157:6-144
+Yli-Parikan metsätie|230|21310:187-187:12-12
+Yli-Peisalantie|35|15820:23-71:24-90
+Yli-Porsoontie|41|14770:43-51:8-18
+Yli-Purmo|187|68970::
+Yli-Pässintie|234|25330:1-151:52-82
+Yli-Raakkulantie|41|13500:1-39:2-32
+Yli-Rajalantie|42|91210:21-21:
+Yli-Rajalantie|115|61600:5-27:2-108
+Yli-Rannantie|115|61630::22-30
+Yli-Rantalantie|304|34180:39-39:16-122
+Yli-Ruskontie|295|03300:53-53:50-120
+Yli-Ruunolantie|103|81100:3-5:2-10
+Yli-Sassintie|170|37310:9-11:2-138
+Yli-Sepäntie|295|03790:5-11:6-12
+Yli-Sipiläntie|164|04820:3-21:10-16
+Yli-Suivalantie|142|12600:5-49:40-66
+Yli-Suontaustantie|35|16800:29-29:6-16
+Yli-Särkisentie|76|03600:99-113:14-14
+Yli-Särkistentie|76|03600:27-27:
+Yli-Tahlon rantatie|304|34140:5-71:18-70
+Yli-Talan tie|236|32740:53-57:6-58
+Yli-Tervalantie|64|42330::18-70
+Yli-Toukolantie|70|36430:5-75:30-120
+Yli-Typpyräntie|227|97240::56-56
+Yli-Utoksentie|206|89200::80-104,89210::2-94
+Yli-Utoksentie|280|91620:165-1909:2-1402
+Yli-Vallin asema|115|61730:65-65:50-50
+Yli-Vallintie|115|61640:1309-1689:1376-1704,61720:1-279:2-422,61730:581-1257:422-1444
+Yli-Vanhakyläntie|295|03790:3-3:8-16
+Yli-Vuotilantie|214|21900::10-38
+Yli-Vähäläntie|287|37860:11-11:2-18
+Yli-Yrjänäinen|80|61800:9-177:10-168
+Yli-anttilantie|157|91500:3-3:6-6
+Yli-jaakkolantie|214|21900::16-16
+Yli-luostontie|250|99540::466-466
+Yli-nikkiläntie|227|96100::6-46,96800::42-42
+Yli-suivalantie|142|12600::66-66
+Yli-typpyräntie|227|97240:79-79:56-56
+Yli-utoksentie|206|89210::94-94
+Yli-Ähtävä|187|68820::
+Yliahontie|91|42700:1-19:2-16
+Yliahontie|92|39820:33-33:2-2
+Yliannalantie|129|62100::6-36
+Ylianttilankuja|227|96900::2-8
+Ylianuntintie|273|95590:9-9:6-6
+Ylihaantie|179|90900::,90910:19-31:12-38
+Ylihaantie|215|92160:1-11:2-14
+Yliharjuntie|113|71480:211-211:24-216
+Yliheitto|222|75680::
+Ylihervontie|173|01840:1-17:
+Ylihuhta|227|96600:3-3:8-12
+Ylihukkasentie|258|89670:27-87:16-96
+Ylihurulantie|273|95530:5-29:12-38
+Ylihyryntie|42|95130:7-7:2-28
+Ylihyttimestarintie|41|14500:3-31:2-28
+Ylijoen metsätie|278|29310::290-290
+Ylijoenkuja|200|07170:15-29:8-10
+Ylijoentie|12|27640:123-123:116-116
+Ylijoentie|45|39450:69-759:340-436
+Ylijoentie|68|88200::190-190
+Ylijoentie|72|38950:45-125:54-94
+Ylijoentie|83|69600:3-179:4-280
+Ylijoentie|129|62160:3-127:2-126
+Ylijoentie|141|32410:9-231:66-88
+Ylijoentie|200|07170:1-75:36-62
+Ylijoentie|205|31900::30-100,31930::30-150
+Ylijoentie|214|21870:21-111:18-112
+Ylijoentie|227|97680::4-4
+Ylijoentie|234|25500:87-183:
+Ylijoentie|241|60550::436-436,61140:471-1059:1046-1088,61150:1037-1037:1090-1090,61160:67-1037:44-952
+Ylijoentie|236|38460:105-105:26-116
+Ylijoentie|274|20400:19-109:28-112,20460:133-147:142-144
+Ylijoentie|306|63780:31-33:34-34
+Ylijoki|10|99420:485-837:206-206,99430:825-825:2138-2138
+Ylijoki|83|69600::
+Ylijoki|304|34150::54-54
+Ylijoki Matalajoki|117|93700::
+Ylijoki-Turkisrehu|83|69600::
+Ylijokivägen|274|20400:19-109:28-112,20460:133-147:142-144
+Ylijukkolantie|227|96300:1-1:
+Ylijukurintie|179|90820:3-45:40-40
+Ylijärventie|69|85160:137-137:80-80
+Ylijärventie|101|95990::54-54
+Ylijärventie|128|54460:61-409:306-424
+Ylijärventie|189|95770:3-7:2-8
+Ylijärvi|49|99910:81-81:
+Ylikainua|203|93100::
+Ylikalliontie|72|38950:333-333:2-298
+Ylikalliontie|243|29830:43-55:224-224
+Ylikankaantie|2|85210:5-11:2-16
+Ylikankaantie|74|69100:331-333:130-570
+Ylikankaantie|81|62150:3-13:6-20
+Ylikankaantie|188|98550::34-40
+Ylikankaantie|227|97510::32-32
+Ylikannuksentie|74|69100:75-223:2-368,69170:47-321:4-354
+Ylikappale|233|98790::
+Ylikappaleenniemi|233|98790::
+Ylikartanontie|41|14500:17-17:10-24
+Ylikartanontie|213|36600:15-37:12-42
+Ylikatu|254|88600:3-21:4-24
+Ylikauppilantie|37|31640:1-11:2-2
+Ylikemi|240|98800::
+Ylikentie|201|06200:137-969:266-970,07310:37-71:2-88
+Ylikettulantie|280|91600::16-20
+Ylikevägen|201|06200:137-969:266-970,07310:37-71:2-88
+Ylikieri|220|27220::
+Ylikiimingintie|157|91410:1205-1461:32-1640,91500:75-205:32-74
+Ylikiimingintie|179|90630:71-527:370-528,90900:215-215:1228-1228
+Ylikiimingintie|280|91620:1-533:48-472
+Ylikiiskiläntie|209|86100:5-7:
+Ylikinnarigränden|274|21330:5-35:24-34
+Ylikinnarinkuja|274|21330:5-35:24-34
+Ylikoikantie|140|08500:5-27:14-14
+Ylikolantie|83|69600:79-87:46-120
+Ylikonsagränden|274|20300:1-7:2-8
+Ylikonsankatu|217|21260:1-1:4-6
+Ylikonsankuja|274|20300:1-7:2-8
+Ylikorvantie|227|96300:1-25:2-30
+Ylikorventie|173|05100:3-9:2-8
+Ylikoskelantie|179|91200:3-13:8-8
+Ylikoskenkatu|186|39700:3-5:2-10
+Ylikoskenkuja|186|39700:3-9:2-6
+Ylikoskentie|81|62420:571-571:,62430:47-615:62-630,68970::714-786
+Ylikoskentie|175|16300:465-465:,16330:9-471:34-492
+Ylikoskentie|199|38600:127-127:42-206,38650:127-173:310-310,38670:3-145:42-42
+Ylikoskentie|302|95615:39-39:28-46
+Ylikoski|245|92500::10-40
+Ylikosulantie|157|91510:9-15:
+Ylikouluntie|179|90900:15-15:2-6
+Ylikrunni|273|95400:1-1:
+Ylikuja|74|69100:3-3:
+Ylikuja|164|04530:35-51:10-66
+Ylikujantie|179|91300:9-9:10-10
+Ylikulmantie|16|31110:15-55:4-70
+Ylikulmantie|234|25330:59-577:22-532,25340:567-731:562-730
+Ylikurentie|203|93270::1482-1482
+Ylikylä|129|62175::
+Ylikylä|154|29900::
+Ylikylä|179|90900::
+Ylikylä|199|29700::
+Ylikylä|212|23950::
+Ylikylä|227|96100::,96800::
+Ylikylä|290|23210::
+Ylikylä Apajatie|227|96800::
+Ylikylä Tyykoura|154|29900::
+Ylikylän Koulu|227|96800::
+Ylikylänkatu|274|20900::8-12
+Ylikylänmäki|274|20900:13-39:
+Ylikyläntie|35|16800::62-80
+Ylikyläntie|39|05840:1-11:
+Ylikyläntie|53|14200:1-25:2-50
+Ylikyläntie|66|21500:15-15:2-32
+Ylikyläntie|88|25700:59-59:
+Ylikyläntie|137|21360:45-59:32-42
+Ylikyläntie|167|21150:17-79:74-116
+Ylikyläntie|172|75500:25-167:18-178,75530:7-23:2-114
+Ylikyläntie|179|90900:35-173:4-180
+Ylikyläntie|199|28220:1-65:2-66
+Ylikyläntie|212|23950:19-309:4-352
+Ylikyläntie|227|96800:15-105:6-104
+Ylikyläntie|285|91760:9-205:4-304
+Ylikyläntie|276|04330:3-5:4-8
+Ylikyläntie|297|62800:151-151:,62870::50-50,62880:65-151:38-146
+Ylikyläntie 176a|285|91760::
+Ylikyläntie 176b|285|91760::
+Ylikyläntie 64|285|91760::
+Ylikyrö|10|99340::,99400::
+Ylikyröntie|10|99340:69-69:28-122
+Ylikärpäntie|42|95160:435-435:208-476
+Ylikärpäntie|179|90660::30-30
+Ylikäytävän Pl|180|83630::
+Ylikäytäväntie|29|13720:1-1:2-4
+Ylikäännäntie|2|85200:73-279:26-244
+Ylikääntä|2|85200::
+Ylikörkkö|227|97610::
+Ylikörköntie|227|96100:3483-3483:,97610:31-1673:82-1322,97625:2505-3535:2050-3244,97675:1937-2559:2456-2534
+Ylilahdentie|140|09120:11-11:2-64,09220::64-64
+Ylilammentie|227|97510:273-345:220-324,97520::296-296
+Ylilammintie|186|39700:51-249:80-192
+Ylilampi|227|97655::
+Ylilaukantie|157|91500:1-45:26-42
+Ylilehto|258|89600::
+Ylilestintie|224|85900:47-787:58-700
+Yliliipolantie|234|25330:19-23:2-16
+Yliluhdantie|80|61800::20-80
+Yliluhdantie|269|64740::6-28
+Yliluomantie|63|38860:5-29:8-30
+Yliluomantie|129|62160:5-193:104-138
+Yliluostontie|250|99555::40-40
+Ylilääkärinkuja|234|25250::4-6
+Ylim Muottajärvi|49|99800::
+Ylimaa|75|64350::
+Ylimaantie|227|96500:1-15:2-18
+Ylimarkuntie|174|64610:3-169:4-178
+Ylimartimo|247|95200::
+Ylimarttilantie|137|21360:3-33:20-34
+Ylimatikkalankuja|36|32700:1-1:2-6
+Ylimattilantie|81|62240:9-37:
+Ylimattilantie|141|32440:3-5:
+Ylimattilantie|151|21560:51-235:28-236
+Ylimattilantie|209|86110:9-19:2-30
+Ylimensalmentie|77|43500:3-7:2-16
+Ylimmäinen|41|14300::
+Ylimmäinen|107|47650::
+Ylimmäinen|140|03850:1-119:28-170
+Ylimmäinen Ahmalampi|233|98995::
+Ylimmäinen Ahvenlampi|233|98995::
+Ylimmäinen Kuusilampi|117|93800::
+Ylimmäinen Lahnasjärvi|84|72980:63-147:
+Ylimmäinen Maunujärvi|49|99800::
+Ylimmäinen Menesjärvi|49|99800::
+Ylimmäinen Palojärvi|103|81235::
+Ylimmäinen Revonsaari|189|95780::
+Ylimmäinen Sarattioja|250|99645::
+Ylimmäinen Suoltijoki|240|98830::
+Ylimmäinen Vaaranlampi|86|98100::
+Ylimmäinenlampitie|86|98450::50-50
+Ylimmäinenvartto|233|98960:7-17:
+Ylimmäisen Eteläranta|295|03790::
+Ylimmäisen Honkasaari|54|81360:15-15:
+Ylimmäisen Järvi|31|19230::
+Ylimmäisen Järvi Vanhainkodanlahti|31|19230::
+Ylimmäisen Lokkisaari|54|81360:3-3:
+Ylimmäisenkuja|107|47650:1-1:126-154,47710:295-295:284-284
+Ylimmäisenkuja|276|04330:1-27:2-30
+Ylimmäisenmäentie|253|74490:45-193:72-80
+Ylimmäisenpolku|156|50100:17-17:,50350:1-17:30-30
+Ylimmäisentaival|223|56730:21-55:60-60
+Ylimmäisentie|23|49660:97-117:
+Ylimmäisentie|41|14300:1-937:10-862
+Ylimmäisentie|91|42700:21-91:10-118
+Ylimmäisentie|86|97645:1-35:
+Ylimmäisentie|126|74520:11-51:10-10
+Ylimmäisentie|156|52110:3-7:2-2
+Ylimmäisentie|213|36450:43-55:4-4,36600:43-43:
+Ylimmäisentie|234|25180:163-217:30-216
+Ylimmäisentie|253|74490::
+Ylimmäisentie|285|91780::20-46
+Ylimmäistentie|41|14300::184-184
+Ylimmäistentie|76|03600:475-475:84-446,03620::404-404,03710:63-493:60-446
+Ylimmäistentie|107|46900:29-65:26-34
+Ylimmäistentie|200|07170:1-7:4-34
+Ylimmäistentie|265|31250:101-241:194-194,31300:135-135:
+Ylimmäistentie|295|03790:639-1075:642-1100
+Ylimuonio|159|99300::
+Ylimuonion Aut Keskus|159|99310::
+Ylimuoniontie|159|99300::210-210,99310:37-237:36-242
+Ylimyksentie|299|34910:103-199:224-224
+Ylimyllyntie|53|13330:17-41:
+Ylimysjärventie|80|61910:39-39:32-38
+Ylimysjärventie|241|61100::12-12
+Ylimäenkatu|273|95450::2-6
+Ylimäentie|91|63910:19-19:
+Ylimäentie|286|65300:1-7:6-8
+Ylimäisenkuja|240|98850:3-5:2-6
+Ylimäkilä|276|04330:1-3:2-4
+Ylimäkivägen|286|65300:1-7:6-8
+Ylimännynkatu|266|33580:3-31:2-36
+Ylimäyräntie|41|14500:3-3:8-16
+Ylinaarmajärvi|227|97580::
+Ylinampa|227|97530::
+Ylinampajärvi|227|97530::
+Ylinen|304|34130::
+Ylinen Ahvenlampi|233|98995::
+Ylinen Kirjasjärventie|186|39620:19-443:
+Ylinen Lompolojärvi|189|95770::
+Ylinen Penijärvi|45|39410::,39430::
+Ylinen Savijärvi|29|13720::
+Ylinen Utkujärvi|159|99300::86-86
+Ylinen Viipurintie|41|16900:13-13:2-12
+Ylinen/maliininkari|154|29900:7-7:
+Ylinenjoki, Pitkäkuja|198|29630::
+Ylinenkatu|78|39930:3-3:2-2
+Ylinenkatu|220|26100::32-32,26200:1-45:2-42
+Ylinenkatu|284|23500:1-39:6-44
+Ylinenlompolo|189|95790::14-14
+Ylinentie|12|27430:1-7:2-4
+Ylinentie|13|27100:1-17:2-16
+Ylinentie|168|29270:9-9:
+Ylinentie|261|27750:11-121:4-152
+Ylinentie|278|28450:15-15:12-18
+Ylinentie|284|23930:7-295:10-260
+Ylinevankatu|303|84100::2-2
+Yliniemeläntie|42|95130:59-85:60-76
+Yliniemenkuja|81|62420:5-5:
+Yliniemenkuja|169|85580:35-35:34-34
+Yliniementie|19|85800:41-41:60-104
+Yliniementie|20|86680:43-53:24-32
+Yliniementie|42|95130:97-97:
+Yliniementie|115|61600:1-133:8-206
+Yliniementie|227|97220::18-18
+Yliniementie|250|97370::270-270
+Yliniittykorpi|271|69300::
+Yliniitynkuja|236|38420::2-2
+Ylinikkilänkatu|266|33580:3-21:2-12
+Ylinikkilänkuja|266|33580:1-5:2-6
+Ylinivantie|302|95660::68-162
+Ylinäppäläntie|145|91980:43-113:56-114
+Yliojankoulu|20|85620::
+Yliojantie|19|85800::14-174
+Yliojantie|45|39410:113-141:36-126
+Yliojantie|74|69100:33-33:34-36
+Yliojantie|227|96460:1-17:4-18
+Yliojantie|245|92600::2-8
+Yliollintie|173|01800:3-5:2-10
+Yliollitervontie|268|95330:21-31:2-6
+Yliopettajankatu|65|04400:1-5:6-8
+Yliopistokatu|54|80100:7-7:2-44,80130:7-41:8-44,80140:53-53:
+Yliopistokatu|179|90570:1-9:2-48
+Yliopistonkatu|33|00100:3-7:2-10,00170:1-1:2-4
+Yliopistonkatu|62|40100:1-23:2-46
+Yliopistonkatu|128|53850:11-37:18-38
+Yliopistonkatu|227|96100:3-3:2-4,96300:5-21:6-8
+Yliopistonkatu|266|33100:55-57:38-60,33500:39-45:
+Yliopistonkatu|274|20100:1-39:2-38
+Yliopistonranta|113|70210:13-17:8-8
+Yliopistonranta|286|65200:1-7:2-2
+Yliopistonrinne|113|70210:3-3:
+Yliopistontie|47|82900:1-1:2-4
+Ylioppilaankatu|266|33720:1-13:2-10
+Ylioppilaantie|179|90130::2-12
+Ylipaakkolantie|268|95300:13-791:418-800,95325:151-151:,95375:7-791:12-792
+Ylipalomäentie|45|39500:3-11:2-10
+Ylipalontie|33|00670:1-33:2-32
+Ylipalontie|96|99100:15-15:2-2
+Ylipalontie|239|58520:63-159:194-194
+Ylipalosaarentie|268|95300:23-27:8-12
+Ylipappilantie|37|31640::2-2
+Ylipekantie|297|62800:7-193:64-156
+Ylipellontie|81|62200:29-43:
+Ylipellontie|215|92260::14-42
+Ylipirjelä|137|21360:1-1:
+Yliportimojärventie|219|97680::10-16
+Yliportimonjärventie|219|97680::16-16
+Ylipurasentie|302|95620:5-11:6-10
+Ylipurontie|280|91600::10-10
+Ylipurrantie|273|95410:17-17:18-18
+Ylipykyntie|179|91300:5-65:12-12
+Ylipytingintie|279|31160:1-171:2-186
+Ylipää|96|97470:125-125:
+Ylipää|145|91980::
+Ylipää|153|86230::
+Ylipää|215|92220::
+Ylipää|244|92320::,92400::,92450::
+Ylipää|268|95300::,95355::
+Ylipää|189|95790::40-40
+Ylipää|277|91800::
+Ylipää Var|244|92320::
+Ylipään koulutie|19|85800:39-45:64-68
+Ylipäänjärvi|49|99800::
+Ylipäänkatu|273|95400:3-3:2-6
+Ylipäänte|127|62640::390-602
+Ylipääntie|1|62500:47-47:78-82
+Ylipääntie|14|62500:1-15:2-32
+Ylipääntie|81|62440:1-19:8-20
+Ylipääntie|87|95310:171-171:190-330
+Ylipääntie|89|90440:5-95:,90450:5-95:2-30
+Ylipääntie|96|97470:5-125:10-154
+Ylipääntie|127|60200::264-264,62630::140-264,62640:145-573:140-612
+Ylipääntie|138|91900:1-21:2-18
+Ylipääntie|145|91980:11-933:72-924
+Ylipääntie|153|86230:5-107:4-86,86300::44-44
+Ylipääntie|215|92140::420-420,92220:5-667:8-636
+Ylipääntie|244|92430:83-83:20-100,92450:297-777:326-790
+Ylipääntie|245|92640:1-201:38-270
+Ylipääntie|273|94460:11-131:8-118
+Ylipääntie|189|95790:21-77:2-92,97250::38-40
+Ylipääntie|277|91800::10-10
+Yliraasakantie|42|91110:11-23:
+Ylirannantie|127|62630:61-657:14-648,62900::370-370
+Yliranta|42|91110::
+Yliranta|179|91300:23-23:48-48
+Yliranta|273|95500:7-229:12-228
+Yliranta|189|95700::
+Yliraumo|273|95420::
+Ylirautiolantie|85|94200::20-54
+Ylirihkontie|137|20380:1-1:2-4
+Yliriimalantie|268|95330::12-12
+Ylirovantie|10|99410:45-45:24-40
+Yliruikantie|227|97140:15-15:,97160::2-2
+Yliruikka|227|97170::
+Ylisaarentie|129|62100:1-17:6-22
+Ylisaarentie|241|60560:39-39:38-38,61470:9-9:28-28
+Yliseläntie|81|62375:1-5:2-8
+Yliseläntie|123|66450:7-7:4-6
+Ylisen-Sappiontie|306|63660::74-114,63700:119-119:74-112
+Ylisenauvila|256|58720::
+Ylisenjoentie|198|29640:1-59:6-280
+Ylisenjärventie|54|82120:19-305:16-318,82140::
+Ylisenjärventie|103|81235::350-494
+Ylisenjärvi|54|82120::
+Ylisenkatu|266|33710:1-3:4-6
+Ylisenkoskentie|236|38510:11-87:2-140
+Ylisenkuja|288|01370:1-3:2-2
+Ylisenkuja|99|32920:89-89:70-70
+Ylisenkuja|115|61280:1-3:
+Ylisenkulmantie|205|31810:37-37:30-30,31850:101-191:
+Ylisenlehdontie|302|95690:29-29:
+Ylisenluhdantie|124|23800:45-45:42-42
+Ylisenmyllyntie|261|27800:13-89:2-90
+Ylisenmäentie|81|62310:1-1:100-158,62350:5-155:36-158
+Ylisenojantie|209|86160:19-73:22-72
+Ylisenperäntie|186|39770:57-117:90-90
+Ylisenrinnantie|115|66340:5-57:24-26
+Ylisensahantie|154|29900:9-23:12-26
+Ylisentie|45|39410:9-185:28-156
+Ylisentie|70|36340::14-20
+Ylisentie|72|38920::30-94
+Ylisentie|80|61800:3-37:30-30
+Ylisentie|129|62100:9-25:72-72
+Ylisentie|181|17500::38-82
+Ylisentie|196|33960:5-71:,33980:65-71:72-72
+Ylisentie|228|56410:35-259:10-12
+Ylisentie|241|60100:1-15:2-32
+Ylisentie|236|38220::50-108
+Ylisentie|292|37420:27-27:
+Ylisentie|304|39310:3-3:10-20
+Ylisenvaarantie|250|99690:451-451:
+Ylisenvainiontie|129|62100:3-3:
+Yliseppäläntie|303|84880:3-21:8-12
+Ylisepäntie|140|03850::38-40
+Ylisgrund|149|66100::
+Ylisilta|140|03850:73-73:74-74
+Ylisimo|219|97720::
+Ylisimo Sääskikoski|219|97700::
+Ylisippolantie|129|62100:3-29:6-30
+Ylisitarintie|133|37500:1-35:2-26
+Ylisjoentie|173|05200:3-15:2-10
+Ylisjoentie|276|04370:43-43:4-30
+Ylisjärvenkuja|234|25130:1-9:2-12
+Yliskallio|236|38460::
+Yliskallionkuja|11|02210:1-1:2-2
+Yliskalliontie|11|02210:3-3:2-2
+Yliskallo|236|38460::
+Yliskallontie|236|38460:155-155:8-164
+Yliskuja|266|33720:3-3:2-4
+Yliskylä|16|30420:431-431:430-430
+Yliskylä|177|35100::,35300::
+Yliskylä|186|39700::
+Yliskylä-Parkanonjärvi|186|39700::
+Yliskylän puistokatu|33|00840:3-15:4-6
+Yliskylänkaari|33|00840:1-23:2-20
+Yliskylänkatu|16|30420:3-7:8-10
+Yliskyläntie|33|00840:1-11:2-6
+Yliskyläntie|40|39130:11-17:10-12
+Yliskyläntie|45|39580:1411-1461:1460-1460
+Yliskyläntie|55|31600:69-69:
+Yliskyläntie|177|35100:51-601:20-480,35300:431-629:
+Yliskyläntie|186|39700:1-1079:4-1210,39780::1042-1042
+Yliskyläntie|234|25520:3-273:4-274
+Ylismaantie|288|01360:9-9:2-2
+Ylismattilantie|162|23100:35-35:140-140
+Ylismäenkuja|11|02210:3-3:2-14
+Ylismäentie|11|02200:15-15:,02210::2-2,02250::12-12
+Ylisokojantie|100|67100:27-27:338-338,67500:41-299:128-376
+Ylispuuntie|179|90420:1-25:2-34
+Ylispuuntie|241|60200:3-29:4-32
+Ylispääntie|170|37120:1-141:18-760
+Ylispääntie|274|20320::2-4
+Ylispäävägen|274|20320::2-4
+Ylisrinne|11|02210:1-5:2-22
+Ylistalontie|152|21230:3-3:8-32
+Ylistalontie|162|23140:41-41:
+Ylistalontie|182|21530:13-13:14-16
+Ylistalontie|229|34870:1-13:2-14
+Ylistalontie|234|25250:3-23:14-36
+Ylistaronkatu|141|32200:3-19:2-36
+Ylistarontie|46|60450:1125-1125:
+Ylistarontie|81|62375:3-801:4-820,62380:85-407:58-372
+Ylistarontie|99|32800:3-849:16-824
+Ylistarontie|237|21570:3-47:16-16
+Ylistarontie|241|60450:1595-1595:,60560:1591-1597:1200-1700,61400:123-1599:130-130,61401:921-921:,61410:123-1107:128-892
+Ylistenniementie|236|38250:13-89:22-148
+Ylistenrannantie|236|32730:49-191:60-210,32740::198-198,38200:65-65:64-310,38280:409-413:
+Ylistentie|205|31900:21-193:52-186
+Ylistuvankatu|234|24130:1-17:2-18
+Ylistönmäentie|62|40500:1-33:2-26
+Ylistörmä|11|02210:1-5:4-4
+Ylisuon metsätie|69|68100::
+Ylisuontie|69|68100::
+Ylisuvanne|293|69700::
+Ylisuvannontie|96|97470:1-67:12-12
+Ylisuvannontie|227|97340:45-45:44-44
+Ylisuvannontie|285|91790:23-495:16-456
+Ylisuvannontie|293|69700::2-2,69820::2-2
+Ylisuvannontie 80 Ylitalo Pj|96|97470::
+Ylisuvanto|285|91700::
+Ylisuvantovägen|293|69700::2-2,69820::2-2
+Ylisvainiontie|170|37310::6-14
+Ylisyöksy|48|55100::16-16
+Ylitalo|93|43900::
+Ylitalo|285|92830::
+Ylitalo|281|99980::
+Ylitalo-Karjantie|127|62630:107-169:90-90
+Ylitalogatan|274|20300:1-25:2-38
+Ylitalonkatu|273|95420:7-21:8-22
+Ylitalonkatu|274|20300:1-25:2-38
+Ylitalonkoskentie|157|91410::10-20
+Ylitalonkuja|179|91300:55-81:
+Ylitalonkuja|245|92500:5-5:,92520:5-5:20-20
+Ylitalonmutka|179|90840::12-34
+Ylitalonrinne|179|90660:9-17:
+Ylitalontie|55|31630:19-95:16-22
+Ylitalontie|68|87900:63-311:62-122
+Ylitalontie|69|85120:1-37:
+Ylitalontie|74|69100:39-191:10-138
+Ylitalontie|94|02880:3-7:
+Ylitalontie|110|88740:13-13:10-10
+Ylitalontie|124|23800::2-2
+Ylitalontie|127|62630:29-29:14-20
+Ylitalontie|141|32200:41-41:2-30
+Ylitalontie|140|08100::128-128,08800:93-107:6-156
+Ylitalontie|159|99310:25-25:6-12
+Ylitalontie|167|21110:1-21:2-22
+Ylitalontie|169|85500:9-37:8-36
+Ylitalontie|179|91300:17-31:
+Ylitalontie|194|68600:3-13:4-14
+Ylitalontie|203|93250:17-17:,93280:17-17:
+Ylitalontie|215|92140:11-11:10-44
+Ylitalontie|219|97700::2-4
+Ylitalontie|227|97610:21-21:16-16
+Ylitalontie|230|21310::8-8,21340:3-5:4-12
+Ylitalontie|233|98980:5-5:
+Ylitalontie|234|25370:35-63:50-90
+Ylitalontie|237|21590:43-43:2-76
+Ylitalontie|250|97370:3-7:12-12
+Ylitalontie|254|88600:3-5:
+Ylitalontie|265|31300:21-39:2-40
+Ylitalontie|271|69310:25-55:
+Ylitalontie|189|95750:1-1:2-4
+Ylitalontie|277|91800:5-25:4-32
+Ylitalontie|280|91620:9-59:28-28
+Ylitalontie|295|03250:1-7:2-8
+Ylitalontie|302|95670:3-81:30-54
+Ylitalontie|303|84100:3-7:6-8
+Ylitalontörmä|179|91300::4-12
+Ylitarhantie|86|98440::8-8
+Ylitie|78|39930:3-11:10-10
+Ylitie|159|99320:5-15:
+Ylitie|167|21100::2-12
+Ylitie|175|16280:23-699:8-664,16300::312-312
+Ylitie|265|31300:1-3:2-6
+Ylitie|274|20810:1-35:2-24
+Ylitie|293|69700:1-3:2-4
+Ylitilantie|173|01800:5-53:6-52
+Ylitirintie|179|90910:13-27:8-30
+Ylitjoentie|175|16270:1-3:2-80
+Ylitolosentie|227|97170::12-12
+Ylitolpantie|234|25360:7-95:2-100
+Ylitornio Raanujärvi|189|95600::
+Ylitorvisentie|85|94200:9-9:2-8
+Ylitossavantie|268|95300::4-4,95330::18-18
+Ylittenlahdentie|177|35270:15-15:,35400::258-258,35420:17-17:,35480:15-53:258-258
+Ylituomentie|72|38950:11-15:
+Yliturjantie|129|62100:1-13:10-18
+Ylitörmäntie|179|91300:13-13:
+Yliuntisentanhua|69|85100:23-23:
+Yliuntisentie|69|85100:13-25:92-92
+Yliuparintie|45|39410:51-55:2-38
+Ylivaarantie|86|98360:5-9:8-8
+Ylivainiontie|101|95900:1-1:,95920:5-5:
+Ylivainiontie|297|62800:1-1:
+Ylivaskuri|244|92400::
+Ylivedentie|156|52100:13-1025:14-1006
+Yliveiskantie|169|85500:147-147:
+Yliverstaankuja|276|04500:1-3:2-4
+Ylivesi|156|52100::
+Ylivieskantie|2|85200:595-595:34-34
+Ylivieskantie|20|86600:589-589:194-570
+Ylivieskantie|69|85100::50-140,85140:941-949:930-936
+Ylivieskantie|74|69150:5-99:
+Ylivieskantie|169|85500:63-787:82-872
+Ylivieskantie|178|84460::1182-1388,86300:87-469:186-188
+Ylivieskantie|242|84100::806-806,85340:509-851:464-832,85410::32-38,85430:177-281:250-272
+Yliviitalantie|81|62300:1-791:4-846,62375:781-921:828-940
+Ylivojakkala|273|95500::
+Yliökankaantie|83|69600:55-55:
+Yliönkankaantie|83|69600:31-55:34-34
+Yljäkkä|128|54120::6-6
+Ylletygsgränden|11|02780:3-9:
+Yllikkälänraitti|128|53850:311-311:,54300:167-311:80-292
+Yllikkäläntie|128|54300:21-69:26-42
+Yllinkuja|127|62600:3-3:8-8
+Yllintie|14|62500::14-40,62540::28-28
+Yllintie|81|62300:25-35:8-34
+Yllisgrund|149|66100::
+Yllitynmäentie|29|13720:3-9:4-12
+Yllitynrinne|29|13720::2-6
+Yllityntie|29|13720:5-73:4-22
+Ylläksentie|96|99100::54-1300,99120::1300-1300
+Ylläksentie|101|95900:13-227:144-234,95930:227-227:64-64,95970:225-241:224-224
+Yllänpää|167|21150::30-30,21160::60-90
+Ylläs-Topintie|101|95980:3-3:4-4
+Ylläsjoentie|101|95900:1-19:2-22
+Ylläsjokisuu|101|95900:21-21:
+Ylläsjärven Tunturikylä|101|95980::
+Ylläsjärventie|96|99120:1497-1497:
+Ylläsjärventie|101|95900:19-111:20-136,95980:139-151:140-162,95990:1-61:2-112
+Ylläsjärvi|96|99100::,99120::
+Ylläsjärvi|101|95980::
+Ylläsjärvi Ppa 1|96|95900::
+Ylläsjärvi Ppa 2|96|95900::,95980::
+Ylläsjärvi Ppa 2|101|95900::,95980::
+Ylläsmajantie|101|95970:1-19:2-16
+Yllästievantie|101|95980:1-7:2-14
+Yllästokka|96|95980::
+Yllästunturi|101|95970::
+Yllästunturi, Varkaankuru|101|95970::
+Yllästunturigränden|33|00970:1-1:2-2
+Yllästunturin Linkkiasema|101|95900::
+Yllästunturin huippu|101|95980::
+Yllästunturinkuja|33|00970:1-1:2-2
+Yllästunturintie|33|00970:1-3:2-2
+Yllästunturivägen|33|00970:1-3:2-2
+Yllästuulentie|96|99120:1-1:14-14
+Yllöläntie|41|13500:29-29:34-34
+Yllöntie|140|03850:23-23:16-34
+Yllöntie|284|23500:11-347:10-292
+Ylmäsaari|128|53400:9-115:
+Ylpiäoja|203|93280::
+Ylpöntie|0|37800:1-15:2-24
+Yltiä|91|42800::
+Yltiä Koivumäki|91|42800::
+Yltiänniementie|91|42800:159-181:84-154
+Yltiänniementie|131|54710:25-51:6-56
+Yltiäntie|91|42800:371-371:328-328,42820:369-433:148-370
+Yltiönjärven saari|111|42100:1-1:
+Yltiönjärventie|111|42100::182-182
+Ylttistenjärventie|167|21130:7-49:,21140:17-29:20-20
+Ylttistentie|167|21130:23-271:40-174
+Yltäkylänkaari|234|25390:5-41:14-40
+Yltävänperäntie|229|34430::312-312,34450:11-299:38-326
+Yltävänrannantie|299|34970:57-57:
+Ylä Pulmakjärvi|281|99990::
+Ylä Sapelintie|88|25900:1-3:
+Ylä-Aste|173|05200::
+Ylä-Etelämäki|91|42700::
+Ylä-Fallin kuja|33|00690:1-1:2-10
+Ylä-Fallin polku|33|00690::2-10
+Ylä-Fallin tie|33|00690:1-13:2-56
+Ylä-Haikkoontie|201|06400:41-83:6-10,06750:99-123:124-124
+Ylä-Hangasojantie|49|99830:153-165:10-154
+Ylä-Hankaanojankaari|175|16320:1-25:2-14
+Ylä-Heparontie|107|45160:11-23:10-26
+Ylä-Hiukkasentie|166|52740::80-106
+Ylä-Honkalantie|229|34410:13-39:20-82,34430::80-80
+Ylä-Honkamäentie|68|88270:69-99:28-28
+Ylä-Hulikkala|58|19650::
+Ylä-Ilomäki|12|27600::
+Ylä-Jaakolantie|277|91800:9-11:10-12
+Ylä-Jalve|281|99980::
+Ylä-Jokela|262|54920::
+Ylä-Juurikonpolku|238|54770:25-25:26-26
+Ylä-Juurikontie|238|54770:3-3:30-30,54800:3-3:
+Ylä-Järvinen|44|19160:405-405:
+Ylä-Järvistentie|44|19160:277-337:270-324
+Ylä-Katajantie|136|81970:43-43:
+Ylä-Katajavaarantie|103|81120:7-25:10-20
+Ylä-Kautuntie|229|34600:33-143:40-68
+Ylä-Kerkkolantie|64|42100::6-20,42300::20-20
+Ylä-Kettulankuja|54|80230:1-5:2-2
+Ylä-Keyritty|222|73900::
+Ylä-Kinni|71|51340::
+Ylä-Kintaudentie|191|41920:67-67:,41925:475-819:394-810
+Ylä-Kokkolankatu|122|15340:5-13:4-10
+Ylä-Kolinite|136|83960:21-21:
+Ylä-Kolintie|136|83960:1-39:2-22
+Ylä-Kolkintie|165|35700:757-757:,42830:383-959:306-896,42850:877-877:706-706,42870::928-928
+Ylä-Kolkintie|299|42850::940-940,42870:1021-1467:930-1454
+Ylä-Kontuniementie|229|34600:11-15:10-42
+Ylä-Kotvakontie|294|74200:215-327:318-338
+Ylä-Kruusintie|262|54920:3-3:2-2
+Ylä-Kuhanen|166|52850::
+Ylä-Kuhanen Pitkälahti|166|52700::,52850::
+Ylä-Kuhasentie|156|52700::18-144,52830::20-36
+Ylä-Kukkolantie|35|16800:1-7:2-18
+Ylä-Kutumäki|259|77600::
+Ylä-Kuusela|97|74630::
+Ylä-Köngäs|281|99980::
+Ylä-Laurilantie|199|29570:47-85:48-86
+Ylä-Lepistöntie|177|35420::42-42
+Ylä-Luostantie|222|75680::1358-1358
+Ylä-Lyly|128|54100:21-21:56-56
+Ylä-Lylyn tie|47|81450::30-30
+Ylä-Lylyntie|47|82915:29-29:
+Ylä-Malmin tori|33|00700:1-5:2-6
+Ylä-Mellantie|64|42300:1-3:2-2
+Ylä-Mikkolantie|55|31610:3-7:8-8
+Ylä-Monikontie|32|79700:3-3:20-20
+Ylä-Morontie|260|19230:17-221:150-150
+Ylä-Mulkujärventie|49|99800:205-221:
+Ylä-Mäkelän tie|59|83900:1-1:6-6
+Ylä-Narvantie|292|37370:3-157:2-150
+Ylä-Nikarantie|156|50600:5-5:2-6
+Ylä-Ottolantie|58|19920:63-63:32-50
+Ylä-Partalantie|64|42100:1-885:2-930
+Ylä-Peltolantie|111|17840::10-22
+Ylä-Pieksän Simonsaari|113|73350:1-1:
+Ylä-Pietiläntie|4|17220:33-33:
+Ylä-Pietiläntie|64|35630::148-148
+Ylä-Pirttijärvi|271|69310::
+Ylä-Poskisen Sutkinniemi|113|73730:1-1:
+Ylä-Postojoki|250|99600::
+Ylä-Pulkon Talassaari|113|71775::24-24
+Ylä-Purolantie|59|83940:21-61:42-50
+Ylä-Puukilantie|111|17800:1-1:
+Ylä-Rante|277|91800::2-6
+Ylä-Raudanlampi|86|98420::
+Ylä-Rieveli Kousanniemi|166|52700::
+Ylä-Rieveli Ronantie|166|52980::
+Ylä-Runttimäentie|64|35800::20-22,35820:25-101:20-90
+Ylä-Runttimäentie|165|35820:99-109:
+Ylä-Ruokojärventie|166|52850:171-185:28-186
+Ylä-Ruokojärvi|238|54800::
+Ylä-Ryötylampi|166|52890::
+Ylä-Ryötyntie|166|52890:5-155:22-168
+Ylä-Rääveli|166|52700::
+Ylä-Rääveli Haaralahti|166|52730::
+Ylä-Rääveli Nuutinsaari|166|52980::
+Ylä-Saarikon ranta|130|41370:35-61:
+Ylä-Sallaantie|62|40500:9-49:
+Ylä-Salmisen tie|294|74270:37-151:44-44
+Ylä-Salvasentie|156|52110:1-9:2-8
+Ylä-Satakunnantie|78|39920:515-1357:502-1064,39930:11-353:18-870
+Ylä-Satakunnantie A|78|39930::
+Ylä-Satakunnantie C|78|39930::
+Ylä-Satakunnantie D|78|39930::
+Ylä-Siikajärven Riissaari|113|73320::48-48
+Ylä-Siilintie|192|76850:31-245:240-470,77110:31-131:10-340
+Ylä-Simolantie|223|56610:21-209:40-202
+Ylä-Sivula|118|43700::
+Ylä-Suolijärvi|202|97900::
+Ylä-Syvälahdentie|31|18120:93-97:108-108
+Ylä-Säkäjärventie|155|49770:5-95:22-190
+Ylä-Särkilahti|239|58550::
+Ylä-Säterinkatu|201|06100:1-13:2-26
+Ylä-Taipale|191|41900:37-37:58-58
+Ylä-Taipaleentie|58|19650:3-173:10-80
+Ylä-Tarsalantie|156|50100::6-10,50970::8-10
+Ylä-Tihtarin metsätie|62|41880:709-709:596-596
+Ylä-Tiimolantie|156|52510:1-1:8-8
+Ylä-Tommolantie|166|52700:51-279:44-214
+Ylä-Tuprantie|54|81200:11-11:70-90
+Ylä-Tuusjärvi|31|19210::2-2
+Ylä-Untolantie|66|20660:3-3:2-10
+Ylä-Uusimo|195|44860:275-275:
+Ylä-Vainio|31|19210::2-102
+Ylä-Valkeaisentie|258|89600:1-19:
+Ylä-Valtimontie|172|75700:55-201:76-960,75840:201-871:270-850
+Ylä-Valtola|207|52200::
+Ylä-Varman tie|144|19950:103-103:360-472
+Ylä-Varmantie|144|19950:253-253:382-444
+Ylä-Varpanen|253|74420::
+Ylä-Varpasentie|253|74300::,74420:121-487:84-118
+Ylä-Vieki|136|81860::
+Ylä-Vihtaniemi|73|43300::
+Ylä-Viivajärvi|77|43500::,43660::
+Ylä-Vinkarantie|47|81430:3-3:2-2
+Ylä-Viuhantie|122|15230:9-39:8-38
+Ylä-Voimalantie|60|35500:55-55:52-52
+Ylä-Vuohijärventie|62|41820::20-104
+Ylä-Vuotsantie|47|81420::26-28
+Ylä-Väkkäräntie|156|52420:77-77:
+Ylä-Väärintie|229|35740:51-71:8-66
+Ylä-ottolantie|58|19920:63-63:
+Yläahontie|113|73350:17-17:26-50
+Yläahontie|218|58940::42-88
+Yläahteentie|244|92350::14-18
+Yläaitankatu|62|40320:1-1:2-6
+Yläaste|206|89200::
+Yläaste|233|98900::
+Yläaste|258|89800::6-6
+Yläaste A|142|12700::
+Yläaste B|142|12700::
+Yläasteen Koulun Asuntola|101|95900::
+Yläasteen asuntola|49|99800::
+Yläasteen rivitalo C|78|39930::
+Yläasteen rivitalo D|78|39930::
+Yläasteentie|227|97635:25-25:24-24
+Yläenontie|281|99950:55-55:
+Ylähaantie|107|46730:15-71:10-62
+Ylähanganpolku|122|15150::2-4,15160:1-1:2-8
+Ylähangantie|199|28190:3-5:2-2
+Ylähangantie|201|06150:1-11:
+Ylähanka|274|20900:1-1:2-2
+Yläharjuntie|218|58900:45-45:90-156
+Yläharjuntie|298|49860:11-21:14-46
+Yläharjuntie 142b Suurisalo|218|58900::
+Yläheinämäentie|275|71280::
+Ylähonka|64|42100:1-3:2-6
+Ylähonka 1 ja 3|64|42100::
+Ylähonkamäentie|68|88270::
+Ylähuuhintie|239|58300::42-104
+Yläinenvuori|177|35100::78-78
+Yläisenperäntie|304|34300:11-131:56-142
+Yläjalve|281|99980::
+Yläjuoksu|11|02920:1-9:4-8
+Yläjärventie|68|87800::120-120
+Yläjärventie|156|52100::84-84,52150:59-101:
+Yläjärventie|234|25110:31-31:48-90
+Yläjärventie|236|38300:39-157:178-200
+Yläjärventie|290|23260:39-125:36-112
+Yläjärventie|299|42850:47-131:42-220,42870:235-235:220-220
+Yläjärvistentie|122|19160:27-93:16-240
+Yläkaarre|106|48230:1-63:2-56
+Yläkalimentie|179|90540:5-11:14-52
+Yläkallionkuja|3|63300:1-3:4-6
+Yläkallionrinne|11|02760:1-9:4-6
+Yläkalliontaival|129|62100::12-12
+Yläkalliontie|11|02760:1-43:2-30
+Yläkanava|136|81720::
+Yläkanavantie|32|79700::26-26,79810:33-33:42-42,79820:11-41:2-30
+Yläkanavantie|136|81700::50-50,81720:5-49:28-48
+Yläkangaskatu|128|53100:1-5:2-8
+Yläkarontie|0|37800:1-1:2-18
+Yläkartanonkuja|11|02360:3-7:2-6
+Yläkartanontie|11|02360:19-41:18-30
+Yläkaskenkuja|33|00740:1-25:2-22
+Yläkaskentie|33|00730:1-17:2-8,00740:19-47:12-30
+Yläkataja|203|93280:1-3:
+Yläkatu|42|91100:3-51:2-28
+Yläkatu|43|74120:1-13:2-20
+Yläkatu|68|87500:1-27:4-30
+Yläkatu|106|48700:3-37:2-22
+Yläkatu|113|70820:1-13:2-6
+Yläkatu|122|15610:1-21:2-20
+Yläkatu|227|96100:1-1:
+Yläkatu|258|89600:1-7:4-12
+Yläkaupinkuja|11|02360:1-1:2-2
+Yläkeitinki|199|29600:1-5:
+Yläkettulankuja|54|80230:3-3:
+Yläkeyritty|222|73900::
+Yläkeyrityntie|222|73900:25-25:
+Yläkierto|234|25660:7-75:8-68
+Yläkiertotie|88|25860:3-15:2-18,25870::12-12
+Yläkiiskijärvi|227|97520::
+Yläkirintie|202|97900:1-9:
+Yläkivenpolku|33|00920:1-1:2-2
+Yläkivenrinne|33|00920:3-3:2-6
+Yläkiventie|33|00920:1-15:2-16
+Yläkivi|62|40630:3-3:4-4,40640:1-9:2-6
+Yläkkääntie|128|54410:25-243:8-244
+Yläkolintie|137|21420:19-19:4-6
+Yläkolkintie|91|42820:45-309:92-272,42870:1491-1491:
+Yläkorpela|276|05430:25-25:14-14
+Yläkorpijoki|250|99560::
+Yläkortteentie|207|52200::16-34
+Yläkorventie|4|17240:25-81:62-100
+Yläkorventie|172|75500:13-15:2-2,75970:5-5:
+Yläkoskentie|62|40800:1-29:2-42
+Yläkoskentie|93|43900::80-170
+Yläkoskentie|103|80510:3-13:8-22
+Yläkoskentie|115|66300:13-51:12-48
+Yläkoskentie|208|49270:37-109:24-68
+Yläkoskentie|259|77600:3-5:
+Yläkoskivägen|208|49270:37-109:24-44
+Yläkouluntie|215|86400:1-1:2-6
+Yläkuja|48|55800::4-4
+Yläkuja|131|54710:49-71:12-58
+Yläkuja|185|59100:1-3:2-4
+Yläkuja|200|07170:3-7:2-10
+Yläkuona|239|58200::
+Yläkuonantie|239|58200:13-363:44-376
+Yläkuuntie|96|99130:1-1:2-14
+Yläkyläntie|28|19620:65-89:66-66
+Yläkyläntie|32|79810:7-7:8-18
+Yläkyläntie|103|80790:1-9:2-10
+Yläkyläntie|106|48410:13-93:18-88
+Yläkyläntie|113|73360:31-199:118-148
+Yläkyläntie|88|25700:39-59:20-36
+Yläkyläntie|218|58900::38-44
+Yläkyläntie|238|54750:9-21:20-20
+Yläkyläntie|256|58700:9-13:4-10
+Yläkyläntie|260|19620::156-156
+Yläkyläntie|294|74270:17-79:36-54
+Yläköngäs|281|99950::,99980::
+Yläköngäs Kaltio|281|99980::
+Yläkönkään Aut Keskus|281|99980::
+Ylälahdentie|62|40500:1-15:2-22
+Ylälammintie|291|72300::26-92
+Ylälampsi|214|21900:15-53:
+Ylälaude|138|91910:9-9:8-10
+Ylälaurilantie|42|91210:17-17:36-46
+Ylälenkki|159|95970:5-9:,99300:7-7:10-10
+Yläliesijoki|250|99600::
+Yläluosta|222|75680::
+Yläluosta Höylä|222|75680::
+Yläluostantie|222|73900:57-57:6-1358,75680:409-1305:450-1510
+Yläluoto|262|54960::10-10
+Ylälänsi|101|95980:3-7:4-20
+Ylämaankatu|65|04430:3-9:2-16
+Ylämaankieppi|188|98530::4-4
+Ylämaankuja|201|06400:3-5:4-4
+Ylämaantie|94|02880:5-15:4-20
+Ylämaantie|122|16100::108-108
+Ylämaantie|123|66450:211-351:,66460::
+Ylämaantie|128|53850:81-81:,54300:81-985:204-888,54390:1139-1569:1160-1826,54410:2091-3011:2020-3092
+Ylämaantie|137|20460:15-27:2-30
+Ylämaantie|220|26840:3-3:12-16
+Ylämaantie|276|04340:1-23:2-10
+Ylämaantie|298|49900::
+Ylämajanpolku|49|99830:1-1:
+Ylämajantie|49|99830:1-1:
+Ylämetsätie|157|91500:5-21:
+Ylämukansaari|49|99870::70-70
+Ylämummo|266|33540:3-11:
+Ylämurjaanintie|273|95410:7-19:22-22
+Ylämylly|139|80400::
+Ylämyllyn Varuskunta|139|80400::
+Ylämyllyn ratapiha|139|80400::
+Ylämyllyntie|11|02740:3-9:2-12
+Ylämyllyntie|62|40640:1-11:4-4
+Ylämyllyntie|93|43900::40-40
+Ylämyllyntie|114|63230:9-21:30-60
+Ylämyllyntie|180|83500:11-11:,83550:19-19:10-14
+Ylämyllyntie|139|80400:31-97:20-94
+Ylämäenkatu|128|53300:1-5:2-4
+Ylämäentie|11|02760:1-21:2-2
+Ylämäentie|23|49400:7-331:14-350
+Ylämäentie|61|51900::4-12
+Ylämäentie|62|41330:87-87:58-66
+Ylämäentie|113|71520:19-19:8-8
+Ylämäentie|143|07980:7-33:12-22
+Ylämäentie|191|41925:213-213:28-256
+Ylämäentie|222|75680:33-33:20-70
+Ylämäentie|248|01150:9-105:44-114
+Ylämäentie|236|38210::2-50
+Ylämäki|137|21420:1-3:2-4
+Ylämäki|179|90820:1-9:2-14
+Ylämäki|274|20810:1-9:
+Ylämäkikatu|136|81750:5-15:2-16
+Ylämäntytie|139|80400:1-5:4-24
+Yläne Raasi|214|21900::
+Yläneentie|12|27600:183-251:16-102,27640:383-775:382-630,27650:1221-1449:930-1184
+Yläneentie|41|16900:519-519:
+Yläneentie|162|21900:1941-1941:,23100:37-1937:42-1952
+Yläneentie|176|32500:1-869:2-904,32520:571-941:380-940
+Yläneentie|214|21870:1-859:6-880,21930:893-1039:1092-1092
+Ylängöntie|69|85100::30-80
+Yläniemenkuja|177|35100:1-1:
+Yläniementie|130|41340:1-51:2-34
+Yläniementie|159|99300:3-3:4-6
+Yläniementie|177|35100:37-111:2-116
+Yläniitynkaari|276|04330:1-13:2-14
+Yläniitynkatu|128|53550:3-13:4-24
+Yläniitynkuja|11|02760:3-5:2-12
+Yläniitynkuja|107|46960:117-117:114-114
+Yläniitynpolku|107|46960:59-59:
+Yläniityntie|11|02760:3-7:4-14
+Yläniityntie|62|41450::12-14
+Yläniityntie|107|46960:63-121:54-148
+Yläniityntie|122|15340::140-140
+Ylänkökatu|106|48600:3-23:4-14
+Ylänköpolku|65|04430:3-3:2-2
+Ylänkörinne|11|02730:3-7:2-6
+Ylänkötie|11|02730:5-17:12-16
+Ylänkötie|33|00650:1-5:2-8
+Ylänkötie|288|01390:5-5:6-6
+Ylänkötie|65|04420::2-18,04430:21-63:20-72
+Ylänkötie|107|45200:1-15:
+Ylänkötie|179|90650:3-19:2-18
+Ylänne|41|16900::
+Ylänneenniementie|71|51200:115-197:50-202
+Ylänneentie|41|13430:23-59:26-88
+Ylännekatu|274|20520::12-12,20540:1-41:2-16
+Ylännemäki|97|74740::
+Ylännetie|31|18300:3-5:4-6
+Ylännetie|156|50600:1-23:4-14
+Ylännetie|276|04500:3-9:2-8
+Ylänteentie|41|16900:243-865:40-812
+Ylänteentie|263|93400::18-18,93470::4-22
+Ylänummenkatu|122|15340:1-11:2-12
+Ylänummentie|106|49300:17-321:72-258,49340:53-53:
+Ylänummi|106|49300::
+Yläortenkuja|137|21410:1-7:2-14
+Yläortenpolku|137|21410:1-5:4-6
+Yläortentie|137|21410:3-7:6-8
+Yläpaikantie|192|76100:35-135:20-210
+Yläpaikantie|239|58200:13-21:140-144
+Yläpaikka|246|71800::
+Yläpalonkierros|100|67400:1-25:2-38
+Yläpappilantie|128|54100:5-27:18-50
+Yläpaula|62|40250:1-1:2-6
+Yläpaulantie|161|40950:1-5:2-8
+Yläpaulantie|167|21140:5-5:12-12
+Yläpellonkatu|122|15610:1-17:2-16
+Yläpellonpolku|106|48400:1-9:2-10
+Yläpellontie|45|39500:1-3:
+Yläpellontie|126|73120:3-5:8-10
+Yläpellontie|130|41340:3-9:2-14
+Yläpellontie|179|90310::6-16
+Yläpellontie|303|84100:1-13:2-8
+Yläpentintie|42|95160:69-69:66-66
+Yläpiha|73|43300::
+Yläpiha|97|74740::
+Yläpiha|173|05100:1-3:2-4
+Yläpiha|193|72740::
+Yläpiha|221|77930::
+Yläpihantie|47|81350::12-16
+Yläpihantie|97|74700::30-30
+Yläpihantie|103|81100::4-18
+Yläpihantie|126|73100:21-21:80-80
+Yläpihantie|239|58200:85-137:
+Yläpihantie|254|88600:1-5:4-6
+Yläpihlaja|298|49900::,49960::
+Yläpihlaja Mustakorpi|298|49960::
+Yläpilvenkuja|54|80140:1-11:2-10
+Yläpilventie|199|28200::12-12,28220::2-10
+Yläpirttijärventie|91|42700::,42910:205-223:
+Yläpitkä|126|71910::
+Yläpohjantie|130|41180:57-387:28-404
+Yläpolku|107|45370:1-3:2-6
+Yläpolku|171|21270:1-5:
+Yläpolku|185|59100:1-1:
+Yläpolku|276|04330:3-3:
+Yläportinkatu|122|15100:1-9:4-10
+Yläportti|11|02210:1-1:2-4
+Yläposkisentie|113|73730::100-172,73770:53-53:100-172
+Yläpostojoentie|250|99600::,99670::26-246
+Yläpostojoki|250|99670::
+Yläpostojoki Petkula|250|99600::
+Yläpulmankijoki|281|99990::
+Yläpurontie|259|77600:11-11:8-14
+Yläpykälä|96|99130:3-11:2-8
+Yläpää|73|43300::220-220
+Yläpääntie|23|49570:41-323:26-326
+Yläpääntie|73|43300:95-485:300-490,43840::490-490
+Yläpääntie|98|43300:61-61:
+Yläpääntie|298|49900:1-29:
+Ylärahkontie|227|96100:51-51:20-70,96800::10-12
+Ylärannantie|120|86710:3-267:46-264
+Yläranta|94|02880:1-33:2-52
+Ylärinne|11|02360:1-13:2-14
+Ylärinne|100|67400:1-17:2-10
+Ylärinne|234|24280:11-47:4-62
+Ylärinne|284|23500:5-9:2-2
+Ylärinteenkatu|27|29200:1-5:2-8
+Ylärinteenkatu|217|21200:3-3:2-4
+Ylärinteentie|4|17200:5-17:8-20
+Ylärinteentie|41|14700:5-21:6-20
+Ylärinteentie|96|99130:3-7:4-24
+Ylärinteentie|113|71570:1-11:2-12
+Ylärinteentie|117|93600:9-9:,93830:9-9:6-12
+Ylärinteentie|203|93277::6-6,93280:1-17:2-26
+Ylärooppi|233|98760::
+Ylärunkauksentie|268|95300::116-116,95355:109-551:24-278
+Yläruukintie|199|28610:1-19:12-12
+Yläsaarentie|29|13900:1-9:
+Yläsaari|14|62500:1-1:
+Yläsatamakatu|54|80100:1-31:6-32
+Yläsentie|111|17950:13-139:2-2
+Yläsiilintie|192|76850::,77110:31-31:348-348
+Ylästöntie|288|01510:3-35:16-30,01520::28-28,01670:97-139:,01690:49-119:74-100,01740:121-125:
+Yläsudetintie|130|41330:3-13:2-12
+Yläsuluntie|239|58300:1-25:4-22
+Yläsuo|221|76100::
+Yläsuonkatu|128|53400:1-23:2-26
+Yläsydänmaantie|62|41710:155-335:84-500
+Yläsäkäjärvi|298|49900::
+Yläsängentie|23|49400:87-105:
+Ylätalo|207|52200::
+Ylätalonkuja|200|07170:1-7:2-8
+Ylätalonpolku|106|48710:1-19:2-10
+Ylätalontie|60|35520:31-45:28-28
+Ylätalontie|70|36810:11-93:
+Ylätalontie|156|52110:3-3:2-6
+Ylätalontie|239|58550:15-47:
+Ylätalontie|259|77600:83-83:278-278
+Ylätalontie|301|66800::2-14
+Ylätammentie|234|24280::4-10
+Ylätehtaantie|128|53200:69-83:96-96
+Ylätenontie|281|99950:21-1005:14-938,99980:469-469:32-32
+Ylätie|1|62900:3-5:2-2
+Ylätie|0|37800:5-7:6-12
+Ylätie|11|02300:1-9:2-12
+Ylätie|30|12310:1-3:4-6
+Ylätie|36|32700:5-9:2-16
+Ylätie|44|47440::12-16,47450::24-40
+Ylätie|47|82900:1-59:2-46
+Ylätie|54|82710:1-21:2-22
+Ylätie|55|31600:1-7:2-6
+Ylätie|57|79600:1-1:2-18
+Ylätie|59|83870:23-145:2-148
+Ylätie|62|40420:1-23:2-26
+Ylätie|70|36110:3-9:2-2
+Ylätie|91|42800::270-292
+Ylätie|102|44300::4-4
+Ylätie|107|46800:1-7:2-8
+Ylätie|115|61360:5-31:4-32
+Ylätie|117|93830:1-7:2-22
+Ylätie|119|16670:1-13:8-30
+Ylätie|122|15540::44-44,15560:3-35:2-48
+Ylätie|134|71470:1-3:
+Ylätie|136|81720:1-15:4-14
+Ylätie|156|50670:1-15:2-10
+Ylätie|157|91430:5-11:2-12,91500:5-11:2-12
+Ylätie|162|23100:1-17:2-14
+Ylätie|173|05100:1-5:2-6
+Ylätie|175|16450:41-47:2-44
+Ylätie|177|35300:5-43:4-42
+Ylätie|192|76940:13-13:
+Ylätie|199|28200:1-25:4-20
+Ylätie|222|73900:3-17:4-22
+Ylätie|232|43100:1-15:6-20
+Ylätie|251|63800:1-5:2-6
+Ylätie|256|58700::2-4
+Ylätie|259|77600:11-25:18-18
+Ylätie|260|19230:5-141:116-116
+Ylätie|271|69300:1-3:2-6
+Ylätie|275|71200:1-27:6-30
+Ylätie|278|29350:5-37:
+Ylätie|284|23930:9-13:14-64
+Ylätie|295|03300::6-22
+Ylätie|304|33430:1-7:4-4
+Ylätie Kp|222|73900::2-2
+Ylätie Kp 2|222|73900::
+Ylätieksontie|273|95400:123-123:,95460:7-125:,95590:43-43:
+Ylätjoentie|156|50100::42-68,50200:41-81:42-78,50770:3-39:22-38
+Ylätniementie|156|50200:5-15:2-14
+Ylätori|286|65100::2-4
+Ylätuhdonkuja|62|40520:1-11:2-12
+Ylätuvankuja|148|54500:9-63:22-64
+Ylätuvanpolku|33|00690:1-1:2-8
+Ylätuvantie|33|00690::4-8
+Ylätuvantie|34|52550:27-37:
+Ylätuvantie|61|51900::44-44,51980:3-157:44-44
+Ylätuvantie|239|58770:33-211:
+Ylätuvantie|262|53850:3-5:18-22
+Ylävaara|233|98660:3-5:2-46
+Ylävahe|220|26200:3-5:2-4
+Ylävainio|31|19210:155-155:
+Ylävainiontie|70|36270:1-9:2-16
+Ylävaltolantie|207|52200::8-52
+Ylävanhalantie|256|58610::
+Ylävatajantie|107|45100::2-2,45130:25-25:20-20
+Ylävedentie|134|77600:375-375:,79140:139-295:
+Yläviekintie|136|81700:1-199:2-168,81860:157-231:180-234
+Yläviidantie|81|62200:7-15:16-16
+Yläviivajärventie|77|43660:155-171:
+Ylävirrantie|136|81750::2-10
+Ylävuolunkuja|215|86400:271-271:110-270
+Yläväntie|76|03710:9-9:34-34
+Ylö-Tehtaat|304|39160::
+Ylöissaarentie|207|52200::
+Ylöjoenmäentie|141|32270:81-81:44-94
+Ylöjoentie|170|37200:97-97:60-104
+Ylöjärventie|27|29200:1-13:2-8
+Ylöjärventie|140|09220::72-108
+Ylöjärventie|266|33420:25-69:4-60
+Ylöjärventie|304|39310:1-355:18-356,39360::568-806
+Ylöjärvi|290|23260::
+Ylöjärvi-Seura Ry|304|33480::
+Ylölinnantie|230|21290:27-33:10-44
+Ylölänmäentie|71|51270:63-63:32-32
+Ylölänranta|84|72310:17-27:
+Ylöläntie|139|83400:1-13:2-12
+Ylöläntie|239|57310:57-57:80-80
+Ylöläntie|246|71800::20-210
+Ylöläntie|259|77600:37-67:
+Ylönkyläntie|234|25610:25-75:10-74
+Ylönojantie|236|38300:13-13:10-20
+Ylönpuolentie|217|21210::6-10
+Ylösenniementie|61|51930:19-31:20-20
+Ylösenpääntie|253|74300:49-67:14-14
+Ylösentie|192|77220:75-75:
+Ylöshaantie|106|48720:15-27:40-80
+Ylösjoentie|175|15540:169-169:,16330:7-41:40-52
+Ylösjoentie|204|07565:7-147:
+Ylösjärventie|181|17610:5-13:10-14
+Ylösmäentie|205|31900:35-35:18-90,31950::74-90
+Ylössaarentie|207|52200:33-367:24-368
+Ylössaari|207|52200::
+Ylössuontie|230|21290::12-46
+Ylöstalonkuja|175|16300:1-7:
+Ylöstalontie|29|13720:55-55:
+Ylöstalontie|142|12630:11-221:4-160
+Ylöstalontie|163|07600:1-11:4-10
+Ylöstalontie|170|37120:13-37:16-16
+Ylöstalontie|175|16300:1-195:2-196
+Ylöstalovägen|163|07600:1-11:8-10
+Ylöstupavägen|201|07220:11-13:10-10
+Ylöstuvantie|5|07530:3-27:6-26
+Ylöstuvantie|201|07220:11-13:10-10
+Ylöstuvantie|234|25260:29-115:42-102
+Ylötie|304|33470:1-1:10-10,39160:1-1:2-2
+Ylövedenraitti|64|35820::72-110
+Ylövedentie|64|35630:1063-1063:,35820:163-895:96-910
+Ylövesi|64|35820::

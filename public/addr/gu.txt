@@ -1,0 +1,276 @@
+Gubbaksentie|100|68550:65-65:62-62
+Gubbaksentie|143|07740:41-43:26-26
+Gubbasvägen|100|68550:65-65:62-62
+Gubbasvägen|143|07740:41-43:26-26
+Gubbasön|147|68560:21-21:14-34
+Gubben|88|25940::
+Gubben|147|68570::10-10
+Gubbgrund|286|65280::
+Gubbgrundsvägen|286|65280:1-9:
+Gubbgrynnorna Söderstenarna|149|66220::
+Gubbholmen|79|64260:13-13:22-22
+Gubbholmen Östra|79|64260:17-17:
+Gubbvägen|11|02660::6-6
+Gubbängsvägen|11|02380::4-12
+Gudingsgränd|150|22100:1-7:2-8
+Gudungsvägen|26|10960:3-3:
+Gula Villan|94|02510::
+Gulagränd|184|21600:1-3:2-4
+Gulbackavägen|216|10600::104-114
+Guldbromsstigen|100|67800:7-27:10-10
+Guldbåtsgatan|33|00590::2-2
+Guldkronsbågen|33|00590:1-9:2-2
+Guldkustvägen|301|66830:49-49:6-54
+Guldlistgatan|201|06100:5-7:12-12
+Guldsmedisvägen|149|66100:25-37:24-24
+Guldsmedsgränd|274|20810:1-1:2-2
+Guldsmedsvägen|88|25930:1-1:2-2
+Guldstigen|11|02750:3-3:4-6
+Guldvingevägen|288|01490:1-19:2-20
+Guldögonvägen|140|03850:17-153:18-58
+Gulgränden|288|01620:3-11:4-8
+Gulkanelgränden|33|00990:1-1:2-2
+Gulkanelplatsen|33|00990:1-1:2-2
+Gull|104|66210::
+Gullansgränden|174|64610:3-3:2-8
+Gullansinkuja|174|64610:3-3:2-8
+Gullbacka|216|10600::
+Gullbackantie|216|10600::44-114
+Gullbackavägen|216|10600::44-114
+Gullbackinkuja|104|66200:7-7:6-10
+Gullbackvägen|283|66840::54-54
+Gullbackvägen|301|66840:69-91:50-66
+Gullbergsholmarna|235|22410::
+Gullbräcksstigen|288|01300::2-4
+Gullbräcksvägen|288|01300:1-11:4-20
+Gulldyntsvägen|33|00940:1-7:2-16
+Gulldyntvägen|301|66600:47-69:22-22
+Gullgrundintie|104|66200:13-13:
+Gullgrundsvägen|104|66200:13-13:
+Gullgränd|104|66200:7-7:6-10
+Gullhällan|160|65760::20-20
+Gullkrona|184|21650::,21660::
+Gullkrona Triören|184|21650:1-1:
+Gullmanintie|239|58680::120-164
+Gullmanintie|301|66730:101-101:100-100
+Gullmansvägen|301|66730:101-101:100-100
+Gullmesintie|108|64300:5-29:12-14
+Gullmesvägen|108|64300:5-29:12-14
+Gullrisgränden|248|01150:1-3:2-2
+Gullrisvägen|100|67700:1-19:2-30
+Gullrisvägen|201|06400:1-5:2-6
+Gullvivegränd|150|22100:1-5:2-8
+Gullvivevägen|201|06400:1-11:2-18
+Gullvivsvägen|288|01300:1-9:
+Gullvägen|149|66160:19-19:38-50
+Gullängintie|104|66230:13-19:
+Gullängsvägen|104|66230:13-19:
+Gullö|216|10600::
+Gullö Träskesholmen|216|10600::
+Gullögård|216|10600::
+Gullöntie|216|10600:1-403:8-298
+Gullövägen|216|10600:1-403:8-298
+Gulriskan|11|02730:1-19:2-20
+Gulsafirsstigen|288|01700:1-5:6-6
+Gulsippsgränden|140|08700:1-5:2-6
+Gulsippsgränden|248|01150:1-9:2-10
+Gulsippsvägen|288|01350:3-29:4-30
+Gulsippsvägen|201|06400:1-5:2-4
+Gulsipssgränden|248|01150::6-10
+Gulsiskgränden|288|01450:5-9:6-12
+Gulsparvgränd|187|68600:1-5:4-6
+Gulsparvsgatan|286|65320:1-21:2-12
+Gulsparvsstigen|11|02660:1-3:4-4
+Gulsparvstigen|274|20610:1-3:2-8
+Gulsparvsvägen|11|02660:1-21:4-22
+Gumbogränd|194|68620:1-7:2-8
+Gumbontie|248|01120:5-139:6-124,01150:179-235:186-236
+Gumbostrand|248|01120::
+Gumbostrandin Brändholmen|248|01120::14-38
+Gumbostrands Brändholmen|248|01120::14-38
+Gumbovägen|248|01120:5-139:6-124,01150:179-235:186-236
+Gumböle|50|10230::
+Gumböle Marumaa|50|10230::
+Gumböle gård|11|02810::
+Gumböleholmen|50|10210::24-58
+Gumbölen kartano|11|02810::
+Gumbölentie|11|02770:3-5:,02810:15-15:20-20
+Gumbölentie|50|10230:17-275:4-264
+Gumbölentie|216|10520::10-130
+Gumbölevägen|11|02770:3-5:,02810:15-15:20-20
+Gumbölevägen|50|10230:17-275:4-264
+Gumbölevägen|216|10520::10-130
+Gumgränd|143|07910:3-3:4-8
+Gumholm|24|22240::
+Gumholm Skarpnåtö|24|22240::
+Gummandoora|199|28900:1-1:244-298
+Gummarbackantie|50|10160:101-101:2-88
+Gummarbackavägen|50|10160:101-101:2-88
+Gummeruksenkatu|62|40100:3-13:2-10
+Gummeruksenkuja|239|57600:1-17:4-26
+Gummerusgränd|150|22100:1-5:2-6
+Gumminkuja|276|04360::8-50
+Gummisgatan|187|68910:1-1:2-2
+Gummisinkatu|187|68910:1-1:2-2
+Gumnasiegränd|201|06100:3-3:4-4
+Gumnäs|216|10420::
+Gumnäsintie|216|10420:3-3:2-24
+Gumnäsvägen|216|10420:3-3:2-24
+Gumsansholmsvägen|17|22710::62-62
+Gumsbacken|56|22120::10-16
+Gumsängsvägen|194|68630:9-23:2-26
+Gumtäktsporten|33|00520:1-3:2-2
+Gumtäktsstråket|33|00520::
+Gumtäktsvägen|33|00520:1-17:
+Gumåker|235|22320:25-99:18-50
+Gunbrändsgränden|33|00940::2-2
+Gundalinkuja|187|68600:1-13:2-6
+Gundalsgränd|187|68600:1-13:2-6
+Gundby|88|25700::
+Gundby|216|10600::
+Gundby Lugnet|216|10520::
+Gundvikinniemi|184|21630::
+Gundvikintie|184|21630:69-257:
+Gundviksvägen|184|21630:69-257:
+Gunellinkuja|100|67400:3-3:4-8
+Gunellinpolku|100|67100:3-3:,67400:1-23:2-22
+Gunellsgränden|100|67400:3-3:4-8
+Gunellsstigen|100|67100:3-3:,67400:1-23:2-22
+Gungbackavägen|94|02400:11-11:4-22
+Gungbackavägen|143|07880:19-19:90-90
+Gungbackavägen|140|08800::2-20
+Gungbacksgränden|288|01510:1-1:2-2
+Gungbackstigen|163|07600::4-18
+Gungbacksvägen|274|20380:3-61:48-48
+Gungbergsvägen|201|06200:5-61:2-46
+Gungbrädsgränden|33|00940::2-4
+Gungbrädsvägen|33|00940:1-9:2-4
+Gungslätsvägen|143|07930:65-67:
+Gungstigen|33|00940:1-3:
+Gungstigen|201|06400:1-1:2-2
+Gungstätsvägen|143|07930:3-3:
+Gungvägen|33|00940:1-13:2-14
+Gungvägen|286|65300:1-5:4-6,65320::2-2
+Gunholmen|88|25870::
+Gunilackintie|283|66980:23-93:36-90
+Gunilackvägen|283|66980:23-93:36-90
+Gunillagränden|33|00870:3-5:2-2
+Gunillankuja|23|49400:3-11:6-10
+Gunillankuja|33|00870:3-5:2-2
+Gunillankuja|227|96600:5-7:4-8
+Gunillanpolku|33|00870:1-1:2-2
+Gunillanpolku|227|96600:5-5:2-6
+Gunillantie|33|00870:3-23:4-24
+Gunillantie|78|39930:3-5:4-4
+Gunillantie|227|96600:1-19:
+Gunillastigen|33|00870:1-1:2-2
+Gunillavägen|33|00870:3-23:4-24
+Gunnarholmsvägen|112|22820:147-147:
+Gunnarin huvilatie|194|68620:79-85:80-80
+Gunnarinkuja|265|30100:1-9:6-10,31300:1-1:
+Gunnarintie|173|01800:1-11:4-14
+Gunnarintie|286|65300:1-5:2-8
+Gunnarintie|291|72300:1-11:4-12
+Gunnarlagatan|140|08150:1-5:,08200::210-210
+Gunnarlankatu|140|08150:1-5:,08200::210-210
+Gunnarlanraitti|140|08150:15-15:
+Gunnars villaväg|194|68620:79-85:80-80
+Gunnarsbergsvägen|18|22340:45-69:
+Gunnarsby|257|22530::
+Gunnarsbyvägen|257|22530:23-75:102-118
+Gunnarsdalsvägen|18|22340:59-147:2-2
+Gunnarsgatan|26|10900::20-20,10940:1-31:2-32
+Gunnarsgränd|26|10940:1-3:4-4
+Gunnarsholmsvägen|112|22820::58-148
+Gunnarsinkatu|26|10900::20-20,10940:1-31:2-32
+Gunnarsinkuja|26|10940:1-3:4-4
+Gunnarsinrannantie|26|10940:1-33:4-28
+Gunnarsintie|50|10210:25-53:40-160
+Gunnarsintie|100|67600::2-18
+Gunnarsintie|248|01150:9-67:22-78
+Gunnarsintie|283|66850:9-131:20-44
+Gunnarskullantie|94|02480:15-197:18-18
+Gunnarskullavägen|94|02480:15-197:18-18
+Gunnarsnäs Rågrundet|184|21600::
+Gunnarsnäsintie|184|21600:61-61:16-74
+Gunnarsnäsvägen|184|21600:61-61:16-74
+Gunnarsstrandsvägen|26|10940:1-33:4-28
+Gunnarsten|7|22840::
+Gunnarsvägen|11|02740:5-93:4-118
+Gunnarsvägen|24|22240:43-59:2-26
+Gunnarsvägen|50|10210:25-53:40-160
+Gunnarsvägen|100|67600::2-18
+Gunnarsvägen|248|01150:9-67:22-78
+Gunnarsvägen|283|66850:9-131:20-44
+Gunnarsvägen|286|65300:1-5:2-8
+Gunnarsö|216|10600::
+Gunnel Nymanin katu|33|00560:5-5:4-8
+Gunnel Nymanin piha|33|00560:1-3:2-2
+Gunnel Nymans gata|33|00560:5-5:4-8
+Gunnel Nymans gård|33|00560:1-3:2-2
+Gunni Olinin tie|11|02920::4-6
+Gunni Olins väg|11|02920::4-6
+Gunnilagatan|187|68910:5-5:12-44
+Gunnilankatu|187|68910:5-5:12-44
+Gunnilsintie|187|68820:3-7:50-50
+Gunnilsvägen|187|68820:3-7:50-50
+Gunnintie|187|68920:5-21:18-32
+Gunnskär|160|65930::
+Gunnskäret|160|65930::38-470
+Gunnskärets Stångören|160|65930::20-20
+Gunnskärsbådan|160|65930::4-4
+Gunnvägen|187|68920:5-21:18-32
+Gunskogantie|184|21600:67-179:14-284
+Gunskogavägen|184|21600:67-179:14-284
+Guss Mattsoninkatu|79|64260::2-12
+Guss Mattsonsgatan|79|64260::2-12
+Gussanskäret|149|66100::,66240::
+Gussarnäsintie|88|25870:9-105:8-232,25900::224-250
+Gussarnäsvägen|88|25870:9-105:8-232,25900::224-250
+Gusskärssund|286|65280::
+Gustaf Adolfs gata|100|67100:1-61:2-92,67200:29-67:72-104
+Gustaf Eriksons gränd|150|22100:1-5:2-6
+Gustaf Eriksonsgränd|150|22100:5-5:
+Gustaf Hällströmin katu|33|00560:1-1:2-2
+Gustaf Hällströms gata|33|00560:1-1:2-2
+Gustaf III:s stig|286|65380:5-13:2-2
+Gustafinkatu|241|60200:1-13:2-16
+Gustafsbäck|249|02590::
+Gustafsdalsvägen|56|22120::2-10
+Gustafssonintie|199|29700:19-21:
+Gustafssvängen|125|07800:1-27:4-28
+Gustasvägen|194|68620::92-92
+Gustav Adolfsgatan|283|66900:1-45:2-46
+Gustav Adolfsgränd|283|66900:1-3:4-4
+Gustav Pauligin katu|33|00990:1-19:2-20
+Gustav Pauligs gata|33|00990:1-19:2-20
+Gustav Vasas väg|33|00560:9-45:2-12,00610::
+Gustav Wasas gata|216|10600:1-21:2-14
+Gustavintie|194|68620:1-3:4-92
+Gustavrosvägen|286|65230::28-28,65300::52-52
+Gustavsbacken|11|02780:5-5:2-2
+Gustavsberg|50|10210::
+Gustavsberg|140|08800:71-179:68-176
+Gustavsborg|286|65100::
+Gustavsborgsparken|286|65100::
+Gustavsgatan|33|00500:1-11:2-12
+Gustavsgatan|140|08200:1-5:2-4
+Gustavsgränd|50|10210:11-17:14-16
+Gustavsrovägen|286|65230:3-31:2-28,65300:33-73:14-82
+Gustavsvägen|288|01400:1-47:2-26
+Gustavsvägen|50|10210:17-17:
+Gustavsvägen|109|68500:9-13:14-16
+Gustavsvägen|143|07940:1-11:2-12
+Gustavsvägen|160|65610:3-5:2-8
+Gustavsvägen|194|68600:1-21:2-30,68620:1-3:4-4
+Gustavsvägen|216|10620:1-13:2-18
+Gustavsvägen|274|20320:3-15:4-12
+Gustensstigen|33|00240:1-21:6-20
+Guttabergintie|283|66950::18-52
+Guttabergsvägen|283|66950::18-52
+Guttasgrund|301|66640::
+Guttasgrundet|301|66640::
+Guttorpsvägen|257|22530::24-24
+Gutzeitintie|106|48100:1-21:2-16
+Guvernörsgränden|33|00840:3-13:2-4
+Guvernörsvägen|33|00840:3-17:4-6

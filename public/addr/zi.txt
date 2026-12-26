@@ -1,0 +1,7 @@
+Zinkgatan|274|20380:1-1:4-6
+Zinkgränd|184|21600::4-4
+Zinkplatsen|100|67900:1-1:
+Zinkvägen|11|02750:1-11:2-8
+Zinkvägen|147|68570::2-6
+Zirkonipolku|288|01700::2-2
+Zirkonstigen|288|01700::2-2

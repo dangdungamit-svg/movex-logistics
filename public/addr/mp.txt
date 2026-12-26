@@ -1,0 +1,4 @@
+Mp Tukiasema Kärkikulma|92|39820::
+Mp-Tukiasema Hälläpyörä|40|39100::
+Mp-Tukiasema Riuttankulma|292|37420::
+Mp-Tukiasema Tyrisevä|0|37800::

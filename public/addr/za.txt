@@ -1,0 +1,7 @@
+Zachariasseninkatu|284|23500:1-7:
+Zachrisgatan|33|00500:1-3:,00530::2-4
+Zaidagatan|33|00250:7-9:2-2
+Zaidankatu|33|00250:7-9:2-2
+Zaidasvägen|112|22820:33-47:
+Zanseninkuja|11|02600:1-3:2-6
+Zatelliitintie|89|90440:1-21:10-16,90450:17-17:

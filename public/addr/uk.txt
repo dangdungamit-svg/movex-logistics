@@ -1,0 +1,437 @@
+UKK-Tie|175|16350:7-9:8-36
+Ukaanranta|266|34260:7-29:
+Ukaantie|266|33720:627-627:,34260:33-241:,34270:241-627:388-778
+Ukaranperäntie|145|91980:215-215:
+Ukinkuja|53|14200:1-3:2-4
+Ukinmäentie|43|74150:53-53:30-64
+Ukinniementie|156|52100:31-31:30-30
+Ukinpolku|11|02620:1-19:2-20
+Ukinpolku|201|06950::10-16
+Ukintie|70|36200:1-17:2-14
+Ukintie|201|06950:189-235:154-240
+Ukintie|241|61120::10-48
+Ukintie|295|03150:9-9:,03250:7-11:
+Ukinvahantie|295|03300:31-127:16-136
+Ukitie|124|23800:33-499:6-500
+Ukk-Puisto|240|98830::
+Ukk-Tie|175|16350:9-9:36-36
+Ukkahallantie|38|89400::22-22
+Ukkila|290|23210::
+Ukkilantie|290|23210:17-221:14-282
+Ukkistigen|201|06950::10-16
+Ukkivägen|201|06950:189-235:154-240
+Ukko Paavontie|126|73100:7-9:8-8
+Ukko Suden tie|274|20900::10-24
+Ukko Susi vägen|274|20900::10-24
+Ukko-Heikintie|210|86800:27-27:28-28
+Ukko-Herrantie|44|16100::26-60
+Ukko-Huhdan tie|12|27640:5-143:50-214,27650:125-125:
+Ukko-Huhdantie|12|27640:49-143:12-156
+Ukko-Juhontie|185|59610:73-83:66-100
+Ukko-Luostontie|250|99555:5-29:
+Ukko-Matin tie|136|81860::6-6
+Ukko-Paavon tie|126|73100:9-11:2-14
+Ukko-Paavontie|113|73300:1-15:2-12
+Ukko-Paavontie|126|73100::12-12
+Ukko-Pekan polku|148|54530:1-17:
+Ukko-Pekan porras|33|00570::2-2
+Ukko-Pekan tie|167|21100::2-26
+Ukko-Pekan tie|181|17500:25-25:
+Ukko-Pekan tie|276|04310:1-9:2-12
+Ukko-Pekankaari|148|54500:5-21:10-22
+Ukko-Pekankatu|45|39500:1-21:2-14
+Ukko-Pekantie|31|18130::16-16
+Ukko-Pekantie|107|46800:3-17:4-12
+Ukko-Pekantie|181|17500:21-21:
+Ukko-Pekantie|303|84100:3-15:4-18
+Ukko-Pekkas trappstig|33|00570::2-2
+Ukko-ollintie|54|80330:35-35:2-22
+UkkoPekkatie|156|50600:1-1:
+Ukkohalla|38|89400::
+Ukkohallantie|38|89400:5-23:16-30
+Ukkohauentie|11|02170:9-13:2-6
+Ukkoherrankatu|259|77800::4-4
+Ukkoherrankuja|179|91200:3-7:2-32
+Ukkoherranlenkki|241|60200:1-31:2-50
+Ukkoherrantie|96|95980::4-4,99120::4-6
+Ukkoherrantie|117|93830::2-30
+Ukkoherrantie|179|90420:1-33:2-34
+Ukkoherrantie|215|92120:1-21:2-30
+Ukkoherrantie|227|96100:1-15:10-16
+Ukkohiekantie|232|41270:39-55:
+Ukkokari|79|64260::
+Ukkokari|286|65280::
+Ukkokarintie|286|65280:1-9:
+Ukkokodintie|113|70600:1-31:2-18,70620::24-26
+Ukkokuja|289|78500:1-3:2-8
+Ukkola|54|81290::
+Ukkola|61|51900::
+Ukkola|157|91500::
+Ukkola|291|72330::
+Ukkolabågen|140|08680:59-73:
+Ukkolammentie|107|52920:151-183:
+Ukkolan Saharanta|54|81290::
+Ukkolankaari|140|08680:59-73:
+Ukkolankatu|259|77600:3-19:4-30
+Ukkolankuja|179|90840:1-1:2-4
+Ukkolanmäki|107|46710:27-27:,46750:33-73:6-66
+Ukkolanmäki|179|91300:17-19:4-20
+Ukkolannotko|148|54530:49-119:14-188
+Ukkolanperäntie|179|90860:1-37:2-132
+Ukkolanraitti|54|81280:299-389:260-768,81290:329-981:330-1000,81295:1081-1081:1000-1000
+Ukkolantalo|32|79940::
+Ukkolantie|54|80100:3-9:,80130:5-27:4-22
+Ukkolantie|58|19650::118-118
+Ukkolantie|61|51900:11-695:6-636
+Ukkolantie|126|73100:3-3:8-112
+Ukkolantie|134|78480:29-31:50-192,79100::246-268
+Ukkolantie|140|08100::64-64,08680:67-67:22-160
+Ukkolantie|166|52890:9-181:14-56
+Ukkolantie|179|90900:1-27:2-28
+Ukkolantie|192|76100:13-75:
+Ukkolantie|244|92320:31-43:
+Ukkolantie|254|88600:1-13:2-16
+Ukkolantie|258|89600:7-21:8-22
+Ukkolantie|259|77600:181-231:90-336
+Ukkolantie|262|54930::28-28
+Ukkolantie|291|72330:91-213:130-220
+Ukkolanvuorentie|262|54930:15-15:4-36
+Ukkoluostontie|250|99555:27-27:
+Ukkoluoto|262|54920:7-7:
+Ukkomestarintie|261|27820:1-3:2-2
+Ukkometsonkatu|170|37140:1-7:2-2
+Ukkometsontie|35|16800:11-13:2-12
+Ukkometsontie|199|28200:1-11:
+Ukkometsontie|219|97700:5-5:,97715:5-5:8-8
+Ukkometsontie|268|97700:1-3:
+Ukkoniementie|239|57230:29-111:
+Ukkopekankatu|45|39500:23-23:
+Ukkopellontie|201|07130:7-33:12-36
+Ukkopoika|275|71280:3-51:
+Ukkopojanniementie|275|71280:53-371:204-410
+Ukkopojantie|285|91700:33-39:
+Ukkopolku|250|99555:1-7:
+Ukkopurontie|113|71490:33-33:22-22
+Ukkorannantie|262|54920:5-69:2-70
+Ukkosaarentie|298|49900:1-149:6-140
+Ukkosaarentie Kaita|298|49900:29-85:50-102
+Ukkosaarentie Korpisaari|298|49900:1-295:8-290
+Ukkosaari|128|54100::6-6
+Ukkosaari|223|56640:1-1:
+Ukkosaari|239|58690:1-1:
+Ukkosenkari|167|21195::
+Ukkosenlahdentie|34|52550:25-25:18-66
+Ukkosenrinne|113|71260:19-19:
+Ukkosentie|103|80850:1-7:2-10
+Ukkosentie|199|28760:35-35:10-40
+Ukkosentie|205|31950::100-100
+Ukkosentie|287|37600::96-130
+Ukkosentie|299|34800:145-145:,34910:145-145:38-38
+Ukkosenvaarantie|202|97895:57-57:58-58
+Ukkoskatu|66|20780:3-13:2-10
+Ukkoskuja|48|55120:1-3:4-4
+Ukkoskuja|66|20780:1-1:
+Ukkoskuja|184|21600:1-9:2-14
+Ukkospilventie|199|28200::12-12,28220:1-13:2-14
+Ukkospolku|286|65380:1-9:2-8
+Ukkospuunkatu|266|33870:1-27:4-24
+Ukkospuunkuja|266|33870:3-17:2-20
+Ukkostie|33|00720:1-3:4-4
+Ukkostie|156|52100:121-127:118-168
+Ukkostie|179|90420:1-19:2-16
+Ukkostie|223|56610::64-130
+Ukkotuomarinkuja|33|00690:1-9:2-14
+Ukkovalkamantie|239|58690:17-109:90-90
+Ukokari|284|23500::
+Ukolantie|291|72330::184-184
+Ukonaho A Joukamojärvi|117|93700::
+Ukonahontie|38|89400:25-25:32-32
+Ukonahontie|43|74100::158-158,74150:127-127:160-210
+Ukonahontie|110|88900::16-66
+Ukonahontie|127|62600::52-64
+Ukonahontie|193|72810:135-135:60-136
+Ukonahontie|296|44670:25-25:24-70
+Ukonahonvuorentie|228|56310::32-66
+Ukonharjuntie|246|71800:17-75:42-42
+Ukonhattu|188|98530:1-7:2-6
+Ukonhattu|276|04500:1-7:2-10
+Ukonhattu 1b1-2|188|98530::
+Ukonhattu 1b3|188|98530::
+Ukonhatturinne|217|20320:1-5:2-10
+Ukonhatunkuja|94|02390:1-5:4-4
+Ukonhauta|228|56210:27-29:14-14
+Ukonhiekantie|113|71330:11-23:
+Ukonhongantie|126|73200:45-45:68-78
+Ukonjärventie|49|99800:57-331:14-1020,99801:201-201:
+Ukonjärvet|177|35320:169-171:52-244
+Ukonjärvi|49|99800::
+Ukonjärvi|126|71960::
+Ukonjärvi Var|49|99870::
+Ukonkaari|103|80710:1-9:2-18
+Ukonkaari|113|73310::2-6
+Ukonkaivoksentie|179|90830:51-63:
+Ukonkallionkuja|288|01200:3-3:
+Ukonkalliontie|220|26560:11-23:12-12
+Ukonkankaantie|97|74680:51-251:60-190
+Ukonkankaantie|134|79330:25-25:4-4,79350::196-238
+Ukonkankaantie|219|97700::2-8
+Ukonkari|79|64260:1-13:22-22
+Ukonkari|284|23930::14-96
+Ukonkari itäinen|79|64260:17-17:
+Ukonkatu|66|20660:1-3:2-4
+Ukonkatu|90|04230::2-14
+Ukonkatu|106|48600:1-23:2-22
+Ukonkatu|122|15610:1-5:2-6
+Ukonkello|35|15860:1-1:2-4
+Ukonkellonkatu|106|48800:1-25:2-18
+Ukonkellonkuja|94|02390:1-9:
+Ukonkellontie|94|02390:3-3:4-4
+Ukonkivenkatu|122|15150:13-15:,15160:5-31:8-20
+Ukonkivenpolku|288|01610:1-11:2-6
+Ukonkorennontie|70|36240:1-9:4-10
+Ukonkorventie|127|62660:9-17:
+Ukonkorventie|128|54100:11-15:
+Ukonkorventie|155|49770:125-125:140-140
+Ukonkuja|42|91100::6-30
+Ukonkuja|54|80220:1-5:
+Ukonkuja|103|80710:1-13:4-12
+Ukonkuja|113|73310:1-3:
+Ukonkuja|122|15150:5-5:,15160:1-5:2-4
+Ukonkuja|156|50670::
+Ukonkuja|158|42600:1-3:4-4
+Ukonkuja|190|69950:1-3:2-2
+Ukonkuja|199|29600:3-3:
+Ukonkuja|228|56120:3-3:4-4
+Ukonkuja|287|37860:11-27:
+Ukonkuopantie|238|54800:7-7:4-4
+Ukonkuusikko|96|99120::
+Ukonlahden Heinäsaari|113|71380:1-1:
+Ukonlahden Iso-Niilola|113|71380::20-20
+Ukonlahden Iso-Pasko|113|71380::108-160
+Ukonlahden Jatkos|113|71380:1-1:
+Ukonlahden Kalmosaari|113|71380:1-1:
+Ukonlahden Kapanen|113|71310::2-2,71380::2-120
+Ukonlahden Kaupinsalo|113|71380::2-668
+Ukonlahden Kiermi|113|71380:1-1:
+Ukonlahden Korkeasaaret|113|71380::146-248
+Ukonlahden Kytönen|113|71380:287-287:148-488
+Ukonlahden Käkisaari|113|71380:1-1:
+Ukonlahden Lehtosaari|113|71380::278-582
+Ukonlahden Lokkisaari|113|71380::60-60
+Ukonlahden Marjosaari|113|71380:1-1:
+Ukonlahden Mehto|113|71380:1-1:
+Ukonlahden Murtosaari|113|71380::116-116
+Ukonlahden Pieni-Niilola|113|71380:1-1:
+Ukonlahden Pieni-Pasko|113|71380::24-24
+Ukonlahden Pieni-Sammakko|113|71380::2-2
+Ukonlahden Pieni-Suvikko|113|71380:1-1:
+Ukonlahden Pippuri|113|71380::2-2
+Ukonlahden Ruutana|113|71380::158-200
+Ukonlahden Ryöskä|113|71380:1-1:
+Ukonlahden Suuri-Sammakko|113|71380::104-190
+Ukonlahden Taivalsaari|113|71380::30-30
+Ukonlahden Tulisaari|113|71380::112-112
+Ukonlahden Tuohisalo|113|71380::88-2368
+Ukonlahden Virtasaari|113|71380:1-1:
+Ukonlahdentie|95|59800::2-10
+Ukonlahdentie|113|71380:69-587:60-600
+Ukonlahdentie|139|83450:5-7:
+Ukonlahdentie|183|88300:1-7:2-6
+Ukonlahdentie|218|58830:57-71:34-64,58900:59-59:72-72
+Ukonlahdentie|228|56210:11-47:
+Ukonlahdentie|231|82290:119-271:26-110,82335:223-223:
+Ukonlahdentie|259|77600::66-98
+Ukonlahdentie|275|71280:103-1033:18-1164,71380:67-1345:1294-1366
+Ukonlahdentie 239|231|82290::
+Ukonlahti|49|99930::
+Ukonlammenpolku|228|56730::56-56,56800:17-17:28-28
+Ukonlammentie|34|52550:5-39:50-50
+Ukonlammentie|47|81450::4-4
+Ukonlammentie|117|93600:23-23:,93800:3-27:12-20
+Ukonlammentie|258|89600::2-6
+Ukonlamminkuja|238|54800:45-45:
+Ukonlammintie|38|89400:5-5:
+Ukonlammintie|103|80710:1-13:2-12
+Ukonlammintie|221|77700:29-111:12-170
+Ukonlammintie|228|56120:5-5:2-8
+Ukonlinnanpolku|48|55420:7-7:6-6
+Ukonluodonkari|287|37600:1-1:
+Ukonluodontie|113|71520:65-65:60-60
+Ukonluoto|165|35990:1-1:
+Ukonmurrontie|239|58200:5-231:62-154,58410:231-231:248-248
+Ukonmurtamontie|239|57810:67-169:196-196
+Ukonmutka|62|40250:3-9:2-10
+Ukonmäenkatu|128|53550:1-41:2-38
+Ukonmäenkuja|23|49570:9-31:
+Ukonmäentie|34|52550:3-3:6-6
+Ukonmäentie|43|74100::456-456,74150:11-463:56-308
+Ukonmäentie|48|55800::50-54
+Ukonmäentie|54|80220:1-1:2-8
+Ukonmäentie|95|58350:3-3:2-6
+Ukonmäentie|102|44300:3-93:30-180
+Ukonmäentie|113|71640::186-186,72100:5-173:96-172
+Ukonmäentie|122|15560:17-19:8-8,16160::8-8
+Ukonmäentie|126|73230:5-5:12-52
+Ukonmäentie|129|62190::
+Ukonmäentie|148|54530::12-12
+Ukonmäentie|166|52700::100-100
+Ukonmäentie|221|77930:9-9:30-30
+Ukonmäentie|222|73900:1-245:110-550
+Ukonmäentie|241|60550:5-169:10-10
+Ukonmäentie|253|74300:141-321:190-190
+Ukonmäentie|262|54960:37-37:
+Ukonmäentie|267|72210:59-59:86-120
+Ukonmäentie|296|44500:7-65:
+Ukonmäki|23|49570:65-67:
+Ukonmäki|126|73230::
+Ukonmäki|222|73900::
+Ukonniemenkuja|107|47710::4-16
+Ukonniemenkuja|156|51600:77-87:
+Ukonniemenpolku|48|55420:59-59:10-30
+Ukonniemenpolku|107|47910:33-401:92-92,52920:377-377:
+Ukonniemenraitti|107|47710:3-15:2-22
+Ukonniementie|32|79860:13-15:
+Ukonniementie|38|89400:9-15:
+Ukonniementie|47|82900:9-9:10-10,82960::10-10,82980::10-10
+Ukonniementie|48|55420:5-5:
+Ukonniementie|62|40250:15-31:2-38
+Ukonniementie|67|73620::24-24,73670:9-59:24-70
+Ukonniementie|71|51200:205-611:86-614
+Ukonniementie|95|59800:19-19:8-30
+Ukonniementie|107|47710:273-311:18-258
+Ukonniementie|113|71750::152-152,71760:115-115:148-254
+Ukonniementie|126|73230:11-37:62-62
+Ukonniementie|127|62660:1-11:8-32
+Ukonniementie|128|54300:3-137:32-62
+Ukonniementie|131|54720::80-80
+Ukonniementie|156|52300::152-152,52420:67-117:62-150
+Ukonniementie|166|52920:59-59:82-104
+Ukonniementie|195|44800:35-127:12-104,44950:103-103:
+Ukonniementie|197|83700:3-47:2-50
+Ukonniementie|203|93277::20-38
+Ukonniementie|218|58830:151-151:
+Ukonniementie|219|97700::4-6
+Ukonniementie|231|82290:71-117:18-44
+Ukonniementie|238|54940::38-38
+Ukonniementie|239|58520::26-30
+Ukonniementie|256|58720::72-72
+Ukonniementie|258|89760::2-6
+Ukonniementie|259|77600::78-78
+Ukonniementie|307|44200:271-271:,44260:141-229:70-230,44280:271-271:
+Ukonniementie 608a Viitasaari|71|51200::
+Ukonniementie 609a Lapinsalo|71|51200::
+Ukonniementie 609b Lapinsalo|71|51200::
+Ukonniementie 609c Lapinsalo|71|51200:609-609:
+Ukonniementie 610a Sikosaari|71|51200::
+Ukonniementie 610b Sikosaari|71|51430::
+Ukonniementie 610c Sikosaari|71|51200::
+Ukonniementie 610d Sikosaari|71|51200::
+Ukonniementie 610e Sikosaari|71|51200::
+Ukonniementie 610h Sikosaari|71|51200::
+Ukonniementie 610j Sikosaari|71|51200::610-610
+Ukonniementie 610k Sikosaari|71|51130::
+Ukonniementie 610l Sikosaari|71|51200::
+Ukonniementie 612d Sikosaari|71|51200::
+Ukonniementie 612j Sikosaari|71|51440::
+Ukonniementie 612k Sikosaari|71|51440::
+Ukonniementie 80A Lapinsaari|156|52420::
+Ukonniementie 80B Lapinsaari|156|52420::
+Ukonniementie 85|231|82290::
+Ukonniementie, Lapinsalo|71|51200:609-609:
+Ukonniemi|31|18100:19-95:42-112,18120:29-29:,18300:19-19:104-108
+Ukonniemi|71|51200::,51440::
+Ukonniemi|195|44800::
+Ukonniemi|256|58720::
+Ukonniemi|307|44260::
+Ukonniityntie|11|02380::4-12
+Ukonniityntie|94|02520:51-51:2-54
+Ukonniityntie|128|54270:7-37:46-46
+Ukonniityntie|239|58450:85-85:18-30
+Ukonnuoli|179|90420:1-5:2-6
+Ukonojantie|200|07190:181-181:210-242
+Ukonpalontie|227|97140::38-136
+Ukonpellontie|103|80710:1-11:2-12
+Ukonpellontie|156|52830:233-233:
+Ukonpellontie|256|58700::60-60
+Ukonpellontie|280|91600:19-47:8-40
+Ukonperäntie|179|90830:1-7:2-8
+Ukonpiha|61|51900:1-5:6-8
+Ukonpolku|288|01200:1-7:
+Ukonpolku|107|46430::48-70
+Ukonpolku|113|70870::58-64
+Ukonpolku|164|04600:1-9:2-10
+Ukonpolku|165|35990:1-29:
+Ukonpolku|228|56120:1-5:2-4
+Ukonpolttama|262|54960:1-1:
+Ukonpolttamo|262|54920:17-17:
+Ukonpolvi|211|92930:7-7:8-8
+Ukonpurontie|47|81450::6-6
+Ukonpurontie|103|80850:3-11:2-12
+Ukonpurontie|126|73230::2-190
+Ukonraitti|227|96440::54-54
+Ukonrannantie|113|71360::62-70
+Ukonrannantie|218|58920:101-157:84-84,58940:101-157:
+Ukonrinne|211|92930:1-9:4-8
+Ukonsaarentie|47|82900:11-11:
+Ukonsaari|9|58180:1-9:2-10
+Ukonsaari|228|56120::
+Ukonsaari|238|54800::
+Ukonsaari|307|44150::,44420::
+Ukonsaari 7 Marja-Kari Hyypiänniemi|9|58180::
+Ukonsaari Martinniemi|148|54550:71-71:
+Ukonsalmentie|148|54710::10-32
+Ukonsalmentie|166|52700:83-167:
+Ukonsalmentie|228|56100:1-21:4-4
+Ukonsalmentie|307|44100:63-105:,44150:25-93:,44420::
+Ukonseläntie|156|50700:1-13:
+Ukonseläntie|165|35990:1-15:2-24
+Ukonsienenkatu|128|53550:3-7:2-28
+Ukonsuo|139|83100:3-11:8-12
+Ukonsuontie|68|88270::466-466
+Ukonsuontie|113|71750::92-92,71760:5-5:
+Ukonsäilä|179|90420:1-1:2-6
+Ukonsärkemäntie|54|82140:245-245:,82160:207-333:148-264
+Ukontaival|113|71380:41-135:
+Ukontaival|211|92930:1-9:
+Ukontie|62|40270:1-5:2-6
+Ukontie|113|73310:3-7:4-14
+Ukontie|122|15540:1-3:2-4
+Ukontie|134|79100::6-6
+Ukontie|156|50670:1-1:2-10,52100::12-12
+Ukontie|179|90830:1-11:2-12
+Ukontie|223|56610:55-85:
+Ukontie|287|37850:91-91:,37860:77-93:94-94
+Ukontie|296|44500:5-27:4-40
+Ukontulentie|94|02400:1-23:2-36
+Ukonvaaantie|67|83880::636-636
+Ukonvaaja|11|02130:1-1:2-6
+Ukonvaaja|179|90420:1-5:2-6
+Ukonvaajantie|94|02400:1-15:2-10
+Ukonvaaran yksityistie|54|81390:191-191:
+Ukonvaarantie|54|81390:31-31:
+Ukonvaarantie|59|83880:3-329:134-144
+Ukonvaarantie|67|73600:719-719:592-592,73670::238-238,83880:483-749:418-724
+Ukonvaarantie|95|82395:5-7:6-6
+Ukonvaarantie|197|83700:65-65:,83830:1-117:2-118
+Ukonvaarantie|203|93280::
+Ukonvasama|179|90420:1-5:2-8
+Ukonvirrantie|166|52850:51-51:
+Ukonvuorenkuja|113|71380:45-45:16-70
+Ukonvuorentie|25|41520::14-34
+Ukonvuorentie|61|51760:61-351:4-274
+Ukonvuorentie|113|71380:101-111:100-100
+Ukonvuorentie|156|50100::14-14,51130::6-6,51420::2-6
+Uksinkuja|143|07970::4-4
+Uksisgränd|143|07970::4-4
+Uksjärventie|199|29700:45-319:90-328,29750:99-99:
+Uksjärvi|199|29700::
+Ukurankuja|137|21420:9-11:
+Ukuranperäntie|145|91950::150-150,91980:91-511:2-530
+Ukuranpolku|6|21360:9-9:
+Ukuranranta|164|04840:17-21:2-20
+Ukurantie|137|21420:29-301:178-254
+Ukurantie|145|91980::
+Ukurantie|215|92140:1-13:4-4
+Ukurantie|287|37770:45-55:
+Ukurantörmä|179|90830:1-5:2-10
+Ukuvanperäntie|145|91980::84-84

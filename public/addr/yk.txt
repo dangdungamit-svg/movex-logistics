@@ -1,0 +1,39 @@
+Ykkäläntie|28|19620:29-167:24-208
+Ykkösentie|240|98820:3-7:
+Ykkösentie|298|49900:59-97:,49930:97-97:
+Ykköskuja|128|53100:1-7:2-4
+Ykkösmäentie|137|21370:9-21:12-12,21420:1-1:
+Ykköspesä|72|38700::4-6
+Ykköspesänkatu|62|40520:1-1:2-6
+Ykköstie|11|02820:1-15:4-22
+Ykkösvaltaus|241|60150::2-2,60320:1-11:2-12
+Ykkösväylä|234|25570:3-13:4-6
+Yks-Petäjäntie|299|34800:35-377:356-364
+Ykshongantie|47|81350:51-61:6-56,82915::30-40
+Yksisarvisenkuja|33|00590::2-2
+Yksityistie|50|10210:11-87:14-100
+Yksjärventie|142|12750:29-39:18-82
+Yksjärvi|142|12750::
+Ykskoivu|4|17320::412-412
+Ykskoivu|181|17500::574-574
+Ykskoivu|284|23500:1-1:
+Ykskoivuntie|284|23500:11-37:14-42
+Ykskorvaasentie|241|60550:7-13:4-16
+Ykskuusentie|247|95230:5-31:2-24
+Ykspensainen|42|91100::
+Ykspetäjä|229|34430::10-10
+Ykspetäjä|299|42850:1-1:
+Ykspetäjäinen|166|52700:195-219:196-196
+Ykspetäjäinen|284|23500::88-88
+Ykspihlaja|100|67100::,67900::
+Ykspihlaja Syväsatama|100|67900::
+Ykspihlajan Satama|100|67900::
+Ykspihlajan siirtolapuutarha|100|67800:61-61:
+Ykspihlava|154|29940:1-1:
+Ykspuinen|306|63770::
+Ykspuiset|62|40930:1-1:
+Ykspuu|289|78710::
+Ykspuuntie|165|35700:71-147:,35990::186-190
+Ykstammentie|13|27100:1-5:2-6
+Ykäkatu|42|91100:51-51:
+Ykäntie|4|17220:23-35:22-34,17320:29-29:

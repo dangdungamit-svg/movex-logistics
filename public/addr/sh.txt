@@ -1,0 +1,8 @@
+Shell|233|98900::
+Shell-Huoltamo|96|99100::
+Shell-Huolto|216|10420::
+Shell-Service|216|10420::
+Shemeikankuja|33|00420:1-5:2-6
+Shemeikantie|117|93600:1-5:4-6
+Shemeikkagränden|33|00420:1-5:2-6
+Shöskog Ii|26|10900::

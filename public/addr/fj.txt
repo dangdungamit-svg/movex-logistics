@@ -1,0 +1,106 @@
+Fjalargränden|11|02780:1-1:2-2
+Fjalarinkuja|11|02780:1-1:2-2
+Fjalarintie|53|12400:1-3:4-6
+Fjlälaholmsvägen|147|68560::14-24
+Fjurholmen|201|07370::40-50
+Fjädergränden|288|01450:3-3:2-4
+Fjäderholmarna|17|22710::
+Fjädern|11|02660:1-3:2-4
+Fjäderstigen|33|00370:1-9:2-6
+Fjäderstubbentie|184|21610:9-19:10-10
+Fjäderstubbevägen|184|21610:9-19:10-10
+Fjälaholmintie|147|68560:13-151:14-150
+Fjälaholmsvägen|147|68560:13-151:144-150
+Fjälldalintie|248|04170:25-141:26-28
+Fjälldalsgatan|33|00100:1-19:2-18
+Fjälldalsvägen|248|04170:25-141:26-28
+Fjällgrund|149|66220::
+Fjällgränden|288|01390:3-7:2-4
+Fjällmarksstigen|33|00970:1-5:6-6
+Fjällmyrsstigen|33|00970:1-5:6-6
+Fjällripsstigen|288|01450:1-11:8-18
+Fjällripsvägen|288|01450:1-3:2-4
+Fjällrävsgränden|288|01450:1-3:2-4
+Fjällrävsgränden|274|20750:1-1:2-12
+Fjällrävsparksvägen|288|01450:1-17:6-14
+Fjällrävsstigen|288|01450::2-6
+Fjällrävsstråten|288|01450:3-9:
+Fjällrävsvägen|288|01450:3-13:8-16
+Fjällrävsvägen|201|06150:1-11:2-12
+Fjällskifte|249|02570::
+Fjällskiftet|249|02570::
+Fjällskär|132|22610::
+Fjällskär Björsboda|17|22710::
+Fjällstigen|288|01390:3-5:2-10
+Fjärdbron|33|00980:1-1:2-2
+Fjärde gränden|11|02620:1-11:2-6
+Fjärde linjen|33|00530:1-17:2-28
+Fjärde linjen|274|20100:1-7:4-8
+Fjärde träskgränden|11|02730:3-3:4-4
+Fjärde villavägen|11|02730:1-11:2-14
+Fjärde vägen|11|02620:1-19:6-32
+Fjärde vägen|288|01520:1-9:2-10
+Fjärde vägen|100|68210:63-63:26-66
+Fjärdgatan|11|02320:1-1:6-6
+Fjärdgläntan|15|22310:17-21:24-24
+Fjärdgrund|160|65930::
+Fjärdholmsvägen|33|00980:1-7:2-10
+Fjärdingsgränd|33|00430:1-3:2-4
+Fjärdingsgränd|149|66100:1-1:2-2
+Fjärdingsgränden|11|02230:1-5:2-12
+Fjärdingsvägen|11|02230:3-3:2-22
+Fjärdingsvägen|149|66100:5-5:
+Fjärdinkuja|104|66210::42-42
+Fjärdinkuja|301|66800:1-1:
+Fjärdintie|108|64480:9-107:6-40
+Fjärdnotsgränden|11|02230:3-5:2-12
+Fjärdsbådan|283|66970::
+Fjärdsgrund|108|64100::
+Fjärdsgrund|174|64530::
+Fjärdsgrund|286|65410::
+Fjärdsgrund, Bovik|160|65930::
+Fjärdsgrundet|160|65930::
+Fjärdsgränd|301|66800:1-1:4-4
+Fjärdskär|88|25940::
+Fjärdskär|132|22610::
+Fjärdskär|286|65280::
+Fjärdskäret|286|65100::,65280::,65410::
+Fjärdskärs Söderbådan|160|65760::
+Fjärdskärsbådan|286|65280::
+Fjärdskärsören|286|65280::
+Fjärdsskärs Söderbådan, Storfjärden|160|65760::
+Fjärdsstenarna|174|64530::
+Fjärdsstigen|160|65800:1-33:
+Fjärdstenarna|174|64530::
+Fjärdstigen|132|22610:27-45:40-46
+Fjärdstigen-|132|22610::40-40
+Fjärdsträskvägen|160|66590::
+Fjärdstråket|33|00980:1-5:6-6
+Fjärdstået|104|66210::42-42
+Fjärdsvägen|108|64480:9-107:6-40
+Fjärdsvägen|149|66100:23-163:68-68
+Fjärdsvägen|160|66530:17-131:2-164
+Fjärdsvägen|286|65410:1-1:110-128
+Fjärdsändan|301|66800::
+Fjärdsören|301|66640::,66800::
+Fjärdtorget|11|02320::
+Fjärdvägen|8|22270::14-74
+Fjärdvägen|50|10210::6-8
+Fjärdvägen|149|66100:77-77:
+Fjärdvägen|216|10410::36-36,10420:15-81:16-80
+Fjärilgatan|274|20240:1-7:2-8
+Fjärilsbrinken|288|01480:3-3:,01490:3-3:2-8
+Fjärilsgatan|8|22270:7-21:6-18
+Fjärilsgränd|146|22630::2-2
+Fjärilsgränden|288|01490:3-7:4-4
+Fjärilsringen|33|00410:1-33:2-12
+Fjärilsstigen|33|00730::,00750:1-3:2-4
+Fjärilsvägen|33|00730:1-11:2-16,00780::8-8
+Fjärilsvägen|288|01490:1-45:2-52
+Fjärilsvägen|216|10710:9-33:22-34
+Fjärilsvägen|286|65230:1-29:2-18
+Fjärrgränd|283|66900::2-2
+Fjärrgränden|274|20900:5-5:2-6
+Fjärrkarelargatan|274|20750:3-3:2-6
+Fjärrmarken|11|02780:1-9:
+Fjättergränden|33|00750::2-6

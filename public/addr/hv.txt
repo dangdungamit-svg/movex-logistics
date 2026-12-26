@@ -1,0 +1,14 @@
+Hvittirpsvägen|94|02430::258-258
+Hvittorpinpolku|94|02430:5-27:14-30
+Hvittorpinrinne|94|02430::28-30
+Hvittorpintie|94|02430:41-245:6-258
+Hvittorpsliden|94|02430::28-30
+Hvittorpsstigen|94|02430:5-27:14-30
+Hvittorpsvägen|94|02430:41-245:6-258
+Hvitträskbranten|94|02440:3-11:
+Hvitträskinrinne|94|02440:3-11:
+Hvitträskintie|94|02440:27-129:70-166
+Hvitträskvägen|94|02440:27-129:70-166
+Hväsby|184|21710::
+Hväsbyntie|184|21710:1-255:58-184,21760:219-219:
+Hväsbyvägen|184|21710:1-255:58-184,21760:219-219:

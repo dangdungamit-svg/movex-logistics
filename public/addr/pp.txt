@@ -1,0 +1,472 @@
+P Paippinen|248|04170::
+Pp Unhola|258|89920::
+Ppa|71|51200:1-1:
+Ppa|101|95900::
+Ppa|110|88900:1-1:4-4
+Ppa|170|37200:1-1:
+Ppa|203|93270:3-3:,93277::2-2
+Ppa|219|97700::2260-2260
+Ppa|222|73900:3-3:
+Ppa|216|10600:1-1:
+Ppa|268|95300::2-2,97160:1-1:
+Ppa 1|12|27600::
+Ppa 1|34|52550::
+Ppa 1|41|16900::
+Ppa 1|31|18300::
+Ppa 1|97|74700::
+Ppa 1|101|95800::
+Ppa 1|156|52300::,52420::
+Ppa 1|170|37200::
+Ppa 1|219|97700:151-151:360-360
+Ppa 1|227|97140::
+Ppa 1|216|10600::
+Ppa 1|236|38510::
+Ppa 1 328|219|97700::
+Ppa 1 357|219|97700::
+Ppa 1 362|219|97700::
+Ppa 1 377|219|97700::
+Ppa 1 39 Rossi|259|77600::
+Ppa 1 44|219|97700::
+Ppa 1 53|219|97700::
+Ppa 1 55|219|97700::
+Ppa 1 56|219|97700::
+Ppa 1 62 Lehtola|267|77600::
+Ppa 1 65 B|267|77600::
+Ppa 1 66|267|77600::
+Ppa 1 68|267|77600::
+Ppa 1 68 Lieteniemi|267|77600::
+Ppa 1 86|219|97700::
+Ppa 1 Aalisjärvi|101|95800::
+Ppa 1 Aho|245|92500::
+Ppa 1 Aholantie 2|180|83500::
+Ppa 1 Ainali|69|68100::
+Ppa 1 Aittijoki|281|99980::
+Ppa 1 Akujärvi|49|99800::
+Ppa 1 Almanpalo|250|99600::
+Ppa 1 Ankele|192|77330::
+Ppa 1 Dalvadas|281|99980::
+Ppa 1 Etelä-Niskamäki|192|76850::
+Ppa 1 Haapala|219|97700::
+Ppa 1 Haapaniemi|31|18300::
+Ppa 1 Hanhimäki|71|51200::
+Ppa 1 Harjula|156|52420::
+Ppa 1 Harmaa1|180|83500::
+Ppa 1 Hautakangas|245|92700::
+Ppa 1 Heinikka|34|52550::
+Ppa 1 Heinikko|34|52550::
+Ppa 1 Heponiemi|31|18300::
+Ppa 1 Hietakangas|250|99600::
+Ppa 1 Hietala|71|51200::
+Ppa 1 Himalansaari|156|52420::
+Ppa 1 Hyvölänranta|245|92700::
+Ppa 1 Hällinmäki|192|77330::
+Ppa 1 Hämeenmäki|34|52550::
+Ppa 1 Imjärvi|31|18300::
+Ppa 1 Imponen|71|51200::
+Ppa 1 Imponen Th|71|51200::
+Ppa 1 Inkilä|268|95355::
+Ppa 1 Inkimaa|162|23100::
+Ppa 1 Ivalontie Köngäs|250|99600::
+Ppa 1 Jokimaantie|233|98900::
+Ppa 1 Jokivarrentie|41|16960::
+Ppa 1 Junttila|250|99600::
+Ppa 1 Jäkäläkumpu|233|98900::
+Ppa 1 Jäkälätaival|49|99800::
+Ppa 1 Jänismaa|219|97700::
+Ppa 1 Järvelä|180|83500::
+Ppa 1 Kaarlejärvi|219|97700::
+Ppa 1 Kalkholm|216|10600::
+Ppa 1 Kallijoki|302|95600::
+Ppa 1 Karjalankylä|162|23100::
+Ppa 1 Kauppa|245|92700::
+Ppa 1 Kehkola|180|83500::
+Ppa 1 Keimiöniemi|159|99300::
+Ppa 1 Kekolahti|69|68100::
+Ppa 1 Kersilö|250|99600::
+Ppa 1 Kesiön Salmi|31|18300::
+Ppa 1 Kesiönsalmi|31|18300::
+Ppa 1 Kettula|180|83500::
+Ppa 1 Kettula|203|93100::
+Ppa 1 Keväjärvi|49|99800::
+Ppa 1 Kiekku|41|14500::
+Ppa 1 Kieveri|156|52420::
+Ppa 1 Kinnunen Var|203|93100::
+Ppa 1 Kivijärvi|31|18300::
+Ppa 1 Kivistönmäki|71|51200::
+Ppa 1 Koivisto|31|18300::
+Ppa 1 Koivulahti|156|52420::
+Ppa 1 Kokalmuskumpu|219|97700::
+Ppa 1 Kommeri|31|18300::
+Ppa 1 Kontisen Th|156|52300::
+Ppa 1 Koppelo|49|99800:1-1:
+Ppa 1 Koppelomaa|233|98900::
+Ppa 1 Koppelon koulu|49|99800::
+Ppa 1 Korpijärvi|31|18300::
+Ppa 1 Koskenjoki|97|74700::
+Ppa 1 Kotkamaa|100|67100::
+Ppa 1 Kourilehto|273|95400::
+Ppa 1 Kouteloaapa|233|98900::
+Ppa 1 Kukkonen|219|97700::
+Ppa 1 Kupar 1|180|83500::
+Ppa 1 Kurttila|203|93100::
+Ppa 1 Kutila|41|14500::
+Ppa 1 Kutila 11|41|14500::
+Ppa 1 Kutila 2|41|14500::
+Ppa 1 Kutila 21|41|14500::
+Ppa 1 Kutila 24|41|14500::
+Ppa 1 Kutila 29|41|14500::
+Ppa 1 Kutila 3|41|14500::
+Ppa 1 Kutila 32|41|14500::
+Ppa 1 Kuusisto|71|51200::
+Ppa 1 Laika 6|180|83500::
+Ppa 1 Lapinsalo|97|74700::
+Ppa 1 Lappala 2|180|83500::
+Ppa 1 Lauvus|110|88900::
+Ppa 1 Lehtimäki|53|14200::
+Ppa 1 Lehtola|245|92700::
+Ppa 1 Lehtovaara 92|68|87100::
+Ppa 1 Leppäkangas|49|99800::
+Ppa 1 Leppälahti|156|52420::
+Ppa 1 Leväaho|71|51200::
+Ppa 1 Linkuniemi|159|99300::
+Ppa 1 Linnonsaari|267|77600::
+Ppa 1 Lopakko|245|92700::
+Ppa 1 Louhula|97|86800::
+Ppa 1 Luomanen|192|77330::
+Ppa 1 Mahkola|156|52420::
+Ppa 1 Mansikka-Aho|126|73300::
+Ppa 1 Marikainen|203|93100::
+Ppa 1 Matinvaara|159|99300::
+Ppa 1 Mattero|156|52420::
+Ppa 1 Mauru|219|97700::
+Ppa 1 Metsäkyläntie 4|295|03400::
+Ppa 1 Molkojärvi|96|97420::
+Ppa 1 Montonen|156|52420::
+Ppa 1 Muotkavaara|159|99300::
+Ppa 1 Murto 3|180|83500::
+Ppa 1 Mutkaranta|203|93270::
+Ppa 1 Myllyn Tienhaara|53|14200::
+Ppa 1 Myllytie 8|295|03400::
+Ppa 1 Mähölä|192|77330::
+Ppa 1 Mäkilä|162|23100::
+Ppa 1 Männistö|245|92700::
+Ppa 1 Niemi|49|99800::
+Ppa 1 Niskamäki|192|76850::
+Ppa 1 Niskamäki 4|192|76850::
+Ppa 1 Nuottavaara|101|95800::
+Ppa 1 Ohtinen|41|14500::
+Ppa 1 Ohtinen 6|41|14500::
+Ppa 1 Ohtonen|41|14500::
+Ppa 1 Oikola|41|14500::
+Ppa 1 Oilinki|219|97700::
+Ppa 1 Ojala|250|99600::
+Ppa 1 Olkkala|295|03400::
+Ppa 1 Ollila|250|99600::
+Ppa 1 Orimäki|97|74700::
+Ppa 1 Paakkonen|41|14500::
+Ppa 1 Paavola|31|18300::
+Ppa 1 Paistjärvi|31|18300::
+Ppa 1 Pajumäki|71|51200::
+Ppa 1 Palojoki|36|32700::
+Ppa 1 Palokangas|97|74700::
+Ppa 1 Parkkola|34|52550::
+Ppa 1 Pasmajärvi|101|95800::
+Ppa 1 Paukkerinharju|203|93100::
+Ppa 1 Pekkanen|34|52550::
+Ppa 1 Peltonen|49|99800::
+Ppa 1 Perunkajärvi|227|96900::
+Ppa 1 Petkula|250|99600::
+Ppa 1 Petäjäaho|110|88900::
+Ppa 1 Peurajärvi|219|97700::
+Ppa 1 Peuraniemi|219|97700::
+Ppa 1 Peurasuvanto|250|99600::
+Ppa 1 Piessanpää|273|95420::
+Ppa 1 Pihlajamäki|31|18300::
+Ppa 1 Pihlajamäki|97|74700::
+Ppa 1 Pirttikosken Koulu 2|41|14500::
+Ppa 1 Pirttikoski|41|14500::
+Ppa 1 Pisa|227|97140::
+Ppa 1 Pitkäläntie|41|16900::
+Ppa 1 Pl 142|219|97700::
+Ppa 1 Pl 203|219|97700::
+Ppa 1 Puolakka|219|97700::
+Ppa 1 Pylvälänkuja|71|51200::
+Ppa 1 Raiskio 3|180|83500::
+Ppa 1 Rasimäki 55|68|87900::
+Ppa 1 Ravaska|203|93100::
+Ppa 1 Rekilehto|219|97700::
+Ppa 1 Ripatti|34|52550::
+Ppa 1 Ruottisenharju|203|93100::
+Ppa 1 Rynkkä|219|97700::
+Ppa 1 Rynkkä 350|219|97700::
+Ppa 1 Rynkänranta 353|219|97700::
+Ppa 1 Saari|159|99300::
+Ppa 1 Saariaho|219|97700::
+Ppa 1 Sahankangas|250|99600::
+Ppa 1 Saksala|31|18300::
+Ppa 1 Salmenniemi|156|52420::
+Ppa 1 Saloinen|53|14200::
+Ppa 1 Sattanen|250|99600::
+Ppa 1 Saukkojärvi|219|97700::
+Ppa 1 Sillankorva|245|92500::
+Ppa 1 Sillankorvaa|245|92500::
+Ppa 1 Siltaharju|250|99600::
+Ppa 1 Siskeli|49|99800::
+Ppa 1 Sondby|201|06200::
+Ppa 1 Sotka|203|93270::
+Ppa 1 Soukka|159|99300::
+Ppa 1 Suoniemi|170|37200::
+Ppa 1 Suonsalmi|34|52550::
+Ppa 1 Särkijärvi 2|159|99300::
+Ppa 1 Särkilahti|159|99300::
+Ppa 1 Sätös 2|180|83500::
+Ppa 1 Sääskisuvanto|219|97700::
+Ppa 1 Takkila|258|89920::
+Ppa 1 Taljala|41|14500::
+Ppa 1 Tanssijoki|281|99980::
+Ppa 1 Tapaninen|162|23100::
+Ppa 1 Tarhola|156|52420::
+Ppa 1 Telkänniemi|192|76850::
+Ppa 1 Tenoranta|281|99980::
+Ppa 1 Tolja|219|97700::
+Ppa 1 Tolja 381|219|97700::
+Ppa 1 Torestorp|216|10600::
+Ppa 1 Ukonniemi|71|51200::
+Ppa 1 Uusijokela|156|52420::
+Ppa 1 Vanjärventie 13|295|03400::
+Ppa 1 Vanjärventie 15|295|03400::
+Ppa 1 Var|97|74700::
+Ppa 1 Veno|53|14200::
+Ppa 1 Vesantie|233|98900::
+Ppa 1 Viekkala|49|99800::
+Ppa 1 Vähä-Evo|41|16900::
+Ppa 1 Väisänen|250|99600::
+Ppa 1 Väliviirre|100|69100::
+Ppa 1 Wästerrösund|216|10600::
+Ppa 1 Yli-Kitinen|250|99600::
+Ppa 1 Ylitalo|258|89920::
+Ppa 1 Ylläsjärvi|96|95900::
+Ppa 1 Ylläsjärvi|101|95900::
+Ppa 1 hyytiä|227|96900::
+Ppa 1 lamminperävaara|227|96900::
+Ppa 1 olkkajärvi|227|96900::
+Ppa 1 perunkajärvi|227|96900::
+Ppa 1 Äkästie|159|99300::
+Ppa 1-330|219|97700::
+Ppa 1-68 Lieteniemi|267|77600::
+Ppa 1-Kupar 1|180|83500::
+Ppa 1-Puromäki|180|83500::
+Ppa 1-Raiskio 2|180|83500::
+Ppa 2|31|18300::
+Ppa 2|49|99800::
+Ppa 2|203|93277::
+Ppa 2|219|93195::,97700::
+Ppa 2|236|38510::
+Ppa 2 112|219|97700::
+Ppa 2 20 B|126|74100::
+Ppa 2 266|219|97700::
+Ppa 2 Alajoki|49|99800::
+Ppa 2 Alajärvi|227|97310::
+Ppa 2 Alakoski|49|99800::
+Ppa 2 Anttila|110|88900::
+Ppa 2 Arrankorpi|41|16900::
+Ppa 2 Asmunti|219|97700::
+Ppa 2 Ehunsalmi|64|42100::
+Ppa 2 Halola|68|87800::
+Ppa 2 Hannukainen|101|95900::
+Ppa 2 Harju|183|88300::
+Ppa 2 Hetteelä|110|88900::
+Ppa 2 Hitura|203|93277::
+Ppa 2 Huuhkaja|49|99800::
+Ppa 2 Isosyöte|203|93280::
+Ppa 2 Jaukki|245|92700::
+Ppa 2 Kaivanto|285|88300::
+Ppa 2 Kan-Sähkö|162|23100::
+Ppa 2 Kanerva|203|93277::
+Ppa 2 Karjalankylä|162|23100::
+Ppa 2 Kataloistentie 16|41|16900::
+Ppa 2 Kataloistentie 33|41|16900::
+Ppa 2 Kattilamaa|101|95900::
+Ppa 2 Kattilaoja|68|87100::
+Ppa 2 Kaunisto|101|95900::
+Ppa 2 Kerttuoja|49|99800::
+Ppa 2 Kollari|31|18300::
+Ppa 2 Korpela|258|89600::
+Ppa 2 Koskela|203|93277::
+Ppa 2 Kotarova|101|95900::
+Ppa 2 Kotiniemi|110|88900::
+Ppa 2 Kumpula|101|95900::
+Ppa 2 Kurenniemi|31|18300::
+Ppa 2 Kuusijärvi 248|219|97700::
+Ppa 2 Kuusijärvi 251|219|97700::
+Ppa 2 Lehto|110|88900::
+Ppa 2 Lehtolahti Pj|110|88900::
+Ppa 2 Leppilä Pj|110|88900::
+Ppa 2 Luomajoki|268|95300::
+Ppa 2 Lähteenmäki|203|93280::
+Ppa 2 Magga|49|99800::
+Ppa 2 Mattila|110|88900::
+Ppa 2 Mattila|245|92700::
+Ppa 2 Montola|41|16900::
+Ppa 2 Myllykoski|245|92700::
+Ppa 2 Mäkelä|101|95900::
+Ppa 2 Mäkilän Saha|214|23100::
+Ppa 2 Ohniemi|31|18300::
+Ppa 2 Ossauskoski|268|95300::
+Ppa 2 Pasajoki|101|95900::
+Ppa 2 Patajärvi|162|23100::
+Ppa 2 Peltoääri|49|99800::
+Ppa 2 Perinkääntie 1|41|16900::
+Ppa 2 Perttausjärvi|227|97310::
+Ppa 2 Perämaa|268|95300::
+Ppa 2 Petäjäjärvi|219|97700::
+Ppa 2 Poikmetsäntie|41|16900::
+Ppa 2 Poikmetsäntie 24|41|16900::
+Ppa 2 Puhakka|49|99800::
+Ppa 2 Ranta-Aho|258|89600:29-29:
+Ppa 2 Riikonen|41|16900::
+Ppa 2 Riikostentie|41|16900::
+Ppa 2 Riuttala|31|18300::
+Ppa 2 Rytömäki|31|18300::
+Ppa 2 Soppela|245|92700::
+Ppa 2 Syrjälä|31|18300::
+Ppa 2 Särkivaaran koulu|203|93277::
+Ppa 2 Särkkä|183|88300::
+Ppa 2 Tapojoensuu|101|95900::
+Ppa 2 Tasajärvi|31|18300::
+Ppa 2 Telkkälä|219|97700::
+Ppa 2 Teurajärvi|101|95900::
+Ppa 2 Timoniemen koulu|110|88900::
+Ppa 2 Timoniemi|110|88900::
+Ppa 2 Tolonen|49|99800::
+Ppa 2 Tolppa|110|88900::
+Ppa 2 Tupala|162|23100::
+Ppa 2 Törmänen|49|99800::
+Ppa 2 Uutela|206|89200::
+Ppa 2 Vesala|110|88900::
+Ppa 2 Veskoniemi|49|99800::
+Ppa 2 Virpelä|183|88300::
+Ppa 2 Vuoriaro|49|99800::
+Ppa 2 Yli-Pihkala|245|92700::
+Ppa 2 Ylläsjärvi|96|99120::
+Ppa 2 Ylläsjärvi|101|95900::
+Ppa 2 tolonen|227|97340::
+Ppa 2 Äkäslompolo|101|95970::
+Ppa 2-374|219|97700::
+Ppa 2-80|126|74140::
+Ppa 3|101|95900::
+Ppa 3 15|253|74300::
+Ppa 3 22|253|74300::
+Ppa 3 22 Paisua|253|74300::
+Ppa 3 26|253|74300::
+Ppa 3 31 D|253|74300::
+Ppa 3 35|253|74300::,74490::
+Ppa 3 56|253|74360::,74490::
+Ppa 3 62|253|74490::
+Ppa 3 63|253|74490::
+Ppa 3 Heinävaara|110|88900::
+Ppa 3 Kallioniemi|189|95900::
+Ppa 3 Kanerva|110|88900::
+Ppa 3 Kaupintie|41|16900::
+Ppa 3 Kiekinkoski Heinävaara|110|88900::
+Ppa 3 Kiekinkoulu|110|88900::
+Ppa 3 Kostilantie 32|41|16900::
+Ppa 3 Kostilantie 54|41|16900::
+Ppa 3 Kotaniemi|110|88900::
+Ppa 3 Kyllölä|254|88610::
+Ppa 3 Lappea|101|95900::
+Ppa 3 Latvavaara|110|88900::
+Ppa 3 Lill-Kotkamaa 5|100|67500::
+Ppa 3 Luotola|110|88900::
+Ppa 3 Mäntyvaara|110|88900::
+Ppa 3 Rytivaara|110|88900::
+Ppa 3 Rytylinvaara|110|88900::
+Ppa 3 Sokoja 45|100|67100::
+Ppa 3 Suvanto|101|95900::
+Ppa 3 Säkkinen|203|93270::
+Ppa 3 Tienpää|203|93270::
+Ppa 3 Toukkamäki|97|74700::
+Ppa 3 Venymä|203|93270::
+Ppa 3 Väylänpää|101|95900::
+Ppa 3 Ylänteentie 7|41|16900::
+Ppa 3 rinne|203|93270::
+Ppa 4 Aroniemi|110|88900::
+Ppa 4 Heikkiläntie|273|95530::
+Ppa 4 Jääskö|227|97340::
+Ppa 4 Kankivaara|110|88900::
+Ppa 4 Korvaniemi|110|88900::
+Ppa 4 Kuronen|273|95530::
+Ppa 4 Kyläkauppa|254|88600::4-4
+Ppa 4 Marivaara|227|97340::
+Ppa 4 Merjanniemi|110|88900::
+Ppa 4 Mitkasvaara|227|97340::
+Ppa 4 Mustakumpu|273|95590::
+Ppa 4 Ollakka|273|95530::
+Ppa 4 Pirttimaa|273|95530::
+Ppa 4 Rauhala|110|88900::
+Ppa 4 Ryynäsenpää|273|95530::
+Ppa 4 Talonmäki|273|95530::
+Ppa 4 Tolonen|227|97340::
+Ppa 5 Heikkilä|110|88900::
+Ppa 5 Kalliolahti|110|88900::
+Ppa 5 Kotila|110|88900::
+Ppa 5 Kähkölä|110|88900::
+Ppa 5 Martinkangas|110|88900::
+Ppa 5 Niska|110|88900::
+Ppa 5 Selkäniemi|110|88900::
+Ppa 5 Sulaoja|227|97670::
+Ppa 57|253|74490::
+Ppa I|97|74200::
+Ppa I|170|37200::
+Ppa I Ahola|31|18300::
+Ppa I Haudanlehto|245|92700::
+Ppa I Hirvisalo Kivijärvi|31|18300::
+Ppa I Imjärvi|31|18300::
+Ppa I Imjärvi Siltanen|31|18300::
+Ppa I Ismus|281|99980::
+Ppa I Kankare|31|18300::
+Ppa I Kauppi|31|18300::
+Ppa I Koivulehto|97|86800::
+Ppa I Kukkamäki|31|18300::
+Ppa I Kyöstilä|31|18300::
+Ppa I Lammasniemi|49|99800::
+Ppa I Lapinsalo|97|74700::
+Ppa I Levälä|245|92700::
+Ppa I Lyömiäinen|31|18300::
+Ppa I Marjokorpi|31|18300::
+Ppa I Murtomäki|97|74700::
+Ppa I Männikkö|156|52420::
+Ppa I Nuvvus|281|99950::,99980::
+Ppa I Ojala|245|92700::
+Ppa I Paavola|31|18300::
+Ppa I Paistjärvi|31|18300::
+Ppa I Pekkala|281|99950::
+Ppa I Pirttiniemi|31|18300::
+Ppa I Pyhäjärvi|31|18300::
+Ppa I Rauhala|31|18300::
+Ppa I Rihu|31|18300::
+Ppa I Saksala|31|18300::
+Ppa I Suomäki|31|18300::
+Ppa I Tuomaala|260|19700::
+Ppa I Veskoniementie|49|99800::
+Ppa I Vittikko|233|98900::
+Ppa Ii Lahdelma Kotajärvi|31|18300::
+Ppa Kiipula|53|14200::
+Ppa Sydänmaa Tähtimäki|71|51200::
+Ppa Ylläsjärvi|101|95900::
+Ppa-1 Kouteloaapa|233|98900::
+Ppa-1 Kutrikko|233|98900::
+Ppa1 Box|216|10600::
+Ppa1 Boxby|216|10600::
+Ppa1 Gästans|216|10600::
+Ppa1 Hällinmäki|192|77330::
+Ppa1 Kannas|110|88900::
+Ppa1 Känsäsaarenmaa|250|99600::
+Ppa1 Petkula|250|99600::
+Ppa2 Harjupalo, Asmunti|247|97700::
+Ppa2 Kuusijärvi|219|97700::14-14
+Ppa2 Ossauskoski|268|95300::
+Ppa3 Luotola|110|88900::
+Ppa4 Järvipalo|273|95530::
+Ppai Vähä-Kuijärvi|31|18300::
+Ppo|169|85540::

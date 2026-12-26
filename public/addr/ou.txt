@@ -1,0 +1,230 @@
+OUTAKOSKI|281|99950::
+Oudonjärventie|285|92830::470-880
+Oudonkuja|227|97675:27-27:20-20
+Oukarinkatu|72|38700:1-3:4-4
+Oukarontie|186|39780:25-25:40-80
+Oukonkari|152|21230::
+Oukontie|181|15700::50-50,17500::16-50
+Oulaisten Liikenne Oy|20|86600::
+Oulaistenkatu|178|86300:3-77:2-90
+Oulaistentie|20|86550:831-1575:884-1436,86600:61-683:6-648
+Oulaistentie|65|04410:7-13:4-14
+Oulaistentie|69|85100:13-13:12-828,85120:1173-1315:1162-1292
+Oulaistentie|153|86220:87-507:8-494
+Oulaistentie|209|86100:21-69:4-578,86160:427-729:356-850,86240:1279-1279:1320-1354
+Oulaistentie|215|86350:1591-1699:1536-1692,86360:985-1325:1126-1498,86400:221-761:150-842
+Oulajantie|44|16100:7-287:6-110
+Oulajantie|122|16100:309-309:
+Oulangan Kansallispuisto|117|93900::
+Oulangantie|117|93600:1-1:
+Oulangantie|233|98995:3-83:4-82
+Oulangintie|25|41490::56-56
+Oulanka|233|98995::
+Oulankajoki|233|98770::,98995::
+Oulankajoki Ahvenlampi a|117|93900::
+Oulankajoki Maitolampi|233|98770::
+Oulankajoki Maitosuvanto|233|98770::
+Oulankajokivarsi|233|98760::,98995::
+Oulantie|167|21160::10-48
+Oulilantie|54|81200:61-61:80-120,81210:81-93:30-30
+Oulonjärventie|165|42840:319-341:342-342,42850::340-340
+Oulonjärventie|229|42840:35-309:160-328
+Oulu Pa Marjomäki|294|74100::
+Ouluhallintie|179|90130::20-20
+Oulujoentie|179|90650:69-93:72-72
+Oulujoki Oy|285|91710::
+Oulujärventie|68|88270:59-67:
+Oulujärvi|189|95645::
+Oulukuja|306|63700:1-3:2-16
+Oulunjärventie|229|42840::
+Oulunkatu|286|65350::2-6
+Oulunkylän asema|33|00650::
+Oulunkyläntie|33|00600:1-29:2-18,00640::30-32
+Oulunkyläntori|33|00640:1-5:2-4
+Oulunlahdenkuja|166|52890:3-9:
+Oulunlahdentie|166|52890::4-100
+Oulunmäentie|97|74680:61-171:120-120
+Oulunsaari|193|72400::
+Oulunsaari|219|97700::
+Oulunsaari|256|58720::
+Oulunsalontie|179|90460:63-63:
+Oulunseläntie|179|90520:5-25:,90580:3-29:6-24
+Oulunsuunkuja|179|90230:65-85:72-102
+Oulunsuuntie|179|90230:97-129:
+Ouluntaival|117|93600:1-13:2-32
+Ouluntie|19|85710:1119-1801:1100-1854,85730:2041-2379:2038-2380,85800:263-825:2-858
+Ouluntie|33|00550:1-5:2-6
+Ouluntie|42|91100::6-600
+Ouluntie|43|74100:587-587:586-824,74120:29-29:104-104,74150:587-587:,74160:37-1111:74-1030
+Ouluntie|68|88270:1-5:2-20
+Ouluntie|69|85100:11-1123:890-1122
+Ouluntie|85|94700:11-139:20-136,94720:3-3:8-10
+Ouluntie|100|67100:3-87:2-64,67200:85-85:,67400:65-93:58-80
+Ouluntie|113|73810:45-121:44-44
+Ouluntie|117|93600:9-123:32-32,93700:29-345:30-344
+Ouluntie|120|86710:47-1079:24-278
+Ouluntie|138|91900:9-17:6-28,91910:29-55:18-44
+Ouluntie|178|86300:383-923:478-840,86350:925-1185:1004-1196
+Ouluntie|179|91300:51-1419:122-1366
+Ouluntie|183|88300:11-203:10-254,88310:115-145:76-144,88350:161-253:186-258
+Ouluntie|203|93100:73-1245:74-400,93140:1213-3987:1056-3492
+Ouluntie|206|89200:1-21:4-26
+Ouluntie|209|86110:419-489:
+Ouluntie|210|86870:217-1399:216-1542
+Ouluntie|211|92930:9-29:12-46
+Ouluntie|215|86400:15-15:206-206,92100:3-23:8-16,92130:23-45:18-20
+Ouluntie|242|85310:437-625:36-622
+Ouluntie|244|92320:25-25:,92330:551-1223:586-1366
+Ouluntie|247|95200::54-56
+Ouluntie|285|91600:1395-1397:,91700:115-1257:1230-1230
+Ouluntie|245|92500:2705-3327:2590-2950,92520:1357-2113:1634-2114,92600:339-339:844-854,92610:1215-1265:
+Ouluntie|263|93400:1-41:28-212,93420:95-231:146-218
+Ouluntie|277|91950:41-41:6-46
+Ouluntie|280|91600:21-339:200-900
+Ouluntie|292|37370::38-88,37380:59-157:30-220,37470::20-20
+Ouluntie|294|74160:1155-1253:1110-1156,74200:1253-2349:1438-2184,74230:2633-3565:2634-3264,74250:4629-4629:4294-4536
+Ouluntie|303|84100:23-31:4-36,84460:807-807:888-1182
+Ouluntie|307|44100::1100-1100,44150:957-957:444-1100,44400:2391-2391:,44420:1863-3031:1874-1874,44440:2625-3031:2562-2680,44460:2625-2625:3348-3404
+Oulunväylä|215|92140:55-55:
+Ouluvaarantie|189|95645::2-40
+Ounaksenluhdantie|68|87800:43-45:46-46
+Ounaksentie|68|87800:23-93:18-120
+Ounansaaristo|154|29900::
+Ounasjoen Itäpuolentie|227|96100:793-1181:1222-1222,96900:1-1541:290-1522,96910:925-925:,97170::3886-3886,97220::,97280:1703-3871:1830-3870,97290:3199-3199:,97310:4211-4441:4466-4794,97340:4413-5639:4444-5612
+Ounasjoen Itäåuolentie|227|96900:935-935:
+Ounasjoen itäpuolentie|227|96900:597-597:,97280:2127-2127:
+Ounasjoenitäpuolentie|227|96900:1217-1217:
+Ounasjoentie|96|97470::3698-3698,99130:1-1515:22-276,99140:23-1619:548-1600,99150:1579-3925:1970-4258,99330::5230-5230,99340:5245-5535:5024-5740
+Ounasjoentie|227|96100::80-80,96190:71-77:80-82,96200:5-75:6-70
+Ounasjoentie 3764 736a790|96|99150::
+Ounasjoki|10|99340:219-925:812-842,99400:3193-3193:3110-3110,99420:1293-2783:820-2806
+Ounasjoki|96|99100::,99110::,99130::,99150::
+Ounasjoki Helppi|96|99100::
+Ounasjoki Pahtajoki|96|97420::
+Ounasjoki, Kettukumpu|96|99100::
+Ounasjärvi|10|99400:21-1373:46-1366
+Ounaskeri|199|28100::46-46,28190:37-185:28-224
+Ounaskuja|96|99100:3-5:2-6
+Ounasmökit|10|99400::
+Ounasniskantie|10|99400:31-31:34-38
+Ounaspaviljonki|227|96900::
+Ounaspuistikko|227|96200:3-3:
+Ounasrinteentie|227|96400:1-1:22-28
+Ounastie|10|99340:4835-6019:290-6020,99400:1-3111:18-3148,99410:121-2063:140-2104,99420:2617-4543:2778-4546
+Ounastunturin Porokotajärvi|10|99400:39-39:
+Ounasvaaragränden|33|00970:1-3:4-4
+Ounasvaaran Hiihtokeskus Pja|227|96600::4-4
+Ounasvaaran Hiihtostadion|227|96600::
+Ounasvaarankuja|33|00970:1-3:4-4
+Ounasvaarantie|33|00970:1-9:2-20
+Ounasvaarantie|227|96400:1-15:2-16
+Ounasvaaravägen|33|00970:1-9:2-20
+Ounelantie|217|21200:3-3:14-14,21260:1-35:2-34
+Ouni|64|35400::
+Ouni|273|95400:33-33:
+Ouninpohja|111|17800::576-576,35400:513-647:280-650,42100:31-151:
+Ouninpohjantie|64|35400:63-1031:50-1028,42100::100-100
+Ouninpohjantie|111|35400::1008-1008
+Oura|154|29900::
+Ourajoentie|142|12920:85-433:142-528
+Ourajoki|142|12920::
+Ouraluoto|154|29900::
+Ouramontie|215|92140:1-9:2-12
+Ouran Saaristo|154|29900::
+Ouran saaristo|154|29900::
+Ourannevantie|3|63400:13-441:128-440
+Ourentie|284|23930:23-221:22-230
+Ouringintie|116|23360:7-27:18-28
+Ourinintie|116|23360:37-37:
+Ourinkuja|23|49480:3-15:10-10
+Ourintie|199|28600:1-25:2-30,28610:7-7:
+Ourit|33|00100::
+Ouritie|11|02780::4-6
+Ourulantie|234|25390:19-141:6-182
+Ourulantie|241|61160:7-7:44-44
+Ourutie|238|54800:7-11:2-10
+Oustatie|159|99300::
+Outakosken Koulun Asuntola|281|99950::
+Outakosken Puh asema|281|99950::
+Outakosken koulu|281|99950::
+Outakoski|281|99950::,99980::
+Outakoski Fierranjoki|281|99980::
+Outakoski Seitala|281|99950::
+Outakuja|227|96440:3-3:2-4
+Outalammentie|250|99600::6-6
+Outapolku|233|98900::2-6
+Outatie|250|99550:3-3:,99555:5-13:6-8,99600::4-4
+Outijoentie|86|98100::32-92
+Outijoki|86|98100::
+Outijärventie|86|98100:19-19:
+Outila|166|52700::,52920::
+Outilanniementie|156|52300:359-427:140-226,52340:147-493:112-496
+Outilanniementie 301b Lamposaari|156|52300::,52340::
+Outilantie|156|50300::4-24
+Outilantie|197|83750:1-5:6-6
+Outilantie|203|93140:21-25:14-30
+Outilanvirrantie|156|52100:71-291:90-184,52300:201-223:,52340:139-303:184-184
+Outilovaarantie|302|95635:5-5:
+Outisen Seisake|166|52700::
+Outisensaari|86|98400:1-1:2-2
+Outisentie|166|52700:93-567:64-192
+Outisentie|238|54800:1-9:2-4
+Outoinsuontie|252|31400:47-47:60-100
+Outokummun Tehdasalue|27|29200::
+Outokummun Tehdasalue|100|67900::
+Outokummuntie|27|29200:3-23:10-16
+Outokummuntie|67|73600:1085-1085:,73670:61-2007:192-2100
+Outokummuntie|96|99130::
+Outokummuntie|100|67100::,67101::6-6,67200::,67800:15-15:6-8,67900:15-25:4-12
+Outokummuntie|180|83500:5-17:8-16
+Outokummuntie|197|83700:3-31:6-38,83780:3-75:24-76
+Outokummuntie|199|28330:49-69:,28360:73-75:,28370::18-20
+Outokumpu|273|95400::
+Outokumpu Oy|27|29200::
+Outokumpu Oy|169|85560::
+Outokumpu Oy|273|95400::
+Outokumpu Oy Co kaasun kompressorihuone|273|95400::
+Outokumpu Oy Fecr-sulatto|273|95490::
+Outokumpu Oy Korjaamo|273|95490::
+Outokumpu Oy Kuonan välikäsittelylaitos|273|95400::
+Outokumpu Oy Portti|273|95400::
+Outokumpu Oy Pääportti|273|95400::
+Outokumpu Oy Ruokala|273|95490::
+Outokumpu Oy Siilo|273|95400::
+Outokumpu Oy Suunnittelutoimisto|273|95400::
+Outokumpu Oy Tuotevarasto|273|95400::
+Outokumpu Oy ajonhuolto|273|95400::
+Outokumpu Oy huoltola|273|95400::
+Outokumpu Oy höyristinasema|273|95490::
+Outokumpu Oy levyvarasto|273|95400::
+Outokumpu Oy nestekaasuvarasto|273|95400::
+Outokumpu Oy paineilmakeskus|273|95400::
+Outokumpu Oy sähkönjakelu|273|95400::
+Outokumpu Oy toimisto|273|95400::,95490::
+Outokumpu Oy työnjohtotila|273|95400::
+Outokumpu Polarit Oy|273|95420::
+Outokumpu ferrokromin varastointi|273|95400::
+Outokumpu konehalli|273|95400::
+Outokumpu kuonankaatohuone|273|95490::
+Outokumpu laboratorio|273|95490::
+Outokumpu prosessivesien puhdistus ja jäähdytys|273|95400::
+Outokumpu päämuuntoasema|273|95400::
+Outokumpuvägen|100|67100::,67101::6-6,67200::,67800:15-15:6-8,67900:15-25:4-12
+Outolammentie|250|99600::250-250,99610::
+Outolamminkatu|180|83500:1-25:4-28
+Outolammintie|250|99600::250-250
+Outolampi|250|99600::
+Outovedentie|83|69600:37-195:2-142
+Outovesi|83|69600:3-3:
+Outtulahdentie|70|36420:3-5:
+Ouvintie|166|52700:103-103:
+Öuddintie|94|02480:15-35:36-62
+Öuddsvägen|94|02480:15-35:36-62
+Öura|147|68570:193-533:30-532
+Öuran|147|68570:517-517:
+Öurinranta|301|66640:31-31:,66800:7-35:8-42
+Öurintie|301|66730:7-7:,66800:5-113:4-116
+Öurisgrund|301|66640::
+Öurstranden|301|66640:7-31:,66800:7-35:8-42
+Öurvägen|160|66530:9-39:34-78
+Öurvägen|301|66730:7-7:,66800:5-113:4-116

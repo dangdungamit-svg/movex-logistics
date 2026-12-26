@@ -1,0 +1,129 @@
+Ovakogatan|274|20200:1-1:2-4
+Ovakonkatu|274|20200:1-1:2-4
+Ovanmalm|216|10520::
+Ovanmalm Skönvik|216|10520::
+Ovanmalm Solåker|216|10520::
+Ovanmalmintie|216|10520:35-485:4-418
+Ovanmalmsvägen|216|10520:35-485:4-418
+Ovanstensbrinken|33|00920:3-3:2-6
+Ovanstensstigen|33|00920:1-1:2-2
+Ovanstensvägen|33|00920:1-15:2-16
+Ovanträskintie|216|10420:71-83:10-86
+Ovanträskvägen|216|10420:71-83:10-86
+Ovanåker|235|22320::
+Ovaskalanharju|267|71640::
+Ovaskalanlahdentie|59|83950:15-125:74-100,83985:91-125:
+Ovaskalanvaarantie|59|83900:5-205:22-124
+Ovaskantie|13|27100:13-19:10-50
+Ovaskantie|39|05840:53-103:100-102
+Ovaskantie|164|04660:15-65:
+Ovitie|179|91300:1-1:
+Ovre Fallsgränden|33|00690:1-1:8-8
+Ovånåker|235|22320::
+Överbacksvägen|11|02760:1-21:2-2
+Överbergsbranten|11|02760:1-9:4-6
+Överbergsvägen|11|02760:1-43:2-30
+Överboda|121|22730::24-24
+Överboda By|121|22730::
+Överboda Harparnäs|121|22730::
+Överboda Karlby|121|22730::
+Överby|8|22270:9-73:
+Överby|56|22150::
+Överby Ören|8|22270::68-68
+Överbybacken|274|20900:13-39:
+Överbygatan|274|20900::8-12
+Överbygränden|94|02400::2-14
+Överbynkuja|94|02400::2-14
+Överbyntie|94|02400:3-523:10-540
+Överbyntie|109|68500:17-341:52-194
+Överbyntie|199|28540:15-21:16-16
+Överbyvägen|8|22270::80-80
+Överbyvägen|56|22150:5-149:2-170
+Överbyvägen|94|02400:3-523:10-540
+Överbyvägen|109|68500:17-341:52-194
+Överbyvägen|160|66530:11-29:16-38
+Överbyören|8|22270:57-57:
+Överdomargränden|33|00690:1-9:2-14
+Överesse|187|68820::
+Övergårdintie|249|02570::22-22
+Övergårdsgränden|11|02360:3-7:2-6
+Övergårdsvägen|11|02360:19-41:18-30
+Övergårdsvägen|24|22240:77-77:76-76
+Övergårdsvägen|94|02880:3-7:
+Övergårdsvägen|249|02570::22-22
+Överhagantie|187|68530::26-44
+Överhagavägen|187|68530::26-44
+Överhettargatan|33|00520:1-7:2-10
+Överlappfors|187|68840::
+Övermalax Långtået|149|66140:1-71:4-64
+Övermalaxin Yhdystie|149|66140:1-71:4-64
+Övermarkintie|127|62600::60-62,62660:495-495:206-472
+Övermarkvägen|174|64610:3-169:4-178
+Överporten|11|02210:1-1:2-4
+Överpurmo|187|68970::
+Överpurmontie|187|68930:329-329:,68940:29-313:6-6,68970:155-573:150-602
+Överpurmovägen|187|68930:329-329:,68940:29-313:6-6,68970:155-573:150-602
+Överstegatan|140|08200::4-6
+Överstegatan|274|20810:1-15:2-2
+Överstegränden|11|02600:1-5:2-6
+Överstegränden|160|65610:1-5:2-14
+Överstevägen|288|01730:1-13:2-8
+Översti Lauri|209|86170::
+Översti Onervo|209|86170::
+Överstinkuja|179|90630:1-7:2-6
+Överstintie|209|86170:7-19:2-8
+Översundom|286|65410::
+Översundom Öjberget|286|65410::
+Övervägen|11|02300:1-9:2-12
+Överängen|235|22320:53-53:54-58
+Överängsgränden|11|02760:3-5:2-12
+Överängsvägen|11|02760:3-7:4-14
+Överö|17|22710::
+Överövägen|17|22710:41-989:76-898
+Övidsborgintie|94|02550:1-39:20-24
+Övidsborgsvägen|94|02550:1-39:20-24
+Övikintie|194|68600::40-40
+Övikintie|201|07450:7-47:4-4
+Öviksvägen|194|68600::40-40
+Öviksvägen|201|07450:7-47:4-4
+Övitsby|249|02570::,03150::
+Övitsbybrinken|249|02570:23-23:2-12
+Övitsbyvägen|249|02570:475-597:534-658,02580::428-428,03150:381-471:410-462
+Övitsböle|163|07600:51-51:2-2
+Övitsbölevägen|288|01510:3-35:16-30,01520::28-28,01670:97-139:,01690:49-119:74-100,01740:121-125:
+Övitsvägen|249|03150::416-416
+Övre Bälghamansgrundet|160|65760::30-30
+Övre Fallsgränden|33|00690:1-1:2-10
+Övre Fallsstigen|33|00690::2-10
+Övre Fallsvägen|33|00690:1-13:2-56
+Övre Gloms gränd|11|02740:1-1:2-18
+Övre Haikovägen|201|06400:41-83:,06750:123-123:124-124
+Övre Hamnskäret|160|65760:5-111:74-94
+Övre Jussila|94|02520:17-17:8-8
+Övre Kråkan|286|65410::
+Övre Kvarnvägen|11|02740:3-9:2-12
+Övre Loppet|11|02920:3-9:4-8
+Övre Malms torg|33|00700:1-5:2-6
+Övre Rönnskäret|149|66220::
+Övre S:t Mariegatan|274|20400:7-25:4-32
+Övre Sabbelsvägen|88|25900:1-3:
+Övre Sandarna|50|10160::
+Övre Säterigatan|201|06100:1-13:2-26
+Övre Uddskäret|160|65760::278-278
+Övre Uddskäret, Uddfladan|160|65760::
+Övre kvarnvägen|11|02740:7-7:10-10
+Övre loppet|11|02920:1-5:6-6
+Övre ringvägen|88|25860:3-15:2-18,25870::12-12
+Övre stranden|94|02880:1-33:2-52
+Övre torget|286|65100::2-4
+Övre vägen|274|20810:1-35:2-24
+Övre-Backa|249|02570::
+Övre-Haikovägen|201|06400:41-79:6-10,06750:99-121:
+Övre-Korplax|100|67700::
+Övrebackavägen|248|01150:9-105:44-114
+Övrepalosvängen|100|67400:1-25:2-38
+Övresåkavägen|100|67100:27-27:338-338,67500:41-299:128-376
+Övrevägen|56|22130:13-13:
+Övägen|94|02480::22-50
+Övägen|146|22630:71-71:
+Övägen|216|10570:49-227:62-228,10600::160-160

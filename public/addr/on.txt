@@ -1,0 +1,455 @@
+ONKITIE|66|21500::2-2
+ONNELANTIE|130|41360:25-25:
+Onaksen Granholmen|201|01180::120-120
+Onaksen Halsholmen|201|01180::150-150
+Onaksen Högskär|201|01180::20-20
+Onaksen Korsholmen|201|01180::40-40
+Onaksen Långön|201|01180::10-540
+Onaksen Svedjeholmen|201|01180::54-174
+Onalinsalmentie|58|19650:477-477:292-472
+Onalintie|4|17240:57-671:52-452
+Onalintie|31|18300:11-279:10-182
+Onas|201|01180:1103-1105:140-1436
+Onas Granholmen|201|01180::120-120
+Onas Halsholmen|201|01180::150-150
+Onas Högskär|201|01180::20-20
+Onas Korsholmen|201|01180::40-40
+Onas Långön|201|01180::10-540
+Onas Svedjeholmen|201|01180::54-174
+Onervagränden|288|01420:1-5:4-8
+Onervankuja|3|63410:1-1:
+Onervankuja|288|01420:1-5:4-8
+Onervantie|288|01400:9-9:,01420:3-41:4-50
+Onervavägen|288|01400:9-9:,01420:3-41:4-50
+Onganlahdentie|42|91100:7-71:
+Ongantie|179|90830::88-88,90850:1-133:2-134
+Ongenkoukku|288|01490:1-37:2-30
+Ongenkoukuntie|147|68555:1-3:4-4
+Onginnantie|59|83900:215-215:42-80
+Onkakatu|284|23500:1-1:
+Onkalantie|167|21100::
+Onkalonperä|247|95200::
+Onkalonperä Syvälahti Var|247|95210::
+Onkalonperäntie|42|95100:47-47:4-38
+Onkalonranta|247|95200:9-9:8-8
+Onkalonranta saari|247|95200::
+Onkalontie|28|19600::18-26,19650:31-31:18-26
+Onkalontie|247|95200:3-51:2-58
+Onkalotie|167|21100:43-43:14-24
+Onkamaantie|23|49640:173-173:128-148,49780:751-1225:712-1202
+Onkamojoki|233|98970::
+Onkamojärven Saari|233|98970::
+Onkamojärvi|233|98970::
+Onkamon Pl|233|98970::
+Onkamon Rv-Asema|233|98970::
+Onkamonkyläntie|179|90840:35-279:2-280
+Onkamonsuora|270|82350:5-5:,82360:119-293:70-228
+Onkamontie|86|98310:1-7:4-4
+Onkamontie|179|90830:619-619:,90840:35-763:36-828
+Onkamontie|233|98970:5-113:8-120,98995:95-95:
+Onkamontie|270|82360:55-483:66-462
+Onkamontienhaara|233|98980::
+Onkaniementie|103|81100:9-13:,81120:3-15:2-6
+Onkantie|101|95800:1-3:,95860:5-5:
+Onkantie|159|99300::10-10
+Onkapannu|62|40700:1-7:2-8
+Onkapannuntie|252|31470:3-17:18-18
+Onkel Gunnarin Tupa|144|19910::
+Onkelankuja|35|16730:3-5:
+Onkelantie|158|42600::66-66
+Onkelantie|307|44100::78-78,44200:13-25:14-152
+Onkemäentie|292|37420:3-15:6-6
+Onkerniementie|117|93830:5-35:2-32
+Onkijanpiha|54|80170:1-7:2-8
+Onkijanpolku|140|08700:1-7:
+Onkijantie|117|93830:1-29:2-24
+Onkijoenkatu|141|32200:1-5:4-10
+Onkijoenperäntie|141|32200:525-525:544-544
+Onkijoenperäntie|305|32100:119-119:,32140:1-197:16-466,32200:395-467:100-466
+Onkijoentie|141|32200:11-549:4-568,32210:89-507:172-388
+Onkijoki|141|32210::
+Onkijärven Levähdysalue|70|36120::
+Onkijärvenkuja|41|14770:13-27:12-28
+Onkijärvenpolku|41|14770:49-177:
+Onkijärventie|41|13100:41-41:,14770:1-301:4-282
+Onkijärventie|53|13100::156-156,14200::188-188
+Onkijärventie|61|51890:61-61:
+Onkijärventie|70|36120:9-67:2-76
+Onkijärventie|107|46900:3-9:2-12
+Onkijärventie|175|16510:17-131:10-276
+Onkijärventie|260|19230:77-77:40-104
+Onkijärventie 38 , Poikkitie 4|70|36120::
+Onkijärventie 56 , Pöllitie 3|70|36120::
+Onkijärvi|70|36120::
+Onkijärvi Urotie|70|36120:3-3:
+Onkijärvi Var|61|51890::
+Onkikaarre|267|72220::
+Onkikalliontie|279|31720:23-73:30-94
+Onkikatu|122|15320:1-11:4-8
+Onkikatu|156|50190:1-17:4-16
+Onkikuja|33|00780:1-7:2-8
+Onkikuja|288|01480:3-11:4-20
+Onkikuja|95|82500::2-16
+Onkikuja|113|70800:1-9:4-4
+Onkikuja|179|90460:1-9:2-10
+Onkikuja|192|76150::4-6
+Onkikuja|208|49210:1-5:2-6
+Onkikuja|228|56120:3-3:2-8
+Onkikärki|213|36600::
+Onkilahdenkatu|286|65100::,65200:1-11:2-12
+Onkilahdentie|42|91210:1-45:
+Onkilahdentie|126|73100:27-425:32-358
+Onkilahdentie|181|17630:5-11:
+Onkilahdentie|241|61160::84-84
+Onkilahti|126|73100::
+Onkilammen metsäautotie|120|86710::
+Onkilammenraitti|23|49780:1-93:20-92
+Onkilammentie|158|42600:17-89:
+Onkilammentie|186|39700::
+Onkilammentie|224|85900:85-85:
+Onkilammentie|259|77800:67-67:34-64
+Onkilammentie|265|31340:113-113:
+Onkilammentie|270|82655::246-248
+Onkilammintie|29|13100:37-37:,14430:25-47:
+Onkilammintie|128|54410:31-137:230-230
+Onkilammintie|186|39700:51-99:32-100
+Onkilammintie|228|56440::130-130
+Onkilammintie|265|31340:25-141:122-124
+Onkilammmintie|265|31340::
+Onkilampi|54|82815::
+Onkilampi|186|39700::
+Onkilampi|233|98995::
+Onkilampi|259|77600::,77800::
+Onkilantie|282|41230:13-25:54-54
+Onkiluodontie|226|88400:3-9:10-10
+Onkiluoto|103|81160:3-3:
+Onkiluoto / Koiraviiki|154|29760:17-17:
+Onkiluoto/Koiraviiki|154|29760:17-17:6-6
+Onkimaa|5|06100::,07530::
+Onkimaa|164|04600::,04660::
+Onkimaan Kämppä|265|31350::
+Onkimaan Kämppä Saunarak|265|31350::
+Onkimaanjärventie|142|12750::128-200
+Onkimaanjärvi|142|12750::
+Onkimaanpolku|76|03600:11-23:
+Onkimaantie|76|03600:1-359:2-402
+Onkimaantie|164|04600:339-755:558-558,04630::996-996,04660:3-853:30-850
+Onkimadonpolku|288|01480:1-7:2-2
+Onkimajärventie|64|42100:27-357:36-72
+Onkimaniementie|131|54850:15-59:44-68
+Onkimiehenkatu|36|32700:1-5:2-4
+Onkimiehenkatu|48|55100:1-7:4-10
+Onkimiehenpolku|287|37600:1-7:
+Onkimiehentie|86|98100:1-5:2-6
+Onkimiehentie|239|57600:1-13:2-16
+Onkimiehentie|261|27820:1-7:2-6
+Onkimiehentie|266|33560::28-66
+Onkimäentie|54|82815:3-39:4-42
+Onkimäentie|134|79100:39-107:112-126
+Onkimätäs|213|36600::
+Onkiniemenkatu|236|38200:3-13:2-22
+Onkiniemenkatu|266|33230:3-11:4-8
+Onkiniemenkulma|266|33230::8-8
+Onkiniementie|64|42440:91-91:
+Onkiniementie|71|51200:169-169:126-176,51430::140-146,51460::156-170
+Onkiniementie|130|41400:1-37:2-18
+Onkiniementie|170|37120:3-3:2-14
+Onkiniementie|179|90940:1-23:2-18
+Onkiniementie|260|19230:17-403:8-476
+Onkiniementie|304|39310:15-15:
+Onkiniementori|266|33230::2-2
+Onkiniemi|67|73670:1-1:
+Onkioja|107|46900:17-19:16-26
+Onkipojankatu|122|15320:7-11:
+Onkipojankuja|276|04300:1-11:2-8
+Onkipojanpolku|100|68390::24-24
+Onkipojanrinne|241|60220:1-1:2-4
+Onkipolku|35|16710:31-51:28-48
+Onkipolku|64|42330:1-3:2-2
+Onkipolku|66|21500::4-4
+Onkipolku|199|28330:3-5:4-16
+Onkipurontie|60|35530::280-290
+Onkipurontie|165|35530:321-321:
+Onkisaarentie|22|69510:41-41:26-26
+Onkisaari|134|79100:1-1:
+Onkisalmentie|139|83100:1-29:2-26
+Onkisalmentie 1|139|83100:1-1:
+Onkisalmi|139|83100::
+Onkisalo|144|19950::
+Onkisalo Var|144|19950::
+Onkisalontie|144|19950:65-65:632-640
+Onkisharjuntie|113|71650:47-53:
+Onkisormentie|41|14500:1-3:2-6
+Onkisuontie|4|17150:93-121:90-90
+Onkitie|41|13300:1-9:2-4
+Onkitie|66|21500:1-7:2-6
+Onkitie|69|85100:7-7:
+Onkitie|115|61730:7-11:
+Onkitie|126|73100:1-15:2-16
+Onkitie|133|37550:3-3:2-10
+Onkitie|167|21100:1-11:2-12
+Onkitie|179|90810:1-5:2-2
+Onkitie|213|36600:3-179:2-190
+Onkitie|246|71800:1-7:2-6
+Onkitie|254|88600:1-7:4-8
+Onkivaarantie|47|81280:3-3:
+Onkiveden Häränsaari|126|73100::440-440
+Onkiveden Kouhossaari|113|71750:1-1:
+Onkiveden Lampsinsaari|113|71750::72-338
+Onkiveden Lapinsaari|113|71760::170-250
+Onkiveden Mustasaari|113|71760::80-158
+Onkiveden Mäntysaari|113|71760:1-1:
+Onkiveden Mäntysaari|126|73100::94-236
+Onkiveden Ruissaari|126|73100::66-66
+Onkiveden Sääskiluoto|113|71760:1-1:
+Onkivedenpiiri|113|73100::
+Onkivedenpiiri|126|71920::,73100:13-105:10-112
+Onkivedenpiiri Liponsaari|126|73100::
+Onkivedentie|113|71750:33-403:4-364
+Onkkaalantie|213|36570:829-851:,36600:1-769:2-836
+Onkmojärvi|233|98970::
+Onkocksvägen|201|07310:13-83:10-42
+Onkokintie|201|07310:13-83:10-42
+Onnasvaaranpolku|10|99400:55-95:56-56
+Onnela|20|86690::
+Onnela|58|41710::14-14,41730::6-14
+Onnela|91|42700:15-15:
+Onnela|118|43700::
+Onnela|159|99300::
+Onnela|227|97520::
+Onnela|285|91760::
+Onnela|267|72210::
+Onnela|291|72310::
+Onnela Inarijärvi|49|99860:1-1:
+Onnela Kp 15|91|42700::
+Onnela Kp 5|294|74200::
+Onnelaisentie|122|15340:3-15:4-14
+Onnelan PL Puljuntie|96|99160::
+Onnelanhaara|203|93240::34-34
+Onnelankatu|66|20780:1-1:2-6
+Onnelankatu|72|38700:3-9:4-6
+Onnelankatu|85|94200:3-9:2-10
+Onnelankatu|128|53500:1-19:4-14
+Onnelankatu|165|35820:1-11:4-8
+Onnelankatu|234|24130:1-25:4-28
+Onnelankuja|20|86600::4-4
+Onnelankuja|48|55100:5-21:2-20
+Onnelankuja|54|82730:1-5:2-4
+Onnelankuja|95|59800:5-5:6-6
+Onnelankuja|137|21420:1-3:
+Onnelankuja|170|37310:1-9:4-8
+Onnelankuja|179|90840:3-5:4-4
+Onnelankuja|266|33270:1-3:6-6
+Onnelankuja|279|31700:9-41:12-32
+Onnelankuja 3 Kp|20|86600::
+Onnelanmutka|227|97540:25-37:18-18
+Onnelanmäki|173|01830:1-25:12-18
+Onnelanniityntie|130|41180:9-9:12-30
+Onnelanpellontie|41|14930:11-17:6-34
+Onnelanpolku|0|37910::30-60
+Onnelanpolku|68|87100:3-3:2-4
+Onnelanpolku|113|71480:61-61:
+Onnelanpolku|124|23800:1-5:2-8
+Onnelanpolku|137|21420::2-4
+Onnelanpolku|139|80400:1-5:2-6
+Onnelanpolku|184|21600:5-5:
+Onnelanpolku|179|90840::4-4
+Onnelanpolku|219|97785:1-1:
+Onnelanpolku|279|31700:7-39:16-48
+Onnelanraitti|133|37560:3-3:4-6
+Onnelanranta|81|62300:1-7:2-4
+Onnelanranta|254|88600:3-5:
+Onnelanranta|297|62800::8-10,62840:11-11:
+Onnelansuora|175|16310:19-81:
+Onnelantie|1|62900::22-24
+Onnelantie|3|63610:45-45:30-30
+Onnelantie|0|37800:3-5:6-6
+Onnelantie|16|30300:3-21:2-18
+Onnelantie|19|85800:219-245:272-272
+Onnelantie|26|10820:29-29:16-38
+Onnelantie|41|13100:3-17:2-10
+Onnelantie|42|95100:39-39:
+Onnelantie|46|60760:5-33:10-34,60800::34-34
+Onnelantie|54|82730:5-21:2-18
+Onnelantie|58|41710:5-23:
+Onnelantie|61|51900:57-157:114-114
+Onnelantie|68|87100:1-13:2-16
+Onnelantie|69|85100:3-3:2-4
+Onnelantie|74|69100:1-1:10-10
+Onnelantie|77|43500:1-1:2-4
+Onnelantie|93|43900:11-17:
+Onnelantie|100|68370:1-5:2-4
+Onnelantie|101|95900::2-6
+Onnelantie|103|80710:1-17:16-16
+Onnelantie|107|45810:13-19:2-2
+Onnelantie|110|88930:181-183:148-148
+Onnelantie|113|73300:27-27:,73320:27-27:32-50
+Onnelantie|117|93800:3-5:4-6
+Onnelantie|118|43700:55-55:48-48
+Onnelantie|88|25700:11-11:,25730:11-59:8-8
+Onnelantie|122|15100:3-19:2-28,15150:27-29:30-34
+Onnelantie|128|53500:1-37:2-40
+Onnelantie|129|62100::2-8
+Onnelantie|130|41340::106-106,41360:25-215:28-172
+Onnelantie|137|21420:1-7:2-12
+Onnelantie|141|32410:137-137:94-94
+Onnelantie|140|08450:25-25:,08480:11-93:10-102
+Onnelantie|156|51520:1-23:6-30
+Onnelantie|162|23100:55-59:
+Onnelantie|166|52700:31-119:
+Onnelantie|165|35990:3-15:6-6
+Onnelantie|169|85500:15-45:26-46
+Onnelantie|173|05200:3-21:4-14
+Onnelantie|175|16310:1-137:2-190
+Onnelantie|179|90230:3-17:2-18
+Onnelantie|195|44970::10-54
+Onnelantie|199|28370:7-11:6-14
+Onnelantie|203|93240:139-201:,93250:161-161:
+Onnelantie|206|89200::4-4
+Onnelantie|214|21380:85-85:100-100
+Onnelantie|201|07220:17-17:2-6
+Onnelantie|215|86400:3-17:8-16
+Onnelantie|224|85900:15-17:10-30
+Onnelantie|228|56610::16-26
+Onnelantie|216|10480:21-21:
+Onnelantie|239|58580:11-145:100-100
+Onnelantie|241|60550:1-9:4-10
+Onnelantie|258|89600:1-1:,89830:1-3:4-4
+Onnelantie|260|19230::12-24
+Onnelantie|265|31380:35-39:16-40
+Onnelantie|267|72210:33-33:2-2
+Onnelantie|268|95355:21-85:10-10
+Onnelantie|270|82350:25-55:,82360:55-55:
+Onnelantie|276|04310:1-19:2-12
+Onnelantie|279|31860::50-50
+Onnelantie|281|99980:1-1:
+Onnelantie|289|78710:11-25:4-32
+Onnelantie|290|23200::26-40
+Onnelantie|295|03300::6-6
+Onnelantie|307|44200:5-101:22-118
+Onnelastigen|184|21600:5-5:
+Onnelavägen|26|10820:29-29:16-38
+Onnelavägen|88|25700:11-11:,25730:11-59:8-8
+Onnelavägen|201|07220:17-17:2-6
+Onnelavägen|216|10480:21-21:
+Onnenkalliontie|113|73300::16-16,73320:39-67:28-68
+Onnenkalliontie|199|29720:1-67:14-14
+Onnenkuja|29|13900:7-7:6-6
+Onnenkuja|273|95520:3-7:
+Onnenkummuntie|95|82500:1-7:2-18
+Onnenkuopankatu|16|30100:1-17:2-8
+Onnenlaaksontie|133|37560:1-9:4-4
+Onnenlahti|143|07750:147-147:10-130,07780::126-126
+Onnenmaantie|113|71360:105-141:
+Onnenmäentie|107|46710:15-327:2-328
+Onnennotkontie|156|52830:87-87:
+Onnenpellontie|220|26510:1-3:2-6
+Onnenperäntie|234|25260:93-511:24-562
+Onnenpolku|40|39200:3-9:8-18
+Onnenpolku|41|13500:1-5:4-6
+Onnenpolku|49|99870::2-2
+Onnenpolku|94|02400::4-26
+Onnenpolku|96|99130:1-21:6-30
+Onnenpolku|231|82300:3-3:
+Onnenpolku|284|23500:5-9:4-18
+Onnensatama|227|96900::4-6
+Onnensepänpolku|295|03100::6-6
+Onnentaival|200|07170:3-5:4-6
+Onnentie|3|63610:1-7:2-8
+Onnentie|33|00600:9-25:6-30
+Onnentie|136|81750:7-7:8-10
+Onnentie|154|29900:1-7:2-4
+Onnentie|182|21530:1-7:2-6
+Onnentie|215|92160:3-25:2-26
+Onnentie|269|64770:1-5:2-4
+Onnentie|304|33480:21-25:
+Onnenvirta|54|82760::
+Onnenvuorentie|41|16900:15-15:10-70
+Onni Hallan tie|295|03300:5-5:4-4
+Onni Kokkovägen|286|65200:3-13:4-16
+Onni Kokontie|286|65200:3-13:4-16
+Onni Ojan tie|53|14200:11-11:2-22
+Onnianlahti|170|37180::
+Onniansaari|304|34300::20-340
+Onniansalmentie|304|34300::32-32
+Onniantie|0|37910:5-9:20-20
+Onnikkakuja|72|38700:1-5:6-6
+Onnikkatie|70|36200:1-1:
+Onnikmaa|264|23310::
+Onnikmaantie|264|23310:21-457:32-454
+Onnikuja|68|87900:17-37:16-16
+Onnilankuja|119|16610:5-19:42-54
+Onnimäentie|94|02510:15-25:10-10
+Onnimäkivägen|94|02510:15-25:10-10
+Onninkatu|128|53500:1-25:6-16
+Onninkorva|157|91430:5-5:
+Onninkuja|11|02920:1-11:4-8
+Onninkuja|42|91100:1-3:2-6
+Onninkuja|55|31600:1-3:
+Onninkuja|122|15900:3-3:2-4
+Onninkuja|128|53500:1-3:2-10
+Onninkuja|137|21360:1-5:2-8
+Onninkuja|173|05200:5-5:2-4
+Onninkuja|269|64700:3-5:
+Onninlenkki|62|40520::8-8
+Onninpolku|59|83900:1-1:4-6
+Onninpolku|191|41920:3-9:2-2
+Onninpolku|273|95410:1-9:2-16
+Onninpolku|286|66500:1-3:2-6
+Onnintie|41|14300::
+Onnintie|31|18600:3-3:2-4
+Onnintie|103|81100:1-1:2-6
+Onnintie|118|43700:1-1:
+Onnintie|122|15540:7-7:8-12
+Onnintie|128|54100:1-7:4-6
+Onnintie|134|71460:15-53:24-46
+Onnintie|136|81810:5-7:2-6
+Onnintie|175|16320:1-13:2-14
+Onnintie|198|29630:3-9:2-2
+Onnintie|204|07560:3-3:4-6
+Onnintie|223|56610:41-41:80-100
+Onnintie|232|43100::82-82
+Onnintie|303|84100:1-3:
+Onnisgränden|11|02920:1-11:4-8
+Onnisjärventie|177|35100:47-47:,35300:11-189:28-474,35320::82-82
+Onnistaipaleentie|177|35300:21-239:22-144
+Onnistigen|286|66500:1-1:
+Onnitie|29|13720:3-3:
+Onnivaara|67|73640::,73645::
+Onnivaarantie|67|73460:1255-1255:,73640:243-1321:236-1164
+Onnivaarantie|197|83700:93-93:,83840:1-93:2-60
+Onnivuoren metsätie|236|38270::
+Onnosentie|107|46140:41-55:54-54
+Onnpolku|96|99130:19-19:
+Onomusjärvi|49|99860::30-30
+Ononrannantie|128|54100:71-71:24-80
+Onsajanniemi|42|95100::
+Onsajannokantie|42|95110:45-45:10-38
+Onsasaarentie|166|52890:3-9:
+Onsiensalmentie|228|56410:77-129:
+Onsikuja|284|23600:7-7:60-60
+Onsitie|168|29250:1-5:6-6
+Onterhuhdantie|95|82500:3-37:8-42
+Onterinkuja|126|73100:3-9:4-6
+Onterontie|179|90840:5-13:4-4
+Ontonmäentie|80|61820:15-15:40-82
+Ontonranta|72|38700::2-14,38740::8-8
+Ontontie|72|38700::14-20
+Ontontie|80|61820:17-17:8-8
+Ontontie|156|51880::82-82,52100::82-130
+Ontreinniementie|95|59800:1-9:
+Ontreintie|67|73460:63-71:
+Onttenotkontie|220|27250::190-190
+Onttolantie|103|80510:11-83:12-94,80710::12-12
+Ön Grundet|13|29100::
+Önningby|56|22140::
+Önningeby|56|22140::2-52,22150::
+Önningebyväg|56|22140:587-587:
+Önningebyvägen|56|22140:381-587:408-590,22150:5-209:4-208
+Önsholm|184|21610:1-73:6-74
+Önsholma Kårlax|184|21610::
+Önsholmantie|184|21610:35-35:
+Önsholmen Kårlax|184|21610::
+Önsholmsvägen|184|21610:35-35:
+Önskebovägen|248|01120:15-45:4-46
+Öntie|216|10570:49-227:62-228,10600::160-160

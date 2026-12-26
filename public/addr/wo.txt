@@ -1,0 +1,8 @@
+Wolanderintie|299|34970:23-195:100-106
+Wolffintie|48|55400:5-29:6-30
+Wolffintie|69|85100:1-3:2-8
+Wolffintie|286|65100::2-2,65200:9-37:2-36
+Wolffskavägen|286|65100::2-2,65200:9-37:2-36
+Wolter Ramsayn katu|122|15700:1-13:4-12
+Wompinaukio|23|49400:1-1:
+Wompintie|23|49400:13-39:

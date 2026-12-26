@@ -1,0 +1,383 @@
+Daaliakuja|11|02920:1-1:2-6
+Daaliatie|62|40520:1-7:2-6
+Daalintie|276|04360:15-201:14-202
+Daavidintie|196|33980:59-59:32-66
+Dadelvägen|100|67300:1-3:2-8
+Dagergatan|274|20900:1-3:2-6
+Dagfjärilsvägen|11|02210:3-5:2-6
+Dagfågelsvägen|11|02660::2-6
+Daggbergsgränden|11|02360:1-3:2-4
+Daggkåpsvägen|288|01300:1-3:2-4
+Daggpärlestigen|274|20900:1-5:2-2
+Daggstigen|286|65380::2-6
+Daggörtsvägen|288|01350:7-15:4-12
+Daggörtsängen|11|02970:1-13:2-20
+Daghemsvägen|174|64200::4-4
+Dagjämningsgränden|274|20400:1-7:2-16
+Daglösa|235|22330::
+Daglösaholmsvägen|235|22320::
+Daglösavägen|235|22320:5-403:4-264,22330:389-447:300-454
+Daglösholmsvägen|15|22330:3-51:
+Daglösholmsvägen|235|22330:213-213:196-236
+Daglösholmvägen|235|22330:195-195:
+Dagmarinkatu|33|00100:3-13:2-16
+Dagmarinkuja|266|33730:1-7:2-8
+Dagmarsgatan|33|00100:3-13:2-16
+Dagningsgränden|11|02210:1-3:4-8
+Dagningsvägen|11|02210:1-17:2-14
+Dagsgränden|11|02210:1-3:4-4
+Dagskullegatan|201|06400:1-11:2-10
+Dagskullegränden|201|06400:1-3:2-6
+Dagsländsgränden|288|01490:1-9:2-14
+Dagsmark|108|64320::
+Dagsmarkintie|75|64350:3-497:8-454
+Dagsmarkintie|108|64300:1-121:4-126,64320:137-439:136-420,64350::496-496
+Dagsmarkvägen|108|64300:1-121:4-126,64320:137-439:136-420,64350::496-496
+Dagsverkargränd|88|25710:5-5:2-4
+Dagsverkarstigen|201|06450:1-13:10-12
+Dagsverkarvägen|33|00390:1-1:2-6
+Dagsverksgränden|248|01150:39-39:
+Dagsverkspulkan|288|01670:1-3:2-4
+Dagsverksvägen|194|68600:1-17:2-18,68660::14-14
+Dagsverksvägen|248|01150:11-77:14-28
+Dagsverksvägen|249|02550:53-53:22-22,02580::4-54
+Dagsvägen|11|02210:3-15:2-16
+Dagsvärksvägen|249|02580::22-22
+Dagvägen|288|01670:1-7:2-4
+Dagvägen|94|02460:19-31:,02480:5-15:6-14
+Dagögatan|33|00980:1-7:2-22
+Dagögränden|274|20240:1-7:2-4
+Dahlbackantie|108|64300:11-11:6-8
+Dahlbackantie|109|68410::6-56
+Dahlbackavägen|108|64300:11-11:6-8
+Dahlbackavägen|109|68410::6-56
+Dahlbontie|3|61140:1045-1045:848-848,61150:115-971:170-946,61170:43-319:244-1018
+Dahlbontie|241|61150:875-875:,61170::302-302,61180:421-443:42-574
+Dahlby|88|25650::,25700::
+Dahlbynpolku|88|25650:1-5:4-4
+Dahlbyntie|88|25650:1-57:2-36
+Dahlbystigen|88|25650:1-5:4-4
+Dahlbyvägen|88|25650:1-57:2-36
+Dahliagränden|11|02920:1-1:2-6
+Dahlin rantatie|88|25760:11-95:
+Dahlininkatu|241|60200:1-11:2-10
+Dahlintie|184|21650:39-105:2-106
+Dahlkullavägen|248|01120:15-21:6-18
+Dahlmanintie|286|65230::16-16,65280::4-14
+Dahlmanninpolku|279|31760::8-8
+Dahlmannintie|279|31160::8-8
+Dahlmansvägen|286|65230::16-16,65280::4-14
+Dahlnäsintie|160|65630:13-25:
+Dahlnäsvägen|160|65630:13-25:
+Dahls|88|25900::
+Dahls strandväg|88|25760:11-95:
+Dahlsbacken|8|22270::4-6
+Dahlskogintie|109|68500:9-45:40-40
+Dahlskogsvägen|109|68500:9-45:40-40
+Dahlsvägen|8|22270::2-2
+Dahlsvägen|146|22630::130-168
+Dahlsvägen|184|21650:39-105:2-106
+Dahlvägen|146|22630::156-156
+Dal|50|10210::
+Dalabackantie|187|68970::2-32
+Dalabackantie|283|66900:189-537:124-534
+Dalabackantie|301|66640:11-13:12-48
+Dalabackavägen|187|68970:11-19:2-32
+Dalabackavägen|283|66900:189-537:124-534
+Dalabackvägen|301|66640:11-13:12-48
+Dalabäckinreitti|187|68800:21-57:20-42
+Dalabäckintie|187|68800:61-447:4-208
+Dalabäckleden|187|68800:21-57:20-42
+Dalabäckvägen|187|68800:61-447:4-208
+Dalagränd|187|68820:3-5:
+Dalaholm strandplaneområde|301|66640::
+Dalaholmen|301|66640:113-133:46-190
+Dalaksentie|50|10140::40-92
+Dalaksentie|201|07130:17-53:8-8
+Dalakuja|187|68820:3-5:
+Dalakärrgränd|301|66600:3-3:
+Dalakärrvägen|301|66600::6-6
+Dalalandintie|283|66850::
+Dalalandsvägen|283|66850::
+Dalantie|100|67100::52-52,67500:35-75:16-28
+Dalas|50|10140::
+Dalasvägen|50|10140::40-92
+Dalasvägen|201|07130:17-53:8-8
+Dalavägen|100|67100::52-52,67500:35-75:16-28
+Dalbackantie|187|68810:3-5:4-10
+Dalbackavägen|187|68810:3-5:4-10
+Dalbackvägen|174|66270:3-7:
+Dalbogränden|248|01120:3-15:2-16
+Dalbonkuja|248|01120:3-15:2-16
+Dalbyntie|50|10210:11-35:28-28
+Dalbyntie|143|07880:47-47:62-108
+Dalbyvägen|50|10210:11-35:28-28
+Dalbyvägen|143|07880:47-47:62-108
+Dalbågen|201|06650:5-11:4-6
+Daldvägen|33|00700:53-53:
+Dalenvägen|24|22240:7-7:8-68
+Dalergränden|140|08350:1-5:6-12
+Dalervägen|11|02770:1-17:
+Dalgatan|216|10300:7-11:8-12
+Dalgränd|50|10210:3-11:4-10
+Dalgränd|94|02400:3-5:
+Dalgränd|100|67600:1-5:2-6
+Dalgränd|150|22100:1-7:4-6
+Dalgränden|33|00760:1-7:2-8
+Dalgränden|288|01390:7-23:8-28
+Dalgränden|82|02700::2-2
+Dalgångsgränden|288|01390:3-15:8-20
+Dalgångsvägen|11|02730:3-19:4-4
+Dalgångsvägen|201|06650:1-21:2-24
+Dalgård|248|01180::
+Dalgårdintie|201|06830:15-175:34-170
+Dalgårdsvägen|201|06830:15-175:34-170
+Dalhaminantie|199|28900::16-32
+Dalibackvägen|160|65630:9-41:26-40
+Dalinkuja|50|10210:3-11:4-10
+Dalinpolku|88|25810::36-36,25820::36-36
+Dalintie|50|10210:1-19:2-10
+Dalitået|160|65730:11-11:16-30
+Dalkarby|56|22150::
+Dalkarby|88|25700::
+Dalkarby|184|21650::,21660::
+Dalkarby Allen|216|10420:99-99:
+Dalkarby Björkholm|184|21650::
+Dalkarby Lisagrund|184|21650::
+Dalkarby allen|216|10420:55-99:
+Dalkarbyn Puistotie|216|10420:55-99:
+Dalkarbyn puistotie|216|10420:55-99:
+Dalkarbyntie|88|25700:3-57:26-72
+Dalkarbyntie|216|10420:1-13:6-14
+Dalkarbyvägen|56|22150:7-135:2-122
+Dalkarbyvägen|88|25700:3-57:26-72
+Dalkarbyvägen|150|22100:3-11:2-6
+Dalkarbyvägen|216|10420:1-13:6-14
+Dalkarintie|301|66600:3-5:
+Dalkarls|301|66600::2-6
+Dalkarvägen|301|66600:3-5:
+Dalkarö|216|10600:1-1:,10710::
+Dalkarö Brändholmen|216|10600::
+Dalkarö Dalkarö|216|10600::
+Dalkarö Espingsudden|216|10600::
+Dalkarö Lillholmen|216|10600::
+Dalkarö Lillvalla|216|10600::
+Dalkarö Lillön|216|10600::
+Dalkarö Smedskär|216|10600::
+Dalkarö Små Ramsörarna|216|10600::
+Dalkarö Stora Ramsören|216|10600::
+Dalkarö Storholmen|216|10600::
+Dalkarö Storö|216|10600::
+Dalkarö Storön|216|10600::
+Dalkarö Vikudd|216|10600::
+Dalkaröntie|216|10600:15-15:16-32
+Dalkarövägen|216|10600:15-15:16-32
+Dalkullagränden|94|02400:1-11:
+Dalkullankuja|94|02400:1-11:
+Dalkullantie|94|02400:37-195:50-162
+Dalkullantie|88|25650:9-19:2-6
+Dalkullantie|143|07955:1-9:
+Dalkullavägen|56|22120:1-9:
+Dalkullavägen|94|02400:37-195:50-162
+Dalkullavägen|88|25650:9-19:2-6
+Dalkullavägen|143|07955:1-9:
+Dalkärrintie|187|68970::160-160
+Dalkärrsvägen|248|04130:45-45:
+Dalkärrvägen|187|68970::160-160
+Dallasinkuja|277|91800:1-7:
+Dallasinpolku|277|91800:1-9:2-4
+Dalnabbanpolku|109|68700:63-63:34-68
+Dalnabbastigen|109|68700:63-63:34-68
+Dalripsgränden|140|08500:1-3:
+Dalripsstigen|288|01450:3-13:2-12
+Dalripsvägen|288|01450:3-13:2-16
+Dals Emmasväg|300|22550:11-11:
+Dals sjukhus gränd|33|00250::2-2
+Dalsback|174|66270::
+Dalsbo|50|10140::
+Dalsbruksgatan|274|20750:1-7:2-12
+Dalsbruksvägen|88|25870:59-169:70-154,25900:379-709:330-708
+Dalskärrsvägen|248|04130:3-69:2-36
+Dalstigen|33|00760:1-5:2-4
+Dalstigen|100|67600:1-13:2-10
+Dalstigen|88|25810::36-36,25820::36-36
+Dalstigen|174|64530:7-7:4-18
+Dalsvarpsvägen|274|20960::8-34
+Dalsvikintie|143|07750:369-787:8-644
+Dalsviksvägen|143|07750:369-787:8-644
+Dalsvikvägen|11|02720:1-5:4-32,02730:7-63:38-106
+Dalsvägen|112|22820:17-17:
+Dalsvägen|88|25900:21-39:12-42
+Dalsåkersgatan|274|20320:1-1:
+Dalvadas|281|99970::,99980::
+Dalvadas Ppa 1|281|99950::,99980::
+Dalvadas Ppa I|281|99980::
+Dalvägen|17|22710:95-95:
+Dalvägen|33|00760:1-27:4-26
+Dalvägen|288|01390:1-41:2-20
+Dalvägen|50|10210:1-19:2-10
+Dalvägen|56|22150:1-3:2-10
+Dalvägen|82|02700:1-11:2-10
+Dalvägen|100|67600:1-23:2-48
+Dalvägen|174|64230::2-4
+Dalvägen|194|68620:3-15:2-18
+Dalvägen|187|68810:1-13:4-12
+Dalvägen|286|65300:3-19:4-14
+Dalvägen|301|66830:3-21:4-18
+Dalwadas|281|99980::
+Dalängintie|184|21600::28-56
+Dalängsvägen|184|21600::28-56
+Dalängsvägen|174|64220:5-5:46-46
+Dalängsvägen|201|06500:107-107:56-108
+Damaskuksentie|33|00560:5-21:2-12
+Damaskuksentie 6 Arabian Huvila 24|33|00560::
+Damaskuksentie 6 Arabian Huvila 25|33|00560::
+Damaskuksentie 6 Arabian Huvila 26|33|00560::
+Damaskuksentie 6 Arabian Huvila 33|33|00560::
+Damaskuksentie 6 Arabian Huvila 34|33|00560::
+Damaskusvägen|33|00560:5-21:2-12
+Damaskusvägen 6 Arabia Villa 24|33|00560::
+Damaskusvägen 6 Arabia Villa 25|33|00560::
+Damaskusvägen 6 Arabia Villa 26|33|00560::
+Damaskusvägen 6 Arabia Villa 33|33|00560::
+Damaskusvägen 6 Arabia Villa 34|33|00560::
+Dammbackavägen|33|00640:1-13:2-18
+Dammbacken|301|66820::
+Dammbacksstigen|140|09120:29-29:16-16
+Dammbackudden|301|66810::
+Dammbrunnsbrinken|286|65100:1-1:12-14
+Dammbrunnsvägen|286|65100:7-7:2-6
+Dammen|33|00640::
+Dammgränd|216|10660:1-1:2-2
+Dammgränden|11|02740:3-5:6-6
+Dammgränden|140|08680:3-13:2-22
+Dammgränden|249|08500:11-59:16-54
+Dammrödjan|216|10520:1-5:2-10
+Dammstigen|94|02880::
+Dammsugargränden|286|66500::6-6
+Dammträsket Röukas|301|66820::
+Dammväg|214|21870::4-4
+Dammvägen|33|00640:1-7:6-12
+Dammvägen|288|01600::2-8
+Dammvägen|56|22150:119-205:14-14
+Dammvägen|94|02880::4-6
+Dammvägen|125|07810:7-25:4-20
+Dammvägen|160|65450:29-29:24-66
+Dammvägen|201|06500:45-63:
+Dammängsvägen|248|01190:13-43:18-50
+Dampbackantie|201|07130::10-36
+Dampbackavägen|201|07130::10-36
+Dams|50|10230::
+Damsbranten|94|02420:7-7:4-12
+Damsinrinne|94|02420:7-7:4-12
+Damsintie|50|10230:53-151:42-132
+Damsvägen|50|10230:53-151:42-132
+Danabackavägen|143|07955:5-11:8-12
+Danamäentie|143|07955:5-11:8-12
+Dandkog Kannholmen|216|10600::
+Dane Bärsskär|88|25900::
+Daniel Hjortin katu|274|20810:1-13:2-6
+Daniel Hjortsgatan|274|20810:1-13:2-6
+Daniel Köpingin tie|149|66100:3-3:4-4
+Daniel Köpings väg|149|66100:3-3:4-4
+Danielsbackantie|248|01150:9-9:4-64
+Danielsbackavägen|248|01150:9-9:4-64
+Danielsgrund|286|65410:129-135:110-136
+Danielson Kalmarintie|41|14700:3-5:
+Danielson-Kalmarintie|41|14700::4-10
+Danielsvägen|15|22330::4-20
+Danielsvägen|33|00370:1-1:2-4
+Danilssidvägen|160|66560:3-191:32-192
+Danilsvägen|160|66530:1-5:2-6
+Danmarkintie|184|21610:29-59:4-4
+Danmarksgatan|274|20740:1-9:6-8
+Danmarksvägen|143|07900::4-6,07920:17-17:2-22
+Danmarksvägen|184|21610:29-59:4-4
+Dannevang|219|97665::2-2
+Dansargränd|184|21600:1-5:4-20
+Dansargränd|300|22550:3-3:2-14
+Dansarstigen|288|01390:9-9:
+Dansarvägen|288|01390:1-25:2-22
+Dansbackantie|140|08100:165-165:
+Dansbackantie|249|08100:29-239:20-316
+Dansbackavägen|140|08100:165-165:
+Dansbackavägen|249|08100:29-239:20-316
+Dansbanavägen|88|25700:97-97:,25730:77-101:
+Dansgränden|288|01450::4-4
+Dansholmen|201|06750::
+Danskarbyvägen|94|02420:3-9:4-72
+Danskintie|237|21570:21-35:
+Danskog|216|10600::
+Danskog Björkholmen|216|10600::
+Danskog Björnholmen|216|10600::
+Danskog Båtsholmen|216|10600::
+Danskog Danskog|216|10600::
+Danskog Ekholmen|216|10600::
+Danskog Kannholmen|216|10600::
+Danskog Lillholmen|216|10600::
+Danskog Loholmen|216|10600::
+Danskog Långholmen|216|10600::
+Danskog Mörnäsudd|216|10600::
+Danskog Sandvik|216|10600::
+Danskog Stuvuholmen|216|10600::
+Dansos Hattskär|112|22820::
+Danzigbacken|249|02580::6-16
+Danziginmäki|249|02580::6-16
+Datagränden|33|00330:1-7:2-4
+Datavägen|11|02150:1-17:2-6
+Datavägen|288|01530:9-9:8-14
+Davasvägen|56|22150:1-7:
+Davidsbergstigen|100|67300:1-13:6-14
+Davidsgränden|33|00370:3-5:2-6
+Davidsnabbantie|187|68840::40-48
+Davidsnabbavägen|187|68840::40-48
+Davidsvägen|201|06650:1-7:2-6
+Davintie|160|65800:1-9:4-4
+Davisvägen|160|65800:1-9:4-4
+Dawskog|216|10600::
+Dàvimus Màdjohsuorggi|281|99980::
+Däldbrinken|288|01390:3-11:4-14
+Däldgränden|33|00700:1-7:2-14
+Däldgränden|140|08100:1-3:
+Däldstigen|33|00700:3-3:2-2
+Däldsvägen|94|02880:1-13:2-10
+Däldvägen|11|02300:3-7:4-10
+Däldvägen|33|00700:21-51:12-54
+Däldvägen|288|01390:1-11:4-10
+Däldvägen|94|02880:3-3:
+Däldvägen|201|06450:1-5:4-6
+Däskarbådan Bergögaddarna|149|66220::
+Dålamatte|88|25930::
+Dånabackantie|50|10360:5-5:4-18
+Dånabackavägen|50|10360:5-5:4-18
+Dånanabb|184|21710:67-107:14-110
+Dånö|18|22340::
+Dånö Gamlan|18|22340::
+Dånö Näsvägen|18|22340::130-130
+Dånö-Gamlan|18|22340::
+Dånö-gamlan|18|22340::
+Dånöbyväg|18|22340:31-71:4-68
+Dånögamlan|18|22340::
+Dånönäsväg|18|22100:179-179:,22340:175-215:108-194
+Dånönäsvägen|18|22340:157-157:194-194
+Dånövägen|18|22340:13-491:60-346
+Dårdinraitti|160|65710:3-3:2-4
+Dårdintie|160|65710:5-9:10-10
+Dårditået|160|65710:3-3:2-4
+Dårdivägen|160|65710:5-9:10-10
+Dåvits|94|02420::
+Dåvits|216|10360::
+Dåvits Bergholmen|94|02420::46-46
+Dåvits Högholmen|94|02420:17-67:80-160
+Dåvits Korsholmen|94|02420:13-13:36-80
+Dåvitsberget|11|02180:1-3:2-4
+Dåvitsbrinken|11|02180:1-1:2-6
+Dåvitsgränden|11|02180:3-3:4-4
+Dåvitsin Bergholmen|94|02420::46-46
+Dåvitsin Högholmen|94|02420:17-67:80-160
+Dåvitsin Korsholmen|94|02420:13-13:36-80
+Dåvitsintie|94|02420:121-143:134-154
+Dåvitsmossen|11|02180:3-15:4-10
+Dåvitsvägen|11|02180:1-19:2-20
+Dåvitsvägen|94|02420:121-143:134-154
+Dåvitsåsen|11|02180:3-39:2-28

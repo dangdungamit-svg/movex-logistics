@@ -1,0 +1,24 @@
+Tsahkaljärvi|10|99490::
+Tsahkalluokta|10|99490::
+Tsahkalluoktantie|10|99490:1-43:8-48
+Tsahkaltie|10|99490:7-13:10-14
+Tsanounantie|268|95330::32-32
+Tsarmijärvi|49|99800::,99860::
+Tsarminiemi|49|99800::
+Tsarmivuono|49|99860::
+Tsasouna stigen|194|68600::2-2
+Tsasounakuja|39|05830:1-1:
+Tsasounakuja|139|83100:1-1:
+Tsasounan polku|194|68600::2-2
+Tsasounantie|77|43500:1-1:
+Tsasounantie|103|81100::2-6
+Tsasounantie|268|95330::16-16
+Tsiedgalesjärvi|281|99990::
+Tsieskadasjärvi|49|99800::
+Tsiikontie|54|82760:3-55:2-60
+Tsiuttajoentie|49|99800:791-791:
+Tsiuttajoki|49|99870::
+Tsokkisenmäki|130|41330:3-3:4-4
+Tsuoggalompola|281|99980::
+Tsuolisjärvi|49|99860::,99930::
+Tsuolisvuono|49|99930::

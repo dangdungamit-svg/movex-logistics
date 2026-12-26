@@ -1,0 +1,65 @@
+Upalingontie|217|21200::84-84,21260:13-35:4-68
+Upalingontie|274|21260:37-43:
+Upankatu|241|60100:1-5:4-8
+Upantie|269|64700::44-116
+Uparonkatu|199|28880::2-26
+Upatonpohjantie|307|44170:251-421:274-398,44190:5-351:30-256
+Upetontie|103|81235:1-9:4-4
+Upilantie|35|16730::34-114
+Upinniemen Stora Lövö|94|02480:55-79:20-290
+Upinniemen rantatie|94|02470::14-144
+Upinniemen rantatie A|94|02470:1-13:2-16
+Upinniemen rantatie K|94|02470::16-16
+Upinniementie|94|02470:1071-1071:1160-1160,02480:17-897:20-820
+Upintie|140|03600:21-21:2-10
+Uplantie|91|42700:21-21:
+Upm-Kymmene Oy|220|26100::
+Upojaakontie|20|86600::2-8
+Upokaskuja|54|80160:1-7:2-8
+Upokaskuja|276|01450:3-9:6-8
+Upokkaantie|225|11910:1-27:4-46
+Uposenkuja|156|50180:5-7:2-8
+Upotusjärventie|70|36120::178-178
+Upotuslahdentie|166|52920:41-79:
+Uppaankuja|99|32800::18-18,32830::16-18
+Uppaantie|99|32830:15-83:58-76
+Uppby parkgata|33|00840:3-15:4-6
+Uppbyggted|160|65870:5-89:2-88
+Uppbysvängen|33|00840:1-23:2-20
+Uppbyvägen|33|00840:1-11:2-6
+Uppbådsvägen|11|02650:5-5:,02660:3-3:2-2
+Uppfinnargränden|140|08350:1-1:2-4
+Uppförsbacken|274|20810:1-9:
+Uppförsvägen|288|01450:1-9:2-18
+Uppgårdintie|88|25700:3-3:12-24
+Uppgårdintie|216|10420:89-175:34-140
+Uppgårdsvägen|88|25700:3-3:12-24
+Uppgårdsvägen|150|22100:1-5:2-24
+Uppgårdsvägen|194|68600:3-13:4-14
+Uppgårdsvägen|216|10420:89-175:34-140
+Uppibyvägen|88|25700:39-59:20-36
+Uppjälontie|187|68940:47-51:8-100
+Uppjälovägen|187|68940:47-51:8-100
+Upplingevägen|274|21260:37-43:
+Uppolantie|97|74700:3-3:16-40
+Uppopuuntie|227|96100:3-3:,96190:5-11:
+Uppsalankatu|41|13500:3-19:2-22
+Uppslagsvägen|201|07130:5-19:10-24
+Uppstunkuja|174|64230:1-1:2-2
+Uppstutåget|174|64230:1-1:2-2
+Uppstuvägen|160|66530:13-13:6-14
+Upsalantie|164|04740:63-75:
+Upsalolampi|250|99600::
+Upsalontie|136|83960:1-9:2-8
+Upseerikerhonkatu|122|15700:1-5:2-2
+Upseerikerhontie|107|45410::2-4
+Upseerikuja|41|13130:1-13:2-2
+Upseerinkatu|11|02600:1-11:2-2
+Upseerinkatu|122|15700:1-5:2-8
+Upseerinkatu|179|90130:1-17:2-8
+Upseeritie|103|80790:7-9:
+Upseeritie|107|45100:1-11:
+Upseeritie|128|53900:1-3:2-18
+Upslaakintie|201|07130:5-19:10-24
+Upslantie|167|21140:21-67:32-60
+Upujaisentie|282|41230::26-26

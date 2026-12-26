@@ -1,0 +1,663 @@
+Gaabrielintie|213|36930:87-87:60-86
+Gabbasgrundet|100|68550::
+Gabbelsvägen|174|64610:17-53:36-118
+Gabilsintie|283|66970::282-282,66980:13-49:6-262
+Gabilsvägen|283|66970::282-282,66980:13-49:6-262
+Gabrielinkatu|274|20400:3-21:4-16
+Gabrielinkuja|216|10520:9-9:12-12
+Gabrielinkuja|274|20400:1-9:2-6
+Gabrielinmäki|216|10520:1-15:4-14
+Gabrielintie|286|65280:3-29:4-28
+Gabrielsbacken|216|10520:1-15:4-14
+Gabrielsgatan|274|20400:3-21:4-16
+Gabrielsgrund|100|67900::4532-4532
+Gabrielsgränden|216|10520:9-9:12-12
+Gabrielsgränden|274|20400:1-9:2-6
+Gabrielsvägen|286|65280:3-29:4-28
+Gaddflatan Bergögaddarna|149|66220::
+Gaddgrundinpolku|100|67800::10-28
+Gaddgrundintie|100|67100::10-10,67800:13-21:,68550:23-33:
+Gaddgrundsstigen|100|67800::10-28
+Gaddgrundsvägen|100|67100::10-10,67800:13-21:,68550:23-33:
+Gadolininkatu|33|00560:1-1:2-4
+Gadolinintie|162|23100:3-13:24-36
+Gadolinsgatan|33|00560:1-1:2-4
+Gaffelgränden|11|02780:1-1:2-8
+Gaffelstigen|11|02780:1-1:
+Gaffelvägen|11|02780:1-15:2-22
+Gaffelvägen|100|67900::2-30
+Gaganeesinkuja|199|29700:47-47:36-72
+Gaivvojohka|281|99950::
+Galdotieva Palojärvi|10|99400::
+Galeasen|100|67300:1-21:2-46
+Galeasen Auroras gränd|33|00540:1-5:2-6
+Galeasen Fortunas gata|33|00540:1-7:2-8
+Galeasgatan|26|10940:1-19:2-18
+Galeasgränd|24|22240:5-5:4-6
+Galeasgränd|216|10660:1-3:2-6
+Galeasstigen|56|22140:7-13:
+Galeasvägen|33|00870:1-19:2-20
+Galgbackantie|201|06100:9-9:
+Galgbacksvägen|201|06100:9-9:
+Galgojohgeaseladdu|281|99980::
+Galgörsvägen|149|66220:29-295:296-296
+Galjonsvägen|33|00840::18-18,00870:1-13:8-18
+Galle-Kallelan katu|236|38210:1-1:
+Gallen-Kallelan katu|236|38200:1-1:,38210:1-3:2-6
+Gallen-Kallelan tie|11|02600:7-27:
+Gallen-Kallelankatu|199|28100:5-25:6-26
+Gallen-Kallelas väg|11|02600:7-27:
+Gallenintie|236|38100:7-7:30-30
+Gallergatan|33|00550::4-4,00580:3-7:6-10
+Galleriantie|156|51600:5-15:44-44
+Gallsintie|184|21670:15-15:2-6
+Gallsvägen|184|21670:15-15:2-6
+Gallören|184|23390::
+Galoppbrinken|288|01200:3-5:2-8
+Galtagrundsvägen|149|66100:55-63:44-68
+Galtarby|88|25830::,25840::,25900::
+Galtarbyntie|88|25840:121-307:310-310,25900::526-526
+Galtarbyvägen|88|25840:121-307:310-310,25900::526-526
+Galtby|184|21710::
+Galtby Långören|184|21710::
+Galtbynlahti|184|21710:1-163:22-168
+Galtbynpolku|184|21710:79-95:16-94
+Galtbystigen|184|21710:79-95:16-94
+Galtbyviken|184|21710:1-163:22-168
+Galten|301|66640::
+Galthagen|248|01150::
+Galthagsgränden|248|01150:3-3:
+Galthagsvägen|248|01150::2-30
+Galtkärrsvägen|201|06750:3-9:2-4
+Galtängsgränden|33|00760:1-1:2-2
+Galärvägen|300|22550:55-55:
+Gambeludden|50|10210::
+Gamla Alskatvägen|286|65280:5-5:8-14
+Gamla Antskogvägen|216|10480::12-18
+Gamla Auvaismäkivägen|274|20460:35-45:34-38
+Gamla Baggbyvägen|216|10600::240-240,10640::48-64
+Gamla Bastviksvägen|11|02330:1-21:2-20
+Gamla Beckholmsvägen|274|20900:1-21:16-34
+Gamla Bergpassvägen|288|01740::12-18
+Gamla Bisavägen|11|02280:1-11:2-16
+Gamla Björknäsgränden|33|00930:1-3:2-6
+Gamla Björknäsvägen|33|00930:1-15:2-24
+Gamla Björkövägen|184|21630:7-7:8-66
+Gamla Bläsnäsvägen|184|21600:3-7:10-16
+Gamla Bogåvägen|248|04130:679-679:
+Gamla Borgåvägen|33|00760:1-49:2-62,00770::14-14
+Gamla Borgåvägen|288|01260:271-297:258-298,01380:205-245:230-256,01420:305-319:314-314,01490::338-376
+Gamla Borgåvägen|248|01490:357-553:316-336,04130:633-775:738-760
+Gamla Brinken|146|22630:25-35:
+Gamla Byhamnen|146|22630::
+Gamla Byvägen|11|02920::6-6
+Gamla Byvägen|18|22340:5-23:18-80
+Gamla Byvägen|248|04130:11-29:8-18
+Gamla Bäckängsstigen|33|00720:1-5:2-6
+Gamla Bäckängsvägen|33|00720:1-1:2-4
+Gamla Bölevägen|160|65610:3-67:26-40
+Gamla Dalvägen|11|02760::6-14
+Gamla Dalvägen|216|10600:15-417:316-376,10660:39-51:42-304
+Gamla Emasvägen|109|68700:21-81:54-54
+Gamla Fantsbyvägen|11|02780:19-27:18-36
+Gamla Fastbölevägen|288|01300:5-7:2-6
+Gamla Finnsvägen|11|02780::4-24
+Gamla Fiskarsvägen|216|10420:3-11:4-20,10440:15-51:28-76
+Gamla Färjvägen|17|22710:3-17:24-24
+Gamla Fågelbergavägen|11|02660::18-18
+Gamla Gebbelbyvägen|216|10300:21-27:2-26
+Gamla Getavägen|235|22320:37-85:14-106
+Gamla Gobbackavägen|11|02940::2-6
+Gamla Godbyvägen|150|22100:17-17:30-30
+Gamla Grusvägen|288|01350:3-21:
+Gamla Gränsvägen|216|10420:29-99:
+Gamla Hamnen|286|65380::
+Gamla Hamnsvägen|286|65380:3-17:
+Gamla Hamnvägen|146|22630:9-17:
+Gamla Hamnvägen|194|68600:19-31:2-26
+Gamla Hangövägen|216|10620:1-21:4-12
+Gamla Helsingevägen|33|00700:1-23:2-24
+Gamla Helsingforsvägen|201|06100:1-19:
+Gamla Hindersbyvägen|94|02400:5-75:6-240
+Gamla Hirvensalovägen|274|20810:1-27:2-16
+Gamla Histavägen|11|02820:7-7:
+Gamla Hjortlandsvägen|94|02480:59-59:66-66
+Gamla Hommasvägen|94|02430:7-17:
+Gamla Hästövägen|109|68500:49-49:
+Gamla Immersbyvägen|248|01150:15-33:52-52
+Gamla Ingasvägen|11|02940:5-7:2-10
+Gamla Jorvasvägen|11|02320:3-9:
+Gamla Jorvasvägen|94|02420::10-10
+Gamla Kakskertavägen|274|20900:1-29:2-40
+Gamla Kannistovägen|288|01700:1-15:2-20
+Gamla Kannusvägen|100|68300:3-267:6-214
+Gamla Kapellvägen|248|04130::4-4
+Gamla Karperövägen|160|65610:3-51:4-24
+Gamla Kilovägen|11|02610:5-7:
+Gamla Kisakalliovägen|140|08350:11-27:20-20
+Gamla Kortesvägen|11|02970:1-3:2-4
+Gamla Koskisvägen|216|10520:41-41:,25560:57-57:48-238
+Gamla Krogstadsvägen|146|22630:147-217:116-192
+Gamla Krogstadvägen|146|22630:85-217:106-192
+Gamla Krokstadvägen|146|22630:81-81:
+Gamla Kronviksvägen|286|65410:27-29:8-22
+Gamla Kullovägen|201|06830:1-107:6-48
+Gamla Kungsbäcksvägen|274|20320:5-51:8-46
+Gamla Kungsvägen|143|07700:1-9:2-8
+Gamla Kungsvägen|201|06100:1-47:2-36
+Gamla Kungsvägen|248|04130:11-139:6-156
+Gamla Kustvägen|50|10250:1345-1345:
+Gamla Kustvägen|94|02400:29-171:8-254,02420:373-403:376-400
+Gamla Kustvägen|216|10600:9-245:40-254,10710:457-1345:406-1296
+Gamla Kvarnbrinken|288|01360::4-6
+Gamla Kvarnstigen|288|01360:1-3:4-24,01400::24-24
+Gamla Kvarnträskstigen|94|02400:39-39:
+Gamla Kvarnträsksvägen|94|02400::100-100
+Gamla Kvarnträskvägen|94|02400:99-127:44-110
+Gamla Kvarnvägen|201|07130:5-11:8-8
+Gamla Kyrkogränden|94|02520::40-40
+Gamla Kyrkovägen|11|02300:3-37:2-28
+Gamla Kyrkovägen|216|10420:11-11:20-42
+Gamla Kyrkvägen|174|66270:1-5:4-4
+Gamla Kårbölevägen|288|01610:7-35:2-30
+Gamla Lagstadsvägen|11|02770:3-7:2-8
+Gamla Lahnusvägen|11|02940::24-26,02970:1-41:2-14
+Gamla Lakistovägen|11|02980:5-11:4-12
+Gamla Landsvägen|8|22270::4-4
+Gamla Lillhemtvägen|11|02250::6-6
+Gamla Lillträskvägen|94|02880:39-79:32-32
+Gamla Littoisvägen|274|20520::6-26,20540:1-77:30-52
+Gamla Lukvägen|11|02970:9-27:10-32
+Gamla Långholmsvägen|201|06200:7-149:20-188
+Gamla Långnäsvägen|146|22630:1-189:36-48
+Gamla Lövvikvägen|257|22530:31-31:
+Gamla Mangårdsvägen|216|10300:45-55:44-48
+Gamla Mankans gränd|11|02180:1-1:2-2
+Gamla Mankans väg|11|02180:5-33:4-24
+Gamla Markvägen|286|65410:19-29:26-26
+Gamla Mejerivägen|50|10210:55-65:28-64
+Gamla Moisiovägen|274|20360:19-37:10-36
+Gamla Morbyvägen|11|02770:1-37:2-32
+Gamla Muijalavägen|140|08680:5-15:6-56
+Gamla Myntvägen|11|02810:1-11:2-10
+Gamla Nemlaxvägen|11|02970:3-5:6-8
+Gamla Nixmossvägen|174|64200:21-21:28-28
+Gamla Nurmijärvivägen|33|00420:3-3:
+Gamla Nurmijärvivägen|288|01670:7-39:2-38
+Gamla Närpesvägen|108|64100::258-258
+Gamla Nässkatvägen|174|64530:17-25:2-2
+Gamla Ohtakarivägen|100|68230:23-23:
+Gamla Ortagårdsvägen|33|00730:13-15:20-20
+Gamla Parkstadsvägen|33|00760:1-21:4-24
+Gamla Peitsovägen|100|68300::26-26,68320:3-15:6-36
+Gamla Pirilövägen|194|68600:33-311:46-308,68660::106-106
+Gamla Porkalavägen|94|02480:25-115:6-130
+Gamla Postrotevägen|8|22270:15-15:10-18
+Gamla Prästgårdsvägen|143|07970:9-17:
+Gamla Ravattulavägen|274|20380:159-159:162-162,20540:131-159:144-162
+Gamla Riksvägen|143|07880::10-12
+Gamla Ryttarsvägen|11|02780:5-7:4-4
+Gamla Räckhalsvägen|288|01360:5-5:
+Gamla Råvägen|33|00890:5-35:4-48
+Gamla Sampasvägen|274|20960:7-33:16-64
+Gamla Saxbyvägen|201|06500:15-107:6-96
+Gamla Seitlaxvägen|201|06200:3-33:
+Gamla Simonbyvägen|184|21600:7-73:36-62
+Gamla Sjötorp|132|22160:35-35:2-34
+Gamla Skaftkärrsvägen|201|06150:1-3:4-6
+Gamla Skolvägen|24|22240::12-12
+Gamla Skomakarbölevägen|33|00740:1-15:2-18
+Gamla Skrabbvägen|100|67500:7-123:12-204
+Gamla Solbackavägen|33|00730:3-3:4-4
+Gamla Staffansbyvägen|33|00700:33-39:40-42,00730:41-93:44-90,00780:7-31:2-34
+Gamla Stamvägen|26|10820:1-3:12-12
+Gamla Stationsvägen|100|67100:5-5:4-64
+Gamla Stortorget|274|20500:1-7:2-2,20700:1-1:
+Gamla Strandvägen|100|68210:15-229:38-260
+Gamla Strandvägen|104|66290:31-265:38-292
+Gamla Strandvägen|174|64200:7-155:20-170,64210:147-277:156-268
+Gamla Sundsvägen|235|22410::2-76,22430::58-58
+Gamla Sveinsvägen|11|02620:1-33:4-14
+Gamla Sågvägen|288|01300:11-19:2-22
+Gamla Söderbyvägen|201|07390:19-61:14-46
+Gamla Söderhagsvägen|257|22530:135-135:118-182
+Gamla Södersbyvägen|201|07390:13-13:
+Gamla Tackskogsvägen|11|02980:7-7:
+Gamla Tammerforsvägen|274|20300:71-105:48-108,20360::,20380:137-235:120-246
+Gamla Tavastbyvägen|11|02680:41-69:48-78
+Gamla Tavastbyvägen|33|00390:1-39:2-36
+Gamla Tavastehusvägen|288|01700::28-36,01750::
+Gamla Tavastehusvägen|201|06100:3-21:2-4
+Gamla Tavastlandsvägen|274|20540:1-113:16-136
+Gamla Tenalavägen|216|10620:1-205:8-20
+Gamla Trastmossavägen|11|02620:5-39:2-42
+Gamla Träskbyvägen|11|02780:1-21:2-16
+Gamla Uleåvägen|100|67410:97-141:96-148,67600:3-103:2-144,68300:247-247:428-428
+Gamla Ulversövägen|17|22710:7-7:
+Gamla Valkomvägen|143|07900:7-267:140-176,07910:1-281:230-286,07920:11-11:
+Gamla Varvet|100|67300:7-7:
+Gamla Varvsvägen|100|67100:87-87:,67300:5-91:2-84
+Gamla Vasa|286|65380::
+Gamla Vasa Hamnen|286|65380::
+Gamla Vasa gatan|286|65370:1-19:2-20,65380::38-38
+Gamla Vasavägen|108|64300:1-55:12-108
+Gamla Vattenborg|33|00510::
+Gamla Veckjärvivägen|201|06150:3-91:2-86,06200:207-223:116-224
+Gamla Viborgsvägen|143|07700:1-35:6-56
+Gamla Viborgsvägen|201|07280:1-449:6-390
+Gamla Vägen|143|07890:1-11:2-14
+Gamla Vägskälet|11|02940:3-3:
+Gamla Vägskälet|82|02700::2-2
+Gamla Vättlaxvikvägen|216|10570:103-275:74-300
+Gamla banan|11|02610:1-3:
+Gamla banvallen|11|02760:1-1:2-4
+Gamla bastviksvägen|11|02330:1-1:18-18
+Gamla bruksvägen|88|25860:3-11:2-12
+Gamla byvägen|94|02420::4-24
+Gamla chaussen|33|00350:1-27:4-24
+Gamla chaussén|33|00350:11-25:2-20,00380:29-31:
+Gamla hamnsvägen|286|65380:1-17:
+Gamla hamnsvägen|301|66730:15-43:4-38
+Gamla helsingforsväg|50|10160::
+Gamla kasernen|184|21740::
+Gamla kungsgränden|94|02400:11-11:8-8
+Gamla kyrkogränden|94|02520:7-43:4-42
+Gamla kyrkovägen|94|02420:71-179:120-186,02480::120-120
+Gamla kälkbacken|33|00570:1-19:2-32
+Gamla landsvägen|11|02650:1-11:4-12
+Gamla landsvägen|174|64530:3-89:4-80
+Gamla lövvikvägen|257|22530:41-41:
+Gamla mejerivägen|50|10210:27-27:28-28
+Gamla militärvägen|33|00850:1-15:2-14
+Gamla sjukhusvägen|94|02400:1-15:20-30
+Gamla skolvägen|174|66295:27-35:
+Gamla stigen|201|06100::4-10
+Gamla strand|143|07900::2-10
+Gamla vattentorns backen|248|04130:1-3:
+Gamla vattentornsbacken|248|04130::8-8
+Gamla vintervägen|33|00500::4-4,00580:3-33:2-20
+Gamla vägen|108|64490:31-153:48-176
+Gamla vägen|216|10350:3-21:6-24
+Gamla vägskälet|11|02940:1-9:
+Gamla Åbo landsväg|33|00320:1-17:2-2
+Gamla Åbovägen|11|02710:1-11:2-4,02740:75-75:,02750:7-7:,02940:45-73:
+Gamla Åbovägen|82|02700:17-29:8-42
+Gamla Åbovägen|216|10420:3-147:12-120
+Gamla Öjbergsvägen|286|65410:7-25:
+Gamla Öjvägen|132|22610:9-9:18-60
+Gamla Örtagårdsvägen|33|00730:1-23:2-22
+Gamla örtagårdsvägen|33|00730::4-4
+Gamla övägen|140|08800:37-37:14-76
+Gamlabronsvägen|143|07955::10-20
+Gamlahamnviksvägen|100|67200::6-20
+Gamlahamnvägen|194|68600::18-18
+Gamlansväg|18|22340:25-103:34-126
+Gamlaprästgårdsvägen|143|07970:11-11:8-20
+Gamlastigen|33|00770:3-3:2-2
+Gamlasvägen|33|00420:1-15:2-14
+Gamlasågsvägen|140|08800::26-26
+Gamlavägen|11|02820:1-9:4-12
+Gamlavägen|94|02880:1-51:2-44
+Gamlavägen|125|07830:7-155:6-38,47350:159-519:
+Gamlavägen|286|65370:1-35:,65380:1-35:6-50
+Gammalgruvgatan|140|08200:5-5:
+Gammebackavägen|201|06400:21-21:
+Gammel Hommasvägen|11|02780:1-1:
+Gammel-Hommasvägen|11|02780:1-9:2-2
+Gammelbackagatan|274|21330:3-21:2-22
+Gammelbackantie|201|06100:1-7:4-12,06400:13-27:
+Gammelbackavägen|201|06100:1-7:4-12,06400:13-27:
+Gammelboda|216|10600::,10650::
+Gammelboda Utjord|216|10650::
+Gammelboda Utmark|216|10650::
+Gammelbodanranta|216|10650::4-36
+Gammelbodantie|216|10600:17-17:28-34,10650:5-89:14-24
+Gammelbodastranden|216|10650::4-36
+Gammelbodavägen|216|10600:17-17:28-34,10650:5-89:14-24
+Gammelby|88|25650::
+Gammelby|249|02570::,02590::
+Gammelbygränd|88|25650:3-7:
+Gammelbylandet|50|10270::
+Gammelbynkuja|88|25650:3-7:
+Gammelbyntie|88|25650:9-27:
+Gammelbyntie|216|10330::36-90
+Gammelbyntie|249|02590:11-155:156-192
+Gammelbyviken|94|02420:19-45:
+Gammelbyvägen|288|01630:5-5:
+Gammelbyvägen|88|25650:9-27:
+Gammelbyvägen|143|07740:77-1159:2-1150,07750:1191-1301:874-1304,07930:1043-1043:
+Gammelbyvägen|216|10330::36-90
+Gammelbyvägen|249|02590:11-155:156-192
+Gammelbådanvägen|174|64550:3-19:
+Gammeleksvägen|8|22270:3-19:6-42
+Gammelfarsgatan|286|65370:3-5:4-6
+Gammelfarsgränden|11|02920:5-7:
+Gammelfarsvägen|11|02920::2-8
+Gammelgrundet|147|68560::2-2
+Gammelgäddsvägen|11|02170:9-13:2-6
+Gammelgårdin kartano|41|16900::
+Gammelgårdintie|184|21600:23-57:20-66
+Gammelgårdsvägen|11|02920:23-47:24-54,02940:3-15:10-20
+Gammelgårdsvägen|100|67100:1-29:2-44
+Gammelgårdsvägen|184|21600:23-57:20-66
+Gammelgårdsvägen|201|06500:39-41:32-40
+Gammelgårdsvägen|235|22320:27-27:12-12
+Gammelhamnsvägen|17|22710:25-33:10-10
+Gammelhårsvägen|149|66140:3-15:14-52
+Gammelkanten|286|65410:35-69:70-70
+Gammelkantinpolku|286|65410::14-22
+Gammelkantstigen|286|65410::14-22
+Gammelklockarsvägen|194|68600:1-11:4-10
+Gammelklovägen|146|22630::10-10
+Gammelkullagränden|288|01370::2-2
+Gammelkullankuja|288|01370::2-2
+Gammelkullantanhua|288|01370:1-3:2-6
+Gammelkullatunet|288|01370:1-3:2-6
+Gammelleden|33|00830:1-39:2-26
+Gammelledsgränd|33|00830:1-5:2-8
+Gammelmorsgatan|286|65370:1-13:2-14
+Gammelmorsgränden|274|20900:1-9:6-6
+Gammelmossan tilustie|187|68820:283-283:
+Gammelmossens ägoväg|187|68820:283-283:
+Gammelrivägen|56|22150:7-7:6-6
+Gammelstadsvägen|33|00560:1-9:
+Gammelstadsvägen|160|65610:1-115:4-118
+Gammelstadsvägen|286|65610:127-137:
+Gammelstens|11|02750::4-4
+Gammelstigen|104|66210::16-16
+Gammelsågsvägen|140|08800:1-21:2-28
+Gammelvikinpolku|104|66210::16-16
+Gammelvägen|288|01690:1-21:6-24
+Gammelvägen|108|64490::
+Gammelvägen|174|64200:59-117:4-116,64230:59-59:2-18
+Gammelängsvik|132|22610:27-27:104-104
+Gammelängsvägen|160|65930:13-295:210-254
+Gammelåvägen|109|68500:1-5:2-8
+Gammevägen|11|02740:11-11:
+Gamsholm|235|22430::
+Ganla Moisiovägen|274|20360:23-23:
+Garagevägen|33|00770:1-41:
+Gardentie|31|19120:145-151:144-150
+Gardesgatan|286|65300:3-9:4-10
+Gardesgränd|33|00130:1-3:
+Gardestorpsvägen|33|00330:1-5:2-6
+Gardininkuja|227|96800:1-1:2-2
+Garegasnjarga|281|99950::
+Garngränden|288|01260:3-5:2-4
+Garnison Hus|216|10640:3-81:10-50
+Garnisoninkatu|143|07900:1-11:2-12
+Garnisonsgatan|143|07900:1-11:2-12
+Garnjarga|281|99980::
+Garnvägen|286|65300:3-19:2-12
+Garpholmintie|88|25930:29-35:22-46
+Garpholmsvägen|88|25930:29-35:22-46
+Garpintie|124|23800:1-227:130-304
+Garpom|143|07890::
+Garpom Pla|143|07880::400-400
+Garpom Plå|143|07880::400-400
+Garpomintie|143|07880:1-913:
+Garpomvägen|143|07880:1-913:
+Garrören|286|65280::
+Garsböle|184|21600::,21630::
+Garsböle Garsböleholm|184|21630:1-7:2-6
+Garsböle mellanväg|184|21630:19-19:10-28
+Garsböle strandväg|184|21630:53-53:6-52
+Garsbölen rantatie|184|21630:53-53:6-52
+Garsbölen välitie|184|21630:19-19:10-28
+Garsbölentie|184|21630:45-329:18-314
+Garsbölevägen|184|21630:45-329:18-314
+Garvaregatan|100|67100:9-9:8-10
+Garvaregatan|216|10600:5-11:2-2
+Garvaregränd|143|07900::2-12
+Garvarevägen|88|25700:1-15:2-2
+Garvargatan|140|08100:3-3:2-10
+Garvargränden|100|68300:3-3:2-6
+Garvargårde|94|02400::14-14
+Garvargården|94|02400:1-17:2-28
+Garvargården|274|20100:1-5:2-4
+Garverigränden|33|00380:1-7:2-10
+Garveristigen|33|00380:1-7:
+Gasklocksplan|274|20810::4-6
+Gasverksgatan|33|00500:1-1:,00540:1-1:
+Gattaskrunni / Traslakrunni|154|29900:1-1:
+Gattjinaparken|11|02600::6-8
+Gauffininkatu|266|33900:1-3:4-14
+Gavelåkersvägen|33|00830:1-9:2-14
+Gäddadalen|160|65610:7-11:14-18
+Gäddan Rilax|216|10570::
+Gäddanlaakso|160|65610:7-11:14-18
+Gäddantie|160|65610:1-3:4-14
+Gäddavägen|160|65610:1-3:4-14
+Gäddavägen|286|65200:3-27:6-16,65280::10-10
+Gäddberget|11|02170:3-3:
+Gäddbergsvägen|11|02170::2-12,02230::28-28
+Gäddbergsö|143|07900::
+Gäddbäckvägen|174|64550:15-15:4-8
+Gäddbågen|274|20900:1-13:2-20
+Gäddgrund|286|65410::
+Gäddgrynnan|149|66100::
+Gäddgränd|26|10900:7-7:4-10,10940:1-9:2-12
+Gäddgränd|150|22100::4-4
+Gäddgränden|11|02170:1-5:2-6
+Gäddhagantie|187|68530:9-47:
+Gäddhagavägen|187|68530:9-47:
+Gäddhörnet|11|02170:1-1:
+Gäddkroken|11|02170:1-1:2-2
+Gäddkärr|216|10520:13-15:40-40
+Gäddnäsinpolku|94|02550:21-37:
+Gäddnäsintie|94|02550:41-93:28-92
+Gäddnässtigen|94|02550:21-37:
+Gäddnäsvägen|94|02550:41-93:28-92
+Gäddnätet|11|02170:1-17:2-8
+Gäddrag Björkholmen|201|07350::50-96
+Gäddragin Björkholmen|201|07350::50-96
+Gäddragintie|201|06200:33-449:34-492,07350:505-651:500-648
+Gäddragsvägen|201|06200:33-449:34-492,07350:505-651:500-648
+Gäddstigen|50|10270:3-33:16-38
+Gäddstigen|100|67300:7-7:6-6
+Gäddstigen|108|64100:1-1:6-6
+Gäddträsksstigen|201|07280:5-5:4-4
+Gäddträsksvägen|201|06200:83-83:,07280:1-131:
+Gäddträskvägen|286|65100::,65170:1-7:4-4
+Gädduddsvägen|88|25930::2-20
+Gäddviken|24|22240:17-17:
+Gäddviken Turisthotell|24|22240::
+Gäddvikinpolku|184|21650:27-43:
+Gäddvikintie|100|68550::10-12
+Gäddvikintie|184|21650:131-197:206-206
+Gäddviksgatan|11|02170:19-19:16-20,02200:1-1:
+Gäddviksgatan|33|00550::2-6
+Gäddviksgränden|33|00550:1-13:,00580:15-17:
+Gäddviksstigen|184|21650:27-43:
+Gäddviksstranden|11|02170:5-25:4-14
+Gäddviksvägen|24|22240:13-17:18-20
+Gäddviksvägen|100|68550::10-12
+Gäddviksvägen|88|25860::74-74,25870::74-86
+Gäddviksvägen|184|21650:131-197:206-206
+Gäddviksvägen|194|68600:11-23:10-10
+Gäddvägen|11|02170:3-3:2-10
+Gäddvägen|288|01490:13-31:16-26
+Gäddvägen|88|25900::14-14
+Gäddvägen|194|68620:9-19:
+Gäddvägen|234|25630::2-2
+Gänggränden|288|01650:1-41:4-40
+Gängstigen|33|00710::4-8
+Gärdebontie|201|06850::10-24
+Gärdebovägen|201|06850::10-24
+Gärdesgränden|288|01630:1-1:2-2
+Gärdesrenen|11|02940:1-1:2-2
+Gärdesstigen|33|00390:1-3:2-12
+Gärdesstigen|100|67600:1-11:2-12
+Gärdesvägen|100|67600:3-13:2-14
+Gärdesvägen|108|64100:1-23:
+Gärdesvägen|194|68630:1-25:18-22
+Gärdesvägen|187|68810:1-5:4-12
+Gärdet|11|02330:1-19:2-12
+Gärdet|56|22140:5-11:6-16
+Gärdet|216|10520::,10620:1-7:2-8
+Gärdhagsvägen|24|22240:11-41:24-82
+Gärdobackavägen|33|00650:1-43:2-34
+Gärdselgränden|33|00390::2-2
+Gärdselvägen|33|00390:1-5:2-10
+Gärdsmygsgränden|274|20610:1-1:2-2
+Gärdsmygsstigen|11|02660:1-3:2-4
+Gärdvägen|147|68580:1-9:2-12
+Gärkmanintie|234|25410:41-79:
+Gärsbäcksvägen|235|22430::132-252
+Gärsgränden|288|01490:1-3:2-4
+Gärsstigen|100|67300:9-13:6-12
+Gästans|216|10600::,10710::
+Gästans Brändholmen|216|10600::
+Gästans Byön|216|10600::
+Gästans Gästans|216|10600::
+Gästans Hamnholmen|216|10600::
+Gästans Kråkholmen|216|10600::
+Gästansintie|249|02570:19-55:22-82
+Gästansvägen|249|02570:19-55:22-82
+Gästerby|88|25700::
+Gästerby|216|10470::
+Gästerbyntie|88|25700:43-55:46-96
+Gästerbyntie|216|10470:9-43:2-44
+Gästerbyvägen|88|25700:43-55:46-96
+Gästerbyvägen|216|10470:9-43:2-44
+Gästerbölenpolku|184|21630::30-98
+Gästerbölentie|184|21600:183-183:,21630:81-231:84-224
+Gästerbölestigen|184|21630::30-98
+Gästerbölevägen|184|21600:183-183:,21630:81-231:84-224
+Gästersjö|216|10600::,10710::
+Gästersjö Vårholmen|216|10710::
+Gästersö Kivholmen|216|10600::
+Gästersö Stora Vårholmen|216|10600::
+Gästersöntie|216|10600:1-345:50-194,10660:231-231:,10710:183-305:312-330
+Gästersövägen|216|10600:1-345:50-194,10660:231-231:,10710:183-305:312-330
+Gästgivarevägen|201|06400:3-5:2-10
+Gästgivargränd|88|25700:5-7:4-4
+Gästgivargränd|184|21600:1-3:2-4
+Gästgivargränd|187|68910:1-1:
+Gästgivarsgrundsvägen|149|66100:37-51:28-28
+Gästgivarsgränd|187|68910:1-7:4-4
+Gästgivarsstigen|11|02710::2-8
+Gästgivarsstråket|11|02710:3-3:2-4
+Gästgivarstigen|94|02430:3-3:
+Gästgivarsvägen|143|07955:7-15:8-8
+Gästgivarsvägen|187|68690:29-67:10-80
+Gästgivarsören|160|65970::2-2
+Gästgivarvägen|143|07955:1-19:2-22
+Gästgivarvägen|140|08700:23-23:
+Gästgivarvägen|149|66100:1-7:2-10
+Gästgiverivägen|88|25700::6-14
+Gästgränd|33|00650:1-1:2-2
+Gästgränden|11|02770:3-5:4-4
+Gästhamn|79|64260::
+Gävlenkatu|220|26100:1-15:2-12
+Gävskäret|174|64250::
+Gålisjö|216|10300::
+Gålisjövägen|216|10300:21-63:
+Gåliängsvägen|216|10300:5-5:22-50
+Gålören|149|66240::
+Gålörsstenen|149|66240::
+Gålörsvägen|149|66240:5-59:4-50
+Gångbacken|11|02300:1-5:2-8
+Gångjärnsgränden|33|00700:1-15:2-6
+Gårdarna|301|66640::
+Gårdråets båge|11|02300::2-2
+Gårdsbackabågen|33|00940:1-15:2-24
+Gårdsbackagränden|33|00940:3-5:2-2
+Gårdsbackavägen|33|00940:17-19:2-20
+Gårdsbacksgaan|274|20810::8-8
+Gårdsbacksgatan|274|20810:1-15:2-18
+Gårdsbjörksvägen|288|01680::2-4
+Gårdsbrinken|11|02240:1-1:2-6
+Gårdsbågen|33|00410:19-35:4-34
+Gårdsböle|50|10230::
+Gårdsböle Stora Ångestö|50|10210::
+Gårdsfogdevägen|33|00410:7-7:6-6
+Gårdsfruvägen|11|02920::2-4
+Gårdsgränd|160|65610:3-3:
+Gårdsgränden|11|02360:1-17:2-12
+Gårdsgränden|33|00940:5-5:2-4
+Gårdsgränden|288|01360:3-3:2-2
+Gårdsgränden|163|07600:3-3:14-16
+Gårdsherrevägen|11|02920:1-9:2-4
+Gårdshörnan|11|02730:1-21:4-14
+Gårdskarlsgränd|88|25700:1-1:2-8
+Gårdskläppsvägen|17|22710::82-82
+Gårdskogsvägen|33|00410:13-13:2-14
+Gårdskulla|249|02570:89-113:98-320
+Gårdsmuseivägen|33|00680::2-2,00690:3-3:
+Gårdspörtesvägen|11|02740:1-17:2-36
+Gårdsråets Båge|11|02300:1-17:4-14
+Gårdsråets båge|11|02300:3-13:2-12
+Gårdsråets påge|11|02300::2-2
+Gårdsråets väg|11|02300:3-7:2-4
+Gårdsskogsvägen|33|00410:15-15:10-10
+Gårdsstigen|11|02360:3-5:4-10
+Gårdsstigen|26|10940:1-9:2-6
+Gårdsstigen|33|00410::4-4,00700::2-2
+Gårdsstigen|288|01760:1-1:6-8
+Gårdsstigen|94|02420:13-31:
+Gårdstunet|33|00700:1-25:2-20
+Gårdsvinkeln|11|02360:1-1:2-2
+Gårdsvägen|100|67700:1-3:2-8
+Gårdsvägen|88|25700:7-53:
+Gårdsvägen|163|07600:5-5:6-72
+Gårdsvägen|248|04130:35-69:32-56
+Gårdsvägen|286|66510:1-1:
+Gårdsändan|11|02270:1-11:2-12
+Gårglo|17|22710:11-11:
+Gårglovägen|17|22710:15-19:
+Gårveka|235|22430::
+Gåsarvikinpolku|201|06950:83-83:
+Gåsarviksstigen|201|06950:83-83:
+Gåsberget Bergögaddarna|149|66220::
+Gåsgrund|11|02380::
+Gåsgrund|286|65410::
+Gåsgränd|187|68600:1-13:2-18
+Gåsgränd|216|10640:1-21:2-18
+Gåsgränden|288|01450:1-17:2-20
+Gåsgränden|140|08500:1-9:2-8
+Gåsharun|88|25900::
+Gåsholmen|201|07370::52-120
+Gåsholmen|249|02490::2490-2490,02580::
+Gåsholmen Eknäs|88|25700::
+Gåsholminpolku|184|21660:25-37:38-38
+Gåsholmintie|184|21660:11-11:56-110
+Gåsholmsstigen|184|21660:25-37:38-38
+Gåsholmsvägen|184|21660:11-11:56-110
+Gåshällans naturstation|174|64550::
+Gåsjärventie|109|68410:149-171:142-174
+Gåsjärvi|83|69600::
+Gåsjärvvägen|109|68410:149-171:142-174
+Gåsklovikintie|201|06950:25-25:10-20
+Gåskloviksvägen|201|06950:25-25:10-20
+Gåskläppsvägen|17|22710:85-91:10-72
+Gåskulla|50|10120::
+Gåsskär|88|25900::
+Gåsskären|88|25950::
+Gåsstigen|286|65370:3-3:
+Gåstratten|88|25900::
+Gåsträsksvägen|201|06200:27-39:4-4
+Gåsträskvägen|201|06200:27-27:
+Gåsvikintie|201|06200:13-45:54-54
+Gåsviksvägen|201|06200:13-45:54-54
+Gåsvägen|288|01450:3-11:2-14
+Gåsvägen|160|65760:13-87:10-86
+Gåsvägen|208|49220:5-15:
+Gåsö|50|10270::
+Gåsö|132|22160::
+Gåsö Norrgård|50|10270::
+Gåsö-Norrgård|50|10270::
+Gåsören|235|22430::
+Gåsören Germundö|235|22320:1571-1571:
+Gåsörenintie|100|00000:117-117:
+Gåsörinkuja|147|68555:1-1:4-12
+Gåsörintie|109|68500:29-231:110-112
+Gåsörsgränden|147|68555:1-1:4-12
+Gåsörsvägen|15|22310:27-27:32-32
+Gåsörsvägen|26|10940:5-19:6-18
+Gåsörsvägen|100|00000:117-117:
+Gåsörsvägen|109|68500:29-231:110-112
+Gåsörsvägen|147|68570::218-218
+Gåsövägen|132|22100::40-40,22160::38-54
+Gåtantie|187|68910:99-99:26-56
+Gåtasvägen|187|68910:99-99:26-56

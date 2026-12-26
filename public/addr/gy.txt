@@ -1,0 +1,40 @@
+Gyldenärinkatu|11|02600:1-5:
+Gyldenärsgatan|11|02600:1-5:
+Gyldénintie|33|00200:1-17:2-14
+Gyldénsvägen|33|00200:1-17:2-14
+Gyllfallintie|184|21650:5-23:20-20
+Gyllfallsvägen|184|21650:5-23:20-20
+Gyllinginkatu|45|39500:1-7:2-8
+Gyllingintie|125|07800:1-1:,07810:7-7:8-8
+Gyllingsvägen|288|01450:1-15:2-14
+Gyllingsvägen|125|07800:1-1:,07810:7-7:8-8
+Gyllisgrund|160|66540::12-12
+Gyllskär|50|10270::
+Gyltanintie|184|21630::8-36
+Gyltansvägen|184|21630::8-36
+Gyltbådan|286|65410:1-27:16-26
+Gyltholmen|50|10160::24-126
+Gyltholmen|88|25900::
+Gyltskär|88|25950::
+Gyltudden|184|21760:171-183:62-210
+Gyltö|184|21710::
+Gyltö B|184|21710:21-21:
+Gyltö R|184|21710:21-21:
+Gyltöntie|184|21710:125-125:180-296
+Gyltörintie|109|68500:35-39:14-34
+Gyltörsvägen|109|68500:35-39:14-34
+Gyltövägen|184|21710:125-125:180-296
+Gymnasiebacken|11|02710:1-5:2-14
+Gymnasiegatan|201|06100:1-15:2-22
+Gymnasiegränd|201|06100:1-9:2-10
+Gymnasiestigen|33|00750:3-5:
+Gymnasievägen|11|02710:1-1:2-2
+Gymnastvägen|140|08360:1-3:2-16
+Gyttja|184|21650::,21660::
+Gyttja Bockholm|184|21650::,21660::
+Gyttjantie|184|21650:5-211:22-230,21660:5-185:
+Gyttjavikintie|184|21650:25-53:18-26
+Gyttjaviksvägen|184|21650:25-53:18-26
+Gyttjavägen|184|21650:5-211:22-230,21660:5-185:
+Gyttjemyran|174|64220::
+Gyttjeted|160|65870:1-19:

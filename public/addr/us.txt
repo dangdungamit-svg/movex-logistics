@@ -1,0 +1,98 @@
+Usinjärventie|180|83660:33-33:24-54
+Usinlahdentie|180|83500::2-12,83660::2-12
+Usinlahti|180|83500::,83660::
+Uskalikonkuja|33|00950:1-3:2-2
+Uskalin koulu|54|82170::
+Uskalinmaan saari|13|27170:1-53:4-52
+Uskalinmetsätie|266|34240::124-124
+Uskalinniementie|91|42700:31-107:38-122
+Uskalinsaarentie|91|42700:33-33:50-70
+Uskalinsaari Muokonjärvi|47|82900::
+Uskalintie|54|82140:3-471:10-456,82160:1181-1181:,82170:731-1255:10-1100,82180:85-181:,82600:181-181:
+Uskalintie|91|42700:3-31:4-20
+Uskalintie|270|82600:99-153:28-130
+Uskaljärventie|54|82140:199-199:100-100,82170:199-697:750-750,82180:5-621:20-310
+Uskaljärvi|54|82120::
+Uskelankatu|234|24100:5-13:2-12
+Uskelankirkkotie|234|24100:3-23:2-28
+Uskelantie|40|39100:1-1:2-6
+Uskelantie|64|42100:1-71:
+Uskiantie|181|17500::110-110
+Uskila Hammo|35|16710::
+Uskilantie|39|05720:47-47:30-66
+Uskilantie|287|37600:11-11:,37740:11-353:40-352
+Uskinkatu|274|20360:1-1:2-2
+Uskinsaarentie|304|33450:3-3:4-4
+Uskintie|23|49400:13-185:20-168,49640::214-214
+Uskintie|32|79700:13-21:10-20
+Uskintie|131|54820:57-57:,54850:57-187:36-168
+Uskintie|298|49980:23-103:24-100
+Uskisaari|239|58140:1-1:2-2
+Uskisgatan|274|20360:1-1:2-2
+Uskoistentie|264|23310:11-65:6-58
+Uskolankuja|64|42100::8-8
+Uskonkuja|251|63800:1-3:
+Uskonmäentie|241|60550:1-3:6-12
+Uskonpolku|35|16500::6-10
+Uskontie|288|01400::10-10,01420:3-15:2-16
+Uskontie|42|91100:1-1:4-4
+Uskontie|242|85410:1-5:2-6
+Uskontie|291|72300:3-13:2-6
+Uskostenlahdentie|34|52550:29-115:92-114
+Uskostenlahdentie ( Iso-Mykärä)|34|52550::114-114
+Uskostenlahdentie (Maitosaari)|34|52550::114-114
+Uskostenlahdentie (Petäjäsaari)|34|52550:101-101:
+Uskostenlahdentie 114a Petäjäsaari|34|52550::
+Uskostenlahdentie 114c Talassaari|34|52550::
+Uskostenlahdentie 114d Petäjäsaari|34|52550::
+Uskostenlahdentie 114f Kalhosaari|34|52550::
+Uskostenlahdentie 114h Suosaari|34|52550::
+Uskostenlahdentie 114j Petäjäsaari|34|52550::
+Uskostenlahdentie 114k Iso-Mykkyrä|34|52550::
+Uskostenlahdentie 114l Iso-Mykkyrä|34|52550::
+Uskostenlahdentie 115a Onkisaari|34|52550::
+Uskostenlahdentie 115b Lokinkari|34|52550::
+Uskostenlahdentie 115c Onkisaari|34|52550::
+Uskostenlahdentie 115d Iso-Mykkyrä|34|52550::
+Uskostenlahdentie 115f Onkisaari|34|52550::
+Uskostenlahdentie 115g Onkisaari|34|52550::
+Uskostenlahdentie 115h Onkisaari|34|52550::
+Uskostenlahdentie 91A Onkiniemi|34|52550::
+Uskostenlahdentie 93 Onkiniemi|34|52550::
+Uskovägen|288|01400::10-10,01420:3-15:2-16
+Usmantie|192|77330:39-39:92-92
+Usminjärventie|39|05880:9-139:32-206
+Usminkatu|39|05900:1-15:4-16
+Usminrinteentie|39|05880:111-111:16-78
+Usmintie|39|05880:51-303:34-204
+Ussakkakuja|227|96460:1-15:2-18
+Ussurintie|179|90900:35-55:30-30
+Usvakatu|122|15300:3-9:2-14
+Usvakuja|70|36110:1-5:2-6
+Usvakummuntie|86|98720:3-3:4-10
+Usvametsänpolku|113|70870:29-29:10-10
+Usvametsäntie|69|85100:307-307:308-308
+Usvametsäntie|101|95970:1-23:2-26
+Usvaniitynkatu|216|10300::14-14,10320:3-9:2-14
+Usvaniitynkuja|216|10320:1-3:2-6
+Usvaniitynpolku|143|07955:103-103:80-80
+Usvaniityntie|182|21555::10-12
+Usvantie|115|61300:1-5:2-6
+Usvapilvi|179|90830:1-17:4-4
+Usvapolku|65|04400::14-14,04410:1-7:2-26
+Usvapolku|66|20750::2-6
+Usvapolku|107|45120:1-13:
+Usvapolku|199|28200:1-5:2-6
+Usvapolku|286|65380::4-4
+Usvaranta|166|52740::12-22
+Usvarinne|41|13300:3-3:2-4
+Usvatie|33|00700:1-1:2-6
+Usvatie|288|01670:1-15:2-12
+Usvatie|53|12400:1-9:6-14
+Usvatie|66|20780:3-5:2-6
+Usvatie|95|82430:3-3:
+Usvatie|161|40950:1-3:2-14
+Usvatie|199|28200:1-9:2-18
+Usvatie|276|04480:3-15:8-16,04500::16-16
+Usvatie|304|33400:5-11:2-10
+Usvattarentie|62|40640:1-41:2-40

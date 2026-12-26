@@ -1,0 +1,19 @@
+Pb 642 Täktom|26|10900::
+Pbb|216|10600:1-1:
+Pbb|301|66710:1-1:
+Pbb 1 Hummelbacka|216|10600::
+Pbb 1 Kalkholm|216|10600::
+Pbb 1 Sandnäsudd|216|10600::
+Pbb 1 Socklot|283|66900::,66910::
+Pbb 1 Sondby|201|06200::
+Pbb 1 Söderby|216|10600::
+Pbb 1 Torestorp|216|10600::
+Pbb 1 Wästerrösund|216|10600::
+Pbb 3 Lill-Kotkamaa 5|100|67500::
+Pbb 3 Såka 45|100|67100::
+Pbb Kamparvik|216|10600::
+Pbb1 Box|216|10600::
+Pbb1 Boxby|216|10600::
+Pbb1 Gästans|216|10600::
+Pbb1 Norrby Tuabo|216|10600::
+Pbb1 Sandnäsudd|216|10600::

@@ -1,0 +1,12 @@
+Iekonniementie|156|50970::6-14
+Ienniementie|156|50100:13-25:,51540:13-13:
+Ierikankuja|128|54100:1-11:4-6
+Ieronpääntie|189|95790:17-17:
+Ieselkä Tonnasaari|238|54800:5-7:
+Ieselkä Vesasensaari|238|54950::10-10
+Ieskatu|274|20210:1-19:
+Iespolku|33|00750:1-1:2-2
+Iestie|33|00750:1-21:2-6
+Iestilampi|233|98970::
+Ietuntie|4|17200:47-51:52-52
+ieluskyläntie|20|86550::1356-1356

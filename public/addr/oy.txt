@@ -1,0 +1,17 @@
+Oy Finlayson Ab Forssan Tehtaat|16|30100::
+Oy Finlayson Ab Tehdasalue|16|30100::
+Oy Lohja Ab Mustion Louhos|216|10360::
+Oy Mankala Ab|44|47400::
+Oy Metsä-Botnia Ab|307|44100::
+Oy Metsä-Botnia Äänekosken tes|307|44100::
+Oy Nokian Höyryvoima-Asema|170|37100::
+Oy Rosenlew Ab|154|29900::
+Oy Skan-Top Ab|187|68910::
+Oy Tropiclandia Vaskiluoto|286|65170::
+Oy Wilh Schauman Ab|0|37830::
+Öykköstenvaarantie|47|82980:3-3:
+Öyräntie|292|37420:85-85:18-80
+Öyssyntie|201|06500:5-47:2-2
+Öyssyvägen|201|06500:5-47:2-2
+Öystintie|6|21370:17-17:18-18,21380:51-51:50-50
+Öystintie|137|21360::20-20,21370:117-121:62-62

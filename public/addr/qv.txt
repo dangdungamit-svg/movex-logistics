@@ -1,0 +1,15 @@
+Qvarnbäcksvägen|88|25700::162-198
+Qvidja|184|21630:13-21:26-28
+Qvidja Drättholm|184|21600::,21630::
+Qvidja Granö|184|21600::,21610::,21630::
+Qvidja Långholmen|184|21630::
+Qvidja Notholm|184|21630::
+Qvidja Storholm|184|21630::
+Qvidja Tammo|184|21630::
+Qvidjavägen|184|21630:37-181:2-200
+Qviflax|184|21660::,21670::,21720::
+Qviflax Blåbärholm|184|21660::,21670::
+Qviflax Halsholm|184|21670::
+Qviflax Lånholm|184|21670::,21720::
+Qviflaxintie|184|21660:189-189:,21670:37-189:72-190
+Qviflaxvägen|184|21660:189-189:,21670:37-189:72-190

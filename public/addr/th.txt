@@ -1,0 +1,49 @@
+Th 44 Ruokoniemi|156|52300::
+Thilintie|259|77600:81-91:50-382,77630::50-376
+Thilmanintie|45|39410:5-5:,39610:3-9:26-42
+Thitzintie|178|86300:9-9:4-60
+Thomas Byströmin kuja|33|00180:1-1:2-2
+Thomas Byströms gränd|33|00180:1-1:2-2
+Thomasböle|216|10420::
+Thomasbölentie|216|10420:19-19:48-140
+Thomasbölentie|237|21570::2-42
+Thomasbölevägen|216|10420:19-19:48-140
+Thomasgränd|286|65280:1-7:6-6
+Thoras|184|21660::
+Thoras Folkskola|184|21660::
+Thorasintie|184|21660:29-215:44-224
+Thorasvägen|184|21660:29-215:44-224
+Thorby|216|10470::
+Thorhallantie|237|21570:73-111:
+Thorinkuja|184|21660:1-3:2-2
+Thorsbacken|301|66800:1-41:4-36
+Thorsbergintie|149|66240:3-3:2-10
+Thorsbergsvägen|149|66240:3-3:2-10
+Thorsborgintie|216|10360:11-23:6-22
+Thorsborgsvägen|216|10360:11-23:6-22
+Thorsböle|88|25700::
+Thorsgrundet|301|66800::
+Thorsgränd|184|21660:1-3:2-2
+Thorshaantie|149|66240:3-13:2-16
+Thorshagavägen|149|66240:3-13:2-16
+Thorsholma|7|22910::
+Thorsinmäki|301|66800:1-41:4-36
+Thorsintie|66|21620:35-35:52-72
+Thorsvägen|112|22820:65-65:
+Thorsvägen|160|65450:47-47:2-42
+Thorsö|216|10600::
+Thorsö Lillklobben|216|10600::
+Thorsö Orsholm|216|10600::
+Thorsö Stoltsö|216|10600::
+Thorsö Ytterön|216|10600::
+Thurevikinkatu|273|95420:1-35:2-20
+Thurevägen|56|22120:1-23:2-22
+Thurmanin puistotie|82|02700:1-1:2-6
+Thurmaninaukio|82|02700::6-10
+Thurmansallen|82|02700:1-1:2-6
+Thurmansplatsen|82|02700::6-10
+Thyrantie|216|10620::6-14
+Thyrasvägen|216|10620::6-14
+Thyyrantie|182|21530:1-3:2-8
+Thölberginkatu|286|65370::12-12,65380:5-23:6-24
+Thölbergsgatan|286|65370::12-12,65380:5-23:6-24

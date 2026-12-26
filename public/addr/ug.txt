@@ -1,0 +1,14 @@
+Uggelhagsvägen|174|66270::42-42
+Ugglaskuja|284|23600::2-4
+Ugglegatan|140|08150:5-17:2-18
+Ugglegränd|216|10650:1-9:2-6
+Ugglevägen|56|22150:3-11:4-12
+Ugnsbacksvägen|288|01200:1-11:4-14
+Ugnsbrinken|288|01200:1-13:2-10
+Ugnsmakarevägen|274|20320:1-3:2-4
+Ugnsmakarvägen|33|00620:9-17:10-16
+Ugnsmästarvägen|11|02330:1-37:4-30
+Ugnsstigen|288|01200::6-6
+Ugnstigen|11|02330:1-7:2-4
+Ugrergatan|274|20750:1-13:2-12
+Ugrinkatu|274|20750:1-13:2-12

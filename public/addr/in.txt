@@ -1,0 +1,474 @@
+INGMANINTIE|246|70900:7-7:
+INIÖNTIE|116|23360:411-461:
+Inakari|85|94900:63-101:
+Inakarintie|179|90830:1-5:2-6
+Inakarintie|215|92210::50-50
+Inakatu|85|94700:1-1:4-4,94720:1-1:4-12
+Inannokka|179|90820::4-6,90830:1-3:2-8
+Inansaarentie|14|62500:27-121:40-90
+Inantie|109|68750::
+Inapolku|85|94700:1-1:,94720:1-1:
+Inapolku|227|96200:3-3:4-4
+Inarijientie|281|99870::3120-3220
+Inarijioentie|281|99950::1004-1312
+Inarijoentie|281|99870:2965-2965:1298-3220,99950:7-2211:24-3220
+Inarijoki|49|99870::920-1000
+Inarijärven Pääsaari|49|99800::
+Inarijärventie|49|99800:141-417:58-2760,99870:3261-3651:2290-3586
+Inarijärvi Koskivuono|49|99800::
+Inarin Ala-Aste|49|99870::
+Inarin Kalanviljelylaitos|49|99870::
+Inarin Kalanviljelyslaitos|49|99870::
+Inarin Kirkonkylä Tirro|49|99870::
+Inarin Yleisradioasema|49|99870::
+Inarin Yläaste|49|99870::
+Inarinjoentie|281|99950::348-1298
+Inarinjärventie|49|99870::2266-3060
+Inarinjärvi|49|99860::
+Inarinjärvi Kurokasvuono|49|99870::
+Inarinjärvi Pahtalahti|49|99870::
+Inarinkuja|33|00550:1-1:2-2
+Inarintie|33|00550:3-35:2-28
+Inarintie|49|99800::2-26,99870:1-61:2-46
+Inarintie|96|95560:397-397:,99140:29-1969:2-268,99180:375-1091:350-1100,99190:1101-3155:1372-3168,99195:6595-6733:
+Inarintie|136|81650:69-69:64-130
+Inarintie|203|93350:161-293:118-328
+Inarintie|239|57210:1-39:2-8
+Inarintie Sellaniemi|49|99870::
+Inattijärvi|203|93277::
+Inavägen|109|68750::
+Inborrintie|187|68920:19-19:20-64,69820::64-64
+Inborrsvägen|187|68920:19-19:20-64,69820::64-64
+Inbyggarestigen|33|00930:1-5:2-2
+Ind0Lavägen|100|67600::
+Indalinkuja|109|68410:1-3:
+Indalsgränd|109|68410:1-3:
+Inderoorintie|13|28660:155-155:,29100:155-155:
+Inderoorintie|199|28600:51-51:,28660:35-137:
+Indiagatan|33|00560:1-33:4-44
+Indolantie|100|67100::,67600:1-39:2-44
+Indolastigen|100|67600::
+Indolavägen|100|67100::,67600:1-39:2-44
+Indolvägen|100|67600::
+Indre Kleppen|17|22710::
+Industrigatan|26|10900:3-3:,10960:1-3:
+Industrigatan|33|00500:1-1:,00510:3-33:12-20,00520::18-42
+Industrigatan|79|64260:3-3:6-6
+Industrigatan|100|67100:1-19:2-10
+Industrigatan|108|64100:1-11:4-10
+Industrigatan|140|08150:1-23:4-14
+Industrigatan|184|21600:1-11:2-22
+Industrigatan|187|68600::2-2,68800:1-1:2-4
+Industrigatan|216|10600:1-9:4-10
+Industrigatan|274|20520:35-43:14-60
+Industrigatan|286|65170:1-3:4-10
+Industrigränd|143|07900:1-3:2-8
+Industrigränden|208|49220::18-18
+Industriområdet|108|64100::
+Industriområdet|174|66270::
+Industrirådsgatan|33|00880:1-7:2-6
+Industrivägen|8|22270:115-115:
+Industrivägen|15|22410:5-5:10-10
+Industrivägen|94|02880:7-19:2-10
+Industrivägen|100|67600:3-9:4-14
+Industrivägen|104|66200:3-53:4-72
+Industrivägen|108|64300:9-9:2-2
+Industrivägen|109|68500:3-7:2-6
+Industrivägen|88|25700:3-15:2-22,25710:15-29:12-12
+Industrivägen|125|07810:1-7:2-12
+Industrivägen|143|07970:1-5:2-6
+Industrivägen|146|22630:5-25:
+Industrivägen|149|66100:1-11:2-16
+Industrivägen|160|65610:1-23:2-12,66530::
+Industrivägen|174|64200::2-2,64230:9-17:2-10
+Industrivägen|194|68660:1-19:2-20
+Industrivägen|187|68800::2-4,68910:1-5:2-6
+Industrivägen|201|06100::22-22,06150:3-27:2-30
+Industrivägen|235|22410::2-2
+Industrivägen|283|66930::50-62
+Industrivägen|301|66600:1-9:2-8,66830::12-12
+Infanterigränden|33|00860::2-8
+Infjärdsgränden|286|65230:3-9:4-4
+Infjärdsvägen|286|65230:5-29:2-26
+Informaatiokeskus|13|27150::
+Informatorsgränden|11|02940:3-9:2-10
+Inga-Hemmet Pers Bost|50|10210::
+Inga-Koti Henkilökunta-As|50|10210::
+Ingagränden|82|02700:1-5:2-6
+Ingaksenmäki|11|02940:1-1:2-4
+Ingaksentie|11|02940:9-9:2-2
+Ingankuja|82|02700:1-5:2-6
+Ingankuja|289|78870:3-5:2-2
+Inganlahdentie|192|77330:25-369:
+Inganmäentie|253|74300:49-83:
+Inganmäki|67|73600::
+Ingansaari|59|83900::
+Ingansaari|253|74490:5-5:
+Inganvaarantie|113|73730:1-77:60-60
+Ingarkilantie|50|10120::490-490
+Ingarkilavägen|50|10120::490-490
+Ingarlahdentie|192|77330:369-369:
+Ingarskila|50|10120::
+Ingarskilantie|50|10120:5-507:2-490,10210::154-154
+Ingarskilavägen|50|10120:5-507:2-490,10210::154-154
+Ingasbacken|11|02940:1-1:2-4
+Ingasvägen|11|02940:9-9:2-2
+Ingby|56|22150::36-36
+Ingeborginkuja|33|00780:1-1:2-6
+Ingeborgintie|33|00780:1-21:2-16
+Ingeborgsgränden|33|00780:1-1:2-6
+Ingeborgsstigen|24|22240:13-13:26-40
+Ingeborgsvägen|33|00780:1-21:2-16
+Ingefärsgränden|33|00980:3-3:,00990:1-7:2-6
+Ingelavägen|146|22630:45-45:80-80
+Ingeliuksenkaari|266|33250:3-3:
+Ingelnäsintie|216|10520:113-141:,10680:119-123:154-154
+Ingelnäsvägen|216|10520:113-141:,10680:119-123:154-154
+Ingels Marthastuga|94|02400::
+Ingelsintie|94|02400:21-111:66-222
+Ingelsjöskatan|160|66540::58-58
+Ingelsvägen|94|02400:21-111:66-222
+Ingelsvägen|174|64220:9-89:122-122
+Ingelsö|160|65650::,66540::
+Ingelsön|160|66540::
+Ingelsön, Koskö brunnen|160|65650::
+Ingelsöskatan|160|66540::10-44
+Ingemarintie|199|29570::2-80
+Ingenjörsgatan|33|00880:1-15:2-22
+Ingenjörsgränden|288|01260:3-9:2-8
+Ingenjörsvägen|94|02400::2-12
+Ingenjörsvägen|143|07900:1-1:2-8
+Ingenjörsvägen|216|10600:1-1:2-10
+Ingeroisvägen|33|00950:1-7:2-4
+Ingersholm|112|22820::
+Ingersholma|112|22820::
+Ingersholmaströmmen|112|22820::
+Ingervägen|288|01400::16-16,01420:1-37:2-38
+Inginlammintie|117|93900::8-8
+Inginmaa|44|45610::
+Inginmaa|107|45610::,45700::,45740::
+Inginmaankuja|107|45610::8-20
+Inginmaantie|44|45610::246-296,47400:13-125:10-148
+Inginmaantie|107|45610:381-381:330-660
+Inginmoisio|45|39410:35-35:10-74
+Inginniementie|117|93600:5-5:,93900:13-13:10-12
+Inginsaari|45|39410::,39430::
+Inginsaari|84|72600::
+Inginsaari a|84|72600::
+Inginsaari b|84|72600::
+Inginsaari c|84|72600::
+Inginsaari d|84|72600::
+Inginsaarid|84|72600::
+Ingintie|227|96100::758-758,97670::690-766,97690::766-766
+Ingintie|228|56140:33-161:50-170
+Ingisällinnevantie|154|29900:3-63:6-110
+Inglaksenrinne|11|02780:1-13:2-14
+Inglaksentie|11|02780:3-7:2-6
+Inglasbranten|11|02780:1-13:2-14
+Inglasvägen|11|02780:3-7:2-6
+Ingmanintie|246|70900:11-19:2-28
+Ingmannintie|293|69700:7-9:8-8,69730:1-9:2-14
+Ingoisbergintie|137|21430:9-9:14-14
+Ingonsaari|45|39410::
+Ingosvägen|160|66520::44-64
+Ingrergatan|274|20750:1-11:2-8
+Ingrynnan|100|68550::22-22
+Ingskär|88|25900::
+Ingsvalsbyvägen|216|10520::
+Ingvallsby|216|10360::,10520::
+Ingvallsby gård|216|10360::
+Ingvallsbyn kartano|216|10360::
+Ingvalsby|216|10360::,10520::
+Ingvalsbyntie|216|10520:141-611:82-594
+Ingvalsbyskogen|94|02420::2-10
+Ingvalsbyvägen|216|10520:141-611:82-594
+Ingvarskär Hellsö|121|22730::
+Ingves-Uppgård|174|64550:19-45:
+Ingå Hamn|50|10210::
+Ingå Kraftverk|50|10210::
+Ingå Kustvägen|50|10120:871-871:872-872,10160:89-615:160-800,10210:873-1899:990-1954,10230:1817-2125:2096-2290
+Ingågatan|33|00510:3-9:,00520:1-1:2-10
+Ingågränden|11|02600:1-15:2-8
+Ingåport|50|10210:11-11:2-10
+Ingåvägen|140|08700:21-305:232-480
+Inhajärventie|292|37380:23-125:130-136
+Inhankoskentie|306|63910:23-69:72-72
+Inhankulmantie|292|37420:47-309:76-284,37470:99-99:
+Inhanluomantie|80|61860:27-71:
+Inhanpolku|292|37380::16-16,37470:47-47:
+Inhantehtaantie|306|63700:227-657:,63910:479-531:470-534,63920:67-239:108-294
+Inhantie|306|63700:1-21:8-20
+Inhiläntie|113|73770:101-151:
+Inikorpi|184|21710::
+Inikorpintie|184|21710:163-231:8-68
+Inikorpvägen|184|21710:163-231:8-68
+Inipetören|184|23390::
+Inis|50|10160::
+Iniö Byberget|184|23390:7-45:2-2
+Iniö Söderby|184|23390:63-207:44-206
+Iniö Söderby Velkar|184|23390::
+Iniönpolku|33|00300:1-1:4-4
+Iniöntie|116|23360:71-689:70-654
+Iniöntie|184|23390:27-845:48-844
+Iniörarna|149|66220::
+Iniörsudden|149|66220::
+Iniöstigen|33|00300:1-1:4-4
+Iniövägen|184|23390:27-845:48-844
+Inka|275|71240:1-1:
+Inkalankuja|107|47200::58-58
+Inkalantie|29|13500:91-115:70-128
+Inkalantie|164|04630:1-35:2-32
+Inkalantie|290|23210:51-55:
+Inkantie|259|77600:49-73:
+Inkantie|236|38140:13-47:44-44
+Inkantie|273|95440:9-9:
+Inkantie|299|34800:11-11:,34980:9-207:2-242
+Inkarila|156|52340::
+Inkarilantie|156|50100::114-114,52110:33-245:114-282,52340:379-633:380-530
+Inkeentie|202|97965:1-83:2-82
+Inkeentie|263|93420::16-16,93470:13-45:4-40
+Inkelinpolku|155|49700:103-489:,49730:305-305:
+Inkeniituntie|234|25410:59-59:24-48
+Inkerannantie|264|23310::14-36
+Inkeranta|264|23310::
+Inkereentie|234|24100:1-1:,24280:131-667:166-668,25190:687-1027:640-1022
+Inkerilä|107|46430::
+Inkerilänpolku|148|46530:21-29:34-34
+Inkeriläntie|107|46110:843-1181:714-1186,46430:135-523:6-634
+Inkeriläntie|148|46530:63-115:24-24
+Inkeriniementie|44|16100::344-344
+Inkerinkatu|41|13100:1-1:4-4
+Inkerinkatu|66|20660:3-5:2-8
+Inkerinkatu|122|15610:1-3:2-2
+Inkerinkatu|234|24100:1-15:2-22
+Inkerinkatu|239|57220:1-37:2-34
+Inkerinkatu|266|33580:3-17:2-16
+Inkerinkatu|274|20750:1-11:2-8
+Inkerinkuja|234|24100:3-3:4-4
+Inkerinkyläntie|270|82600:23-97:12-130
+Inkerinniemenpolku|44|16100:5-51:270-270
+Inkerinniementie|44|16100:29-357:40-356,19160:173-173:
+Inkerinpolku|280|91670:3-9:
+Inkerintie|0|37910:1-5:2-2
+Inkerintie|288|01400::16-16,01420:1-37:2-38
+Inkerintie|107|45910:19-21:
+Inkerintie|179|90940:21-21:
+Inkerintie|198|29630::2-2
+Inkerintie|262|54920:3-55:2-50
+Inkerintie|265|31300:1-3:2-6
+Inkeriäistentie|182|21530:15-109:12-80,21555:163-371:202-262
+Inkeroistentie|33|00950:1-7:2-4
+Inkeroistentie|107|46900:7-41:2-38
+Inkeroisvägen|33|00950:5-5:
+Inkeronniementie|207|52230::84-86
+Inkilä|148|54500::
+Inkilä|192|76100::
+Inkilägatan|274|20250::10-10,20300:1-5:2-4
+Inkilän Saarentie|228|56210:213-213:
+Inkilänhovintie|61|51760:3-171:130-130
+Inkilänkatu|239|57220:15-33:28-48
+Inkilänkatu|274|20250::10-10,20300:1-5:2-4
+Inkilänkuja|179|90820:19-19:
+Inkilänkuja|276|04360:3-25:28-28
+Inkilänmetsä|94|02420::2-10
+Inkilänmetsätie|61|51760:27-589:122-612,51780:493-493:522-522,51900::
+Inkilänmäenkatu|113|70340:19-29:10-32
+Inkilänmäentie|228|56210:33-33:20-44
+Inkilänmäki|113|70340::
+Inkilänmäki|228|56210::
+Inkilänpolku|175|16300:3-3:
+Inkilänrinne|64|42100:1-17:2-10
+Inkilänsaarentie|228|56210:7-237:62-242
+Inkiläntie|90|04250:9-9:
+Inkiläntie|113|70340:1-9:2-10
+Inkiläntie|86|98100::4-110
+Inkiläntie|141|32260:141-361:214-314
+Inkiläntie|166|52850:261-261:
+Inkiläntie|181|17500:13-13:
+Inkiläntie|218|58830:1-29:
+Inkiläntie|225|11100:3-5:2-2
+Inkiläntie|239|57230:73-263:70-250
+Inkimajantie|162|23100:15-15:6-22
+Inkimäentie|12|27510:47-135:20-140
+Inkimäki|12|27510::
+Inkiniementie|237|21570:45-93:110-110
+Inkiniemi|237|21570::
+Inkinkuja|6|21380:45-55:46-46
+Inkinkärjentie|70|36570:7-27:2-32
+Inkinpolku|16|30100::2-2
+Inkinrinteentie|131|54710:51-137:136-222
+Inkintie|16|30100:89-107:
+Inkintie|262|54930:31-37:14-38
+Inkisaari|156|52830::
+Inkisenkuja|48|55910:1-13:2-12
+Inkisenkulma|119|16670:1-9:
+Inkisenmäentie|199|38600:123-123:48-48
+Inkisentie|28|19630:9-9:16-86
+Inkisentie|256|58700:19-49:
+Inkistentie|230|21290:37-407:20-404
+Inkiväärikuja|33|00980:3-3:,00990:1-7:2-6
+Inklouri|23|49400::
+Inkoistenkatu|217|21260:1-25:2-28
+Inkonnokantie|179|90830:21-21:8-144
+Inkonpolku|179|90830:1-15:2-6
+Inkontie|179|90830::
+Inkoon Rannikkotie|50|10120:871-871:872-872,10160:89-615:160-800,10210:873-1899:990-1954,10230:1817-2125:2096-2290
+Inkoon Satama|50|10210::
+Inkoon Voimala|50|10210::
+Inkoon Voimalaitos|50|10210::
+Inkoon rannikkotie|50|10230:1953-1953:
+Inkoonkatu|33|00510:3-9:,00520:1-1:2-10
+Inkoonkuja|11|02600:1-15:2-8
+Inkoonportti|50|10210:11-11:2-10
+Inkoontie|140|08700:21-305:232-480
+Inkosaari|207|52200::
+Inksillantie|128|54410:7-21:140-140
+Inkula|304|39310::
+Inkulantie|304|39310:21-63:32-50
+Inlandsvägen|11|02780:1-35:2-36
+Innabäckvägen|50|10210::
+Innaksenpolku|286|65280:1-5:2-8
+Innala|45|39530::
+Innalankuja|287|37600:3-3:
+Innalanraitti|287|37700:5-139:8-216
+Innalantie|29|13900:3-5:
+Innalantie|41|14680:37-79:20-70
+Innalantie|45|39530:91-133:56-146
+Innalantie|100|68320:21-71:40-40
+Innalantie|262|54920:85-159:58-160
+Innalantie|287|37600:5-13:6-20
+Innalavägen|100|68320:21-71:40-40
+Innamo|184|21150::,21650::,21660:425-437:142-800,21750::
+Innamo Gert|184|21650::,21660::
+Innamo Kattilot|184|21660::
+Innamo Kattiluoto|184|21660::
+Innamo Kåmo|184|21660::
+Innamo Stora Styrholm|184|21660::
+Innamo Säkkiluoto|184|21660::
+Innamo Taipalus|184|21660::
+Innamo Voit|184|21660::
+Innamo Västra Ekholm|184|21660::
+Innamontie|184|21600::132-132,21650::132-132,21660:1-65:12-132
+Innamovägen|184|21600::132-132,21650::132-132,21660:1-65:12-132
+Innanbäck|50|10210::
+Innanbäck Hägnan|50|10210::
+Innanbäck Katavalahti|50|10210::
+Innanbäck Trollebo|50|10210::
+Innanbäckintie|50|10210:15-359:2-382
+Innanbäckvägen|50|10210:15-359:2-382
+Innanlahdentie|161|40950:61-253:8-230
+Innanmaankatu|217|21200:1-39:2-30
+Innanpå|7|22910::
+Innanpåvägen|7|22910:5-5:6-38
+Innantie|54|80260:1-39:2-22
+Innasenniementie|262|54920:15-49:66-82
+Innasenpolku|289|79520:3-15:34-34
+Innasjärventie|213|36520:11-121:8-150,36600:121-121:12-110
+Innasjärvi|213|36520::
+Innasranta|213|36520:31-67:
+Innasstigen|286|65280:1-5:2-8
+Innatintie|29|37740::56-220
+Innenpolku|135|69440::12-12
+Innerbyntie|283|66950:5-23:6-40
+Innerbyvägen|283|66950:5-23:6-40
+Innerbådan|149|66220::
+Innerbådan Rönnskären|149|66220::
+Innerbåden|149|66220::
+Innersta Hamnskäret|88|25940::
+Inneruddintie|201|06950:39-39:8-40
+Inneruddsvägen|201|06950:39-39:8-40
+Innerön|112|22820::
+Inniläntie|133|37500:25-287:102-340
+Inninkoskentie|179|91300:131-133:
+Inninniemi|210|86800:79-103:68-76
+Innokaari|227|96900::12-12,96930:1-1:2-14
+Innontie|91|42910::86-86
+Innontie|304|33480:3-5:4-4
+Innoonkuja|140|08800:41-41:66-124
+Innoonsavu|140|08800::40-40
+Innovaatiotie|201|06850:3-3:2-2
+Innovationsvägen|201|06850:3-3:2-2
+Inolankatu|266|33730::2-4
+Inonkatu|128|53550:1-9:2-8
+Inontie|171|21270:1-5:4-6
+Inre Berggrynnan|147|68555:63-81:68-72,68560::52-52
+Inre Bergskärintie|147|68560:43-103:
+Inre Bergskärsvägen|147|68560:43-103:
+Inre Fårholmen|100|68550::160-160
+Inre Granöklubben|132|22160::
+Inre Hamnen|286|65100::
+Inre Kalvskär|132|22100::,22160::
+Inre Korsör|132|22160::
+Inre Krokholmen|248|01120::2-212
+Inre Pungö|132|22160::
+Inre Torgrund|286|65410::
+Inre Utstenarna|104|66290::
+Inre Yttergrund|108|64490::
+Inre Ängholm Bråttö|17|22710::
+Inrehamnen|79|64260::
+Inrehamnen Sok|79|64260::
+Inrehamnen Sylvin|79|64260:1-1:2-2
+Insinöörikatu|156|50150::10-10
+Insinööriniementie|48|55800:41-41:20-34
+Insinöörinkatu|33|00880:1-15:2-22
+Insinöörinkatu|156|50100:7-9:4-6,50150:1-7:2-12
+Insinöörinkatu|266|33720:17-59:10-90
+Insinöörinkuja|288|01260:3-9:2-8
+Insinöörinsaari|299|34710::
+Insinöörintaival|31|19260:19-35:
+Insinöörintie|94|02400::2-12
+Insinöörintie|128|53200:3-5:
+Insinöörintie|143|07900:1-1:2-8
+Insinöörintie|216|10600:1-1:2-10
+Insinööritie|247|95200:1-1:
+Insinööriväylä|241|60100:3-5:
+Insjögatan|100|67900:1-3:
+Insjöntie|248|06880:35-65:
+Insjövägen|248|06880:35-65:
+Inspehtorinkatu|274|20540:3-5:4-12
+Inspehtorintie|125|07800:3-3:,07810:1-5:
+Inspektorens väg|201|06400:1-13:2-12
+Inspektorsgatan|274|20540:3-5:4-12
+Inspektorsgränden|11|02940:3-5:2-6
+Inspektorsgränden|140|08200:1-5:2-4
+Inspektorsvägen|11|02940:1-7:6-6
+Inspektorsvägen|33|00410::2-4
+Inspektorsvägen|288|01510:1-11:2-12
+Inspektorsvägen|125|07800:3-3:,07810:1-5:
+Inssinkuja|48|55610:5-5:2-6
+Institutgränd|201|06100:11-11:
+Institutsgatan|100|68300:1-7:4-6
+Institutsgatan|286|65100:1-15:8-8
+Institutstigen|94|02550:3-15:4-12
+Institutsvägen|100|68300:1-1:
+Institutvägen|94|02550:21-95:26-56
+Insuliitintie|106|48600:21-23:28-30,48720:1-15:2-10
+Insurintie|104|66210:73-73:10-52
+Insursvägen|104|66210:73-73:10-52
+Intalantie|55|31600:3-27:4-28
+Intalantite|55|31600:5-5:
+Intendentgränd|33|00340::2-6
+Intendentinkuja|33|00340::2-6
+Internat|187|68910::
+Internationella barnhemmet|216|10350::
+Intiankatu|33|00560:1-33:4-44
+Intiannokantie|304|34300:107-121:
+Intiönpolku|179|90130:3-3:2-10
+Intiönpolku|227|96960:1-3:
+Intiöntie|179|90100::6-6,90130:7-7:4-6
+Intokatu|99|32810:3-3:
+Intola|152|21250::
+Intolantie|152|21250:11-31:
+Intolantie|217|21260:1-17:2-12
+Intolantie|276|04500:9-53:10-54
+Intonkuja|72|38840:5-5:
+Intonkuja|234|24800:3-3:2-4
+Intonpolku|199|28900::80-80
+Intsilä|185|59100::
+Intsiläntie|185|59100:479-783:512-722,59410:9-429:48-514,59510:117-117:
+Inttiläntie|167|21100::6-60
+Invalidikyläntie|164|04680:3-19:2-18
+Invalidintie|11|02650:1-5:2-14
+Invalidvägen|11|02650:1-5:2-14
+Invantie|65|04400::6-18
+Investointivarasto|201|06850::

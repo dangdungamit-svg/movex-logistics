@@ -1,0 +1,90 @@
+Hj Elomaankatu|225|11130::
+Hj. Elomaan katu|225|11130::4-4
+Hj. Elomaan katupoista|225|11130::
+Hjalmar Braxenin tie|26|10900::250-250
+Hjalmar Braxenintie|26|10900:263-263:
+Hjalmar Braxens väg|26|10900::250-250
+Hjalmar Braxènin tie|26|10900:269-269:
+Hjalmar Braxèns väg|26|10900:269-269:
+Hjalmar Braxénin tie|26|10900:251-251:
+Hjalmar Braxéns väg|26|10900:251-269:
+Hjalmarinkatu|225|11120:1-11:2-24
+Hjalmarinpolku|26|10900:21-21:6-32
+Hjalmarinraitti|62|40100:1-3:8-8
+Hjalmarintie|107|45700::4-10
+Hjalmarintie|216|10520:9-31:22-22
+Hjalmarsgränd|8|22270::10-14
+Hjalmarsstigen|26|10900:21-21:6-32
+Hjalmarstigen|82|02700:1-17:2-10
+Hjalmarsvägen|216|10520:9-31:22-22
+Hjeltgatan|274|20380:1-1:2-12
+Hjeltinkatu|274|20380:1-1:2-12
+Hjerman Hjerpentie|241|61450::20-26
+Hjortbergsvägen|88|25900:3-15:10-10
+Hjortgatan|100|67800:1-51:2-38
+Hjortgatan|274|20750:1-5:2-4
+Hjortintie|149|66100:3-3:4-8
+Hjortjägarvägen|216|10360:1-1:40-40
+Hjortlandsvägen|94|02480:25-91:110-152
+Hjortron gränden|248|01150::14-14
+Hjortrongränd|143|07945:1-1:2-2
+Hjortrongränd|283|66900:1-11:2-8
+Hjortrongränden|11|02860::4-4
+Hjortrongränden|194|68620:3-9:4-6
+Hjortrongränden|248|01150:1-9:2-16
+Hjortronholm|88|25900::
+Hjortronmossvägen|18|22340::70-96
+Hjortronskär|255|22720::
+Hjortronstigen|288|01690:1-9:2-10
+Hjortronstigen|88|25700:3-3:2-4
+Hjortronstigen|150|22100:1-13:2-12
+Hjortronstigen|201|06100:1-7:2-92
+Hjortronstigen|216|10600::10-10,10650::4-18
+Hjortronvägen|15|22410:1-5:2-6
+Hjortronvägen|100|67400:1-13:2-24
+Hjortronvägen|249|02580::54-84
+Hjortronvägen|274|20720:1-11:2-14
+Hjortronvägen|286|65320:3-9:2-14
+Hjortstigen|50|10160:21-23:
+Hjortstigen|94|02480:11-11:
+Hjortstigen|143|07750:9-9:10-18
+Hjortvägen|88|25930:49-51:34-72
+Hjortvägen|149|66100:3-3:4-8
+Hjortvägen|201|06150:1-7:2-8
+Hjortvägen|216|10650:3-3:2-4
+Hjortö|184|21710::,21720::
+Hjortö|235|22320::
+Hjortöholmen|235|22320::
+Hjortövägen|235|22320:81-293:266-298
+Hjulbrinken|33|00830:1-7:2-2
+Hjulet|216|10600::2-2,10660::4-6
+Hjulforsinpolku|187|68840:13-13:
+Hjulforsintie|187|68840:23-133:4-4
+Hjulforsstigen|187|68840:13-13:
+Hjulforsvägen|187|68840:23-133:4-4
+Hjulgatan|274|20380:1-5:2-4
+Hjulgården|11|02940:1-3:2-4
+Hjuljärventie|187|68840:101-101:102-102
+Hjuljärvvägen|187|68840:101-101:102-102
+Hjulkvarnsgränden|33|00900:1-5:
+Hjulkvarnsstråket|33|00920:1-3:
+Hjulkvarnsvägen|33|00880::4-4,00900:1-5:,00920:17-19:4-4
+Hjullastargatan|140|08200:1-5:2-14
+Hjulmakarvägen|288|01660::2-6
+Hjulmakarvägen|216|10360:41-41:20-30
+Hjulstensgränd|33|00830:1-3:2-6
+Hjulstensvägen|33|00830:1-29:2-24
+Hjultensvägen|33|00830:25-25:
+Hjulvägen|288|01620::2-2
+Hjälmgränden|11|02610:1-9:2-16
+Hjälmstigen|33|00940:1-13:2-14
+Hjälpprästsbrinken|274|20900::2-4
+Hjältegränden|288|01200:1-1:2-6
+Hjältevägen|33|00320:1-11:2-6
+Hjärpegatan|286|65300:1-15:6-12
+Hjärpgatan|274|20610:1-17:2-34
+Hjärtogränd|15|22410:1-5:2-6
+Hjärtvägen|288|01400:7-7:2-12
+Hjördiksentie|104|66200:131-131:
+Hjördisvägen|104|66200:131-131:
+Hjörtö|235|22320::

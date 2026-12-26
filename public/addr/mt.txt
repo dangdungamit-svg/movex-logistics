@@ -1,0 +1,45 @@
+Mttk Asematien Makasiini|55|31630::
+Mttk Hevostalouden Tutkimusasema|305|32100::
+Mttk Kalustosuoja|55|31620::
+Mttk Kalustovaja|55|31630::
+Mttk Kanala|55|31600::
+Mttk Kellari|55|31600::
+Mttk Keskimakasiini|55|31620::
+Mttk Keskussauna|55|31600::
+Mttk Keskussaunan Vaja|55|31600::
+Mttk Koivulan Kellari|55|31600::
+Mttk Koivulan Vajarak|55|31600::
+Mttk Kotkanojan Makasiini|55|31600::
+Mttk Laakasulo|55|31630::
+Mttk Lammin Makasiini|55|31600::
+Mttk Lautavarasto|55|31600::
+Mttk Leipomorak|55|31600::
+Mttk Lintupaju Kalustosuojarak|55|31610::
+Mttk Lintupaju Keskitalon Vaja|55|31610::
+Mttk Lintupaju Laakasiilo|55|31610::
+Mttk Lintupaju Lantala|55|31610::
+Mttk Lintupaju Makasiini|55|31610::
+Mttk Lintupaju Makasiini No|55|31610:5-5:6-6
+Mttk Lintupaju Navetta|55|31610::
+Mttk Lintupaju Navettaväen Vajarak|55|31610::
+Mttk Lintupaju Sauna|55|31610::
+Mttk Lintupaju Työväen Vajar|55|31610::
+Mttk Lintupaju Ulkorakennus|55|31610::
+Mttk Makasiinirakennus|55|31620::
+Mttk Mattilan Vaja|55|31600::
+Mttk Myllyn Hevoskatos|55|31600::
+Mttk Navetta|55|31620::,31630::
+Mttk Navettaväen Vajarakennus|55|31630::
+Mttk Pellilän Makasiini|55|31600::
+Mttk Pikkumakasiini|55|31600::
+Mttk Puimala|55|31630::
+Mttk Pumppukoppi|55|31630::
+Mttk Puumala|55|31620::
+Mttk Puuvaja|55|31600::
+Mttk Sauna|55|31620::,31630::
+Mttk Saustilan Ulkorakennus|55|31630::
+Mttk Teurastamo|55|31600::
+Mttk Vaakakoppi|55|31630::
+Mttk Viljamakasiini|55|31620::,31630::
+Mttk Virtsasäiliö|55|31600::
+Mttk Väen Navetta|55|31620::

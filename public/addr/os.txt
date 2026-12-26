@@ -1,0 +1,748 @@
+Osaajankatu|115|61300:1-1:2-2
+Osaikari|221|77600::
+Osaketie|40|39200:1-5:4-6
+Osaketie|61|51900:3-7:
+Osala|53|14200:5-85:
+Osala|282|41230::
+Osalahti|49|99860::
+Osalammentie|278|29340:39-71:
+Osalantie|12|27510:7-11:
+Osalantie|110|88900:145-145:250-250
+Osalantie|114|63150:77-135:68-158
+Osalantie|230|21310:25-107:38-142
+Osantie|133|37570::8-16
+Osantie|304|33470:5-5:8-8
+Osara|45|39500::
+Osarannantie|31|18300:5-5:4-8
+Osaranpolku|40|39230:31-31:6-28
+Osaranraitti|40|39230:51-101:12-116,39500:101-101:12-206
+Osarantie|40|39200:175-175:,39230:3-175:24-188
+Osarantie|53|14240::18-22
+Osarantie|154|29900:13-137:
+Osassuontie|44|19160::486-486
+Oselgatan|33|00980::8-8
+Oserontie|156|52830:13-307:62-314
+Osikonmäentie|218|58900:39-693:56-788,58920:167-167:
+Osikonmäki|218|58900::
+Osinkotie|304|33470:1-1:2-4
+Ositunraitti|28|19230:19-121:
+Osk Tuottajain Maito Herajoki|225|11100::
+Oskajärventie|47|82900:3-3:4-4
+Oskamontie|180|83500:1-13:
+Oskari Jauhiaisen tie|179|90900::
+Oskarinaukio|66|20780:1-1:
+Oskarinkatu|62|41160:1-67:2-214
+Oskarinkatu|66|20780::4-4
+Oskarinkatu|129|62100:3-11:2-20
+Oskarinkatu|234|24100:1-9:2-4
+Oskarinkuja|11|02970:3-5:2-2
+Oskarinkuja|20|86600:1-1:
+Oskarinkuja|33|00930:1-7:2-6
+Oskarinkuja|62|41160::2-2
+Oskarinkuja|91|42800::4-4
+Oskarinkuja|164|04600:1-3:2-6
+Oskarinkuja|171|21270:11-11:6-6
+Oskarinkuja|186|39700:1-5:2-6
+Oskarinkuja|236|38250:1-1:
+Oskarinkuja|266|33710:1-17:2-18
+Oskarinkuja|274|20300::8-8
+Oskarinkuja|284|23600:1-5:2-10
+Oskarinkuja|287|37630:1-3:2-4
+Oskarinkuja|296|44500::4-8
+Oskarinmetsäntie|58|19920::316-316
+Oskarinmetsätie|58|19920:35-333:344-344,41770:35-35:
+Oskarinmutka|179|91300::2-6
+Oskarinpolku|36|32710:1-11:2-14
+Oskarinpolku|62|41800:1-5:2-8
+Oskarinpolku|64|42300:1-11:2-12
+Oskarinpolku|67|73600:5-9:
+Oskarinpolku|96|99120::46-46
+Oskarinpolku|107|45370:3-27:2-18
+Oskarinpolku|137|21430:31-53:30-30
+Oskarinpolku|158|42600:13-35:2-2
+Oskarinpolku|160|65610:1-7:4-6
+Oskarinpolku|164|04740:3-105:2-68
+Oskarinpolku|199|29600:1-5:2-8
+Oskarinpolku|208|49200:15-23:4-4
+Oskarinpolku|227|96100:1-3:4-4
+Oskarinpolku|236|32740:1-11:6-12
+Oskarinrie|216|10620::
+Oskarintie|10|99450:1-57:2-210
+Oskarintie|16|30100:1-5:2-2
+Oskarintie|33|00930:1-9:2-20
+Oskarintie|288|01400:1-1:2-4
+Oskarintie|39|05840:1-3:2-6
+Oskarintie|41|14500:1-3:4-4
+Oskarintie|55|31600::4-4
+Oskarintie|62|40250:3-19:4-14
+Oskarintie|81|62200:3-23:2-22
+Oskarintie|89|90440:1-9:4-8
+Oskarintie|105|31500:1-11:2-12
+Oskarintie|160|65610:13-39:4-26
+Oskarintie|179|90800:1-5:2-6
+Oskarintie|182|21530:1-5:2-4
+Oskarintie|213|36600:1-85:4-90
+Oskarintie|216|10620:1-5:4-10
+Oskarintie|237|21570:3-3:
+Oskarintie|241|61100:3-5:2-8
+Oskarintie|236|38100::2-24,38420:31-31:2-12
+Oskarintie|262|54800::46-46
+Oskarintie|265|31300:3-5:2-6
+Oskarintie|282|41230:1-17:4-6
+Oskarintie|304|39310::80-80
+Oskarintie|306|63700:1-15:2-8
+Oskarintie|307|44200::110-122,44220:25-25:122-122
+Oskarsbergintie|50|10270:51-51:30-52
+Oskarsbergsvägen|50|10270:51-51:30-52
+Oskarsbergsvägen|274|20100:39-95:72-72
+Oskarsgränd|33|00930:1-7:2-4
+Oskarsgränd|274|20300::8-8
+Oskarsgränden|11|02970:3-5:2-2
+Oskarsgränden|33|00930::6-6
+Oskarsstigen|160|65610:1-7:4-6
+Oskarsstigen|208|49200:15-23:4-4
+Oskarsvägen|33|00930:1-9:2-20
+Oskarsvägen|56|22140:29-29:14-14
+Oskarsvägen|160|65610:13-39:4-26
+Oskarsvägen|174|64550::8-22
+Oskarsvägen|216|10620:1-5:4-10
+Oskarvuorentie|274|20100:39-95:72-72
+Oskarvägen|288|01400:1-1:2-4
+Oskelan aukio|33|00320:1-1:2-2
+Oskelantie|33|00320:1-11:2-12
+Oskilantie|207|52200:33-43:70-150,52270::96-96
+Oskinkuja|289|78870::2-6
+Oskolan Laavalammen saari|54|82160::28-28
+Oskolantie|54|82160:19-987:20-968,82170:1057-1057:1068-1068,92160::256-256
+Oskontie|107|45910:3-13:4-16
+Oskula|282|41230::
+Oskunkuja|54|80330:1-3:2-2
+Oskunpolku|78|39940:37-37:4-30
+Oskuntie|66|21500:7-7:
+Oskuntie|162|23120:1-3:2-4
+Oskuntie|227|96900::4-4
+Oskuntie|234|25410:5-5:2-2
+Osma|227|97340::
+Osma|281|99980::
+Osmajoentie|289|78200:1-39:8-26,78210:41-95:28-102
+Osmajärventie|134|79130:1-29:4-42
+Osmalahdenahde|237|21570:1-7:8-14
+Osmalahdenkaari|237|21570:7-7:
+Osmalahdenkuja|237|21570:3-3:2-4
+Osmalahdenkumpu|237|21570:1-7:4-8
+Osmalahdenmutka|237|21570:1-5:
+Osmalahdenmäki|237|21570:3-7:6-10
+Osmalahdenraitti|237|21570:9-19:
+Osmalahdenrinne|237|21570:1-11:2-2
+Osmalahdentie|237|21570:59-557:238-540
+Osmalahti|237|21570:3-165:18-414
+Osmangin metsätie|20|86600::
+Osmanginsuo|97|74700::
+Osmanjärventie|3|63340:41-243:24-24
+Osmankatu|241|60320:1-25:2-4
+Osmanki|97|74700::
+Osmanki Lassila|97|74700::
+Osmanki Rajala|97|74700::
+Osmankikeskus|97|74700::
+Osmankuja|101|95970:1-3:2-4
+Osmankuja|192|76120:3-5:2-4
+Osmankääminkatu|66|20780:1-1:2-4
+Osmankääminkuja|288|01300:1-9:2-4
+Osmankäämintie|288|01300:3-39:2-66
+Osmanniementie|201|06500:47-85:4-96
+Osmanniemivägen|201|06500:47-85:4-96
+Osmanpolku|288|01300:3-5:4-4
+Osmanpolku|133|37550:1-9:4-16
+Osmanranta|288|01300:1-5:
+Osmansaari, Kirkkojärvi|236|38510::
+Osmantie|3|63300:273-273:,63340:119-351:148-148
+Osmantie|12|27510:1-1:
+Osmasaari|239|57230:1-1:
+Osmavaara|227|97340::
+Osmogränden|33|00610:1-7:2-8
+Osmogränden|140|08350:1-7:2-8
+Osmola|232|43100::
+Osmolahti|237|21570::
+Osmolantie|62|40270:9-27:2-38
+Osmolantie|276|04360:3-5:4-6
+Osmonkallio|77|43540::
+Osmonkatu|68|87100:3-11:2-4
+Osmonkatu|85|94600::18-18,94700:1-15:2-26
+Osmonkatu|106|48600:1-17:4-18
+Osmonkatu|128|53100:3-37:4-38
+Osmonkatu|220|26100:1-15:2-16
+Osmonkuja|33|00610:1-7:2-8
+Osmonkuja|140|08350:1-7:2-8
+Osmonkuja|266|33500:1-1:
+Osmonkuja|269|64700:1-1:2-2
+Osmonkuja|307|44200:1-5:2-12
+Osmonpolku|33|00610::2-2
+Osmonpolku|140|09430:1-3:2-6
+Osmonraitti|266|33500:3-3:2-6
+Osmontie|0|37800:1-11:8-22
+Osmontie|33|00610:5-47:12-40
+Osmontie|80|61800:3-11:8-40
+Osmontie|84|72600:1-31:2-42
+Osmontie|107|46800:1-35:2-42
+Osmontie|122|16100:7-11:8-10
+Osmontie|128|53300:1-25:2-32
+Osmontie|129|62100:1-9:
+Osmontie|179|90940:7-7:
+Osmontie|199|28360:1-11:2-16
+Osmontie|214|21870:1-7:2-8
+Osmontie|234|25410:19-47:16-42
+Osmontie|292|37470:3-7:2-10
+Osmosentie|220|27230::128-128
+Osmostigen|33|00610::2-2
+Osmovägen|33|00610:5-47:12-40
+Osmundsböle|216|10300::
+Osmundsböle Generals|216|10300::
+Osmundsböle Solhem|216|10300::
+Osmundsbölentie|216|10300:175-449:20-470
+Osmundsbölevägen|216|10300:175-449:20-470
+Osmussaarenkaari|94|02400:25-25:,02480:3-23:10-20
+Osmussaarenkuja|33|00980:1-1:
+Osmussaarenkuja|94|02480:1-9:2-8
+Osmussaarenrinne|94|02480:1-9:2-4
+Osmussaarentie|94|02480:13-31:10-24
+Oso-Puukon Saari|152|21250::
+Osoilantie|181|17500:3-137:6-138
+Osolahdentie|106|46930:37-395:14-328
+Osomontie|214|21870:1-1:
+Osonen|264|23310::10-40
+Osonkuja|107|45720::4-6
+Osonmäentie|156|51130:1-7:2-6
+Osonmäentie 2B|156|51130::
+Osonniemi|156|51130::2-2
+Osonojantie|107|45720:3-7:
+Osontie|168|29250:191-273:408-408
+Ospantie|107|46800:7-23:2-24
+Ossauksentie|179|90830:1-21:4-14
+Ossauksentie|268|95300:241-241:,95350:59-81:144-200
+Ossi Kostian katu|266|33720:3-7:4-8
+Ossianinkatu|39|05800:5-33:6-10,05820:3-21:2-2
+Ossinkatu|170|37120:1-5:2-4
+Ossinkatu|241|60510:1-9:2-2
+Ossinkuja|65|04420:1-7:2-4
+Ossinkuja|186|39700::4-4
+Ossintie|96|99100:1-15:2-16
+Ossintie|113|71570:61-87:
+Ossintie|191|41900:3-3:
+Ossipankuja|254|88610:1-5:4-4
+Ossmossintie|187|68810:7-361:86-86
+Ossmossvägen|187|68810:7-361:86-102
+Ossvarpsvägen|17|22710:17-19:
+Ostajantie|80|61800:1-1:2-2
+Ostaratie|142|12700:3-3:2-2
+Osterikuja|288|01480:3-7:4-10
+Osteritie|199|28200:1-9:2-8
+Ostersjögatan|33|00180::14-14
+Osterängsvägen|33|00840::2-12
+Ostjakgatan|274|20750:3-5:2-18
+Ostjakinkatu|274|20750:3-5:2-18
+Ostokuja|250|99600:1-1:
+Ostolahdentie|156|52420:3-11:4-8
+Ostolahti|156|52420::
+Ostolanraitti|133|37550::10-12,37570::4-12
+Ostolantie|133|37570::2-8
+Ostolantie|306|63700:3-43:4-20
+Ostomiehentie|179|90420:1-17:8-12
+Ostoniementie|156|52100:149-149:20-170,52150:135-149:
+Ostoskatu|36|32700::2-2
+Ostoskatu|122|15500:1-7:4-24
+Ostoskuja|33|00940:3-5:2-4
+Ostoskuja|250|99600:1-1:
+Ostospolku|286|65370:1-3:12-12
+Ostosraitti|128|53850:1-3:2-2
+Ostosraitti|276|04300:1-1:2-2
+Ostostie|33|00940:3-5:2-6
+Ostostie|122|15540:1-1:2-2
+Ostpricken|11|02330:1-5:2-6
+Ostrongränden|288|01480:3-7:4-10
+Ostronsaari|47|82900:5-9:12-210
+Ostronsaari Melaselänjärvi|47|82900::4-4
+Ostvägen|286|66500:1-13:2-2
+Osulankatu|128|53300:1-3:4-10
+Osulankuja|276|05400:5-5:2-2
+Osumakuja|288|01530:3-3:2-4
+Osumakuja|137|21420:1-5:2-2
+Osumatie|179|90540:1-7:2-8
+Osuniemenkuja|140|08800:15-17:10-16
+Osuniemi|140|08150::84-84,08800:35-107:6-166
+Osurannantie|140|08800:19-231:2-94
+Osuuskauppa|13|29180::
+Osuuskauppa|193|72400::,72430::,72810::
+Osuuskauppa|211|92920::
+Osuuskauppa|281|99980::
+Osuuskuja|33|00680:1-7:2-2
+Osuuskunnankatu|266|33710:1-9:4-10
+Osuuskunnantie|33|00660:17-127:16-102,00680:1-13:2-14
+Osuuskuntatie|25|41490:1-11:
+Osuusliike|126|71910::
+Osuusmeijeri|117|93600::
+Osuusmeijeri|193|72550::
+Osuusmeijeri|245|92650::
+Osuusmyllynkatu|266|33700:1-17:2-12
+Osuusmyllynkuja|286|66510:1-7:
+Osuuspankki|142|12600::
+Osuuspankki|193|72740::
+Osuustie|288|01510:5-7:4-8
+Osuustie|60|35500:3-5:4-4
+Osuustie|128|54120:1-7:2-6
+Osuustie|164|04600:1-7:2-8
+Osuustie|173|05450::4-24
+Oséns gränd|150|22100:1-5:2-6
+Ö Simskäla|300|22550::
+Öselgatan|33|00980:1-13:2-8
+Öselgatan|274|20240:1-17:2-10
+Öskaret|201|06100:1-3:2-12
+Öskata fiskehamn|174|64510::
+Öskatan|160|66560::
+Öskataudden|301|66800::
+Öskatbukten|301|66640::
+Öskatgrund|286|65410::
+Östadavägen|146|22630:19-51:16-16
+Östanberg|216|10570::
+Östanberg Lönnkulla|216|10570::
+Östanberg Storholmen|216|10570::
+Östanberg Östanbergsholmen|216|10600::
+Östandalsvägen|194|68660:13-13:2-10
+Östanfjärdsvägen|194|68660:5-59:2-24
+Östanhagantie|216|10520:73-145:108-108
+Östanhagavägen|216|10520:73-145:108-108
+Östanholm Storby|8|22270::
+Östanholmen|8|22270:15-17:22-64
+Östankärrintie|88|25830:15-45:70-80
+Östankärrsvägen|88|25830:15-45:70-80
+Östanlid|283|66900:1-3:2-8
+Östanlidintie|184|21750:13-29:28-44
+Östanlids|235|22320:17-21:24-24
+Östanlidsvägen|184|21750:13-29:28-44
+Östanlidvägen|194|68660:1-13:2-12
+Östanpåntie|216|10650:3-23:2-30
+Östanpåvägen|194|68600:67-79:,68630:93-93:,68660:13-155:12-132
+Östanpåvägen|216|10650:3-23:2-30
+Östansjövägen|18|22340:33-33:12-230
+Östanskogsvägen|56|22150:5-15:2-2
+Östanträsk|24|22240:5-5:6-6
+Östanträskvägen|24|22240:45-57:10-58
+Östanvindsgränden|11|02100:1-7:2-10
+Östanvindsgränden|94|02880:1-5:2-6
+Östanvindsgården|11|02100:1-1:
+Östanvindsvägen|33|00850:1-21:2-26
+Östanvägen|201|06150:1-9:4-6
+Östanå|88|25830::,25840::
+Östanåkerintie|174|64230:1-151:6-146
+Östanåkersgatan|15|22220:49-67:8-58
+Östanåkersvägen|174|64230:1-151:6-146
+Östanåntie|88|25830:101-101:24-86,25840:11-411:2-322
+Östanåparkens väg|248|04130::12-12
+Östanåvägen|88|25830:101-101:24-86,25840:11-411:2-322
+Östanöntie|184|21770:47-159:170-170
+Östanövägen|184|21770:47-159:170-170
+Östbergsgränd|301|66800:3-3:2-4
+Östbergsvägen|301|66800:3-9:4-16
+Östensö|187|68910::
+Östensö skola|187|68910::
+Östensöntie|187|68910::166-166
+Östensötie|194|68600::414-462,68910::420-420
+Östensötie|187|68910:31-321:8-376
+Östensövägen|194|68600::414-462,68910::420-420
+Östensövägen|187|68910:31-321:8-376
+Öster på Ankarberget Bergögaddarna|149|66220::
+Öster-Yttermark|174|64220::
+Österbacka|132|22610:5-81:26-78
+Österbackantie|108|64440:11-695:40-92
+Österbackantie|109|68700:13-17:4-4
+Österbackantie|170|37310:1-1:2-6
+Österbackavägen|109|68700:13-17:4-4
+Österbacksvägen|235|22430:19-19:
+Österbackvägen|108|64440:11-695:40-92
+Österbackvägen|160|66520:23-37:38-68
+Österbottensgatan|274|20740:1-5:2-6
+Österbrinken|140|08700:1-9:2-4
+Österbrinksvägen|88|25870::26-38
+Österby|94|02400::
+Österby|216|10300::,10620::
+Österby|301|66800::
+Österby Finnmossen|301|66840::
+Österby Sjövik|216|10620::
+Österbygg|121|22730:407-407:
+Österbygge|121|22730:99-99:
+Österbygge Vålö|121|22730::
+Österbygränd|216|10620:3-3:4-4
+Österbynkuja|216|10620:3-3:4-4
+Österbyntie|94|02400:55-371:92-318,02510:469-631:492-748
+Österbyntie|184|21600:1-55:8-58
+Österbyntie|201|07370:3-41:16-46
+Österbyntie|216|10620:1-73:4-98
+Österbyvägen|94|02400:55-371:92-318,02510:469-631:492-748
+Österbyvägen|184|21600:1-55:8-58
+Österbyvägen|201|07370:3-41:16-46
+Österbyvägen|216|10620:1-73:4-98
+Österbäckintie|208|49240:5-17:30-48
+Österbäcksvägen|208|49240:5-17:30-48
+Österfjärden|149|66240::
+Österfjärds östra|174|64510:17-77:22-166
+Österfjärdsvägen|174|64510:9-235:8-336
+Östergatan|24|22240:11-139:88-122
+Östergatan|33|00930:1-11:
+Östergeta|18|22340::
+Österglo|121|22730:1-1:
+Östergärdintie|283|66980:11-31:18-22
+Östergärdsvägen|283|66980:11-31:18-22
+Östergård|216|10420::
+Östergårdinkatu|26|10900:11-55:30-50,10940:1-19:2-28
+Östergårdintie|50|10120:83-83:30-30
+Östergårdintie|88|25700:11-63:20-48,25870:33-33:,25940:1-1:
+Östergårdintie|184|21650:5-261:12-262
+Östergårdintie|201|06830:1-13:16-30
+Östergårdintie|216|10620:1-1:2-8
+Östergårds|24|22240:3-15:
+Östergårds|235|22430:7-7:16-16
+Östergårdsgatan|26|10900:11-55:30-50,10940:1-19:2-28
+Östergårdsskär|160|65930::
+Östergårdsvägen|7|22930:7-9:
+Östergårdsvägen|24|22240:5-41:
+Östergårdsvägen|50|10120:83-83:30-30
+Östergårdsvägen|121|22730::14-14
+Östergårdsvägen|88|25700:11-63:20-48,25870:33-33:,25940:1-1:
+Östergårdsvägen|146|22630:35-63:48-48
+Östergårdsvägen|184|21650:5-261:12-262
+Östergårdsvägen|160|65920::6-20
+Östergårdsvägen|201|06830:1-13:16-30
+Östergårdsvägen|216|10620:1-1:2-8
+Österhagavägen|146|22630::4-4
+Österhagen|132|22610:7-55:18-22
+Österhagsvägen|56|22100::,22120:1-33:2-18
+Österhagsvägen|174|64250:93-169:10-164
+Österhagsvägen|300|22550:9-29:4-22
+Österhagsvägen|301|66600:3-3:4-10
+Österhankmo|160|66560::
+Österhankmontie|160|00000:805-805:,65760::,66550:31-189:14-190,66560:229-935:178-938
+Österhankmovägen|160|00000:805-805:,65760::,66550:31-189:14-190,66560:229-935:178-938
+Österhed|216|10360::
+Österholmantie|184|23390:39-39:34-42
+Österholmavägen|184|23390:39-39:34-42
+Österholmen|216|10600::
+Österholmen nordöstra|300|22550:1-1:
+Österholmintie|104|66210:111-119:166-216
+Österholmintie|88|25700::20-20,25820::16-20
+Österholmsvägen|104|66210:111-119:166-216
+Österholmsvägen|88|25700::20-20,25820::16-20
+Österhoutsalavägen|184|21710::72-230,21750:23-221:18-230
+Österkallesväg|24|22100:21-21:,22240:19-19:
+Österkalmare|56|22140::,22150::
+Österkalmarevägen|56|22140:57-207:44-206,22150::48-48
+Österklippan|11|02380::
+Österkulla|50|10210::
+Österkulla|140|03100::
+Österkullagatan|56|22140:3-5:4-6
+Österkullantie|50|10210:77-141:24-110
+Österkullantie|140|03100:1-1:2-60
+Österkullantie|184|21720:19-53:14-72
+Österkullantie|248|04130:25-59:60-62
+Österkullastigen|56|22140:1-3:
+Österkullavägen|50|10210:77-141:24-110
+Österkullavägen|184|21720:19-53:14-72
+Österkullavägen|216|10300:65-75:44-110
+Österkullavägen|248|04130:25-59:60-62
+Österkvarnby|208|49220::
+Österkyrkoby|208|49270::2-2
+Österkärrvägen|160|65470:13-77:14-70
+Österlandet|94|02480:47-47:
+Österlandintie|184|21650:1-71:
+Österlandintie|174|66270:3-811:48-830
+Österlandsvägen|184|21650:1-71:
+Österlandsvägen|174|66270:3-811:48-830
+Österleden|33|00950:47-47:,00970::90-90
+Österleden|150|22100:1-1:68-110
+Österleden|187|68930:41-55:,68940:41-179:12-188,68970::122-122
+Österlidintie|88|25870:41-41:10-40
+Österlidsvägen|88|25870:41-41:10-40
+Österlidvägen|160|65800::4-394
+Österlundintie|154|29900:45-45:24-56
+Österlundintie|249|02570:43-43:98-98
+Österlundsvägen|249|02570:43-43:98-98
+Österlånggatan|274|20500:11-17:,20520:1-11:2-20,20700:19-43:22-66,20810:45-53:68-90
+Östermalminkuja|249|02580:7-27:18-18
+Östermalmintie|94|02550:41-41:
+Östermalmintie|249|02550:43-47:48-56,02580:49-239:54-234
+Östermalmsgatan|194|68600:3-31:2-42
+Östermalmsgatan|201|06100:1-33:4-24
+Östermalmsgränd|249|02580:7-7:
+Östermalmsgränden|249|02580:7-27:18-18
+Östermalmsvägen|94|02550:41-41:
+Östermalmsvägen|249|02550:43-47:48-56,02580:23-239:54-234
+Östermannintie|154|29750:3-3:54-60,29900:17-53:44-54
+Östermansväg|17|22710::18-30
+Östermaren|160|65450:1-9:2-8
+Östermark|88|25700::,25810::
+Östermarksvägen|174|64230:5-119:4-134
+Östermyrankatu|241|60220:9-9:6-30
+Östernorrholm|184|21680::
+Östernäsinpolku|143|07955:19-31:
+Östernäsintie|88|25950:9-27:14-24
+Östernäsintie|143|07955:291-365:98-356,07970::324-324
+Östernäsintie|184|21600:7-101:36-108
+Östernässtigen|143|07955:19-31:
+Östernäsvägen|88|25950:9-27:14-24
+Östernäsvägen|143|07955:291-365:98-356,07970::324-324
+Östernäsvägen|184|21600:7-101:36-108
+Östernäsvägen|150|22100:1-65:6-66
+Österporten|11|02210:1-1:4-4
+Österretais|184|21710::
+Österretais strandväg|184|21710:23-43:50-50
+Österretaisin rantatie|184|21710:23-43:50-50
+Österretaisintie|184|21710:23-185:24-228
+Österretaisvägen|184|21710:23-185:24-228
+Österrönnskär|33|00150::2-2
+Östersandsvägen|300|22550:15-19:16-22
+Östersidsvägen|160|66530:5-53:16-16
+Östersjögatan|33|00180:1-25:2-34
+Östersjögränden|33|00180:1-1:2-2
+Östersjöpasset|33|00180:1-1:2-4
+Östersjötorget|33|00180:1-1:2-2
+Österskatantie|147|68555:39-89:46-46
+Österskatavägen|147|68555:39-89:46-46
+Österskogsvägen|56|22130:79-201:80-188
+Österskogsvägen|132|22610:141-175:
+Österskogsvägen|174|64200:167-201:210-210,64720:21-99:60-144
+Österskär|184|21710::,21720::,21770::
+Östersolberg|50|10140::
+Östersolberg Elomaa|50|10140::
+Östersolf|160|65450::
+Österstigen|33|00930:7-7:
+Österstranden|11|02110:1-13:2-28
+Österstrandsvägen|26|10820::6-40
+Österstrandsvägen|132|22610:25-25:16-16
+Österstrandvägen|208|49220::46-46
+Östersundintie|286|65410::50-58
+Östersundom gård|33|00890::
+Östersundomin kartano|33|00890::
+Östersundsvägen|286|65410::50-58
+Östersvedlandet|56|22130:5-5:8-8
+Östersvängen|248|06880:29-45:4-18
+Österudd|216|10600::
+Österudden|257|22530:39-49:16-82
+Österuddinpolku|184|21650:17-71:74-74
+Österuddintie|88|25940:1-13:2-20
+Österuddstigen|184|21650:17-71:74-74
+Österuddsvägen|88|25940:1-13:2-20
+Österviikintie|143|07750:17-55:12-34
+Östervik|50|10270::
+Österviken|257|22530::44-70
+Östervikintie|184|21650:85-131:
+Östervikintie|216|10710:63-107:62-100
+Östervikintie|234|25640:131-167:
+Österviksgatan|33|00210:1-27:2-26
+Österviksstigen|33|00210:1-1:2-2
+Österviksudden|248|06880:13-37:10-32
+Österviksvägen|143|07750:17-55:12-34
+Österviksvägen|184|21650:85-131:
+Österviksvägen|216|10710:63-107:62-100
+Österviksvägen|234|25640:131-167:
+Österviksvägen|248|06880::40-112
+Österviksvägen|300|22550:25-115:90-116
+Östervägen|11|02300:19-19:
+Östervägen|301|66800:1-9:2-14
+Österändsvägen|160|65930:5-117:22-136
+Österäng|26|10900::4-4,10960::24-24
+Österängen|15|22220:19-73:72-72,22410:73-73:
+Österängintie|216|10710:29-37:46-92
+Österängsgatan|257|22530:11-11:192-200
+Österängsholmen|143|07750:3-141:30-134
+Österängsstigen|33|00840:1-5:2-4
+Österängsvägen|8|22270:1-23:10-10
+Österängsvägen|33|00840:1-9:2-16
+Österängsvägen|216|10710:29-37:46-92
+Österängsvägen|300|22550:25-57:14-14
+Österängsvägen|301|66600::26-94
+Österåkerintie|88|25860:1-9:
+Österåkersgatan|56|22130:1-15:
+Österåkersvägen|8|22270::
+Österåkersvägen|132|22160:21-23:
+Österåkersvägen|184|21600:23-23:2-14
+Österåkersvägen|235|22410:3-9:2-2
+Österåkervägen|88|25860:1-9:
+Österåkervägen|235|22410::6-6
+Österåkervägen|274|20300:1-49:2-46
+Österåsgatan|274|20540:1-43:2-46
+Österö|237|21590::
+Österö|301|66600::2036-2036,66640:43-2547:2014-2266,66710::
+Österöjen|146|22630::
+Österöjen Flattösund|121|22730::
+Österöjsvägen|112|22810::30-240
+Österön saari|237|21590::
+Österöntie|301|66640:2317-2317:,66710:33-623:38-468,66730:499-623:516-624,66800::526-526
+Österören|160|66540::24-24
+Österören|174|64510:61-61:
+Österövägen|300|22550:59-287:18-290
+Österövägen|301|66640:2317-2317:,66710:33-623:38-468,66730:499-623:516-624,66800::526-526
+Östfolkinreitti|187|68810:7-35:14-34
+Östfolkintie|187|68800::54-54,68810:19-59:30-54
+Östfolkleden|187|68810:7-35:14-34
+Östfolkvägen|187|68800::54-54,68810:19-59:30-54
+Östgränd|187|68910:3-5:
+Östgränsvägen|11|02680:1-15:2-42
+Östigen|94|02480:23-35:
+Östlingintie|201|07280:15-17:24-30
+Östlingsvägen|201|07280:15-17:24-30
+Östmans Skäret|286|65280::
+Östmans skäret|286|65280::
+Östmanskär|286|65280::
+Östmansskär|286|65280::
+Östra|174|64220:1103-1103:,64610:1469-1469:
+Östra Allén|26|10960:11-11:
+Östra Allén|33|00140:1-15:2-16
+Östra Alpbrinken|33|00530:1-1:2-2
+Östra Barövägen|50|10210::,10270:81-229:82-220
+Östra Bergskär Kallsö|17|22710::
+Östra Björkgrund|286|65410::
+Östra Björkholmen|216|10600::
+Östra Bockholm|50|10270::24-24
+Östra Bockholmen|33|00250:1-1:
+Östra Brahegatan|33|00510:13-15:2-2
+Östra Båthusvägen|100|67300:1-121:4-86
+Östra Bölevägen|94|02480::44-206
+Östra Degerö|50|10160::
+Östra Degerövägen|50|10160:131-381:78-368
+Östra Degerövägen, Knappsholm|50|10160::
+Östra Esplanadgatan|150|22100:1-15:4-16
+Östra Fortet|11|02160:1-13:4-18
+Östra Furuholmen|201|01180::58-58
+Östra Fårholmen|194|68660::
+Östra Fårholmsvägen|194|68660:33-69:64-68
+Östra Fårvägen|194|68660::24-44
+Östra Gloppets Stångören|160|65760::10-20
+Östra Granholmen|88|25940::,25950::
+Östra Granören|149|66100::104-104
+Östra Gölbyvägen|56|22150:13-43:4-42
+Östra Halsholmen|88|25900::
+Östra Hamnen|26|10900::
+Östra Hangelbyvägen|248|01150:7-123:10-168
+Östra Haxböle vägen|288|01260:3-35:4-42
+Östra Holmmossvägen|108|64300:103-275:28-28
+Östra Holmsvägen|146|22630:9-67:
+Östra Hällvägen|194|68620:15-21:16-30
+Östra Hålgrundsvägen|104|66290:37-37:
+Östra Iglo|33|00980:1-1:
+Östra Industriområdet|26|10900::,10960::
+Östra Jeppovägen|283|66850:5-619:8-586,66900::634-634
+Östra Jervis|184|21760:13-27:32-82
+Östra Jungfruholmen|33|00980::2-2
+Östra Kasärntorget|286|65100:1-7:
+Östra Klobben|235|22430::
+Östra Knivhamnskärsgrundet|147|68555:1-1:,68560:1-1:
+Östra Korpgrund Innamo|184|21660::
+Östra Kumlet|108|64480::
+Östra Kungsbron|249|02580:3-125:
+Östra Kungsvägen|249|02400:287-467:314-430,02580:163-309:96-182
+Östra Kyrkogatan|100|67100:1-71:2-72
+Östra Källviksvägen|94|02480:85-91:38-102
+Östra Landviksvägen|24|22240:33-33:10-22
+Östra Langö|50|10210::,10230::
+Östra Libecksgatan|100|67100:7-15:
+Östra Långgatan|108|64100:1-75:4-78
+Östra Långgatan|201|06100:1-27:2-52
+Östra Långgatan|286|65380:3-7:4-8
+Östra Långholmen|216|10600::
+Östra Långö|50|10210::
+Östra Marbyvägen|8|22270:27-35:
+Östra Marbyöjen|8|22270:21-167:
+Östra Mensasstigen|201|06750:1-5:
+Östra Mensasvägen|201|06750:1-1:2-4
+Östra Mesholmen|88|25940::,25950::
+Östra Måsskär Nåtö|132|22160::
+Östra Nalotan|301|66730::,66800::
+Östra Norrskogsvägen|194|68600::4-4,68620:1-31:18-28
+Östra Norrskär|160|65870::160-876
+Östra Nyvägen|160|65800:9-71:44-90
+Östra Näsvägen|15|22220::36-36
+Östra Nätören|88|25830::
+Östra Nålskärsörn|88|25940::
+Östra Oxgränden|249|02580:1-13:2-16
+Östra Parkvägen|248|04130:1-5:2-8
+Östra Prästgatan|33|00530:1-5:
+Östra Ribäcksvägen|149|66140:57-131:130-160
+Östra Ringvägen|194|68600:31-31:26-30
+Östra Rosasholmsvägen|194|68660::6-14
+Östra Runsorvägen|160|65520::418-418
+Östra Runsorvägen|286|65380:19-375:258-368
+Östra Rönnskär|201|06200::100-100
+Östra Sandön|201|07370::266-294
+Östra Sidan|108|64100::
+Östra Simskäla|300|22550::
+Östra Skatan|160|65450:5-13:,65460:21-21:
+Östra Skolgatan|150|22100:1-13:4-10
+Östra Skolstigen|82|02700:1-5:2-2
+Östra Skäret|300|22550::
+Östra Skäret Simskäla|300|22550::
+Östra Staketgatan|286|65380:5-25:2-20
+Östra Stenliden|150|22100::2-6
+Östra Storkärrsgränd|248|04130:3-5:
+Östra Storviksvägen|100|68550:21-21:
+Östra Strandgatan|216|10600:1-9:4-22
+Östra Strandgatan|274|20100:15-15:,20500::2-2,20700:19-19:2-10,20800:23-23:14-20,20810:77-77:38-80
+Östra Strandpromenaden|201|06100:3-19:
+Östra Strandvägen|50|10360:3-13:
+Östra Strandvägen|208|49220::20-90,49270::60-70
+Östra Teatergränden|33|00100:1-5:2-2
+Östra Torrhästklobben|248|01120:7-85:
+Östra Trutklimpe|100|68550::
+Östra Trutklimpen|100|67100::
+Östra Träskvägen|249|02570:45-65:
+Östra Tullgatan|143|07900:1-27:4-24
+Östra Utterskär|17|22710::
+Östra Venjärvivägen|201|07280:25-75:
+Östra Viggesören|184|21660::
+Östra Villinge|33|00850::
+Östra Vitbäcksvägen|288|01260:21-21:,01380:27-27:14-18
+Östra Vägen|147|68580:5-9:2-8
+Östra Ytterbyvägen|56|22150:11-11:30-30
+Östra allén|26|10960:7-7:
+Östra bådan Rågskäret|149|66220::
+Östra bågen|274|20730::20-20,20750::28-30
+Östra fortet|11|02160:9-11:10-10
+Östra fårvägen|194|68660::22-42
+Östra gränden|174|64200:3-9:2-8
+Östra hamnen|26|10900::
+Östra hällorna|174|64550::
+Östra kungsbron|249|02580:25-25:
+Östra linjen|174|64200:179-357:18-380,64220:215-1299:88-1304,64230::266-266,64610:1469-1571:1404-1564
+Östra minnesvägen|160|65920::64-144
+Östra norrhag skogsväg|160|65800:11-11:
+Östra servicevägen|288|01530::
+Östra strandvägen|11|02230:1-27:2-30
+Östra vägen|147|68580:9-9:
+Östra vägen|160|65930:5-81:8-96
+Östra Ådgrundsfjärden|108|64100::
+Östra Åsenholm|17|22710::
+Östra Åsvägen|143|07900:1-23:2-16
+Östra Åvägen|11|02770:1-9:
+Östra Åvägen|283|66900:3-877:28-854
+Östra Öjvägen|8|22270:167-167:
+Östra Österfjärden|174|64510::142-142
+Östra Österkläppen|17|22710::
+Östra-Kivilös|187|68600::
+Östragränd|201|06100:3-3:2-2
+Östrakungsvägen|249|02580::
+Östrasandsvägen|100|67300::40-46
+Östravägen|24|22240:19-19:2-48
+Östravägen|201|06100:1-35:2-52
+Östremmargränden|33|00980::2-14,00990:1-1:
+Östremmarvägen|33|00980:21-25:
+Östringinkatu|106|48910::8-18
+Öststranden|108|64480:25-45:12-32
+Östsynnerstbådan|104|66290::
+Östsynnerstgrund|149|66220::
+Östsynnerstgrund Söderstenarna|149|66220::
+Öståkersvägen|288|01690:3-19:2-14
+Östören|174|64510:59-83:
+Ösundintie|248|06880:13-77:32-86
+Ösunds Ören Sandö|300|22550::
+Ösundsvägen|7|22910::6-32
+Ösundsvägen|208|49220:17-221:20-232,49240:221-221:232-232
+Ösundsvägen|248|06880:13-77:32-86
+östanÅkersgatan|15|22220::24-24
+österfjärds östra|174|64510:77-77:

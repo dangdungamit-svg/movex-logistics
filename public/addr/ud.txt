@@ -1,0 +1,40 @@
+Udarpolku|70|36200:1-3:2-4
+Uddaksenpolku|201|06100:1-7:2-12
+Uddaksentie|201|06100:1-25:4-44
+Uddaksentie|216|10570::8-48,10820:23-65:
+Uddarna|17|22710:7-263:24-300
+Uddas|50|10270::
+Uddas I|50|10270::
+Uddasgrundsvägen|149|65410:69-77:46-68,65450::46-46,66100::46-46
+Uddasstigen|201|06100:1-7:2-12
+Uddasvägen|201|06100:1-25:4-44
+Uddasvägen|216|10570::8-48,10820:23-65:
+Uddbågen|143|07900:7-7:12-12
+Uddebontie|66|21500:9-13:14-14
+Udden|140|09120:1-1:12-28
+Udden|216|10420:1-31:
+Uddenintie|283|66950:53-169:68-170
+Uddens|132|22610:19-19:2-10
+Uddensvägen|146|22630:39-47:8-28
+Uddenvägen|283|66950:53-169:68-170
+Uddgrund, Uddskär|160|65760::
+Uddgränd|104|66210:21-21:28-28
+Uddgränd|143|07900:1-1:,07910:1-1:2-8
+Uddiksentie|88|25870::46-60
+Uddinkaari|143|07900:7-7:12-12
+Uddinkuja|104|66210:21-21:28-28
+Uddisvägen|88|25870::46-60
+Uddnäs Pensionärshem|149|66140::
+Uddnäsvägen|286|65170::2-34
+Uddskatanin Luonnonsuojelualue|26|10900::
+Uddskatanin luonnonsuojelualue|26|10940:1-1:
+Uddskatans Naturskyddsområde|26|10940:1-1:
+Uddskatans naturskyddsområde|26|10900::
+Uddskatvägen|160|65870:85-127:
+Uddstranden|274|20960:65-65:
+Uddviksvägen|8|22270::80-80
+Uddvägen|33|00330:1-9:4-4
+Uddvägen|108|64440::138-138,64490:189-197:44-202
+Uddvägen|235|22430:7-87:8-86
+Udenkyläntie|265|31310::
+Uduttarentie|113|70420:21-25:2-2

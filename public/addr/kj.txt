@@ -1,0 +1,9 @@
+Kjellinintie|216|10600::6-12,10650:1-15:2-22
+Kjellinsvägen|216|10600::6-12,10650:1-15:2-22
+Kjolgränden|100|68300:1-3:2-4
+Kjulböle|216|10710::
+Kjulböle Östergård|216|10710::
+Kjulböle Östernäs|216|10710::
+Kjulogränden|33|00940:1-3:2-6
+Kjulovägen|33|00940:1-1:2-2
+Kjölingby|184|21710::

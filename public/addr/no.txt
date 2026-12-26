@@ -1,0 +1,1523 @@
+NOTKOPOLKU|246|70900::4-4
+NOTKOTIE|233|98900:13-13:
+Noaniitun metsätie|171|21270::22-22
+Nobacksvägen|11|02710:5-13:4-14
+Nobelinniemi|239|58500::2-10
+Nobeltie|40|39110:13-13:32-80
+Noemaantie|264|23310:25-57:
+Nohkolankuja|284|23600::12-12
+Nohkua|236|38100::
+Nohkuan pysäkkitie|236|38100:11-119:8-158
+Nohkuanjärventie|236|38100:209-209:128-128
+Nohkuantie|236|38100:11-401:60-410
+Nohterinkuja|234|24260:1-13:2-14
+Noidanharju|202|97900:5-5:6-6
+Noidankuja|44|47540:7-13:
+Noidankuja|89|90440:3-3:4-4,90450:1-5:6-8
+Noidanmäentie|279|31720:11-39:42-48
+Noidanniementie|44|47540:53-347:106-286
+Noidanniemi|45|39410:37-109:52-52
+Noidanniemi|86|98400::
+Noidanniemi|202|97900:3-19:18-18
+Noidanpelan Partiomaja|159|99300::
+Noidanpola|159|99310::
+Noidanpolku|44|47540:15-73:58-70
+Noidantie|122|15550:1-3:2-4
+Noidantie|199|28220:1-13:4-10
+Noijaniemi|86|98400::
+Noijanniemi|86|98400::
+Noiniementie|156|50100:13-13:,52110:3-15:8-16
+Noiniementie|228|56140:33-47:24-54
+Noisniementie|197|83700:37-37:,83835:1-41:2-54
+Noitajärventie|212|26930:5-5:
+Noitajärventie|220|26930::80-220
+Noitakurulampi|49|99830::
+Noitalammentie|238|54800:71-131:86-86
+Noitalampi|238|54800::
+Noitaniementie|238|54950:25-25:18-30
+Noitaperäntie|45|39500:63-235:60-102
+Noitarummuntie|117|93600:1-19:2-22
+Noitikuja|117|93600::2-2
+Noitiniementie|117|93600:3-85:8-48
+Noitintie|34|19430:355-355:362-362,19480:369-369:166-362,52550::166-300
+Noitintie|166|19430:57-111:112-130,19480:111-129:82-130
+Noittaantie|270|82675::70-200
+Noivioharjuntie|117|93800:5-13:
+Nojanmaanlahdentie|239|57210:21-65:12-40
+Nojanmaantie|239|57210:3-23:2-36,57220::38-38
+Nojolantie|71|51380:141-141:16-140
+Nojonlammintie|117|93600:5-5:,93900:7-7:
+Nojosenkatu|239|57210:23-23:2-24
+Nojosniementie|130|40800:5-265:24-324,41310::156-204
+Nojosniemi|130|40800::
+Nojosvuorentie|130|40800::260-260,41310:181-181:232-260,41340::222-222
+Nokankatu|192|76850:5-11:2-12
+Nokankatu|234|24130:9-9:
+Nokankorventie|107|46230:57-185:78-188
+Nokanletto|42|91100::
+Nokanmaa|142|02720:25-25:,12630:19-79:26-26
+Nokanpalontie|107|07990:131-163:152-152
+Nokanperä|137|21410::2-4
+Nokanpolku|13|29100:11-13:2-24
+Nokanpolku|58|19650:27-33:
+Nokantie|13|27170::12-12
+Nokantie|16|30100:35-89:2-2
+Nokantie|28|19540:11-1367:2-1406
+Nokantie|42|91100:7-7:
+Nokantie|55|30100:17-17:
+Nokantie|58|19650:1539-2003:300-3744
+Nokantie|72|38750:5-5:8-26
+Nokantie|113|73310:1-5:2-10
+Nokantie|128|53400:35-35:48-48
+Nokantie|237|21570:3-179:12-140
+Nokantie|278|28450:9-13:24-26
+Nokantie|304|34180:15-15:,34320:9-23:
+Nokantie 35 Palsta 1|16|30100::
+Nokantie 35 Palsta 36|16|30100::
+Nokantie 35 Palsta 40|16|30100::
+Nokantie 45 Palsta 1|16|30100::
+Nokantie 45 Palsta 10|16|30100::
+Nokantie 45 Palsta 11|16|30100::
+Nokantie 45 Palsta 12|16|30100::
+Nokantie 45 Palsta 13|16|30100::
+Nokantie 45 Palsta 14|16|30100::
+Nokantie 45 Palsta 15|16|30100::
+Nokantie 45 Palsta 16|16|30100::
+Nokantie 45 Palsta 17|16|30100::
+Nokantie 45 Palsta 18|16|30100::
+Nokantie 45 Palsta 19|16|30100::
+Nokantie 45 Palsta 2|16|30100::
+Nokantie 45 Palsta 20|16|30100::
+Nokantie 45 Palsta 21|16|30100::
+Nokantie 45 Palsta 22|16|30100::
+Nokantie 45 Palsta 23|16|30100::
+Nokantie 45 Palsta 24|16|30100::
+Nokantie 45 Palsta 25|16|30100::
+Nokantie 45 Palsta 26|16|30100::
+Nokantie 45 Palsta 27|16|30100::
+Nokantie 45 Palsta 28|16|30100::
+Nokantie 45 Palsta 29|16|30100::
+Nokantie 45 Palsta 3|16|30100::
+Nokantie 45 Palsta 30|16|30100::
+Nokantie 45 Palsta 31|16|30100::
+Nokantie 45 Palsta 32|16|30100::
+Nokantie 45 Palsta 33|16|30100::
+Nokantie 45 Palsta 34|16|30100::
+Nokantie 45 Palsta 35|16|30100::
+Nokantie 45 Palsta 36|16|30100::
+Nokantie 45 Palsta 37|16|30100::
+Nokantie 45 Palsta 38|16|30100::
+Nokantie 45 Palsta 39|16|30100::
+Nokantie 45 Palsta 4|16|30100::
+Nokantie 45 Palsta 41|16|30100::
+Nokantie 45 Palsta 42|16|30100::
+Nokantie 45 Palsta 43|16|30100::
+Nokantie 45 Palsta 44|16|30100::
+Nokantie 45 Palsta 45|16|30100::
+Nokantie 45 Palsta 46|16|30100::
+Nokantie 45 Palsta 47|16|30100::
+Nokantie 45 Palsta 48|16|30100::
+Nokantie 45 Palsta 49|16|30100::
+Nokantie 45 Palsta 5|16|30100::
+Nokantie 45 Palsta 50|16|30100::
+Nokantie 45 Palsta 51|16|30100::
+Nokantie 45 Palsta 6|16|30100::
+Nokantie 45 Palsta 7|16|30100::
+Nokantie 45 Palsta 8|16|30100::
+Nokantie 45 Palsta 9|16|30100::
+Nokare|199|28900::,29700::
+Nokaretie|54|82110:1-9:2-8
+Nokarintie|199|38600:21-31:146-162
+Nokasuontie|61|51810:1-1:2-38
+Nokeissuontie|148|54770:15-201:
+Nokelaisentie|141|32440:33-75:20-74
+Nokelantie|179|90140:1-33:2-38,90150:39-39:40-48
+Nokelantie|206|89200:1-3:2-2
+Nokelantie|209|86100::144-190
+Nokiagatan|274|20810::2-4
+Nokiagränden|33|00510::
+Nokian Rautatieasema|170|37100::
+Nokiankaivontie|141|32560:1-9:2-18
+Nokiankangas|157|91500::
+Nokiankatu|236|38210:1-1:
+Nokiankatu|274|20810::2-4
+Nokiankuja|33|00510::
+Nokiansaari|165|35700::
+Nokiantie|10|99400:157-157:40-156
+Nokiantie|33|00510:1-1:2-2
+Nokiantie|92|39820::4-4
+Nokiantie|157|91500:5-29:8-30
+Nokiantie|166|52700:1-173:2-180
+Nokiantie|266|33270::14-22,33300:99-155:32-150
+Nokiantie 45 Palsta 2|16|30100::
+Nokianvaltatie|170|37100:1-31:4-30
+Nokiavägen|33|00510:1-1:2-2
+Nokikanakuja|284|23500:1-21:2-22
+Nokikanantie|95|82500:1-11:2-22
+Nokikanantie|179|90150:1-7:2-6
+Nokikanantie|286|65280:1-9:2-8
+Nokikoskentie|236|38510:51-73:20-30
+Nokikuja|48|55800:1-1:2-6
+Nokikuja|62|40700:1-3:2-6
+Nokikuja|230|21310::4-4
+Nokikuja|304|33480:3-3:
+Nokikummuntie|49|99800::40-70,99860::
+Nokikuruntie|70|36200:57-57:24-24
+Nokiladontie|133|33880:1-5:2-6
+Nokiladontie|292|33880:1-1:,37350:5-11:
+Nokimäki|76|03600:1-11:2-6
+Nokinenä|249|02570::
+Nokinenäntie|287|37600:41-51:14-52
+Nokiniementie|64|35400::34-34
+Nokiniitynpolku|304|34140:15-15:
+Nokiniityntie|304|34140:15-17:
+Nokintie|130|41325:1-123:104-128
+Nokiontie|12|27510:15-39:36-38
+Nokiperhonkuja|48|55100:1-17:2-18
+Nokipojankuja|217|21280:1-5:4-10
+Nokisalmentie|156|52100:153-153:186-186,52300:99-119:188-188,52360:67-261:58-90
+Nokisavotantie|227|96460:1-5:2-8
+Nokisenkoski|221|77910::
+Nokitie|170|37100::2-4,37130:3-3:6-6
+Nokitie|303|84100:3-11:2-10
+Nokitontunkuja|11|02200:1-3:2-4
+Nokivuorentie|264|23310:51-75:
+Nokka|28|19540::
+Nokka|29|13720::
+Nokka|140|09120:1-1:12-28
+Nokkahauenkuja|94|02420:15-15:32-32
+Nokkahauentie|94|02420:61-61:28-62
+Nokkahiidentie|234|25370:81-345:68-344
+Nokkakalliontie|279|31720::6-10
+Nokkakankaankuja|169|85560:7-7:
+Nokkakarintie|285|91760:73-99:
+Nokkakiventie|177|35300:25-143:26-50
+Nokkakyläntie|236|38200:45-233:68-174,38250:211-211:
+Nokkakärrintie|54|80230:3-5:2-6
+Nokkala|214|21900::
+Nokkala|221|77700::
+Nokkala Sapeli|221|77700::
+Nokkala Udd|11|02230:1-1:2-10
+Nokkala udd|11|02230::2-8
+Nokkalagången|11|02230::2-2
+Nokkalan rantatie|295|03790:15-15:,05100:15-15:
+Nokkalanhaara|86|98310:5-5:6-8
+Nokkalankulma|11|02230:5-7:2-4
+Nokkalanlahdentie|39|05100::12-12
+Nokkalanlahdentie|295|03790:31-83:,05100:31-109:110-110
+Nokkalanniementie|11|02230:3-15:
+Nokkalanniemi|11|02230:1-1:2-10
+Nokkalanpolku|11|02230::2-2
+Nokkalanpuisto|11|02230:3-9:2-4
+Nokkalantie|66|20760:7-11:10-10
+Nokkalantie|107|47150::70-114
+Nokkalantie|141|32210:1-9:2-10
+Nokkalantie|148|54490::84-84,54500::24-98
+Nokkalantie|179|90500:3-43:2-20
+Nokkalantie|214|21900:1-23:4-12
+Nokkalantie|219|97700::4-6
+Nokkalantie|220|26950::8-12
+Nokkalantie|221|77700:41-337:66-400
+Nokkalantie|285|91790:9-49:12-12
+Nokkalaparken|11|02230:3-9:2-4
+Nokkalauddsvägen|11|02230:3-15:
+Nokkalavinkeln|11|02230:5-7:2-4
+Nokkamaantie|99|32860:25-71:,32920:57-57:
+Nokkamaantie|199|28600:277-277:,38600:273-691:100-840,38670:65-737:2-840
+Nokkamaantie|236|38510:23-211:72-250
+Nokkamiehenpolku|137|21410:1-1:
+Nokkamiehentie|137|21410:1-7:2-10
+Nokkamäenkatu|36|32700:5-19:4-14
+Nokkamäentie|36|32700:153-385:112-390
+Nokkamäentie|64|42100:37-303:60-290
+Nokkamäentie|66|21500:21-35:32-32
+Nokkamäentie|222|73900::12-26
+Nokkamäentie|265|31310::20-20
+Nokkamäki|222|73900::
+Nokkaniituntie|252|31400::264-264,31490:47-263:40-264
+Nokkapellontie|45|39530:23-43:
+Nokkapellontie|140|03850::4-18
+Nokkapolku|199|28190:11-11:
+Nokkapolku|295|03400:1-5:2-10
+Nokkasentie|107|47900::24-24
+Nokkatie|133|37500:1-15:4-26
+Nokkatie|161|40950::4-8
+Nokkatie|199|29700:5-25:20-22
+Nokkavainiontie|266|34240::10-26
+Nokkelinrinne|295|03430::6-16
+Nokkelintie|295|03100::344-344,03430:1-361:16-344
+Nokkolantie|35|15880:117-121:86-154
+Nokkonen|182|21530:1-13:2-8
+Nokkoontie|140|09810:7-159:
+Nokkosenpolku|62|41870:61-101:30-120
+Nokkoskatu|66|21620:1-13:2-12
+Nokkoskuja|288|01350:5-11:2-6
+Nokkoskuja|48|55800::2-12
+Nokkoskuja|289|78870:1-21:2-12
+Nokkosmäentie|72|38950:97-137:130-138
+Nokkosperhonen|138|91900:5-5:6-6
+Nokkosperhosenkatu|199|28200:3-11:4-10,28220:11-11:
+Nokkospolku|68|87500:1-21:2-22
+Nokkospolku|241|60510:1-7:2-4
+Nokkostie|288|01350:1-7:2-18
+Nokkostie|54|80160:1-5:2-6
+Nokkostie|100|67700:1-3:2-6
+Nokkostie|201|06100:1-7:2-16
+Nokkoudenperäntie|19|85840:29-269:94-236
+Nokkovuorentie|113|72100:155-157:60-64
+Nokontie|234|25160:75-123:94-112
+Nokotintie|54|81200::124-124,81390::124-290
+Noksioinen|70|36420::
+Noksonkuja|115|61310:9-9:8-8
+Noksonkyläntie|115|61230:35-107:186-200
+Nokuantie|81|62240:9-529:22-340,62295:791-1013:748-1030
+Nokuantie|114|63100:9-9:
+Nokuantie|129|62295:11-17:6-42
+Nolanskäret|286|65410::
+Nolaxuddvägen|174|64210::
+Nolimonpalo|202|97870:19-27:,97880:21-31:
+Nolimonsaarentie|202|97880:7-15:
+Noljakankaari|54|80140:1-51:2-50
+Noljakantie|54|80130:17-17:,80140:13-91:2-86
+Noljakka|54|80140::
+Noljasjärventie|45|39410:33-233:
+Noljasjärvi|45|39410::
+Nollinniementie|102|44300:53-103:
+Nookinkuja|178|86300:43-43:
+Noopelinkuja|284|23660:11-11:
+Noopelintie|195|44920:29-81:38-120,44970::84-84
+Noopilantie|152|21250::4-64
+Noormarkunkuja|70|36200:3-3:4-4
+Noormarkunkuja|289|78300:1-15:2-16
+Noormarkuntie|70|36200:1-19:4-24
+Noormarkuntie|199|29680:1269-1269:,38600:201-981:776-1148,38670:103-1039:130-1274
+Noormarkuntie|278|29340:47-47:,29350:33-543:4-334
+Nopala|298|49900::,49980::
+Nopalantie|298|49860:9-225:18-148,49900::732-732,49980:703-877:682-906
+Nopankyläntie|46|61310:477-575:,61340::642-642
+Nopankyläntie|115|61310:5-571:6-530
+Nopanperäntie|304|39310:557-611:518-626,39340:1-353:10-510
+Nopantie|80|61850:45-47:40-50
+Nopantie|187|66900:247-247:246-394
+Nopasenmäentie|23|49400:3-57:8-62,49460::14-14
+Nopolankatu|141|32200:1-17:4-18
+Nopolankatu|234|24240:1-1:2-8
+Nopolankuja|234|24240:3-5:6-8
+Nopolantie|129|62175:39-73:94-100
+Nopolantie|141|32300:7-15:2-14
+Nopolantie|156|52100:37-107:2-150
+Nopolantie|191|41925:47-97:32-32
+Nopolantie|214|21800::6-6
+Nopolantie 115 Vatasensaari|156|52100::
+Nopon Koulukuja|39|05620:1-9:4-10
+Nopontie|39|05620:13-253:18-304,05840:93-93:
+Nopontie|113|70870:81-81:80-210
+Nopontie|177|35100:1-5:8-20
+Nopontie|220|26840:33-39:
+Noposenaho|118|43700::
+Noposenaho Kp 2|118|43700::
+Noposenahontie|118|43700:11-53:4-68
+Noppaajankuja|137|20660:1-1:4-6
+Noppakatu|66|20660:3-3:4-10
+Noppakuja|288|01390:1-17:2-12
+Nopparinkatu|36|32700::10-10,32710::2-12
+Noppatie|286|65230::2-2,65300:1-5:4-6
+Nopperlantie|284|23450:1-167:
+Noppilantie|234|24130:235-279:12-282,25130::338-352
+Noppola|291|72360::
+Noppulankuja|199|28220:11-11:12-12
+Nopsala|199|29600::64-64
+Nopsasiivenkuja|90|04230:1-15:2-14
+Norantie|248|04150::70-70,04240:5-177:30-188
+Norantie|260|19700:97-181:54-170
+Noranvägen|248|04150::70-70,04240:5-177:30-188
+Noras gränd|56|22120:1-5:2-10
+Noravägen|248|04240::
+Norbergintie|122|15550::4-10
+Nordanbackavägen|201|06500:1-5:4-34
+Nordanlands|184|21760:71-71:,21770:5-93:6-6
+Nordanpåvägen|300|22550:39-43:44-44
+Nordanpåvägen Töftö|300|22550::
+Nordansundsvägen|7|22940:37-37:52-52
+Nordansviksvägen|249|02580:7-7:12-12
+Nordanvik|26|10900::
+Nordanvik|249|02580:39-127:20-142
+Nordanvikintie|249|02580:3-11:2-12
+Nordanviksvägen|249|02580:3-11:2-10
+Nordanvinden|184|21600:1-1:2-2
+Nordanvindsgränden|94|02880:1-1:2-8
+Nordanvägen|194|68600:11-11:,68660:9-11:
+Nordanå|88|25860::,25870::
+Nordanå|249|02580::
+Nordanåkersvägen|174|64550:7-47:6-42
+Nordanåntie|88|25860::16-40
+Nordanåntie|187|68930:101-219:28-410
+Nordanåtie|187|68930:217-217:
+Nordanåvägen|88|25860::16-40
+Nordanåvägen|187|68930:101-219:28-410
+Nordastören|149|66220::
+Nordbergintie|13|29100::10-60
+Nordbergsvägen|7|22910:11-11:
+Nordbo|164|04660:21-369:2-400
+Nordbontie|201|06450::22-56
+Nordbottensstigen|274|20740:7-7:
+Nordbovägen|201|06450::22-56
+Nordbrinken|201|07110::2-14
+Nordenlundintie|260|19370:1-1:30-30
+Nordenskiöldinkatu|33|00250:1-13:2-22
+Nordenskiöldinkatu|201|06100:1-25:2-26
+Nordenskiöldinkatu 20 Rak 1|33|00250::
+Nordenskiöldinkatu 20 Rak 14|33|00250::
+Nordenskiöldinkatu 20 Rak 16|33|00250::
+Nordenskiöldinkatu 20 Rak 20|33|00250::
+Nordenskiöldinkatu 20 Rak 22|33|00250::
+Nordenskiöldinkatu 20 Rak 5|33|00250::
+Nordenskiöldinkatu 20 Rak 7|33|00250::
+Nordenskiöldinkatu 20 Rak 9|33|00250::
+Nordenskiöldinpolku|33|00240:1-1:
+Nordenskiöldintie|143|07940:1-9:2-16
+Nordenskiöldintie|164|04600:1-19:8-40
+Nordenskiöldsgatan|33|00250:1-13:2-22
+Nordenskiöldsgatan|201|06100:1-25:2-26
+Nordenskiöldsgatan 20 Byg 7|33|00250::
+Nordenskiöldsgatan 20 Byggn 1|33|00250::
+Nordenskiöldsgatan 20 Byggn 14|33|00250::
+Nordenskiöldsgatan 20 Byggn 16|33|00250::
+Nordenskiöldsgatan 20 Byggn 20|33|00250::
+Nordenskiöldsgatan 20 Byggn 22|33|00250::
+Nordenskiöldsgatan 20 Byggn 5|33|00250::
+Nordenskiöldsgatan 20 Byggn 9|33|00250::
+Nordenskiöldsstigen|33|00240:1-1:
+Nordenskiöldsvägen|143|07940:1-9:2-16
+Nordgränd|100|67100:1-5:2-2
+Nordholmantie|248|01150:11-47:2-46
+Nordholmsvägen|248|01150:11-47:2-46
+Nordintie|0|37830:3-5:
+Nordlingintie|27|29320:145-145:
+Nordlingintie|278|29340:75-79:
+Nordostpassagen|33|00200:1-19:2-16
+Nordpricken|11|02330:1-1:2-2
+Nordsjö hamnväg|33|00980:1-1:
+Nordsjö metrobro|33|00980::
+Nordsjövägen|33|00980:1-11:2-12
+Nordskär|88|25830::
+Nordstigen|11|02100:3-3:4-4
+Nordströminkatu|284|23500:1-3:2-10
+Nordströms gränd|150|22100:1-7:2-8
+Nordströmsvägen|149|66270:1-17:10-12
+Nordstömsvägen|149|66270::72-72
+Nordviikintie|199|28190:3-35:10-10
+Nordvik|88|25700::,25710::
+Nordvikintie|88|25700:71-405:348-500,25710:79-437:232-430,25730:545-645:550-550
+Nordvikintie|184|21600::60-66
+Nordviksvägen|184|21600::60-66
+Nordvikvägen|88|25700:71-405:348-500,25710:79-437:232-430,25730:545-645:550-550
+Nordvägen|11|02100:3-3:2-12
+Nordvägen|174|64200:3-3:,64230::2-2
+Nordvästbrinken|11|02270:1-15:2-2
+Nordvästpassagen|33|00200:1-39:2-32
+Nordväststigen|50|10160::4-18
+Nordvästvägen|248|04130:49-49:,06880:5-57:48-60
+Nordåkersvägen|301|66600:1-3:
+Norgegatan|274|20740:3-35:6-28
+Norikentie|201|06200:61-205:146-148
+Norikevägen|201|06200:61-205:146-148
+Norinpääntie|269|61840:13-303:4-322
+Norintie|269|61840:1021-1529:774-1520,64760:11-513:20-506,64770::762-762
+Norjankari|116|23360:1-1:
+Norjankatu|122|15210:3-15:4-6
+Norjankatu|274|20740:3-35:6-28
+Norjankuja|157|91410:1-3:2-4
+Norjanmäki|41|13430:1-7:6-8
+Norjanrinne|113|70820:1-19:4-14
+Norjantie|32|79895::14-14
+Norjantie|81|62200:1-11:6-18
+Norjantie|281|99950:5-19:
+Norkan|174|64530::
+Norkantie|248|04130:17-21:28-42
+Norkkokatu|62|40530::2-2
+Norkkokatu|106|48770:1-31:2-32
+Norkkokatu|122|15300:1-1:2-16
+Norkkokehä|53|13330:1-15:2-36
+Norkkokuja|33|00790:3-9:4-10
+Norkkokuja|288|01360:1-3:2-2
+Norkkokuja|90|04260:3-25:4-30
+Norkkokuja|91|42700:1-3:2-2
+Norkkokuja|225|11100::6-6,11130:1-5:2-6
+Norkkopolku|53|13330:1-5:4-12
+Norkkopolku|199|28900:7-15:6-6
+Norkkoranta|134|79160::
+Norkkotie|39|05440:5-7:2-14
+Norkkotie|90|04260:17-21:12-16
+Norkkotie|179|90540:1-11:2-28
+Norkkotie|227|96190:1-7:2-6
+Norkoolintie|75|64350:11-127:10-146
+Norkullalandet|248|01120::898-898
+Norkvägen|248|04130:17-21:28-42
+Normannikuja|288|01200:3-3:6-6
+Normansgränden|288|01200:3-3:6-6
+Noro-ojantie|54|80200:3-3:,80230:1-1:
+Norojärventie|64|35820:159-183:1810-1810
+Norokatu|122|15170:3-5:2-2,15230:3-3:2-2
+Norokorventie|62|41800:5-5:14-14
+Norokuja|11|02770:3-7:4-4
+Norokuja|29|13700:13-21:,13720:11-23:
+Norokuja|33|00750:1-3:2-4
+Norokuja|288|01600::4-6
+Norokuja|41|14820:55-73:
+Norokuja|113|70780:1-3:
+Norokuja|196|33960:3-3:,33980:9-19:18-22
+Norola|130|41400::4-30
+Norola|161|40930::
+Norola|285|92830::
+Norolankuja|62|40270:1-3:2-4
+Norolankuja|276|04500:45-45:30-54
+Norolanpolku|272|41660:3-91:18-108
+Norolanraitti|62|40270:5-7:
+Norolantie|35|15240::20-20,15270:3-37:4-28
+Norolantie|54|80230:3-21:2-20
+Norolantie|62|40250:5-7:2-20,40270::16-16
+Norolantie|64|42100:3-41:44-156
+Norolantie|130|41340:13-87:6-100
+Norolantie|156|50350:3-27:8-42
+Norolantie|157|91410::4-30
+Norolantie|296|44670::26-42
+Norolantie|307|44250::2-42
+Noronkatu|165|35820:3-15:10-20
+Noronkatu|266|33820:1-13:2-18
+Noronkierto|39|05810:1-7:2-14
+Noronlahdentie|129|60640:49-49:108-150
+Noronlahdentie|241|60640::16-26
+Noronmäentie|129|60550:17-27:24-36
+Noronniemenkatu|113|70840:3-13:
+Noronperä|291|72300:13-33:
+Norontie|58|52620:21-89:
+Norontie|97|74700:3-21:6-22
+Norontie|113|71720:7-325:82-390
+Norontie|156|50150:1-3:2-12
+Norontie|246|71800:539-539:500-500,71890:453-539:500-500
+Norontie|285|88340:1-23:22-24
+Norontie 13a|285|88340::
+Noropolku|228|55910:3-3:4-4
+Norotie|33|00750:1-11:2-8
+Norotie|288|01600:1-7:6-12
+Norotie|41|14820:1-65:62-82
+Norotie|62|41800:1-5:2-6
+Norotie|95|59800:3-3:4-6
+Norotie|107|45610::2-6
+Norotie|192|76100:1-11:
+Norovuotson Metsäpalsta|233|98950::
+Norpakantie|1|62830:1-81:26-76,62900::258-258,62950:253-307:244-246
+Norpankatu|39|05460:1-11:2-10
+Norpankatu|128|53850:3-9:2-12
+Norpankatu|234|24100:1-17:2-16
+Norpankuja|48|55420:1-9:2-10
+Norpankuja|69|85100:1-5:2-6
+Norpankuja|156|50190:1-3:2-4
+Norpanlahdentie|47|82980:19-19:
+Norpanniementie|239|58500:45-45:
+Norpanpiha|288|01450:1-7:2-6
+Norpansaari|239|58620:1-1:
+Norpantie|69|85100:21-39:4-12
+Norpantie|106|48310:1-17:2-14
+Norpantie|179|91240:1-15:16-16
+Norpantie|207|52200:7-7:14-16
+Norpantie|218|58900:5-417:6-314
+Norpantie|239|57600:3-15:4-18
+Norpentie|41|14700::
+Norpintie|116|23360:27-99:38-104
+Norppakuja|11|02260:1-7:
+Norppakuja|288|01480::2-8
+Norppakuja|107|46800::2-6
+Norppakuja|244|92320:11-11:18-18
+Norppalahdentie|239|58300:239-239:
+Norppatie|11|02260:5-9:4-8
+Norppatie|288|01480:1-37:2-32
+Norppatie|179|90810:1-13:2-8
+Norppavahe|220|26200:1-7:2-6
+Norpunniituntie|116|23360:39-99:10-100
+Norpunniityntie|116|23360::22-22
+Norr-Kvigos|216|10600::
+Norr-Sarvlaxvägen|143|07900:15-325:78-342
+Norra Altarskär|143|07900:181-181:,07910:181-181:166-166
+Norra Altaskär|143|07900::
+Norra Bjökövägen|24|22220::30-30
+Norra Björkhagsvägen|235|22320::12-12
+Norra Björkskär|8|22270::
+Norra Björkövägen|24|22240:5-5:22-36
+Norra Björnholmsvägen|109|68500::40-84
+Norra Blaxnäsvägen|174|66295::
+Norra Bomarsundsvägen|257|22530:21-65:24-24
+Norra Boxvägen|248|01190:7-233:24-186
+Norra Brickelörvägen|174|66295::22-60
+Norra Brännträskvägen|249|02570:55-65:
+Norra Bråkviken|56|22130:15-29:
+Norra Byvägen|132|22610:9-55:42-42
+Norra Byvägen|216|10600:11-11:18-50,10660:9-49:6-44
+Norra Bärsskäret|88|25900::
+Norra Bånholmen|201|06200::14-14
+Norra Börsskärssundsvägen|104|66210::40-56
+Norra Degerövägen|50|10160:35-35:32-82
+Norra Esplanaden|33|00100:9-41:,00130::2-2,00170:1-15:
+Norra Esplanadgatan|150|22100:3-15:2-16
+Norra Farfarsgrundet|147|68560::34-34
+Norra Finbyvägen|257|22530:3-31:8-32
+Norra Finnholmen|201|07370::106-106
+Norra Fjärdsgrund|160|65870::
+Norra Fjärdsgrundet|160|65870::
+Norra Fjärsgrundet|160|65870::
+Norra Flaka|132|22610:9-23:20-20
+Norra Flakholm|7|22920::
+Norra Funisbackvägen|160|66530:5-9:4-10
+Norra Furuholm|184|21680::
+Norra Furuholmen|88|25940::
+Norra Fågelbargavägen|11|02660::42-42
+Norra Fågelbergavägen|11|02660:3-73:2-68
+Norra Fågelbergsvägen|11|02660:45-45:
+Norra Gamla Landsvägen|50|10120:7-7:
+Norra Gamla landsvägen|50|10120:27-27:26-32
+Norra Gatan|24|22240::28-34
+Norra Granholmen|88|25960::
+Norra Granö|257|22530::,22550::
+Norra Granövägen|286|65410::10-10
+Norra Hamnen|216|10600::
+Norra Hamnskär|100|68550::
+Norra Hamnskäret|100|68550::130-490
+Norra Heikelsvägen|82|02700:29-29:
+Norra Heikelvägen|82|02700:11-27:10-26
+Norra Helenelundsvägen|104|66290:31-45:30-60
+Norra Heplot|301|66600::,66710:249-267:244-244,66730::
+Norra Heplotan|301|66730::
+Norra Hesperiagatan|33|00260:1-37:22-22
+Norra Hoppholmsvägen|194|68600:5-21:
+Norra Huslandet Söderstenarna|149|66220::
+Norra Håpören|301|66640::
+Norra Högskärsvägen|100|68550:13-53:60-62
+Norra Inderfjärdsvägen|104|66200:15-141:52-156
+Norra Jungsund|160|65730::,65970::
+Norra Järnvägsgatan|33|00100:9-33:30-30
+Norra Kaldnäsvägen|174|64240:17-69:22-56
+Norra Kalholmen|160|66540::106-106
+Norra Kimholmarna|301|66640::
+Norra Kimholmen|301|66640::
+Norra Klobbören|160|65870::2-2
+Norra Knivhamnskärsgrundet|147|68555:37-37:2-2
+Norra Korsgrundet|147|68555::6-6
+Norra Korsgrynnan|147|68555:17-17:
+Norra Kullvägen|249|02570:5-5:4-6
+Norra Käringholmen|50|10210::
+Norra Kårbölevägen|288|01610::2-2
+Norra Kåtaskatan|160|65760::
+Norra Köbergsgrunden|147|68560:37-37:
+Norra Larsmovägen|147|68555:989-1059:1012-1180,68560:481-689:30-818,68570:35-481:30-70
+Norra Larsomovägen|147|68555::1180-1180
+Norra Laversvägen|249|02580:35-43:
+Norra Lövholmen|100|67100::,67410::214-214
+Norra Magasinsgatan|33|00130:1-9:2-10
+Norra Majlot|301|66640:33-33:12-34
+Norra Mossaskär|301|66800::
+Norra Mossavägen|82|02700:1-7:
+Norra Munsalavägen|283|66900::750-780,66950:37-189:32-196
+Norra Munsövägen|100|68550:65-65:40-40
+Norra Märagrund|160|65970::36-36
+Norra Mågsholmen|88|25830::
+Norra Möckelbyvägen|56|22150:11-37:28-36
+Norra Möckelövägen|56|22120:5-33:4-84
+Norra Mörholmsvägen|56|22120:13-17:
+Norra Nissbackavägen|288|01490:3-19:
+Norra Norrbyvägen|132|22610:11-153:2-400
+Norra Näset|132|22610:17-17:18-18
+Norra Nåtö Ormdal|132|22160::
+Norra Pallbovägen|26|10900:1-1:,10940:1-5:
+Norra Postvägen|112|22820:39-39:60-60
+Norra Rastvägen|288|01360::2-6
+Norra Risholmen|50|10210::10-122
+Norra Rotören|301|66640::
+Norra Rönnskag|132|22610:3-21:2-20
+Norra Rönnskärsbådan|149|66220::
+Norra Rönnskärsgrund|160|65870::54-196
+Norra Sandskavägen|283|66950:1-29:
+Norra Sandviksvägen|56|22140:17-17:
+Norra Sjögårdsvägen|143|07880:35-65:2-2
+Norra Skabbskär|24|22240::
+Norra Skagvägen|160|65630:43-43:16-48
+Norra Skepphushagsvägen|24|22240::24-24
+Norra Skogsskäret|160|65760::144-144
+Norra Skogsvägen Skag|146|22630::96-98
+Norra Skolvägen|248|04130:1-3:2-6
+Norra Skrakagrundet|147|68560:17-17:
+Norra Skärvägen|8|22270:9-27:
+Norra Slåttskärsvägen|24|22100:47-47:,22240:1-91:
+Norra Sparbanksvägen|249|02580:1-11:2-14
+Norra Stadionvägen|33|00250::4-4
+Norra Storlötsvägen|194|68620:61-63:2-64
+Norra Strandgatan|216|10600:1-21:4-24
+Norra Strandvägen|234|25630:1-45:,25640:31-31:
+Norra Strängskär|88|25900::
+Norra Sundsvidja|132|22610::10-10
+Norra Sundsvägen|257|22520:47-905:32-950
+Norra Sundvikar|56|22140:13-13:
+Norra Svartö|50|10210::26-204
+Norra Svibyvägen|56|22120:137-331:152-294,22150::
+Norra Sängskär|255|22720::
+Norra Sådö|50|10210::6-378
+Norra Söderbyvägen|132|22610:13-175:8-174
+Norra Tavastholmen|201|06200::4-4
+Norra Terjärvvägen|109|68700:3-293:4-300
+Norra Tjenan|235|22320:13-23:20-26
+Norra Tjuvörsvägen|147|68570:11-11:18-18,68580:3-17:
+Norra Torpvägen|56|22120:3-109:12-56,22130:119-263:182-192
+Norra Torrholmen|201|07370::10-10
+Norra Trollholmen|50|10210::6-102
+Norra Trädgårdsvägen|286|65370:41-41:2-4
+Norra Tået|184|21600:7-69:52-56
+Norra Ugnsholmen|33|00140:3-3:2-2
+Norra Vallgrunds Hamn|160|65920::
+Norra Vargövägen|108|64140:21-21:24-40
+Norra Vattungsvägen|100|68550:1-57:10-36
+Norra Vedbergsvägen|24|22240::8-50
+Norra Vinikbyvägen|288|01740:13-13:2-8
+Norra Ytterbyvägen|56|22150::2-60
+Norra bågen|274|20360::
+Norra fällvägen|174|64210:17-21:30-30
+Norra gatan|24|22240:33-101:22-98
+Norra hamnskäret|100|68550::
+Norra kajen|33|00170:19-21:2-30
+Norra servicevägen|288|01530:1-1:
+Norra vägen|11|02160::4-10
+Norra Äggören|286|65410::
+Norra Äspskär|112|22840::
+Norra Ådösandvägen|194|68620::56-80
+Norra Öjvägen|132|22610:87-87:74-74
+Norra Överbyvägen|8|22270:11-865:2-700
+Norra-Trullön|100|67300::
+Norrabynsvägen|174|64550:13-69:20-68
+Norragatan|150|22100:1-41:4-44
+Norrahaankuja|143|07970::4-4
+Norrahaantie|143|07970:5-15:4-4
+Norrahagagränd|143|07970::4-4
+Norrahagsvägen|143|07970:5-15:4-4
+Norrahörnet|274|20300:1-3:2-8
+Norraleden|100|67100:427-427:,67900::518-518
+Norravägen|257|22530::4-10
+Norravägen|300|22550:11-39:50-66
+Norrbacka|1|62950::
+Norrbacka|249|02570::
+Norrbackantie|94|02420:39-135:38-134
+Norrbackantie|88|25700:17-39:8-28
+Norrbackantie|184|21600:119-119:16-106
+Norrbackantie|154|29900::2-6
+Norrbackantie|163|07600::4-4,07890:45-159:98-108
+Norrbackantie|199|29700:15-65:64-64
+Norrbackantie|216|10420::20-112
+Norrbackantie|248|04170:35-55:10-58
+Norrbackavägen|7|22940:9-9:
+Norrbackavägen|94|02420:39-135:38-134
+Norrbackavägen|88|25700:17-39:8-28
+Norrbackavägen|184|21600:119-119:16-106
+Norrbackavägen|163|07600::4-4,07890:45-159:98-108
+Norrbackavägen|216|10420::20-112
+Norrbackavägen|248|04170:35-55:10-58
+Norrbacken|94|02400:3-3:2-22
+Norrbacken|286|65410:3-67:14-68
+Norrbacksvägen|286|65410::
+Norrbackvägen|149|66270:9-9:8-8
+Norrbackvägen|160|65760:11-11:10-26
+Norrbackvägen|174|66295:17-41:2-84
+Norrboda|146|22630::
+Norrbontie|94|02400:21-25:6-36
+Norrbovägen|94|02400:21-25:6-36
+Norrbovägen|112|22830::32-32
+Norrbovägen|132|22610::4-12
+Norrby|83|68410::
+Norrby|125|07800::
+Norrby|132|22610::
+Norrby|184|23390::
+Norrby|216|10600::
+Norrby Itäinen|50|10230:25-25:16-16
+Norrby Lånholm|184|23390::
+Norrby Sandåker|216|10600::
+Norrby Strandväg|184|21600:5-17:2-18
+Norrby hamn|184|23390:9-17:2-2
+Norrby Östra|50|10230:25-25:16-16
+Norrbybackintie|286|65410:7-17:10-10
+Norrbybackvägen|286|65410:7-17:10-10
+Norrbygatan|56|22130:65-129:4-266
+Norrbygränd|104|66200:5-5:6-6
+Norrbyn|257|22530:15-45:4-4
+Norrbyn Rantatie|184|21600:5-17:2-18
+Norrbyn satama|184|23390:9-17:2-2
+Norrbynkuja|104|66200:5-5:6-6
+Norrbyntie|104|66200:9-93:2-90
+Norrbyntie|109|68500:9-295:30-292
+Norrbyntie|216|10600:35-415:6-400,10710::68-68
+Norrbyntie|234|25630:101-225:2-198
+Norrbysvängen|286|65410:1-55:4-54
+Norrbyvägen|104|66200:9-93:2-90
+Norrbyvägen|109|68500:9-295:30-292
+Norrbyvägen|132|22610:39-91:20-106
+Norrbyvägen|174|64530:5-97:6-114
+Norrbyvägen|216|10600:35-415:6-400,10710::68-68
+Norrbyvägen|234|25630:101-225:2-198
+Norrbådan|149|66240::
+Norrbådavägen|18|22340::30-30
+Norrbågen|104|66210:3-11:8-8
+Norrböle|150|22100::
+Norrbölegränd|150|22100::6-6
+Norrbölevägen|56|22100:7-7:
+Norrbölevägen|150|22100:1-21:2-6
+Norrfjärden|301|66640:109-109:
+Norrfjärden Kärklax|301|66640::
+Norrfjärdintie|88|25950:117-117:94-132
+Norrfjärdintie|301|66640:13-143:22-44
+Norrfjärdsvägen|88|25950:117-117:94-132
+Norrfjärdsvägen|160|66540::,66550:33-359:14-378
+Norrfjärdsvägen|301|66640:13-143:22-56
+Norrgatan|15|22310:17-187:80-154
+Norrgranö|257|22530::,22550::
+Norrgranö Västanpå|257|22530::
+Norrgrund|174|64510::20-20
+Norrgrynnan|286|65410::
+Norrgrynnan Tjyckan|149|66220::
+Norrgränd|104|66210:5-19:
+Norrgränden|288|01260:3-7:2-12
+Norrgränden|286|66510:1-7:2-14
+Norrgärdsvägen|7|22940:11-11:18-18
+Norrgård|216|10480::
+Norrgårdinkatu|26|10940:1-35:4-42
+Norrgårdinkuja|184|21600:1-3:2-6
+Norrgårdinkuja|274|20900:1-7:2-10
+Norrgårdinmäki|184|21600:1-1:2-6
+Norrgårdintie|50|10120:19-73:4-12
+Norrgårdintie|88|25840:1-1:10-10
+Norrgårdintie|143|07740:11-69:2-22
+Norrgårdintie|184|21600:3-11:2-10
+Norrgårdintie|295|02880::48-60
+Norrgårds|235|22320:21-21:18-20
+Norrgårds Borgö|24|22240::
+Norrgårds Äppelö|24|22340::
+Norrgårdsbacken|184|21600:1-1:2-6
+Norrgårdsbackvägen|160|65610:27-27:6-20
+Norrgårdsgatan|26|10940:1-35:4-42
+Norrgårdsgränd|184|21600:1-3:2-6
+Norrgårdsgränden|274|20900:1-7:2-10
+Norrgårdsstigen|15|22310:67-67:96-96
+Norrgårdsvägen|50|10120:19-73:4-12
+Norrgårdsvägen|88|25840:1-1:10-10
+Norrgårdsvägen|143|07740:11-69:2-22
+Norrgårdsvägen|146|22630:45-45:34-46
+Norrgårdsvägen|184|21600:3-11:2-10
+Norrgårdsvägen|174|64510:3-75:48-92
+Norrgårdsvägen|257|22530:9-9:10-18
+Norrhagasvägen|143|07970:7-11:
+Norrhagsvägen|56|22150:35-35:
+Norrhamnsvägen|132|22610:9-59:42-42
+Norrhedintie|187|68840:1-51:20-40
+Norrhedsvägen|187|68840:1-51:20-40
+Norrhemsvägen|56|22130:31-33:4-60
+Norrholm|184|21750::
+Norrholmavägen|18|22340:11-11:20-22
+Norrholmen|184|21680::
+Norrholmen|234|25640:1-1:
+Norrholmen Risö|216|10600::
+Norrholmsvägen|132|22610:1-3:166-166
+Norrholmsvägen|160|65730::46-128,65760::46-80
+Norrhägnantie|184|21600:61-209:212-218
+Norrhägnavägen|184|21600:61-209:212-218
+Norrhålsvägen|17|22710:33-33:
+Norribackenintie|174|66270:5-35:4-46
+Norribackvägen|174|66270:5-35:4-46
+Norrihällorna|104|66210::
+Norrilantie|143|07980:15-15:12-12
+Norrilavägen|143|07980:15-15:12-12
+Norrintie|36|32710:9-9:6-18
+Norrintie|265|31300:1-17:2-12
+Norriskogintie|104|66210:177-313:
+Norriskogvägen|104|66210:177-313:
+Norrkangan|301|66840::
+Norrklintsvägen|15|22220::22-22
+Norrklobben|112|22820::
+Norrkorsintie|104|66200:25-31:32-32
+Norrkorsvägen|104|66200:25-31:32-32
+Norrkulla|11|02740:1-5:2-4
+Norrkulla|132|22610:9-9:
+Norrkulla|164|04600::
+Norrkulla|216|10380::
+Norrkullabacken|11|02740:1-1:2-8
+Norrkullaholmen|248|01120::
+Norrkullalandet|248|01120:65-1229:18-1490,01150::
+Norrkullalandetin Kalvholmen|248|01120:1-1:
+Norrkullalandets Kalvholmen|248|01120:1-1:
+Norrkullanmäki|11|02740:1-1:2-8
+Norrkullantie|201|07280:5-195:4-152
+Norrkullavägen|201|07280:5-195:4-152
+Norrkärr|26|10900::
+Norrkärrintie|184|21650:3-153:36-166
+Norrkärrsvägen|184|21650:3-153:36-166
+Norrlammala|88|25830::
+Norrlandet|94|02480::10-10
+Norrlandintie|88|25950:185-185:12-252
+Norrlandsvägen|88|25950:185-185:12-252
+Norrlidsvägen|194|68620::2-2
+Norrlångvik|88|25700::,25710::
+Norrlångvikintie|88|25700:293-367:26-450,25710:233-367:46-348
+Norrlångvikvägen|88|25700:293-367:26-450,25710:233-367:46-348
+Norrlötsvägen|194|68620:59-75:10-12
+Norrmalmsgatan|194|68600:1-35:2-32
+Norrmarksvägen|11|02970:1-15:4-6
+Norrminne villaväg|160|66540:5-11:10-90
+Norrminnen huvilatie|160|66540:5-11:10-90
+Norrminnevägen|160|66540:7-107:24-50
+Norrmossan metsätie|109|68500::
+Norrmossens skogsväg|109|68500::
+Norrnäs|100|68550::
+Norrnäsintie|100|67800::4-12
+Norrnäsintie|184|21600:11-129:2-116
+Norrnässtigen|56|22140:25-25:
+Norrnäsvägen|100|67800::4-12
+Norrnäsvägen|184|21600:11-129:2-116
+Norrnäsvägen|174|64200::140-140,64530:11-91:4-180,64550:371-503:356-492
+Norrogränden|100|68550:17-17:
+Norrpigvägen|301|66840:47-49:40-40
+Norrs Torpvägen|56|22130:205-205:
+Norrsandintie|216|10570:55-107:78-78
+Norrsandsvägen|216|10570:55-107:78-78
+Norrsidan|216|10600:57-57:
+Norrsidanintie|187|68910:21-25:4-58,68920:233-469:142-612
+Norrsidanintien|187|68920::272-272
+Norrsidansvägen|187|68910:21-25:4-58,68920:233-469:142-612
+Norrsidantie|187|68920:353-353:
+Norrsidsvägen|286|65280:53-53:10-52
+Norrskat|160|65760::
+Norrskatantie|100|67100::38-38
+Norrskatantie|184|21710:559-559:,21750:57-577:14-598
+Norrskatantie|194|68600:111-111:106-126
+Norrskatavägen|100|67100::38-38
+Norrskatavägen|184|21710:559-559:,21750:57-577:14-598
+Norrskatavägen|194|68600:111-111:106-126
+Norrskatvägen|160|65760:75-85:82-116
+Norrskatvägen|174|66295::12-164
+Norrskenet|283|66900:1-17:2-14
+Norrskensgatan|274|20200:1-1:4-12
+Norrskensgränden|11|02100:1-1:
+Norrskensgränden|288|01400:1-7:4-10
+Norrskensgränden|184|21630:11-17:8-12
+Norrskensparken|11|02100::2-2
+Norrskensvägen|11|02100:1-11:2-10
+Norrskensvägen|33|00730:13-13:,00740:1-29:2-16
+Norrskensvägen|184|21630:59-59:4-58
+Norrskensvägen|201|06750:1-9:2-10
+Norrskensvägen|235|22430::26-46
+Norrskog|216|10570::
+Norrskogen Maxmo|301|66640::
+Norrskogintie|88|25870:3-13:2-16
+Norrskogintie|300|22550::40-40
+Norrskogintie|301|66660::296-296
+Norrskogskanten|248|04130::2-14
+Norrskogsvägarna|174|64220:209-587:410-712,64530:325-325:240-410,64550:105-105:200-200
+Norrskogsvägen|15|22330:15-121:42-42
+Norrskogsvägen|56|22150:81-321:208-316
+Norrskogsvägen|88|25870:3-13:2-16
+Norrskogsvägen|132|22610:13-199:6-200
+Norrskogsvägen|184|21600:1-25:2-16
+Norrskogsvägen|174|64200::,64210:199-199:6-266,64510:395-395:266-340,64530:509-509:490-490
+Norrskogsvägen|216|10600:1-1:6-6,10660:7-15:24-24
+Norrskogsvägen|248|04130:7-31:22-22
+Norrskogsvägen|300|22550::40-40
+Norrskogsvägen|301|66660::296-296
+Norrskär|149|66100::
+Norrskär|160|65800::,65870:213-295:62-296
+Norrskäret|149|66100::
+Norrskärsgrynno|149|66100::
+Norrskärsgrynnorna|149|66100::
+Norrstenarna Långrevet|149|66220::
+Norrstenskobban|149|66220::
+Norrstigen|288|01260:1-3:
+Norrstigen|149|66140:1-7:2-6
+Norrstrand|26|10820::
+Norrstrand|216|10410::,10570::
+Norrstrand Lillholmen|216|10600::
+Norrstrand Sätuholmen|216|10600::
+Norrstrandintie|184|21660:53-1183:12-1198
+Norrstrandsvägen|7|22920:71-71:4-118
+Norrstrandsvägen|50|10250:37-37:24-26
+Norrstrandsvägen|56|22130::8-234
+Norrstrandsvägen|88|25870:1-7:
+Norrstrandsvägen|184|21660:53-1183:12-1198
+Norrströminpolku|184|21650:7-63:
+Norrströmintie|184|21660:3-41:2-32
+Norrströmmavägen|235|22430:23-23:96-96
+Norrströmsstigen|184|21650:7-63:
+Norrströmsvägen|184|21660:3-41:2-32
+Norrstycket|8|22270:23-29:
+Norrsunda|56|22130::10-10
+Norrsundet|108|64480::
+Norrsundintie|184|21600:41-41:22-40
+Norrsundintie|149|66220:1-211:4-240
+Norrsundsvägen|184|21600:41-41:22-40
+Norrsundsvägen|149|66220:1-211:4-240
+Norrsundvikintie|88|25700:25-101:46-110,25710::86-230
+Norrsundvikvägen|88|25700:25-101:46-110,25710::86-230
+Norrsveden|8|22270:3-139:12-108
+Norrsvedsgränden|33|00390:1-1:2-6
+Norrsvälsö|199|28900::
+Norrsvängen|33|00200:1-43:2-48
+Norrsvängen|88|25870:13-87:4-96
+Norrsvängen|216|10440:3-3:4-10
+Norrtorp Norrby|216|10600::
+Norrtorp Risö|216|10600::
+Norrtullen|108|64100::
+Norrtullsvägen|143|07900:1-27:4-18
+Norrtäljentie|33|00640:1-7:2-14
+Norrtäljevägen|33|00640:1-7:2-14
+Norrtåget|174|64210:1-57:8-66
+Norruddavägen|146|22630:45-47:62-62
+Norrudden|300|22550::
+Norruddintie|184|21650:5-139:4-122
+Norruddsvägen|33|00200:1-5:2-6
+Norruddsvägen|184|21650:5-139:4-122
+Norrvik|108|64320::
+Norrvikintie|108|64320:85-447:20-432
+Norrvikintie|201|06950:9-11:148-200
+Norrvikintie|299|34930::32-138,63340::18-146
+Norrvikintie|301|66640:41-47:38-42
+Norrviksbrinken|274|20960:3-11:22-22
+Norrviksstigen|17|22710:101-101:6-78
+Norrviksstigen|56|22140:33-55:
+Norrviksvägen|7|22910::4-44
+Norrviksvägen|56|22140:33-33:20-38
+Norrviksvägen|108|64320:85-447:20-432
+Norrviksvägen|146|22630:7-13:10-10
+Norrviksvägen|201|06950:9-11:148-200
+Norrvikvägen|160|66530:7-21:
+Norrvikvägen|301|66640:41-47:38-42
+Norrvinkeln|288|01300:3-11:2-14
+Norrvägen|8|22270:5-795:28-810
+Norrvägen|288|01260:9-19:2-50
+Norrvägen|108|64460:39-169:22-154
+Norrvägen|88|25700::2-10
+Norrvägen|147|68570:1-5:8-30
+Norrvägen|149|66240:19-363:110-356
+Norrvägen|174|64200:5-65:6-54
+Norrvägen|205|31900:13-13:
+Norrändsvägen|108|64100::38-38,64460:17-103:14-76
+Norrängen|56|22150:1-31:48-48
+Norrängintie|104|66280:21-21:18-20
+Norrängintie|149|66100:1-3:2-4
+Norrängintie|187|68840::140-140
+Norrängs|7|22940::
+Norrängsstigen|56|22120:7-13:,22150::6-6
+Norrängsstigen|248|04130:3-3:4-6
+Norrängsvägen|7|22940::4-22
+Norrängsvägen|104|66280:21-21:18-20
+Norrängsvägen|149|66100:1-3:2-4
+Norrängsvägen|187|68840::140-140
+Norrängsvägen|216|10620:13-13:
+Norrängsvägen|248|04130:11-17:6-14
+Norråkersgatan|24|22240:19-31:
+Norråkersgatan|184|21600:3-5:2-6
+Norråkersgatan|216|10320:11-11:
+Norråkersgränd|33|00780:1-1:2-6
+Norråkersgränd|184|21600::2-6
+Norråkersstigen|24|22240::26-82
+Norråkersvägen|33|00780:1-13:2-18
+Norråkersvägen|104|66290:13-13:24-24
+Norråkersvägen|132|22100::20-20,22160:17-49:12-68,22610:47-47:
+Norråkersvägen|174|64230:7-7:4-4
+Norråkersvägen|194|68620:9-11:2-18
+Norråkersvägen|201|06450:1-3:
+Norråkersvägen|235|22430:31-31:2-6
+Norråkersvägen|300|22550::92-126
+Norråntie|187|68940:127-183:
+Norråvägen|187|68940:127-183:
+Norrögränden|100|68550:19-39:
+Norröhagsvägen|15|22220::16-18
+Norröjsvägen|112|22810:3-15:4-50,22820::6-6
+Norröjsvägen|300|22550:79-203:198-202
+Norrön|24|22240::
+Norrön|100|68550::
+Norrön|88|25870::,25900::
+Norrön Bolax|88|25870::
+Norrön Äppelö|24|22240::,22340::
+Norrön,|88|25900::
+Norrönkuja|100|68550:17-39:
+Norröntie|100|68550:3-39:40-40
+Norrörarna|88|25950::
+Norrörarna|283|66970::
+Norrören|160|65920::4-128
+Norröstrandintie|147|68560::48-72
+Norröstrandvägen|147|68560::48-72
+Norrövägen|15|22220::38-42
+Norrövägen|100|68550:3-39:40-40
+Norsitie|176|32500::30-30
+Norsjoentie|234|25110:35-211:76-220
+Norska Konsulat Pl|194|68600::42-42
+Norskankatu|106|48100::6-6
+Norssi|134|79130:1-1:
+Norssikuja|179|90810:3-3:4-4
+Norssiniementie|183|88300:27-27:
+Norssiniementie|285|91730:21-21:10-22
+Norssiniementie 20|285|91730::
+Norssinmäentie|266|34260:47-149:20-20
+Norssipolku|64|35400:3-5:
+Norssipolku|179|90810:3-3:4-8
+Norstedtinkuja|41|14500:5-5:6-6
+Norstedtintie|41|14500:1-5:4-6
+Norsträskvägen|18|22340:5-65:4-70
+Norstö|88|25960::
+Norsviikintie|23|49400:7-7:32-52
+Norsvägen|11|02170:1-5:2-8
+Norsvälssöö|199|28100::320-320,28900:65-269:18-334,29700::76-76
+Norsvälssöön Mansikkakari|199|28900::8-8
+Nortamonkatu|199|28100:1-3:2-4
+Nortamonkatu|220|26100:1-25:2-36,26820:35-35:40-42
+Nortamonkuja|168|29250:1-1:
+Nortamontie|203|93100:7-7:4-8
+Norttaniementie|165|35700:1-1:32-48
+Nortulantie|115|61720:19-53:20-20
+Norva-länsitie|227|96900::190-190
+Norvajärven Uimaranta|227|96900::
+Norvajärvi|227|96900::,96910::
+Norvakivalonkuja|227|96900:11-15:
+Norvakivalonpisto|227|96900:13-19:
+Norvakivalonpolku|227|96900:5-23:
+Norvakuja|227|96900:13-13:14-16
+Norvaluusuankuja|227|96900:3-9:10-10
+Norvaluusuantie|227|96900::10-28
+Norvan-Länsitie|227|96100::98-168,96900:343-2249:14-2200,96910::554-554
+Norvarannantie|227|96900:19-25:4-4
+Norvarinteentie|227|96900:15-35:16-34
+Norvasalmenkuja|227|96900:3-3:
+Norvasalmenpisto|227|96900:25-25:24-24
+Norvasalmentie|227|96900:33-55:
+Norvatie|227|96900:17-997:,96910:1-43:2-252
+Norviikinahde|274|20960:3-11:22-22
+Norvägen|33|00980:7-45:4-4,00990:47-61:
+Noskuantie|225|11120::16-16
+Nostajankuja|115|66300:1-3:4-6
+Nostajantie|156|50600:5-5:2-8
+Nostamontie|139|83400:7-23:4-20
+Nostava|35|15820::
+Nostavankuja|35|15820:1-27:16-26
+Nostavanraitti|35|15820:9-31:8-30
+Nostavantie|35|15810:339-339:,15820:111-539:112-646,16500:943-1041:552-994
+Nostavantie|122|15820:47-75:46-76
+Noste|69|85100::28-28
+Nostinkari|273|95440:1-1:
+Nostinkuja|179|90460:1-21:2-18
+Nostinmiehentie|179|90460:7-7:
+Nostintie|54|80230:5-5:
+Nostippsgränden|94|02860:1-17:2-10
+Nostoväenkatu|274|20360:3-19:18-22
+Nostoväenkuja|11|02660:1-9:4-6
+Nostoväentie|11|02660:1-7:2-22
+Nosturikatu|103|80770:3-3:4-4,81100::8-8
+Nosturikatu|170|37150:5-7:2-18
+Nosturinkatu|128|53300:3-21:2-6
+Nosturinkatu|274|20100::8-8,20200:5-5:2-2
+Nosturinkatu|286|65300:1-1:,65380:5-9:
+Nosturinraitti|266|33720::2-2
+Nosturintie|26|10960:1-1:2-12
+Nosturintie|39|05840:3-7:2-12
+Nosturintie|64|42300:1-1:2-6
+Nosturintie|241|60550:3-15:2-8
+Notaarintie|33|00690:1-31:2-42
+Notaarintie|179|90650:1-3:2-6
+Notanäs|50|10230::
+Notanäsintie|50|10210::,10230:1-51:100-100
+Notanäsvägen|50|10210::,10230:1-51:100-100
+Notarievägen|33|00690:1-31:2-42
+Notarmen|11|02230:3-3:2-4
+Notberg|132|22160:7-15:
+Notbergen|132|22610:3-3:124-124
+Notberget|11|02230:1-19:2-8
+Notbergsvägen|18|22340:29-53:
+Notbergsvägen|132|22610:49-85:
+Notbergsvägen|208|49220::2-52
+Notbrinken|11|02230:1-1:2-4
+Notdragargränd|150|22100::2-12
+Notgarnsvägen|11|02230:1-7:4-6
+Notgatan|274|20900:5-7:6-20
+Notgistholmen|248|01150::48-48
+Notgrunden|132|22610::
+Notgrunden|149|66100::,66140::
+Notgrundet|100|68550::
+Notgrundet|88|25900::,25940::
+Notgränd|26|10900::4-4,10940:1-15:2-16
+Notgränden|11|02230:3-5:2-4
+Notgränden|288|01490:1-21:
+Notgränden|184|21610:21-23:
+Nothamn Bylandet|216|10600::
+Nothamn Halsholm|216|10600::
+Notholm|184|21650::,21710::
+Notholmantie|116|23360:1-73:72-142
+Notholmen|88|25830::
+Notholmen|216|10600:19-39:28-110
+Notholmen Sommarö|216|10600::
+Notholmsgatan|274|20100::4-4
+Notholmsvägen|26|10940::2-2
+Nothusgrundet Gästersjö|216|10710::
+Nothusintie|143|07880:51-83:80-86
+Nothusviken|248|01180::
+Nothusvägen|143|07880:51-83:80-86
+Nothusvägen|216|10360:159-159:
+Nothusvägen|248|01150:89-141:,01180:5-331:8-334
+Nothällen|201|07370::4-4
+Notkarlsvägen|11|02230:1-9:2-14
+Notkelmapolku|68|87250:1-5:4-6
+Notkelmapolku|217|21120:5-7:
+Notkelmatie|66|21620:1-7:2-10
+Notkelmatie|113|73500:5-25:6-22
+Notkelmatie|201|06450:1-5:4-6
+Notko|54|81200::
+Notko|193|72430::
+Notko|195|44860::
+Notko|221|77700::
+Notko|285|91730::
+Notkokatu|16|30100:1-13:4-16
+Notkokatu|39|05880:7-9:4-4
+Notkokatu|54|80230:1-25:2-22
+Notkokatu|122|15240:3-3:
+Notkokatu|128|53850:1-3:6-12
+Notkokatu|156|50170:1-27:2-32
+Notkokatu|307|44200::4-10
+Notkokuja|0|37800::8-8
+Notkokuja|29|13900::2-8
+Notkokuja|33|00700:1-7:2-14
+Notkokuja|64|42100:1-1:4-12
+Notkokuja|107|45370:3-11:4-16
+Notkokuja|134|79100::2-12
+Notkokuja|142|12540:3-5:2-6
+Notkokuja|140|08100:1-3:
+Notkokuja|162|23100:15-19:
+Notkokuja|173|05100:1-3:4-4
+Notkokuja|177|35300::4-6
+Notkokuja|179|90940::2-10
+Notkokuja|199|29600:1-11:2-14
+Notkokuja|223|56800::2-2
+Notkokuja|234|24800:1-9:2-8
+Notkokuja|304|34300:1-5:2-2
+Notkola|155|49660::
+Notkola|221|77930::
+Notkola 2 Kp|126|71920::
+Notkolagränd|143|07955:5-7:4-4
+Notkolan|91|42800::
+Notkolankatu|259|77600:3-9:4-6
+Notkolankuja|143|07955:5-7:4-4
+Notkolankuja|179|90240:3-5:2-6
+Notkolankuja|191|41925::4-4
+Notkolankuja|234|25260:3-7:
+Notkolanraitti|117|93800:1-11:2-12
+Notkolanrinne|54|80140:3-5:2-4
+Notkolantie|35|15860:1-31:2-32
+Notkolantie|43|74140:87-89:
+Notkolantie|54|82210:3-39:6-40
+Notkolantie|57|79600:1-65:
+Notkolantie|61|51930:39-39:14-40
+Notkolantie|62|40660:25-25:20-36
+Notkolantie|68|87910:3-39:6-20
+Notkolantie|91|42700:59-107:,42800:59-123:70-82
+Notkolantie|93|43900:23-23:
+Notkolantie|103|82110:1-15:6-8
+Notkolantie|107|47710:1-11:2-12
+Notkolantie|180|83500::2-2,83630:3-9:
+Notkolantie|126|74140:165-165:
+Notkolantie|130|41330:7-21:22-22
+Notkolantie|139|80400:1-27:2-28
+Notkolantie|143|07955:1-19:2-24
+Notkolantie|156|51540:3-3:6-6
+Notkolantie|166|52700::4-10
+Notkolantie|172|75530:5-7:
+Notkolantie|179|90240:1-13:2-12
+Notkolantie|191|41925:1-45:60-60
+Notkolantie|219|97700:1-3:2-4
+Notkolantie|222|73900:61-85:
+Notkolantie|223|56730:5-5:14-28
+Notkolantie|239|57210:3-21:4-10
+Notkolantie|253|74300::40-40
+Notkolantie|267|72220::50-50
+Notkolantie|284|23450:73-119:
+Notkolantie|303|84100:1-3:4-4
+Notkolavägen|143|07955:1-19:2-24
+Notkoniityntie|11|02820:5-5:4-4
+Notkonkuja|127|62600:3-3:
+Notkonkuja|129|62100:9-107:
+Notkonmäentie|156|52110:5-19:14-14
+Notkonperäntie|19|85800:63-63:6-50
+Notkontauksentie|113|71650:43-69:
+Notkontie|110|88900::18-34
+Notkontie|122|15540:121-333:70-162,15560::162-162
+Notkontie|169|85580:3-35:34-34
+Notkontie|185|59100:49-49:26-28
+Notkontie|192|76850:11-55:140-140
+Notkontie|195|44860:27-27:16-40
+Notkontie|250|99600:1-19:6-18
+Notkontie|252|31470::2-58
+Notkopellonraitti|128|53850::4-6
+Notkopolku|33|00700:3-3:2-2
+Notkopolku|53|12400:3-5:4-6
+Notkopolku|54|82730::2-4
+Notkopolku|133|33880:1-15:2-6
+Notkopolku|156|50100:1-1:
+Notkopolku|246|70900:5-13:2-10
+Notkopolku|236|38100:1-1:
+Notkorinne|288|01390:3-11:4-14
+Notkotie|3|63300:3-3:4-4
+Notkotie|11|02300:3-7:4-10
+Notkotie|12|27500:1-17:8-10
+Notkotie|23|49460:5-7:
+Notkotie|29|13800:3-5:2-6
+Notkotie|32|79700:3-3:
+Notkotie|33|00700:21-53:12-54
+Notkotie|288|01390:1-11:4-10
+Notkotie|35|16500:7-7:
+Notkotie|41|13210:3-29:4-28
+Notkotie|47|82900:1-7:2-16
+Notkotie|53|12380:3-21:2-14
+Notkotie|54|81210:5-9:
+Notkotie|58|19650:3-7:2-6
+Notkotie|62|40270:1-11:4-4
+Notkotie|64|42220:29-119:30-116
+Notkotie|70|36100::8-8,36110:11-21:8-16
+Notkotie|94|02880:1-13:2-10
+Notkotie|95|59800:5-7:4-8
+Notkotie|102|44300:3-3:2-2
+Notkotie|107|45100:5-11:12-14
+Notkotie|113|70780:7-11:4-16
+Notkotie|86|98450:5-13:4-12
+Notkotie|128|54100:9-9:
+Notkotie|130|41310:1-21:8-18
+Notkotie|133|33880::2-14
+Notkotie|156|50670:1-1:
+Notkotie|161|40950:3-9:
+Notkotie|165|35990:1-5:2-8
+Notkotie|170|37130:1-5:
+Notkotie|172|75530:1-5:2-8
+Notkotie|173|01840:1-7:2-12
+Notkotie|177|35300:3-21:4-12
+Notkotie|179|90940:1-35:2-26
+Notkotie|205|31900:3-5:8-14
+Notkotie|217|21120:1-3:6-8
+Notkotie|220|26410:1-7:2-10
+Notkotie|222|73900:7-15:6-18
+Notkotie|225|11120:3-13:4-16
+Notkotie|228|55910:5-9:4-10
+Notkotie|233|98900:5-19:4-26
+Notkotie|248|04130:5-31:4-30
+Notkotie|253|74340:3-9:6-10
+Notkotie|254|88600:7-9:2-14
+Notkotie|263|93400:3-3:2-4
+Notkotie|266|33180:3-7:4-14
+Notkotie|275|71170:31-57:8-40
+Notkotie|287|37600:13-13:,37630:3-15:2-22
+Notkotie|292|37370::8-16
+Notkotie|294|74200:1-5:2-4
+Notkotie|295|03400:3-9:2-12
+Notkotie|298|49900:15-23:4-16
+Notkotie|304|39160:1-9:2-10
+Notkungsvägen|11|02230:1-11:2-6
+Notlagsgränden|11|02230::4-4
+Notlagsgången|11|02230::2-2
+Notlagsvägen|11|02230:1-9:2-20
+Notlandet|88|25900::
+Notplan|235|22320:9-21:20-20
+Notplansvägen|235|22320::10-10
+Notstigen|33|00330:1-11:2-10
+Notstranden|11|02940:5-5:2-4
+Notstrandintie|216|10570:61-61:20-158
+Notstrandsvägen|216|10570:61-61:20-158
+Nottbeckinkatu|266|33400:1-13:2-14
+Nottholmsvägen|7|22930:25-25:8-8,22940:9-115:4-40
+Notuddsvägen|7|22920:13-13:
+Notuddsvägen|11|02230:1-27:10-24
+Notuddsvägen|33|00990:5-5:2-2
+Notvarpet|194|68600:3-3:2-4
+Notvarpsvägen|147|68555:1-3:6-6
+Notvarpsvägen|274|20900:23-37:
+Notvik|11|02230:1-1:
+Notviken|11|02230:1-1:2-2
+Notviks tornet|257|22530:1-1:
+Notviksgatan|194|68600:1-41:2-46
+Notvikstornet|257|22530:15-53:8-8
+Notviksvägen|11|02230:1-25:6-32
+Notvägen|11|02230:1-19:2-10
+Notvägen|140|08100:1-3:4-4
+Notängsvägen|201|06830::164-164
+Notåsen|11|02230:1-5:4-4
+Notö|88|25730::
+Notö|184|21710::,21760::
+Notö Härklot|184|21760::
+Notören|235|22320:41-41:38-38
+Noukajärventie|117|93900:19-19:16-16
+Noukanniementie|62|40820:29-99:2-70
+Noukantie|46|60720:1-9:2-8
+Noukantie|199|28600:1-7:2-10,28610:9-15:14-20
+Noukavaara|117|93600::
+Noukkala|34|52550::,52610::
+Noukkalammintie|221|77700:1-3:6-6
+Noukkilantie|234|25240:55-145:122-122
+Noukontie|284|23450:21-61:44-44
+Nouottiniementie|139|83450::4-4
+Nouselantie|171|21270:1-9:2-10
+Nousiainen|220|26410::50-140
+Nousiainen Aapeli Perilliset|193|72400::
+Nousiaisentie|16|30100:71-71:22-32
+Nousiaistenkatu|274|20400:3-17:4-18
+Nousiaistentie|33|00280:1-7:2-8
+Nousiaistentie|152|21230:179-179:8-250,21250::76-76
+Nousiaistentie|230|21310:59-103:14-88
+Nousiala|267|72210::
+Nousialantie|95|59800:1-15:4-8
+Nousialantie|193|72710:37-437:8-700,72740::866-866
+Nousialantie|239|57230:11-255:140-140
+Nousiantie|156|50600:1-11:4-12
+Nousionmäentie|113|73500:57-57:4-94
+Nousionmäentie|133|37500:7-13:2-12
+Nousionrinne|133|37500:1-19:2-28
+Nousiontie|199|28660:11-73:52-60
+Nousisgatan|274|20400:3-17:4-18
+Nousisvägen|33|00280:1-7:2-8
+Nousjärventie|207|52200:3-3:80-118
+Nousniementie|48|55800:15-15:34-82
+Nousu|161|40950:3-3:2-4
+Nousu|233|98950::
+Nousu|240|98800::,98850::,98950::
+Nousu|302|95600:3-3:2-4
+Nousu Maltiojoki|240|98800::
+Nousukatu|62|40700:5-9:8-18
+Nousukatu|122|15100:5-13:2-8
+Nousukuja|180|83500::2-12
+Nousukuja|295|03100:1-1:
+Nousulahdentie|183|88300:9-9:8-14
+Nousumäentie|113|71310:1-19:
+Nousumäki|11|02980::4-4
+Nousunlahdentie|306|63900:15-579:220-722,63910:15-529:20-362
+Nousunniementie|306|63910:151-153:80-92
+Nousuntie|240|98950::40-40
+Nousupellontie|98|43800:1-13:2-18
+Nousutie|288|01450:1-9:2-18
+Nousutie|62|40800:1-9:2-10
+Nousutie|64|42300:1-3:2-6
+Nousutie|72|38700:9-15:14-14
+Nousutie|122|15560:1-21:4-12
+Nousutie|130|41310:3-3:
+Nousutie|191|41900:1-15:2-16
+Nousutie|282|41210:11-11:6-22
+Noutajantie|66|20780::34-34
+Noutajantie|137|21420:1-7:2-16
+Noutokatu|167|21100:1-5:2-2
+Nouvanlahdenkatu|43|74130:1-7:2-10
+Nouvanlahdentie|43|74100:185-185:,74130:157-185:10-174
+Nouvantie|228|56310:177-177:74-166
+Noux|11|02820::
+Nouxgränden|11|02820:1-1:2-2
+Nouxvägen|11|02820:11-91:2-116,02980::44-44
+Nouxändan|11|02820:1-9:2-6
+Novelotontie|103|80710:5-5:
+Novembergränden|286|66510:1-1:2-4
+Noviisinkatu|62|41160:3-13:8-8
+Noviisintie|66|20660:1-7:2-6
+Novikanrinne|54|81200::
+Novikanrinteentie|54|81200:21-33:10-14,81210:15-15:
+Novikka|54|81200::,81210::
+Noängsgränden|11|02710:1-13:2-4,02720::2-2
+Nöjesgång|214|21900:23-27:26-26
+Nöjesväg|214|21900:109-109:76-76
+Nöjesvägen|286|65230::36-36,65300::2-42,65380::38-38
+Nöjiksentie|88|25870:23-23:
+Nöjisvägen|88|25870:23-23:
+Nököläntie|70|36200:9-35:2-14
+Nölanskäret|286|65410::
+Nölaxuddvägen|174|64210:1-53:48-48
+Nölestören|160|65800::30-344
+Nölsö|216|10600::
+Nöpöläntie|99|32920::12-24
+Nörrgrundet|283|66970::
+Nörrhagan|301|66710::4-4
+Nörrstenskobban|149|66220::
+Nörruddintie|104|66290:5-29:22-22,66295:5-29:
+Nörruddsvägen|104|66290:5-29:22-22,66295:5-29:
+Nörråkern|301|66820::
+Nörstängsvägen|7|22920::26-34
+Nösjöntie|108|64490:193-219:146-190
+Nösjövägen|108|64490:193-219:146-190
+Nötbergantie|88|25950:11-11:16-24
+Nötbergavägen|88|25950:11-11:16-24
+Nötbuskär|121|22730::
+Nöteborgsgatan|33|00710:1-5:
+Nötholmen|88|25860::
+Nötholmen|235|22320:59-59:32-58
+Nötholmintie|88|25950:63-101:72-150
+Nötholmintie|149|66220:3-181:14-206
+Nötholmsbådan|149|66220::
+Nötholmsuddintie|201|06950::10-18
+Nötholmsuddsvägen|201|06950::10-18
+Nötholmsvägen|7|22840:175-189:186-186
+Nötholmsvägen|88|25950:63-101:72-150
+Nötholmsvägen|149|66220:3-181:14-206
+Nötknäpparen|288|01710:3-3:4-8
+Nötkråkevägen|194|68660:1-25:16-20
+Nötnästået|149|66240:9-19:6-12
+Nötskalet|288|01710:1-3:2-4
+Nötskrikavägen|100|67800:1-9:2-20
+Nötskrikegränden|286|65320:1-5:2-6
+Nötskrikesgränd|143|07990::8-12
+Nötskriksgränden|288|01450:3-13:2-10
+Nötskriksgränden|274|20610:1-9:2-10
+Nötskriksvägen|288|01450:3-17:2-20
+Nötskär|7|22920::
+Nötstigen|235|22320::30-32
+Nötterdalen|50|10230:11-17:14-34
+Nötterklövintie|94|02480::12-32
+Nötterklövsvägen|94|02480::12-32
+Nötterkulla|50|10250::
+Nötviken|257|22520:3-575:4-552
+Nötvikintie|88|25950:23-49:
+Nötviksvägen|88|25950:23-49:
+Nötviksvägen|235|22430:131-131:138-190
+Nötviksvägen|257|22430:165-165:,22520::
+Nötö|17|22710::
+Nötö|184|21650::,21660::1518-1518,21680::270-1594,21760::
+Nötö Bånholm|184|21680::
+Nötö Hjortronskär|184|21710::,21760::
+Nötö Kalvik|184|21680:7-9:8-46
+Nötö Killingholm|184|21680::
+Nötö Norrgrannas|184|21680:3-107:30-96
+Nötö Rockskär|184|21680::
+Nötö Tjärnan|184|21680:53-77:14-110
+Nötö Träskholm|184|21650::,21680::
+Nötö Varvsväg|17|22710:35-35:
+Nötö Varvsvägen|17|22710:41-41:
+Nötöbergsvägen|7|22920:35-35:
+Nötöbrinken|50|10210::2-16
+Nötöklobbarna|88|25900::
+Nötön|88|25900::
+Nötön Kalvik|184|21680:7-9:8-46
+Nötön Norrgrannas|184|21680:3-107:30-96
+Nötön Tjärnan|184|21680:53-77:14-110
+Nötönpolku|50|10210:3-11:2-8
+Nötönrinne|50|10210::2-16
+Nötöntie|50|10210:41-45:20-20,10250:5-87:2-80
+Nötöntie|184|21680:1-41:20-112
+Nötöntie|216|10710:39-209:6-260
+Nötörarna|88|25830::
+Nötöstigen|50|10210:3-11:2-8
+Nötövarvsvägen|17|22100:43-43:
+Nötövägen|17|22710:47-275:56-154
+Nötövägen|50|10210:41-45:20-20,10250:5-87:2-80
+Nötövägen|184|21680:1-41:20-112
+Nötövägen|160|65610:13-141:10-252
+Nötövägen|216|10710:39-209:6-260
+Nöykisbäcken|11|02300:1-29:2-34
+Nöykisdalsgränden|11|02330::2-4
+Nöykisdalsvägen|11|02330:3-35:2-42
+Nöykisgatan|11|02300::2-6
+Nöykisängen|11|02330:1-3:4-4
+Nöykkiönkatu|11|02300::2-6
+Nöykkiönlaaksonkuja|11|02330::2-4
+Nöykkiönlaaksontie|11|02330:3-35:2-42
+Nöykkiönniitty|11|02330:1-3:4-4
+Nöykkiönpuro|11|02300:1-29:2-34
+Nöyleppilammentie|107|47710:205-555:382-602
+Nöötöntie|160|65610:13-141:10-252
+norra|88|25960::

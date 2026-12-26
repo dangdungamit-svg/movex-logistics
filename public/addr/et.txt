@@ -1,0 +1,504 @@
+Etanakuja|288|01480:3-25:4-34
+Etanalahti|86|97645:15-15:18-18
+Etanatie|199|28200:1-1:
+Etappipolku|227|97140:35-73:
+Etappitie|81|62375:1-5:
+Etappitie|85|94900:41-41:
+Etappitie|227|97140:35-35:
+Etappitie|247|95200:1-7:2-4
+Etappitie|273|95400:1-3:4-6
+Etappvägen|201|06100:3-3:
+Eteissaarentie|207|52200::182-182,52230::182-290
+Eteissaari|34|52620::
+Eteissaari|193|72710::
+Eteissaari|207|52200::
+Eteissaari|239|57100:1-1:4-6,57230:1-1:
+Eteissaari|267|72220::
+Eteissaari|289|78710::32-80
+Eteissaari Pärsäniemi|148|54510::32-32
+Eteissaari Rantsilanmäki|148|54510:41-41:
+Etellahdentie|167|21150:35-227:154-200
+Etelä Paippinen|248|04170::
+Etelä Paippinen Furubo|248|04170::
+Etelä Tordalintie|88|25900::2-4
+Etelä-Arolan tie|266|34270:21-851:48-862
+Etelä-Bredskärin tie|104|66210:27-27:10-196
+Etelä-Hevoskari|209|86100:15-21:18-18
+Etelä-Hilokankaantie|71|51440:109-109:56-106
+Etelä-Kallaveden Hietasalo|113|70100::2-424
+Etelä-Kallaveden Iivarinsalo|113|70100::192-236
+Etelä-Kallaveden Iso-Mietti|113|70100::164-164
+Etelä-Kallaveden Jussinsaari|113|70870::14-72
+Etelä-Kallaveden Kahasalo|113|70870::256-256
+Etelä-Kallaveden Varposaari|113|71330::110-110
+Etelä-Kalliokari|69|85180:11-95:12-94
+Etelä-Kenttäkatu|68|87150::4-14
+Etelä-Kivilösintie|194|68600:3-39:2-46
+Etelä-Kuivasto|216|25500::
+Etelä-Kuivasto Kp 9|216|25500::
+Etelä-Kurolantie|289|78610:3-215:8-286
+Etelä-Myllyntie|58|19650:121-121:90-150
+Etelä-Mäkiahontie|61|51900::24-24
+Etelä-Nilakan Elosaari|84|72630::170-170
+Etelä-Nilakan Elosaari E|84|72310::
+Etelä-Niskamäentie|192|41400:767-767:,76100:191-191:,76850:9-805:2-660
+Etelä-Paallojärvi|10|99440::
+Etelä-Paippinen|248|04170::
+Etelä-Partintie|71|51200:15-15:16-100
+Etelä-Puistokatu|128|53300:1-21:
+Etelä-Sahintie|156|50770:1-1:2-12
+Etelä-Savon Tutkimusasema|156|50600::
+Etelä-Tervajärvi|166|52740::
+Etelä-Tervajärvi Heikinsaari|166|52740::
+Etelä-Ukko|193|72400::
+Etelä-Vartsala|116|23360::
+Etelä-kalliokari|69|85180:21-75:
+Eteläahontie|3|63610:5-5:
+Eteläahontie|68|88200:81-251:2-260
+Eteläahontie|251|63880:27-27:24-24
+Eteläahontie|296|44500:7-23:2-14
+Eteläesplanadi|33|00130:1-1:2-24
+Etelähaantie|108|64300:1-59:32-64
+Etelähaarantie|22|69510::
+Etelähaminantie|21|90480:11-23:8-8
+Eteläharju|143|07920:1-5:2-6
+Etelähorsmantie|116|23360:27-35:12-24
+Etelähuhdankuja|33|00390:1-5:2-2
+Eteläinen|41|14770::
+Eteläinen Aittasaari|86|98400::12-12
+Eteläinen Asemakatu|225|11130::2-14
+Eteläinen Bastuåsintie|51|64820:93-93:
+Eteläinen Brännträskintie|249|02570::58-66,02580::58-58
+Eteläinen Finnholmen|201|07370::68-68
+Eteläinen Fulmossenintie|160|66530:3-5:324-348
+Eteläinen Funisbackantie|160|66530:3-7:6-12
+Eteläinen Harjutie|35|16730:5-31:14-34
+Eteläinen Heikelintie|82|02700:3-9:2-12
+Eteläinen Hesperiankatu|33|00100::2-40
+Eteläinen Hoppholmantie|194|68600::2-8
+Eteläinen Housulammintie|243|29830:303-303:302-312
+Eteläinen Hätinluoto|262|56350::6-6
+Eteläinen Inderfjärdintie|104|66200:29-121:4-122
+Eteläinen Jokikatu|216|10300:1-15:2-18
+Eteläinen Karjalantie|106|48600:1-9:
+Eteläinen Kauppatori|172|75500:1-1:2-8
+Eteläinen Kehäkatu|39|05800::
+Eteläinen Koulutie|248|04130:3-3:
+Eteläinen Kumputie|249|02570:1-1:2-6
+Eteläinen Lankoorinpauha|100|68320::
+Eteläinen Lapväärtintie|108|64300:5-317:2-330
+Eteläinen Laversin tie|249|02580::2-2
+Eteläinen Laversintie|249|02580:11-11:2-10
+Eteläinen Liipolankatu|122|15500:1-13:4-14
+Eteläinen Luodontie|147|68570:19-355:28-370,68580:487-487:646-656
+Eteläinen Makasiinikatu|33|00130:1-9:2-8
+Eteläinen Munsalantie|283|66950:1-683:6-600
+Eteläinen Muurahaisluoto|262|54920::2-2
+Eteläinen Nikinmäentie|288|01490:1-31:26-36
+Eteläinen Odensöntie|216|10600:123-123:82-212
+Eteläinen Ohrasaari|260|19700:1-1:
+Eteläinen Pallbontie|26|10940::2-28
+Eteläinen Pikatie|164|04480:455-797:540-954,04500:665-781:,04530:707-707:,04660:51-455:14-420
+Eteläinen Pohjolankatu|43|74100:1-1:
+Eteläinen Puistokatu|16|30420:1-49:2-36
+Eteläinen Rantakatu|216|10600:1-15:6-30
+Eteläinen Rantatie|154|29750:1617-1737:1780-1780,29900::112-112
+Eteläinen Rantatie|234|25630:15-15:2-16
+Eteläinen Rastitie|288|01360:11-11:6-14
+Eteläinen Rauhalantie|143|07900::22-22,07920:3-21:2-20
+Eteläinen Rautatiekatu|33|00100::4-18,00180::20-20
+Eteläinen Rautatiekatu|225|11130:29-29:
+Eteläinen Rautatienkatu|225|11100::2-2,11130:5-25:
+Eteläinen Rengastie|122|15700:1-13:
+Eteläinen Rengastie|283|66900:173-173:140-140
+Eteläinen Rinnetie|228|56120:1-23:6-18
+Eteläinen Salmitie|94|02430:1-9:
+Eteläinen Salontie|50|10210:47-47:46-46,10230:45-653:436-436,10360:687-957:1110-1112
+Eteläinen Sandskantie|283|66950:33-43:
+Eteläinen Satamakatu|216|10600::2-2
+Eteläinen Selkäsaari|31|18100::
+Eteläinen Storlötintie|194|68620:85-85:
+Eteläinen Suokuja|82|02700::4-4
+Eteläinen Suotie|82|02700:1-1:12-14
+Eteläinen Tailodintie|194|68620:39-47:6-6
+Eteläinen Tarpiantie|0|37830:1-27:2-26
+Eteläinen Teerijärventie|109|68700:1-709:4-444
+Eteläinen Teollisuustie|28|19600::4-4
+Eteläinen Tirluoto|262|54920:7-13:
+Eteläinen Tulli|286|65380:1-1:
+Eteläinen Vanha maantie|50|10120:13-47:20-62
+Eteläinen Varassaarentie|147|68580::2-54
+Eteläinen Varvintie|194|68620::2-40
+Eteläinen Vatungintie|100|68550:1-21:4-22
+Eteläinen Viisastenkari|284|23500::2-2
+Eteläinen Yhdystie|80|61800:1-3:
+Eteläinen puistoraitti|43|74100:3-7:2-4
+Eteläinen rantatie|154|29750:1585-1721:878-1768,29760:1109-1713:1066-1444,29900:9-1127:50-1424
+Eteläinen tarpiantie|0|37830:5-5:
+Eteläinen Ådösandintie|194|68620:39-39:
+Eteläinentie|76|03600:17-17:4-16
+Eteläisentie|253|74300:41-41:
+Eteläiset Leppäsaaret|58|19670::
+Eteläjärventie|243|29810::126-126
+Eteläkaari|30|12310:1-15:2-24
+Eteläkaari|288|01300:1-15:2-12
+Eteläkaari|103|80910::4-8
+Eteläkaari|107|46810:5-7:2-10
+Eteläkaari|137|20660::6-6,21420:1-3:2-10
+Eteläkaari|148|54530:3-7:8-26
+Eteläkaari|202|97900:1-27:2-54
+Eteläkaari|207|52200::6-10
+Eteläkaari|215|92120::6-6
+Eteläkaari|274|20740::6-6
+Eteläkaarre|127|62600:3-19:6-6
+Eteläkallio|215|92120:1-31:2-34
+Eteläkankaantie|156|77380:77-115:60-140
+Eteläkatu|41|13100:1-13:2-14
+Eteläkatu|54|80110::6-16
+Eteläkatu|128|53500:3-21:2-40
+Eteläkatu|215|92100:5-29:
+Eteläkatu|220|26100:1-35:2-20
+Eteläkatu|274|20810:1-29:2-32
+Eteläkauppatori|199|28100::2-4
+Eteläkuivasto|216|10520::92-190,10600:61-61:,25500:3-205:80-290,25560:145-145:190-190
+Eteläkuja|100|67100:1-3:2-4
+Eteläkuja|239|57710:1-1:2-4
+Eteläkuja|286|66510:1-7:2-8
+Eteläkupu|100|67100::42-42,67300:39-39:42-94
+Eteläkylä|218|58920::
+Eteläkylän yksityistie|192|77330::
+Eteläkyläntie|34|52550:37-47:10-56
+Eteläkyläntie|192|77330:5-381:172-364
+Eteläkärjentie|33|00860:3-11:2-8
+Eteläkärjentie|44|19160:15-67:90-96
+Eteläkärjentie|148|54710:61-125:180-192
+Eteläkärjentie|234|25640:73-501:70-490
+Etelälahdentie|20|86600:667-791:746-746,86680:19-409:8-430
+Etelälahdentie|25|00840:321-321:,41520:35-223:84-100,41540:319-407:,41550:319-319:
+Etelälahdentie|34|52550:19-19:
+Etelälahdentie|58|41660:43-93:32-124,41710::18-60,41770::18-18
+Etelälahdentie|61|51900:7-7:6-24
+Etelälahdentie|102|44300:129-157:
+Etelälahdentie|113|70940:87-87:,71130:77-77:,71160:57-87:
+Etelälahdentie|156|52100:85-109:138-150
+Etelälahdentie|192|77430:55-91:
+Etelälahdentie|201|06200:17-77:6-74
+Etelälahdentie|222|73900::84-650,73990::624-624
+Etelälahdentie|307|44200:35-37:
+Etelälahti|20|86680::
+Etelälahti|58|41660::
+Etelälahti|97|74595::
+Etelälahti|291|72300::
+Etelälammentie|156|50770:9-9:
+Etelälammintie|221|77700:7-153:,77770:7-7:
+Etelälehdontie|156|50600:5-9:10-10
+Eteläleikkaantie|192|77330:101-101:42-42
+Etelälinjakatu|284|23500:15-31:2-20
+Eteläloisto|33|00980::2-2
+Eteläluoto|177|35300:1-1:
+Etelämetsäntie|286|65280:1-17:2-16
+Etelämylly|58|19650::
+Etelämäenpisto|62|41800:51-51:
+Etelämäentie|58|41710:325-333:
+Etelämäentie|62|41710:99-201:
+Etelämäentie|76|03620:51-51:112-134
+Etelämäentie|100|68300:1-3:2-10
+Etelämäentie|182|21510::20-22
+Etelämäentie|199|28900::32-46
+Etelämäentie|232|41270:11-55:2-26
+Etelämäentie|237|21570:3-131:80-80
+Etelämäki|222|73900::
+Etelämäki|232|43220::
+Etelämäkivägen|100|68300:3-3:
+Etelän Pirskerin saari|13|29100:3-45:6-46
+Etelän Viertotie|225|11100:1-19:2-8
+Eteläniemenpolku|69|68100::4-24
+Eteläniementie|69|68100:197-197:16-274
+Eteläniementie|71|51200:107-203:,51440:47-191:44-44
+Eteläniementie|91|42700:91-99:,42800:87-87:
+Eteläniementie|113|71750:5-39:30-72
+Eteläniementie|154|29900:33-33:30-38
+Eteläniementie|156|51670::234-254
+Eteläniementie|224|85930:15-15:10-30
+Eteläniementie|216|10300:51-51:50-50
+Eteläniementie|289|78310:9-29:4-26
+Eteläniementie, Vuojasaari|71|51440:225-225:
+Eteläniemi|140|08800::16-86
+Eteläniemi|222|73900::
+Eteläniemi|267|72210::
+Eteläniitynkuja|160|65610:1-9:2-6
+Eteläniitynpolku|33|00720:5-5:
+Eteläniityntie|88|25700::106-106,25730:93-93:124-160
+Eteläniityntie|125|07800:5-145:30-30,07820:83-83:
+Eteläniityntie|160|65610:1-25:2-32
+Etelänkaipuu|106|48100:11-69:6-72
+Etelänkylä|69|85100::594-594
+Etelänkylä|209|86100::
+Etelänkylä Savenkangas|209|86100::
+Etelänkylä Sepänkivi|209|86100::
+Etelänkyläntie|69|85100:1-657:2-642,85140:691-871:642-888
+Etelänkyläntie|209|86100:5-141:2-156
+Etelänpolku|199|38600:15-31:12-20
+Eteläntie|0|37830:1-3:2-4
+Eteläntie|25|41580:65-85:20-20
+Eteläntie|40|39200:1-33:2-38
+Eteläntie|43|74100::160-160,74130:5-249:4-6,74510:275-275:334-346
+Eteläntie|85|94100::44-44,94700:9-401:386-428
+Eteläntie|199|28900:31-61:24-48
+Eteläntie|215|86400:3-17:6-18
+Eteläntie|283|66970:3-71:12-22
+Etelänummi|194|68600::10-10
+Etelänummikatu|194|68600:1-21:2-18
+Etelänväylä|85|94600::6-6
+Eteläojantie|68|87950:1-157:12-100
+Eteläojantie|166|52740:31-57:
+Eteläojantie|219|97665:3-5:,97700:3-7:
+Eteläpellontie|232|43100:3-3:2-6
+Eteläpellontie|301|66600:7-55:
+Eteläpelto|89|90440:5-7:8-36
+Eteläperäntie|57|79600::286-286
+Eteläpiha|100|68300:1-7:4-4
+Eteläpihlaja|227|96500:3-25:2-20
+Eteläpitkäkatu|220|26100:1-31:2-34
+Eteläpohjantie|266|34270:31-39:8-46
+Eteläpoikkikatu|199|28200:19-29:18-30
+Eteläpolku|285|91700:1-17:4-18
+Eteläportintie|62|40530:5-17:8-8
+Eteläpuisto|199|28100:9-19:10-20
+Eteläpuisto|266|33200::2-6
+Eteläpuistokatu|106|48100:1-7:2-4
+Eteläpuolentie|120|86710:3-953:72-844
+Eteläpuolentie|203|93277:263-609:28-706
+Eteläpäänniemi|103|81120:11-11:
+Eteläpäänpolku|76|03600::54-54
+Eteläpääntie|54|81200::170-170,81260::150-160
+Eteläpääntie|59|83910:29-73:10-198
+Eteläpääntie|103|81200::126-250,81260::126-420
+Eteläpääntie|113|71360:71-139:68-136
+Eteläpääntie|129|62185::118-170
+Eteläpääntie|161|40900::
+Eteläpääntie|238|54770:45-45:8-78
+Eteläpääntie|243|29810::2-2
+Eteläpääntie|306|63660:25-25:60-60
+Etelärakka|96|99130:1-51:2-20
+Etelärannanpolku|54|82220::12-26
+Etelärannantie|12|27510:7-305:28-168
+Etelärannantie|25|41520:221-221:,77120:221-221:
+Etelärannantie|81|62200:3-3:2-2
+Etelärannantie|166|19410::50-50,52980::50-50
+Etelärannantie|179|90910::74-98
+Etelärannantie|239|58200:1-15:2-16
+Etelärannantie|246|71800:25-69:36-36
+Etelärannantie|280|91620::158-158,91640:29-639:44-360
+Etelärannantie|286|65410::62-100
+Etelärannantie|292|37370:1-15:
+Etelärannanvierto|113|71310::40-60
+Eteläranta|2|85200::
+Eteläranta|33|00130:9-11:2-18
+Eteläranta|40|39200:1-9:8-8
+Eteläranta|41|14500:15-19:14-14
+Eteläranta|45|39500:3-17:
+Eteläranta|113|70820:1-33:2-32
+Eteläranta|142|12600::26-36
+Eteläranta|156|50600::4-40
+Eteläranta|179|91300:3-3:44-68
+Eteläranta|192|76100:19-19:
+Eteläranta|199|28100:9-9:2-10,28760::
+Eteläranta|227|96300:1-99:8-124
+Eteläranta|277|91800:1-9:2-12
+Eteläranta|282|41240::
+Eteläranta A|256|58700:57-57:24-50
+Eteläranta B|256|58700:19-19:16-16
+Etelärantakatu|85|94100:1-25:4-32
+Eteläreimarintie|33|00980:9-9:
+Etelärinne|11|02710:3-5:4-6
+Etelärinne|45|39500:17-29:10-20
+Etelärinne|96|99130::
+Etelärinne|100|68300:1-9:2-8
+Etelärinne|107|45610:1-5:4-8
+Etelärinne|215|92160:3-3:2-2
+Etelärinne|227|96100:27-39:28-34
+Etelärinne|228|56120:3-23:10-14
+Etelärinne|234|24130:1-9:2-16
+Etelärinne|245|92500::2-10
+Etelärinnetie|39|05620:1-5:2-2
+Etelärinteentie|25|41500:3-19:4-28
+Etelärinteentie|49|99830::10-16
+Etelärinteentie|86|98420:1-51:
+Etelärinteentie|122|15560:11-17:6-20
+Etelärinteentie|179|91300:13-45:14-46
+Etelärinteentie|183|88300:1-7:6-8
+Etelärinteentie|216|10300::12-44
+Etelärinteentie|241|61410:1-9:2-12
+Etelärinteentie|262|54920:1-21:2-28
+Etelärinteentie|266|33680:43-75:30-42
+Etelärinteentie|286|66510:5-9:8-30
+Etelärinteentie|294|74200:7-77:34-136
+Etelärinteentie|304|34150:9-11:2-2
+Etelärinteentie|305|32100:15-23:
+Eteläsaarentie|258|89600::10-10,89800::10-12
+Eteläsaari|199|28900:47-47:10-10
+Eteläsaari|213|36450::
+Eteläsalmentie|66|21620:1-7:2-4
+Eteläsalontie|91|42700:185-231:,42910:185-229:
+Eteläsalontie|102|44370::18-30
+Eteläsalontie|134|79410:71-397:232-568
+Eteläselkäsaarenpolku|85|94100::2-28
+Eteläseläntie|57|79690:213-213:132-140
+Eteläseläntie|156|51520:1-1:2-4
+Eteläsuomentie|89|90440:371-371:208-210
+Eteläsvaarantie|227|97310:27-27:80-80
+Etelätalontie|57|79600:9-21:2-18
+Etelätalontie|156|50100::8-8,50800:1-5:2-8
+Etelätalontie 4b Kotkatsaari|156|50800::
+Etelätie|11|02710:1-49:2-46
+Etelätie|41|14930:7-7:14-14
+Etelätie|51|64900:5-13:2-10
+Etelätie|64|42100:1-15:4-22
+Etelätie|106|49300:29-85:24-86
+Etelätie|107|46900:1-15:4-8
+Etelätie|122|15610:1-43:2-42
+Etelätie|140|09220:3-31:20-26
+Etelätie|156|50190:1-9:2-6
+Etelätie|165|35800:1-7:2-6
+Etelätie|241|61100:7-9:2-8
+Etelätie|301|66600:5-5:4-4
+Etelätie|304|34110:11-21:
+Etelätuulenkaarre|41|13270:3-9:4-4
+Etelätuulenkuja|179|90460:1-3:2-6
+Etelätuulentie|88|25730::42-80
+Etelätuulentie|179|90910:51-63:
+Etelätuulentie|285|88340::112-112,91760:53-53:,92810::8-8
+Etelätuuli|184|21600:1-1:6-10
+Etelätuvantie|256|58700:1-1:2-4
+Etelävalkeisentie|222|73850::90-90
+Eteläviitankuja|11|02330::4-4
+Eteläviitta|11|02330:5-15:
+Etelävuorentie|66|21500:45-45:44-44
+Eteläväylä|62|40530:17-17:6-6
+Eteläväylä|100|67100::,67600::32-32
+Eteläväylä|199|28540::24-44,28610:1-19:2-34
+Etentie|70|36200:19-19:
+Eterintie|107|45200::8-8
+Etermaholmen|248|01120::40-52
+Eterpuuntie|116|23360:21-21:12-44
+Etnagränden|288|01390:1-7:2-12
+Etnankuja|288|01390:1-7:2-12
+Etnarör Elverk|26|10900::
+Etnarör Sähkölaitos|26|10900::
+Etniementie|34|52550:139-139:
+Etola|35|16800::
+Etolantie|133|37550:9-9:2-20
+Etolantie|164|04820:15-15:12-100,04920::100-100
+Etreprenörsvägen|143|07900::2-2
+Etsenniementie|192|77570::14-50
+Etseojantie|240|99640::12-12
+Etsijäntie|216|10300::90-90
+Ettan|11|02820:1-15:4-22
+Ettermyrsvägen|288|01490:1-13:2-14
+Ettokuja|227|96440:1-3:2-4
+Ettosoja|250|99620::
+Ettotie|96|99130:1-31:2-46
+Ettotie|250|99600:1-41:2-16
+Etu- ja Takarajasti|256|58700::,58770::
+Etu-Aholantie|48|55100::226-226
+Etu-Aholantie|128|55100:5-265:22-212
+Etu-Ameriikantie|199|28660:135-247:92-198
+Etu-Hankkion katu|266|33700:1-21:8-20
+Etu-Heikkiläntie|35|16800:59-67:4-80
+Etu-Heikkiläntie|164|16670:55-75:2-148
+Etu-Hornan tie|276|04460:47-87:26-86
+Etu-Hätiläntie|41|13270:5-59:6-130
+Etu-Ikola|58|41770::
+Etu-Ikolantie|58|41770:7-489:6-362
+Etu-Kanavuorentie|62|40800:1-185:2-186
+Etu-Metsolagatan|140|08150:1-21:4-26
+Etu-Metsolankatu|140|08150:1-21:4-26
+Etu-Pakari|168|29270::2-50
+Etu-Rajasti|256|58700::
+Etu-Rajasti Iinsalo|256|58700::,58770::
+Etu-Rajasti Iitlahti|256|58700::
+Etu-Rajastin Saari|256|58700::
+Etu-Reittu|239|57230:1-1:2-2
+Etu-Salmisentie|285|91780::30-30
+Etu-Silmon tie|41|13270:25-25:6-10
+Etu-Varmantie|62|41870:165-849:88-800
+Etu-Veno|53|14200::106-106
+Etu-ikolantie|58|41770::362-362
+Etu-ja Takarajastin|256|58700::
+Etuanttilantie|304|34110:5-11:6-6
+Etuhaankatu|266|33720:3-7:4-10
+Etuhaantie|0|37830:95-95:
+Etuhaantie|37|31640::4-8
+Etuhaarantie|37|31640::8-8
+Etuharjuntie|253|74345:9-41:
+Etukaari|195|44800:1-3:2-4
+Etukari|273|95400:45-53:
+Etukarintie|85|94900:17-17:64-68
+Etukentäntie|179|90820:1-1:2-4
+Etukilventie|238|54800:25-95:62-62
+Etukoivistontie|41|14680::40-58
+Etukuja|48|55800:1-1:
+Etukuja|215|92100:1-3:2-4,92120:3-3:
+Etukuja|241|60550::2-4
+Etukuja|297|62800:3-5:2-6
+Etukyläntie|106|48310:1-19:8-24
+Etukämpäntie|13|27100:569-569:506-608,27110::714-714,27170:3-735:8-606
+Etulahdentie|140|09630::46-66
+Etulahtivägen|140|09630::46-66
+Etulampareentie|239|58580:75-75:,58690:31-75:82-82
+Etulantie|35|15700:15-41:
+Etulantie|57|78850:15-15:6-6,78900:13-13:
+Etulinja|128|54100:89-127:28-110
+Etulinjantie|216|10470:1-41:2-32
+Etulinjavägen|216|10470:1-41:2-32
+Etumartinkatu|39|05800:13-13:,05810:1-27:4-4
+Etumartinkuja|39|05810:1-1:
+Etumetsänkuja|173|01810:11-11:10-10
+Etumetsänpolku|33|00620:1-5:2-8
+Etumetsäntie|33|00620:1-13:2-16
+Etumiehenkuja|130|41340:3-11:4-8
+Etumiehentie|179|90420:1-19:2-12
+Etuniemenkuja|11|02230:5-7:4-6
+Etuniemenkuja|34|52550::2-2
+Etuniemenniitty|11|02230:3-7:4-4
+Etuniemenrinne|11|02230:3-3:
+Etuniementie|11|02230:1-19:2-14
+Etuniementie|34|52550:37-221:2-230
+Etuniituntie|237|21590::32-32
+Etuniituntie|290|23200:11-11:26-28
+Etuniitynkatu|266|33580:3-5:2-10
+Etunimentie|34|52550:101-101:
+Etupalokuja|278|28400:11-25:2-12
+Etupellontie|33|00680:3-19:2-8
+Etupelto|140|10360:9-41:
+Etupolku|107|45370:3-3:2-4
+Etupolku|277|91800:1-5:2-8
+Etuportintie|107|46810:11-21:2-20
+Etupyörä|277|91800:1-3:2-4
+Etupääntie|179|90650:1-47:2-36
+Eturajasti|256|58700::
+Eturajasti Iinsalo|256|58770::
+Eturajasti Iitlahti|256|58700::
+Eturakka|96|99130:1-11:2-18
+Etureentie|179|90650:1-15:2-30
+Eturuskonkatu|266|33720:1-1:2-2
+Etusaarentie|253|74300::
+Etusaari|134|79150::190-220
+Etusaari|165|35990:1-1:
+Etusaari|213|36450::,36570::
+Etusaari|221|77700:77-293:40-154
+Etusaari Likoniemi|213|36450::
+Etusaari Peltokallio|213|36450::
+Etusaari Rantasauna|213|36450::
+Etusaari Riukuranta|213|36450::
+Etusuora|60|35500:1-3:
+Etusuora|137|21350:3-15:2-10
+Etutie|173|05620:7-33:
+Etutii|69|85100:1-3:2-4
+Etuvaarantie|227|97685:51-55:56-56
+Etuvartio|11|02600:1-1:
+Etuvetkantie|77|43500:1-17:2-12
+Etuviidankuja|81|62200:1-1:
+Etuvääränpolku|113|71150:63-67:
+Etätie|223|56610:67-67:,56730:69-69:

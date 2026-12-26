@@ -1,0 +1,846 @@
+BOSKÄR|286|65280::
+Boaresbáiki|281|99980::4-4
+Boaresjohnjaljbmi, Vetsikko|281|99980::
+Bobackantie|187|68530::110-110
+Bobackavägen|112|22830:1-3:16-16
+Bobackavägen|187|68530::110-110
+Bobackvägen|160|66580:15-15:10-12
+Bobergintie|108|64480:15-37:30-50
+Bobergsvägen|108|64480:15-37:30-50
+Bobergsvägen|194|68630:1-3:2-16
+Bobäck|11|02780::
+Bobäcksbacken|94|02440:3-61:8-64
+Bobäcksberget|94|02440:3-9:
+Bobäcksgränden|94|02430::2-2,02440::22-24
+Bobäcksstigen|94|02440:7-11:6-12
+Bobäckstranden|94|02440:1-29:26-26
+Bobäcksvägen|94|02440::
+Bobäcksvägen|286|65300:1-11:2-6
+Bockabergintie|184|21600:27-115:12-110
+Bockabergsvägen|184|21600:27-115:12-110
+Bockbacken|288|01690:3-13:4-8
+Bockberget|88|25960::
+Bockbergintie|301|66800:5-45:4-58
+Bockbergsvägen|288|01690:3-25:2-26
+Bockbergsvägen|301|66800:5-45:4-58
+Bockbodantie|216|10300:1-89:52-86,10600:143-403:362-416
+Bockbodavägen|216|10300:1-89:52-86,10600:143-403:362-416
+Bocken o Geten|108|64100::2-2
+Bocken och Geten|108|64140::
+Bockgatan|286|65230:3-17:2-4
+Bockhamnintie|248|06880:3-25:34-34
+Bockhamnsvägen|248|06880:3-25:34-34
+Bockholm|11|02230::30-134
+Bockholm|17|22710::64-100
+Bockholm|50|10270::14-14
+Bockholm|79|64260::
+Bockholm|184|21600::,21650::,21760::,23390::
+Bockholm|220|26100::2-2
+Bockholm|235|22430::
+Bockholm Kallsö|17|22710::
+Bockholmen|88|25820::,25900::
+Bockholmen|143|07740:1-1:
+Bockholmen|248|06880::8-194
+Bockholmen (Villinge)|33|00850::80-80
+Bockholmen-Gåsholmen|201|07370::10-344
+Bockholmens sidoväg|194|68600:11-19:
+Bockholminpolku|109|68500:31-31:12-28
+Bockholmintie|94|02480:3-21:22-22
+Bockholmintie|100|67300:3-3:6-6
+Bockholmintie|184|21650:27-91:12-92,21660::52-52
+Bockholmintie|286|65380:7-7:10-16
+Bockholmsbrovägen|7|22930:39-41:8-8
+Bockholmsgrynnan|109|68500:1-1:
+Bockholmsstigen|109|68500:31-31:12-28
+Bockholmssvängen|194|68600:23-23:12-12
+Bockholmsudden|132|22610:107-107:
+Bockholmsvägen|17|22710:31-43:
+Bockholmsvägen|79|64260:295-295:170-296
+Bockholmsvägen|94|02480:3-21:22-22
+Bockholmsvägen|100|67300:3-3:6-6
+Bockholmsvägen|108|64100:1-33:2-30
+Bockholmsvägen|184|21650:27-91:12-92,21660::52-52
+Bockholmsvägen|194|68600::4-6
+Bockholmsvägen|286|65380:7-7:10-16
+Bockhuvudet|201|01180::2-2
+Bockhällorna|104|66290::
+Bockklobb|88|25900::
+Bockmöllergatan|283|66900:1-17:2-18
+Bockmöllerinkatu|283|66900:1-17:2-18
+Bocknäsvägen|132|22610:15-225:14-228
+Bockrotsvägen|288|01300:1-7:4-6
+Bocks|249|08700::
+Bocksbacka idrottspark|33|00720::
+Bocksbackabågen|33|00700:3-17:,00720:55-59:2-2,00780::18-18
+Bocksbackaplanen|33|00720:1-3:2-4
+Bocksgränden|33|00780::2-2
+Bocksintie|249|08700:25-185:44-166
+Bockskär|24|22240::
+Bockskär|121|22730::
+Bockstigen|288|01690:1-1:2-2
+Bocksvägen|249|08700:25-185:44-166
+Bockträsk|11|02780::
+Bockörsvägen|149|66240:63-63:14-180
+Boda|24|22240:31-31:10-56
+Boda|216|10600::
+Boda Gunnarsvägen|24|22240:53-53:
+Boda I|88|25860::
+Boda II|88|25860::
+Boda III|88|25860::
+Boda Tallholmen|184|21600::,21630::
+Boda Tingsvägen|24|22240:49-153:24-174
+Bodabackantie|187|68810::30-30
+Bodagränd|216|10650:1-7:2-6
+Bodalintie|88|25700::130-130,25710:41-41:164-164
+Bodalintie|216|10600:19-165:4-164
+Bodalskilsvägen|7|22840:25-25:
+Bodalsvägen|88|25700::130-130,25710:41-41:164-164
+Bodalsvägen|216|10600:19-165:4-164
+Bodankaari|216|10600::14-14,10650:7-15:2-38
+Bodankuja|216|10650:1-7:2-6
+Bodantie|184|21600:1-289:52-290
+Bodantie|149|66100:1-9:
+Bodanvägen|160|65650:17-171:16-166
+Bodasvängen|216|10600::14-14,10650:7-15:2-38
+Bodatingsvägen|24|22240::174-174
+Bodavägen|184|21600:1-289:52-290
+Bodavägen|149|66100:1-9:
+Bodbacka|174|64610::
+Bodbackantie|109|68700:9-43:2-42
+Bodbackantie|88|25860:1-1:
+Bodbackantie|174|64610:99-99:66-66
+Bodbackantie|187|68810:49-49:8-30,68830:49-49:30-60
+Bodbackastigen|88|25900:19-33:2-26
+Bodbackavägen|109|68700:9-43:2-42
+Bodbackavägen|187|68810:49-49:8-30,68830:49-49:30-60
+Bodbacksvägen|11|02940:7-9:
+Bodbacksvägen|88|25860:1-1:
+Bodbackvägen|174|64610:39-169:32-160
+Bodberget|184|21600::2-6
+Bodbergsvägen|184|21600:1-5:2-16
+Boddalsvägen|7|22920:25-25:
+Bodgränd|184|21600:3-5:2-2
+Bodgränden|94|02430:3-3:2-2
+Bodgränden|140|08700:1-7:2-6
+Bodgränden|286|65380:1-1:2-2
+Bodholm|301|66800::
+Bodholmen|301|66640:87-87:34-84,66800:87-87:
+Bodholmen Hästhagan|301|66800::
+Bodholminkatu|194|68620:3-3:2-4
+Bodholmsgatan|194|68620:3-3:2-4
+Bodholmsvägen|7|22920::30-30,22930:25-25:4-22
+Bodholmsvägen|301|66800::136-144
+Bodiscovägen|257|22530:25-25:
+Bodkarsjövägen|132|22610:25-277:14-262
+Bodkaröjvägen|132|22610:31-397:294-294
+Bodkärrvägen|174|64250:27-27:
+Bodlängan|288|01660:9-31:6-6
+Bodnyckeln|288|01660:1-11:2-4
+Bodnäs|184|21600::
+Bodnäs strandväg|184|21600:15-155:72-162
+Bodnäsin rantatie|184|21600:15-155:72-162
+Bodnäsintie|184|21600:11-337:90-340
+Bodnäsvägen|184|21600:11-337:90-340
+Bodomgränden|11|02940:1-7:4-12
+Bodominkuja|11|02940:1-7:4-12
+Bodomintie|11|02740:35-37:,02940:3-31:2-14
+Bodomvägen|11|02740:35-37:,02940:3-31:2-14
+Bodspången|26|10940:1-9:4-8
+Bodstegen|288|01660:13-13:
+Bodstrandvägen|160|66590:13-39:6-36
+Bodsön|147|68570:139-313:94-298
+Bodviksvägen|132|22610::
+Bodvikvägen|132|22610:23-25:
+Bodvägen|33|00390:1-15:2-20
+Bodvägen|100|67600:1-23:2-36
+Bodvägen|108|64480:9-53:4-18
+Bodvägen|160|65870:9-15:8-26
+Bodvägen|248|04130:1-9:2-4
+Bodängintie|88|25830:51-51:26-44,25840:11-371:16-296
+Bodängintie|143|07900:33-35:32-32
+Bodängsvägen|88|25830:51-51:26-44,25840:11-371:16-296
+Bodängsvägen|143|07900:33-35:32-32
+Bodö|88|25930::,25950::
+Bodö|184|21680::
+Bodö|201|01180:609-611:16-630
+Bodö|301|66560::,66640::
+Bodö Bässholmen|201|01180::18-18
+Bodö Getholmen|301|66640::
+Bodö Grisselholmen|201|01180::80-80
+Bodö Sjöbevakningsstation|184|21680::
+Bodö Svartholmen|201|01180::82-82
+Bodö skogsbilväg|160|66560::
+Bodö/Lekmo|301|66640::
+Bodöarna|88|25950::
+Bodöholmen|88|25950::
+Bodöholmintie|301|66560:131-141:98-174,66640::126-126
+Bodöholmvägen|301|66560:131-141:98-174,66640::126-126
+Bodön Bässholmen|201|01180::18-18
+Bodön Grisselholmen|201|01180::80-80
+Bodön Merivartiostoasema|184|21680::
+Bodön Svartholmen|201|01180::82-82
+Bodönpolku|187|68530::36-42
+Bodöntie|11|02380::2-6
+Bodöntie|100|68550:13-79:6-40
+Bodöntie|187|68530:73-149:16-210
+Bodöntie|201|01180:9-45:14-48
+Bodören|286|65410:31-31:30-34
+Bodöskatan|100|68550::
+Bodöskatantie|100|68550:25-203:20-212
+Bodöskatavägen|100|68550:25-203:20-212
+Bodöstigen|187|68530::36-42
+Bodövägen|11|02380::2-6
+Bodövägen|100|68550:13-79:6-40
+Bodövägen|187|68530:73-149:16-210
+Bodövägen|201|01180:9-45:14-48
+Boe|201|07110::42-42
+Bofallintie|88|25840:69-71:36-260
+Bofallsvägen|88|25840:69-71:36-260
+Bofinken|216|10640:1-3:4-4
+Bofinkgränd|187|68600:1-1:2-4
+Bofinksgatan|33|00770:1-7:2-10
+Bofinksgatan|100|67800:3-27:2-30
+Bofinksgränden|288|04260:3-7:4-8
+Bofinksgränden|274|20610:1-1:2-2
+Bofinksstigen|208|49220::4-4
+Bofinkstigen|216|10320:3-15:2-14
+Bofinksvägen|11|02660:1-23:2-22
+Bofinksvägen|288|04260:1-7:
+Bofinksvägen|50|10210:3-11:4-14
+Bofinksvägen|140|08350:1-29:2-14
+Bofinksvägen|208|49220::12-14
+Bofinksvägen|201|06400:1-3:2-8
+Bofinkvägen|108|64100:1-3:2-4
+Bofjärd|17|22710::
+Bofjärdintie|184|21600:7-99:60-106
+Bofjärdsvägen|17|22710:41-197:42-104
+Bofjärdsvägen|184|21600:7-99:60-106
+Bofjärdsvägen|149|66240:129-325:18-148
+Bogatan|301|66800:11-11:
+Bogdanoff|281|99980::
+Boggigatan|274|20200:7-9:2-2
+Bogikuja|183|88300:1-1:4-4
+Bogrund|108|64100::
+Bogrundsvägen|174|64210::28-28
+Bogränd|150|22100::
+Bogsböle|88|25700::466-466,25710::
+Bogserbåtsgatan|140|08100:1-9:2-10
+Bogskär|56|22130::,22150::
+Bogträgränden|33|00750:1-3:2-6
+Bogträgränden|288|01640:1-7:4-8
+Bogträvägen|33|00750:1-9:2-16
+Bogvägen|33|00870:1-9:4-4
+Bohlsundsvägen|160|65730:11-83:112-112,65760:91-91:
+Boholmankuja|109|68500:3-3:
+Boholmen|11|02380::
+Boholmen|143|07930:77-77:
+Boholmintie|109|68500:161-351:256-358
+Boholmsgränd|109|68500:3-3:
+Boholmsvägen|109|68500:161-351:256-358
+Boijenkatu|266|33900:3-5:2-2
+Boijentie|216|10420:7-7:6-6
+Boijevägen|216|10420:7-7:6-6
+Boistön Merivartioasema|143|07900::
+Bojen|33|00890:3-3:2-6
+Bojen|50|10210::4-6
+Bojgränden|33|00980:1-5:2-4
+Bojnäs|216|10600::
+Bojnäset|216|10520:7-41:,10600:7-41:110-110
+Bojstigen|33|00980:1-5:2-4
+Bojvägen|33|00980:1-17:2-34
+Bojvägen|147|68555:5-17:4-22
+Bojvägen|194|68620:3-9:4-14
+Bokarbetaregatan|33|00170::2-14
+Bokbacksgränden|274|20900:1-9:2-10
+Bokbindarevägen|201|06830:5-35:
+Bokgatan|11|02250::6-6
+Bokgränden|288|01360:1-11:2-26
+Bokgången|11|02250:1-9:2-8
+Bokgården|11|02250:1-5:2-4
+Bokhållargatan|33|00520:1-3:2-4
+Bokhållargränden|11|02770:3-7:4-4
+Bokrokintie|104|66210::
+Bokroksvägen|104|66210::
+Bokstigen|143|07955:7-7:6-10
+Bokullavägen|300|22550::32-32
+Bokullintie|174|64200::10-10
+Bokullsvägen|174|64200:5-9:2-10
+Bokvägen|288|01360:3-19:4-12
+Bokvägen|286|65370:1-29:2-18
+Bolagsgränden|288|01610:1-5:2-2
+Bolagsgränden|82|02700:1-3:2-4
+Bolagsgränden|160|65610::2-2,66530:1-1:6-6
+Bolagsvägen|82|02700:1-33:2-26
+Bolagsvägen|160|66530::12-12
+Bolarskogsgatan|11|02280::2-2
+Bolarskogsgränden|11|02280::6-8
+Bolarskogssänkan|11|02280:5-7:
+Bolax|88|25870::,25900::
+Bolax Appelö|88|25900::
+Boldtinkatu|140|08100:9-15:2-4
+Boldtsgatan|140|08100:9-15:2-4
+Boliden|216|10300:23-23:16-16
+Bolidintie|50|10120:31-31:16-50
+Bolidsvägen|50|10120:31-31:16-50
+Bolidsvägen|174|64220:1-9:4-8
+Bolidvägen|160|65930:45-141:58-80
+Bolkören|149|66240::
+Bolla|201|07130::
+Bollbackabrinken|33|00740:1-11:2-12
+Bollbackagränden|33|00740:1-5:2-12
+Bollbackavägen|33|00740:1-9:2-14
+Bollböle strandväg|184|21610:31-49:10-60
+Bollbölen rantatie|184|21610:31-49:10-60
+Bollbölentie|184|21600::392-392,21610:19-391:6-392,21630::6-20
+Bollbölevägen|184|21600::392-392,21610:19-391:6-392,21630::6-20
+Bollgatan|286|65230:1-17:2-30
+Bollgränd|109|68700:1-1:2-2
+Bollgränd|283|66900:1-9:2-12
+Bollgränden|33|00980:1-5:6-12
+Bollgränden|288|01280:1-3:2-4
+Bollhall|194|68620::
+Bollhalla Norrböle|56|22100::
+Bollhalla Norrböle|150|22100::
+Bollhallavägen|56|22100:1-3:
+Bollhallsvägen|88|25860::2-2
+Bollhallsvägen B|88|25860:1-1:
+Bollplansvägen|50|10120:3-19:
+Bollplansvägen|274|20520::
+Bollspelsvägen|11|02120:5-5:
+Bollsta Tallkulla|216|10440::
+Bollstad|50|10210::,10230::
+Bollstad|216|10420::
+Bollstad|249|02580::
+Bollstad Flacksjöholmen|216|10440::
+Bollstad Svartnäs|50|10230::
+Bollstad svartnäs|50|10230::
+Bollstadintie|249|02580:1-19:10-14
+Bollstadsvägen|249|02580:1-19:10-14
+Bollstadvägen|216|10440:3-15:6-8
+Bollstantie|50|10210:1-17:2-12
+Bollstantie|216|10440:3-15:6-8
+Bollstavägen|50|10210:1-17:2-12
+Bollträvägen|288|01280:5-17:6-22
+Bollvägen|288|01280:1-47:2-54
+Bollvägen|140|08800:5-5:6-10
+Bolobacken|11|02280:1-9:2-4
+Bologränden|11|02280:1-3:2-6
+Bolomaren|11|02210::8-12
+Bolotvägen|160|65450:359-375:358-370,65460:15-105:52-54,65480:105-105:
+Boloängen|11|02280:5-5:
+Boloängsgränden|11|02280:3-17:4-10
+Boloängshörnet|11|02280:1-7:2-6
+Boloängsvägen|11|02280:1-7:2-12
+Bolstaholm|18|22240::,22340::
+Bolstaholmsvägen|18|22340::22-22
+Bolstavägen|150|22100:3-13:4-12
+Bolviksstigen|17|22710::46-46
+Bolviksvägen|132|22610:7-55:4-84
+Bolvägen|15|22410:1-1:2-6
+Bolåkersgränden|286|65410:5-21:22-22
+Bolåkersgården|11|02770:5-5:4-6
+Bolåkersvägen|11|02810:3-25:6-22
+Bolåkersvägen|286|65410:15-135:12-164
+Bomanintie|216|10420:11-13:8-30
+Bomansonintie|33|00570:1-15:10-12
+Bomansonsvägen|33|00570:1-15:10-12
+Bomansvägen|56|22150:17-181:34-240
+Bomansvägen|216|10420:11-13:8-30
+Bomarsklobben|88|25940::
+Bomarsund|216|10600:13-23:4-28
+Bomarsund|257|22530::
+Bomarsunds gård|257|22530::
+Bombgränd|201|06750:1-3:2-2
+Bomgränden|274|20900:1-23:
+Bommaksentie|143|07930:11-43:24-24
+Bommasvägen|143|07930:11-43:24-24
+Bomossan tilustie|187|68810::200-200
+Bomossantilustie|187|68810::200-200
+Bomossens ägoväg|187|68810::200-200
+Bompantie|215|92220:13-27:
+Bomullgränd|286|65200::4-8
+Bomvägen|201|06150:1-15:2-22
+Bondaksentie|50|10160:13-37:36-40
+Bondaksentie|88|25710:7-23:4-18
+Bondaksentie|125|07810::10-44
+Bondaksentie|248|01150:7-75:16-58
+Bondarby|94|02480::
+Bondarbyntie|94|02420:175-201:170-200,02480::80-142
+Bondarbyvägen|94|02420:175-201:170-200,02480::80-142
+Bondasholmsstigen|208|49270:71-71:
+Bondasholmsvägen|208|49270:1-21:22-158
+Bondasvägen|50|10160:13-37:36-40
+Bondasvägen|88|25710:7-23:4-18
+Bondasvägen|125|07810::10-44
+Bondasvägen|248|01150:7-75:16-58
+Bondbackagränden|143|07740:1-25:14-26
+Bondbackankuja|143|07740:1-25:14-26
+Bondbackanpolku|143|07740:11-25:
+Bondbackastigen|143|07740:11-25:
+Bondbacken|143|07740:23-95:46-270
+Bondby|216|10300::
+Bondbyntie|216|10300:1-1:40-40
+Bondbyvägen|216|10300:1-1:40-40
+Bondböle|216|10520::
+Bondbölentie|216|10520:41-41:70-70
+Bondbölevägen|216|10520:41-41:70-70
+Bondegatan|100|67100:3-35:2-10
+Bondens väg|201|06400::2-14
+Bondentie|108|64460:19-25:16-16
+Bondentie|187|68920:19-79:4-78
+Bondevägen|33|00790:1-25:6-14
+Bondevägen|288|01760::2-6
+Bondevägen|108|64460:19-25:16-16
+Bondevägen|143|07900:1-17:2-14
+Bondevägen|160|66530:1-5:2-8
+Bondevägen|187|68920:19-79:4-78
+Bondevägen|286|65380::58-58
+Bondintie|187|68930:11-11:
+Bondistået|160|66550:7-31:38-38
+Bondsintie|187|68930:11-45:12-22
+Bondsvägen|187|68930:11-45:12-22
+Bondtorp|24|22240::2-6
+Bondtorpsvägen|24|22240:3-23:10-26
+Bondtorpvägen|24|22240:3-3:
+Bondängarna|216|10420:19-61:40-60
+Bonettipolku|274|20730:1-5:4-4
+Bonholm|184|21600::,21630::
+Bonkvik Tellholm|24|22240::
+Bonnentie|60|35500:7-15:6-8
+Bonnettstigen|274|20730:1-5:4-4
+Bonnsviksvägen|112|22810:51-51:
+Bonskogintie|283|66900:1-9:12-154
+Bonskogsvägen|283|66900:1-9:12-154
+Bonäs|184|21710::
+Bonäs|216|10520::
+Bonäs Prästgård|194|68620::
+Bonäsgatan|194|68600::,68620:1-29:2-30,68630:17-17:
+Bonäsgrundet|8|22270::
+Bonäsgränd|194|68620::2-2
+Bonäsinkatu|194|68600::,68620:1-29:2-30,68630:17-17:
+Bonäsinkuja|194|68620::2-2
+Bonäsintie|143|07880:3-65:72-72
+Bonäsintie|184|21710:3-399:2-400
+Bonäsintie|201|07350:5-5:12-40
+Bonäsintie|216|10520:93-241:96-242,10600::168-168
+Bonäsintie|283|66900:105-389:106-364
+Bonäsintie|286|65230:3-15:2-14
+Bonäsniementie|50|10230:9-51:
+Bonässkatantie|160|66580:9-9:4-4
+Bonässkatavägen|160|66580:9-9:4-4
+Bonässtigen|8|22270:29-29:28-28
+Bonäsuddsvägen|50|10230:9-51:
+Bonäsvägen|143|07880:3-65:72-72
+Bonäsvägen|184|21710:3-399:2-400
+Bonäsvägen|160|66530:3-31:8-8
+Bonäsvägen|174|64200::2-2
+Bonäsvägen|201|07350:5-5:12-40
+Bonäsvägen|216|10520:93-241:96-242,10600::168-168
+Bonäsvägen|283|66900:105-389:106-364
+Bonäsvägen|286|65230:3-15:2-14
+Boovägen|235|22430:1-1:2-2
+Boratbokca|281|99990::
+Borgarbackantie|109|68500::8-24
+Borgarbackavägen|109|68500::8-24
+Borgaregatan|283|66900:1-47:2-40
+Borgaregatan|286|65230:1-19:4-32,65300::24-34
+Borgaren|286|65170::
+Borgargränden|33|00750:1-1:2-2
+Borgarlastigen|33|00950:1-1:
+Borgarmalmsstigen|194|68620::6-12
+Borgarmalmsvägen|194|68600:1-1:4-4,68620:1-7:2-8
+Borgarmalmsvägen|283|68620:5-5:
+Borgars|26|10820::
+Borgarsintie|88|25820:7-13:2-2
+Borgarsvägen|88|25820:7-13:2-2
+Borgarvägen|33|00750:3-3:8-8
+Borgarören|160|65970::
+Borgarören, Borgarörfjärden|160|65970::
+Borgbacksvägen|201|06100:1-11:4-4
+Borgbergsvägen|33|00950:1-21:2-30
+Borgboda|235|22430:23-23:26-26
+Borgbrostigen|33|00950:1-1:2-2
+Borgby|216|10440::
+Borgby|248|04130::
+Borgbyggargränden|11|02600:3-3:
+Borgbyggarvägen|33|00810:1-13:10-16,00880::2-8
+Borgbyntie|216|10440:1-5:6-6
+Borgbyvägen|201|07130:389-569:390-602
+Borgbyvägen|216|10440:1-5:6-6
+Borgbyvägen|248|04130:15-227:22-316
+Borgflyttsvägen|8|22270:17-43:
+Borgfrustigen|33|00950:1-5:2-8
+Borgfrökens gränd|33|00950:1-3:2-2
+Borggatan|201|06100:3-9:6-18
+Borggränd|201|06100:1-1:4-4
+Borgherregränden|33|00950:1-9:2-18
+Borgherrevägen|33|00940:41-41:28-28,00950:1-37:4-26
+Borgin Huvila|94|02510::
+Borginkatu|289|78300:9-17:4-4
+Borginkuja|138|91900:1-9:
+Borginpolku|100|67400::12-18
+Borgintie|11|02700:7-7:6-10
+Borgintie|53|11120::52-84
+Borgintie|82|02700:1-3:2-4
+Borgintie|100|67400:1-41:2-20
+Borgintie|225|11120:3-43:10-14
+Borgkarlagränden|33|00950:1-11:4-12
+Borgkarlastigen|33|00950:3-5:2-8
+Borglägerstigen|100|67100::6-6
+Borglägervägen|100|67100:1-31:2-32
+Borgmanintie|216|10420:19-55:18-110
+Borgmansvägen|216|10420:19-55:18-110
+Borgmestaregatan|100|67100:33-33:
+Borgmästarebrinken|33|00160:1-13:2-8
+Borgmästaregatan|100|67100:1-39:2-36
+Borgmästargatan|201|06100:1-5:2-14
+Borgmästargatan|274|20750:3-7:2-12
+Borgmästargrundsvägen|194|68600:1-19:4-16
+Borgmästarintie|301|66600:15-15:,66640:17-31:30-30
+Borgmästarsgatan|216|10300:25-25:62-62,10320:9-51:18-50
+Borgmästarsgärdet|187|68820::
+Borgmästarsinkatu|216|10300:25-25:62-62,10320:9-51:18-50
+Borgmästarstigen|274|20750:3-3:
+Borgmästarvägen|108|64100:3-17:
+Borgmästarvägen|301|66600:15-15:,66640:17-31:30-30
+Borgmästeregatan|100|67100::34-34
+Borgnäsgränden|33|00560:1-1:
+Borgnäsuddsstigen|33|00560:1-1:2-2
+Borgnäsvägen|201|07110:7-291:6-278
+Borgnäsvägen|248|04130:29-725:2-688
+Borgpasset|33|00950::
+Borgska Villan|94|02510::
+Borgsmedjegränden|33|00950:1-1:
+Borgsmedjevägen|33|00950:1-11:2-26
+Borgsstigen|100|67400::12-18
+Borgsströmsvägen|201|06100::4-4
+Borgströminkuja|33|00840:1-1:4-4
+Borgströmintie|16|30100:3-39:4-34
+Borgströmintie|201|06100:3-3:4-6
+Borgströmsgränden|33|00840:1-1:4-4
+Borgströmsvägen|201|06100:3-3:4-6
+Borgsvägen|8|22270::
+Borgsvägen|11|02700:7-7:6-10
+Borgsvägen|82|02700:1-3:2-4
+Borgsvägen|100|67400:1-41:2-20
+Borgsvägen|208|49270::2-26
+Borgtullsgatan|11|02600:1-3:
+Borgvikintie|147|68560::70-216
+Borgviksgränden|33|00950:1-17:2-18
+Borgviksvägen|33|00950:1-13:2-20
+Borgviksvägen|147|68560::70-216
+Borgvägen|274|20360::30-32
+Borgågatan|33|00510:1-35:2-26,00520:37-55:28-32
+Borgågatan|143|07900:1-23:2-32
+Borgågatan Bangård|143|07900::
+Borgåkern|33|00950::
+Borgåkersgränden|33|00950:1-13:2-12
+Borgås Inre Ring|201|06150::2-14
+Borgåvägen|143|07280::818-818,07700:107-243:226-264,07740:269-725:308-804
+Borgåvägen|163|07600:109-1021:36-1028,07680:1031-1031:
+Borgåvägen|200|07150:27-121:66-66
+Borgö|24|22240::
+Borkenholmsvägen|7|22920:33-33:30-30
+Bormästaregatan|100|67100::14-14
+Bornholmsvägen|147|68560::
+Borrarevägen|274|20320:1-15:2-12
+Borrargatan|11|02650:1-9:2-10
+Borrargatan|140|08100:1-15:4-10
+Borrfällintie|109|68500::56-80
+Borrfällvägen|109|68500::56-80
+Borrgränden|288|01650:3-19:4-20
+Borrstigen|288|01650:3-3:
+Borrvägen|94|02520:9-13:28-28
+Borrvägen|286|65350:1-11:2-14
+Borstan (Botby)|33|00930:1-1:
+Borstmakarvägen|33|00640:1-7:2-8
+Borstö|184|21650::,21660::
+Bortre långsidan|100|68300::2-6
+Borupinraitti|122|15140::4-6
+Boråsinkatu|156|50120:1-5:4-6
+Bosandsvägen|201|06950:97-97:36-130
+Bosgårdintie|201|06200:13-15:2-260
+Bosgårdsvägen|201|06200:13-15:2-260
+Boskapsstigen|288|01360:9-11:4-14
+Boskapsstigen|201|06400:1-3:2-8
+Boskatavägen|160|65760::28-166,66540::160-160
+Boskatvägen|174|64210::18-252,64260::70-252
+Boskär|286|65280::
+Boskärrintie|201|07110::30-72
+Boskärrssvägen|201|07110::30-30
+Boskärrsvägen|201|07110::60-72
+Boskärsgrundet|286|65280::
+Boskärsören|286|65280::
+Boslättintie|184|21650:11-27:
+Boslättsvägen|184|21650:11-27:
+Bosmedsgränden|11|02940::4-6
+Bosmedsinkuja|11|02940::4-6
+Bossviken|235|22330::
+Bost Ab Dalå Kållby|187|68870::
+Bostads Ab Göken|174|64200::
+Bostads Ab Hemstrand|174|64610::
+Bostads Ab Maren|174|64200::
+Bostads Ab Modal|174|64230::
+Bostads Ab Näckrosen|174|64200::
+Bostads Ab Närpes Bofinken|174|64510::
+Bostads Ab Närpes Hörnvägen|174|64200::
+Bostads Ab Närpes Trean|174|64200::
+Bostads Ab Näsby Park|174|64200::
+Bostads Ab Posthagen|174|66270::
+Bostads Ab Pörthagen|174|66270::
+Bostads Ab Pörtom Kronohagen|174|66270::
+Bostads Ab Ringvägen|174|64200::4-4
+Bostads Ab Rödklinten|174|66295::
+Bostads Ab Sisbacken|187|68930::
+Bostads Ab Strandbo|174|64550::
+Bostads Ab Töjby Hemnäs|174|66295::
+Bostads Ab Östlåtne|174|64230::
+Bostadsvägen|184|21610:27-29:2-4
+Bostigen|15|22310:7-11:14-14
+Bostoninkaari|276|04320:1-11:2-12
+Bostoninkuja|276|04320:1-11:2-14
+Boströmsgränd|15|22410::8-36
+Boströmsvägen|15|22410::12-40
+Bostället|174|64200::
+Boställintie|174|64200:1-11:2-2
+Boställsbacken|11|02650:1-1:2-2
+Boställsbrinken|33|00410:3-3:2-2
+Boställsgatan|274|20360:3-11:2-30
+Boställsgränd|109|68700:1-11:2-10
+Boställsplatsen|33|00410:9-11:
+Boställsstigen|33|00410:5-27:6-24
+Boställsvägen|33|00410:1-15:2-6
+Boställsvägen|125|07800::148-148
+Boställsvägen|184|21600:1-3:8-16
+Boställsvägen|174|64200:1-11:2-2
+Boställsvägen|201|06100:1-3:4-8
+Bosundin Laituri|11|02380::2-2
+Bosundinkuja|104|66210::12-30
+Bosundinlaituri|11|02380::2-2
+Bosundintie|11|02380:1-17:2-12
+Bosundintie|104|66210:43-43:42-42
+Bosundintie|147|68555:9-57:14-56
+Bosunds Brygga|11|02380::2-2
+Bosunds brygga|11|02380::2-2
+Bosundsgränd|104|66210::12-30
+Bosundsvägen|11|02380:1-17:2-12
+Bosundsvägen|104|66210:43-43:42-42
+Bosundvägen|147|68555:9-57:14-56
+Botaksentie|208|49270:1-7:4-12
+Botasvägen|208|49270:1-7:4-12
+Botby gård|33|00910::
+Botby idrottspark|33|00910::
+Botby lekbacke|33|00910::
+Botby metrogata|33|00910::4-4
+Botby metrotorg|33|00910:3-3:2-6
+Botbygårdsvägen|33|00910:1-17:2-18,00950:13-19:
+Botbyvägen|33|00900::2-2,00950:1-51:4-68
+Botniatie|301|66600:1-19:16-28
+Botniavägen|301|66600:1-19:6-28
+Botniska vikens väg|100|67410:429-429:,68210:2121-2121:,68230::
+Botolfinkuja|274|20540:3-7:2-6
+Botolfsgränden|274|20540:3-7:2-6
+Boträdsgränden|288|01450:1-5:4-8
+Bottaksenkuja|143|07990:11-25:4-4
+Bottasgränden|143|07990:11-25:4-4
+Bottenhavsgatan|33|00180:1-17:4-22
+Bottenhavsgränden|33|00180:1-1:2-2
+Bottenhavsplanen|33|00180:1-3:2-2
+Bottenhavsstigen|33|00180:1-3:2-4
+Bottenviksvägen|194|68600:3-61:4-62
+Bottenvägen|140|08700:1-49:2-54
+Bottniska vikens väg|100|67410:137-193:448-506,68210:1687-2277:1752-2256,68230:2181-2425:2344-2744,68240:3277-3357:3200-3316,68320::1564-1564
+Botvidinkatu|216|10300:1-7:2-6
+Botvidsgatan|216|10300:1-7:2-6
+Botängintie|143|07955:37-37:
+Botängsvägen|143|07955:37-37:
+Botåsvägen|33|00950:1-13:2-10
+Boulevarden|26|10900:1-19:6-20
+Bovallagränd|194|68620:1-5:2-6
+Bovallantie|147|68555:3-35:20-30
+Bovallavägen|147|68555:3-35:20-30
+Bovallavägen|194|68620:1-13:4-14
+Bovattenintie|187|68690::270-270
+Bovattenvägen|187|68690::270-270
+Bovik|24|22240:27-83:84-84
+Bovik|201|06950::1110-1110
+Bovikinkuja|94|02440:21-21:26-30
+Bovikintie|50|10160:11-117:78-78
+Bovikintie|88|25900:137-229:94-240
+Bovikintie|216|10600:13-63:46-64
+Boviksgränden|94|02440:21-21:26-30
+Boviksjön|24|22240:39-41:10-52
+Bovikssjön|24|22240:15-53:
+Boviksstigen|257|22530:11-21:88-88
+Boviksvägen|24|22240:253-253:48-566
+Boviksvägen|50|10160:11-117:78-78
+Boviksvägen|88|25900:137-229:94-240
+Boviksvägen|174|64200:5-5:,64260::10-68
+Boviksvägen|216|10600:13-63:46-64
+Bovikvägen|24|22240:41-721:36-730
+Bovägen|11|02710:3-3:2-12
+Bovägen|104|66200:5-57:2-38
+Bovägen|143|07900:3-13:
+Bovägen|301|66710:49-97:4-64
+Bovägintie|104|66200:5-57:2-38
+Box|26|10900:23-23:22-22
+Box|100|68550:13-13:
+Box|147|68555::2186-2186
+Box|160|65610:87-159:504-504
+Box|174|64200:15-15:,66270:25-643:708-708
+Box|187|66900:575-575:,68410::316-316,68800:107-421:150-454,68810:101-303:140-140,68870:197-197:,68910:161-479:10-488,68920:79-79:,68930:29-255:42-100,68940:295-341:272-404,68970::470-516
+Box|216|10420:343-343:114-346,10600::
+Box 106 Östra Kivilös|187|68600::
+Box 333 Ärtnäs|216|10420::
+Box 625 Katternö|187|68910::
+Box Storö|216|10600::
+Box Storö Pbb|216|10600:1-1:
+Boxalintie|283|66900::138-142
+Boxalvägen|283|66900::138-142
+Boxby|216|10600::
+Boxby Halstö|216|10600::
+Boxby Halstö, Pbb|216|10600:1-1:
+Boxby Halstö, Ppa|216|10600:1-1:
+Boxby Storön|216|10600::
+Boxgrynnan|149|66100::
+Boxintie|216|10600:15-295:10-276
+Boxintie|248|01120::730-730,01190:561-909:506-902,04130:7-355:4-454
+Boxströmsudden|216|10600:15-51:6-6
+Boxvägen|216|10600:15-295:10-276
+Boxvägen|248|01120::730-730,01190:561-909:506-902,04130:7-355:4-454
+Boxö|235|22320::,22430::
+Boxö Ön|235|22430::
+Boxö ön|235|22320::
+Boängen|174|64220::
+Bödövägen|100|68550:61-61:
+Böhle|88|25730::,25950::
+Böhle|184|21660::,21710::
+Bökars|50|10160::
+Bökarsintie|201|07350:13-135:14-204
+Bökarsvägen|201|07350:13-135:14-204
+Böle|8|22270::
+Böle|184|21660::104-104,21670:9-119:104-122
+Böle|216|10300::,10420::
+Böle|249|02400::,02580::
+Böle|286|65300::,65610::
+Böle Bockholmen|94|02480:5-11:
+Böle Fladväg|8|22270::34-44
+Böle Torngränd|33|00520:1-1:
+Böle parkväg|33|00240:1-13:2-12
+Böle radhus|174|64240::
+Böle sandväg|174|64240:7-435:2-454,64250:435-435:
+Böle stationsplats|33|00520:1-1:
+Böle sågväg|174|64240:21-133:28-34
+Böle-Fladväg|8|22270:9-27:24-24
+Bölebergsvägen|248|04130:5-5:2-22
+Böleforsintie|249|02570:137-137:122-128
+Böleforsvägen|249|02570:137-137:122-128
+Bölegatan|33|00240::2-18,00520:9-17:
+Bölehörnet|274|20250::16-18,20300:1-25:4-14,20320::2-2
+Bölen Bockholmen|94|02480:5-11:
+Bölenraitti|288|01720:11-11:12-12
+Bölentie|50|10210:7-109:2-100
+Bölentie|66|21500:17-17:
+Bölentie|94|02480:89-89:
+Bölentie|88|25700:57-57:,25730:27-129:130-160
+Bölentie|143|07750:113-127:16-130
+Bölentie|184|21600:27-45:10-58
+Bölentie|160|65610:1-275:4-264
+Bölentie|216|10520:101-101:14-180
+Bölentie|248|04130:23-31:8-28
+Bölenvuorentie|248|04130:5-5:2-22
+Bölestråket|288|01720:11-11:12-12
+Bölesundintie|160|65610:3-11:4-20
+Bölesundsvägen|160|65610:3-11:4-20
+Böletået|33|00240:1-13:2-14
+Böletåget|174|64240:25-41:32-32
+Bölevägen|8|22270:1-31:4-36
+Bölevägen|50|10210:7-109:2-100
+Bölevägen|94|02480:89-89:
+Bölevägen|88|25700:57-57:,25730:27-129:130-160
+Bölevägen|143|07750:113-127:16-130
+Bölevägen|184|21600:27-45:10-58
+Bölevägen|160|65610:1-275:4-264
+Bölevägen|174|64240:17-211:4-174
+Bölevägen|216|10520:101-101:14-180
+Bölevägen|248|04130:23-31:8-28
+Bölevägen|274|20900:3-19:6-40
+Böleåkergatan|274|20300:1-25:2-32,20320:3-5:
+Böljanintie|286|65410:1-9:30-56
+Böljansvägen|286|65410:9-9:30-56
+Böljanvägen|286|65410:1-1:30-30
+Bölshagantie|88|25830:15-27:4-20
+Bölshagavägen|88|25830:15-27:4-20
+Bölsinlahdentie|201|07350:23-23:40-40
+Bölsinniityntie|201|06830:13-19:16-30
+Bölsintie|201|07320:1-115:18-96
+Bölsmarkintie|50|10120:11-81:20-230
+Bölsmarksvägen|50|10120:11-81:20-230
+Bölsuddentie|184|21630:59-75:
+Bölsuddevägen|184|21630:59-75:
+Bölsvik|15|22310::
+Bölsviksvägen|15|22310:19-99:34-90
+Bölsviksvägen|201|07350:23-23:40-40
+Bölsvägen|201|07320:1-115:18-96
+Bölsängsvägen|201|06830:13-19:16-30
+Bönehuset Betania|88|25710::
+Bönehusstigen|143|07780::10-12
+Bönehuståget|174|64510:15-29:10-10
+Bönehusvägen|33|00730:1-5:2-8
+Bönehusvägen|143|07700:1-7:10-18
+Bönehusvägen|187|68530:9-11:
+Bönehusvägen|301|66640:13-25:24-24
+Böngränden|33|00660:1-3:2-4
+Bönholm|26|10900::
+Bönholmintie|26|10900::84-84
+Bönholmsvägen|26|10900::84-84
+Böningintie|216|10620:1-21:4-24
+Böningsvägen|216|10620:1-21:4-24
+Bönstigen|11|02920:1-5:2-4
+Bönstigen|100|67200:1-33:2-38
+Börkelön, Vikminnet|160|66540::
+Börkenäsvägen|132|22610:11-11:
+Börkevägen|24|22240:43-163:184-184
+Börknäsvägen|174|64200:161-173:138-226,64220:7-147:2-138
+Börsbacken|11|02770:3-5:2-8
+Börsskatan|104|66210::
+Börsskär|147|68555:3-1063:34-1068,68560:795-795:364-400
+Börsskär|174|64530::
+Börsskäret|104|66210::
+Börsskäret|174|64530::500-500
+Börsskärintie|160|65870::3444-3444,65970::344-344
+Börsskärs grund|174|64530::
+Börsskärsfladan|104|66210::
+Börsskärsgrynnorna|147|68555:63-63:48-188,68570:63-63:
+Börsskärsskatan|174|64530:15-17:14-14
+Börsskärssundintie|104|66210:45-55:
+Börsskärssundvägen|104|66210:45-55:
+Börsskärsvägen|160|65870::3444-3444,65970::344-344
+Börsskärsvägen|174|64200::676-676,64510:307-675:50-664,64530:643-695:450-700
+Börstingsnäsvägen|17|22710::18-18
+Börtskär|132|22100::
+Börängintie|149|66100:253-253:4-258,66140:359-359:350-360
+Börängsvägen|149|66100:253-253:4-258,66140:359-359:350-360
+Bösasintie|283|66850::
+Bösasvägen|283|66850::
+Bössmedsbågen|94|02430:1-11:4-26
+Böstaksentie|33|00740:1-15:2-30
+Böstasvägen|33|00740:1-15:2-30
+Bösängsvägen|257|22530:61-61:
+Bötesberget|301|66800::
+Bötesholm|132|22160::
+Bötesstranden|301|66800:21-35:
+Bötesvik Björsboda|17|22710::
+Bötesvägen|301|66800:23-545:524-538
+Bötesö|88|25950::
+Bötesön|88|25900::,25910::,25950::
+Bötesören|94|02480::128-128
+Bötet|301|66800::
+Bötet Karvat|301|66800::
+Bötomvägen|108|64300:5-761:8-642,64350::
+Bötskären|88|25900::,25910::
+Bötsö|88|25950::
+Bötsön|88|25950::
+Bötö|94|02480:15-15:36-136
+Bötögränden|33|00950:1-1:2-6
+Bötöstigen|33|00950:3-3:

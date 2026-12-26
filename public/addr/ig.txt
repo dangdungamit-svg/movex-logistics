@@ -1,0 +1,16 @@
+Igelkottsbrinken|288|01450:1-17:4-14
+Igelkottsgatan|274|20240:1-9:8-20
+Igelkottsgränden|33|00800:1-15:2-10
+Igelkottsparksvägen|288|01450:5-11:2-16
+Igelkottsrutten|288|01450:13-15:14-18,01480:1-5:8-12
+Igelkottsstigen|184|21600:3-17:2-12
+Igelkottsstigen|274|20240:1-1:2-2
+Igelkottsstråten|288|01450:3-9:2-12
+Igelkottsvägen|33|00800:1-13:2-22
+Igelkottsvägen|56|22140:3-33:2-28
+Igelkottsvägen|143|07880:9-35:10-18
+Igelkottsvägen|194|68660:3-7:
+Iglogården|33|00990:1-1:2-2
+Iglovägen|33|00980::2-12,00990:1-9:
+Ignatansaari|95|58350:1-9:2-8
+Ignatiuksenkatu|199|28120:3-19:8-22

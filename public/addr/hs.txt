@@ -1,0 +1,4 @@
+Hsl Kotiranta|31|18300::
+Hsl Tukikohta|31|18300::
+Hsl-Tukikohta|31|18300::
+Hssa|258|89920::

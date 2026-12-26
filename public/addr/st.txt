@@ -1,0 +1,2221 @@
+S:t Andreas väg|184|21760:7-19:6-18
+S:t Andreevägen|11|02140:1-19:6-24
+S:t Bertilsgränden|274|20400:1-7:2-4
+S:t Marieporten|274|20400:1-1:
+S:t Petersburgsgatan|274|20320:1-3:2-4
+S:ta Katarina kyrkoplan|274|20520:7-7:,20540:1-7:2-6
+St Andreasvägen|88|25700:3-27:2-18
+St Helena|143|07750:1-1:
+St Jakobsgränd|88|25830:3-3:
+St Mårtens gården|150|22100::
+St. Paulintie|279|31750:21-21:
+Staatarinkuja|276|04360:5-17:4-20
+Stabsgatan|11|02600::2-2
+Stabsgatan|216|10300:1-23:2-16
+Stackgrundet|149|66240::
+Stackgrundsvägen|7|22940:23-23:2-2
+Stackgränden|33|00660:1-13:2-10
+Stackgränden|288|01660:1-3:4-4
+Stackholmen|201|07450::8-50
+Stackholmintie|160|66530:1-7:6-6
+Stackholmsgränden|201|06200:31-39:
+Stackholmsvägen|160|66530:1-7:6-6
+Stackholmsvägen|201|06200::34-68
+Stacknäsvägen|132|22160::26-26
+Stackskär|132|22610::
+Stackskär holme|132|22610::
+Stackstigen|288|01660:1-9:4-8
+Stacksviksvägen|112|22820:45-63:34-62
+Stackudd|50|10270::
+Stackvikintie|88|25830::10-10
+Stackviksvägen|88|25830::10-10
+Stackvägen|33|00660:1-17:2-22
+Stackvägen|288|01660:1-19:2-20
+Stackvägen|201|06150:1-7:2-6
+Stackängsstigen|33|00760:1-9:2-4
+Stackängsvägen|33|00760:1-29:2-26
+Stadholm|132|22160::2-18
+Stadionin aukio|199|28500::
+Stadioninpolku|199|28500::
+Stadiuksenkatu|241|60200:3-13:2-14
+Stadsbergsvägen|11|02770:1-7:
+Stadsgatan|286|65300:3-27:2-28
+Stadsgrundet|283|66900::
+Stadshagsvägen|201|06150:3-15:14-20
+Stadshuset|174|64200::
+Stadshusgatan|201|06100:1-23:2-18
+Stadslandintie|143|07780::20-20
+Stadslandsvägen|143|07780::20-20
+Stadsuddintie|248|06880:13-39:38-40
+Stadsuddsvägen|248|06880:13-39:38-40
+Stadsvikintie|248|01150:127-239:78-290
+Stadsviksvägen|248|01150:127-239:78-290
+Stadviksvägen|248|01150::266-266
+Stafettvägen|33|00370:1-21:2-12
+Stafettvägen|288|01280:3-51:8-48
+Staffaksenkuja|288|01300:1-7:6-6
+Staffaksenkuja|143|07700:1-9:4-10
+Staffaksentie|125|07810:7-65:14-66
+Staffaksentie|143|07700::8-12
+Staffaksentie|201|06200:43-45:2-54
+Staffaksentie|248|04130:35-35:2-70
+Staffanintie|11|02360:1-19:2-24
+Staffanintie|160|65630:3-5:4-8
+Staffansberget|33|00730:1-9:2-10
+Staffansbergintie|50|10140:5-5:10-30
+Staffansbergsvägen|50|10140:5-5:10-30
+Staffansgränden|94|02440:1-13:8-8
+Staffansinkuja|94|02440:1-13:8-8
+Staffansintie|50|10140:17-17:
+Staffansnäs|187|68600::
+Staffansnäsgränd|187|68600:1-11:4-12
+Staffansnäsinkuja|187|68600:1-11:4-12
+Staffansnäsvägen|194|68600:3-31:4-24
+Staffansslättsvägen|33|00780:1-37:4-48
+Staffansvägen|11|02360:3-19:2-24
+Staffansvägen|50|10140:17-17:
+Staffansvägen|160|65630:3-5:4-8
+Staffanvägen|11|02360:1-1:22-22
+Staffasbackvägen|301|66600:19-47:10-76
+Staffasbakintie|301|66600:19-47:10-76
+Staffasgränd|143|07700:1-9:4-10
+Staffasgränden|288|01300:1-7:6-6
+Staffasvägen|125|07810:7-65:14-66
+Staffasvägen|143|07700::8-12
+Staffasvägen|201|06200:43-45:2-54
+Staffasvägen|248|04130:35-35:2-70
+Stagbovägen|160|66540:3-3:8-8
+Staggvägen|288|01300:5-25:8-36
+Stagnäsintie|301|66640:85-147:10-130
+Stagnäsvägen|301|66640:85-147:10-130
+Stagparken|33|00980::
+Stagstigen|33|00980::2-2
+Stagsundintie|184|21600::30-38
+Stagsundintie|216|10520:105-105:,10570:105-105:148-148,10820:31-149:148-148
+Stagsundsvägen|184|21600::30-38
+Stagsundsvägen|216|10520:105-105:,10570:105-105:148-148,10820:31-149:148-148
+Stagvägen|33|00980:1-7:2-8
+Stakanäsintie|216|10600::246-246,10710:393-505:32-504
+Stakanäsvägen|216|10600::246-246,10710:393-505:32-504
+Stakavikintie|94|02480:15-35:24-24
+Stakaviksvägen|94|02480:15-35:24-24
+Staketgatan|108|64100:1-47:4-56
+Staketgatan|283|66900:1-13:2-20
+Stakki|154|29900:15-15:
+Staknäs Båsa|216|10710::
+Stallbacken|94|02400:1-1:2-4
+Stallbacksvägen|288|01720:23-23:16-16
+Stallbacksvägen|88|25900:9-9:4-8
+Stallbrinken|216|10320:9-11:2-2
+Stalldrängens väg|201|06400:1-7:2-8
+Stalldrängsgränden|11|02940:1-7:
+Stallet Slussgatan|79|64260::
+Stallgatan|33|00520:5-5:
+Stallgatan|216|10300:15-15:,10320:1-17:2-14
+Stallgatan|301|66800:49-49:10-10
+Stallgossegränden|11|02940:3-9:2-6
+Stallgrundsvägen|147|68570:9-25:10-26
+Stallgränd|33|00330:1-5:2-2
+Stallgränd|201|06400:3-5:2-6
+Stallkarlsgatan|286|65370:1-13:2-8
+Stallkärrsvägen|208|49220:95-181:86-104
+Stallmästargränden|11|02940:1-1:2-6
+Stallmästarvägen|11|02940:1-35:2-28
+Stallsnabbantie|187|68820:61-61:
+Stallsnabbavägen|187|68820:61-61:
+Stallstigen|140|08700::4-4
+Stallvägen|11|02940:1-3:6-8
+Stallvägen|15|22410:1-5:2-6
+Stallvägen|33|00860:5-7:2-14
+Stallvägen|56|22140:11-11:30-30
+Stallvägen|143|07955:1-9:2-8
+Stallvägen|194|68620:13-47:18-64
+Stallöreninkatu|216|10600::2-2
+Stallörsgatan|216|10600::2-2
+Stambrogränden|33|00700:1-1:2-6
+Stambrostigen|33|00700:1-5:4-4
+Stambrovägen|33|00700:1-27:2-22
+Stamgränden|33|00680:1-3:2-4
+Stamgränden|288|01730:1-13:2-20
+Stamhamnsvägen|100|67900:55-55:
+Stampgränd|109|68700:5-5:2-2
+Stampontie|187|68930:9-79:4-56
+Stampovägen|187|68930:9-79:4-56
+Stampvägen|33|00920:1-9:2-8
+Stampvägen|149|66100:1-1:2-2
+Stampvägen|274|20540:3-5:2-8
+Stampåsvägen|174|66270:7-47:
+Stamväg|79|64260:75-191:
+Stamvägen|11|02720:7-23:8-16,02730:1-5:2-6
+Stamvägen|288|01730:1-43:4-38
+Stamvägen|125|07800:3-3:2-12
+Standertskjöldinkatu|128|53200:1-9:2-8,53500::10-10
+Standvägen|100|68550:823-823:
+Stangland|187|68940::10-10
+Stanglandintie|187|68940:11-21:10-48
+Stanglandsvägen|187|68940:11-21:10-48
+Stannfågelsvägen|11|02660:1-19:2-26
+Stansgatan|286|65320:3-7:4-8
+Stanssikuja|96|99130:1-15:2-2
+Stansvikintie|33|00590:57-67:62-74
+Stansviksvägen|33|00590:57-67:62-74
+Stapelbacken|11|02780:1-5:2-6
+Stapelgatan|201|06100:11-11:
+Stapelgatan|274|20810:1-9:2-10
+Stapelgränd|24|22240:3-3:
+Stapelgränd|56|22150:3-3:
+Stapelgränd|88|25700::16-16
+Stapelgården|140|08100::2-2
+Stapelplanen|140|08100:1-1:
+Stapelstadsvägen|33|00730::2-2,00750:1-39:4-56
+Stapelstigen|33|00370:1-1:
+Stapelvägen|100|67200:3-13:2-20
+Staraby|187|68600::
+Starabyntie|187|68600:9-113:24-120
+Starabyvägen|187|68600:9-113:24-120
+Starantie|194|68600:1-17:2-18
+Staravägen|194|68600:1-17:2-18
+Starbyvägen|187|68600:21-21:62-62
+Stargatan|274|20240:1-33:2-18
+Stargatan|286|65320:1-9:2-8
+Starkom Rödjan|216|10300::
+Starkom Solberga|216|10300::
+Starkom Storgård|216|10300::
+Starkom Åkerlund|216|10300::
+Starkom Åväg|216|10300::18-18
+Starkom åväg|216|10300:41-49:20-46
+Starkomin Jokitie|216|10300::18-18
+Starkomin jokitie|216|10300:41-49:20-46
+Starrbackavägen|33|00670:1-41:2-34
+Starrbågen|274|20380:5-5:
+Starrböle|216|10300::,10330::
+Starrbölentie|216|10300:101-487:14-474,10330:333-333:,10420::432-432
+Starrbölevägen|216|10300:101-487:14-474,10330:333-333:,10420::432-432
+Starrgränd|216|10300:3-7:4-6
+Starrgränden|288|01300::2-2
+Starrholmen|257|22520:1-1:
+Starrholmsgrundet|88|25930::
+Starrkärrsvägen|146|22630::10-10
+Starrlandet|50|10160::44-84
+Starrmossgränd|301|66800:1-1:2-2
+Starrmossvägen|301|66800:1-7:2-12
+Starrpottsvägen|94|02480:33-73:20-96
+Starrstenarna|149|66220::
+Starrviksvägen|140|08150::6-6,08350:5-7:6-14
+Starrvägen|288|01300:3-3:2-4
+Starrvägen|100|67900:1-7:2-8
+Starrvägen|108|64100:1-5:2-10
+Starrvägen|160|65610:1-9:2-10
+Starrvägen|286|65280:1-13:2-16
+Starrängsgränden|11|02760:1-7:2-4
+Starrängsstigen|11|02760::2-8
+Starrängsvägen|11|02760:1-33:2-42
+Starstigen|216|10320:1-5:2-6
+Startbanegränden|288|01530:3-9:6-8
+Startbanevägen|288|01530:1-11:2-14
+Starvägen|11|02660:3-7:2-12
+Starvägen|33|00730:1-13:2-12
+Starvägen|140|08500:1-9:4-12
+Statargränden|94|02430:5-5:2-6
+Statarvägen|33|00390:1-17:4-18
+Statens Järnvägsområde|174|64200::
+Statiivitie|220|26100::2-2
+Station|50|10120::,10140::
+Station Gamla Vasa|286|65380::
+Station Linkulla|50|10360::
+Station Ängsdal|50|10120::
+Stationsbacken|140|08500:5-5:6-10
+Stationsbrinken|140|08500:5-15:2-6
+Stationsbågen|94|02400:1-1:2-12,02410:5-5:
+Stationsgatan|26|10900:1-15:4-14
+Stationsgatan|100|68300:7-9:
+Stationsgatan|108|64100::4-12
+Stationsgatan|140|08100:1-5:2-4
+Stationsgatan|286|65100:5-59:2-50
+Stationsgränd|109|68500:1-3:2-2
+Stationsgränden|11|02770:1-3:2-2
+Stationsgränden|140|08700:3-5:4-12
+Stationsgränden|184|21600::4-4
+Stationshörnet|94|02400::2-2
+Stationskarlsgatan|33|00520:1-3:2-4
+Stationskurvan|163|07600:33-37:16-50
+Stationsområdet|216|10380::
+Stationsplatsen|33|00100:1-5:2-2
+Stationsskvären|26|10900::2-2
+Stationstunneln|33|00100::
+Stationsvägen|26|10820:1-1:
+Stationsvägen|288|01300:1-7:2-12
+Stationsvägen|82|02700:1-45:2-50
+Stationsvägen|94|02400:3-7:
+Stationsvägen|109|68500:5-5:4-4
+Stationsvägen|143|07890:27-51:20-64
+Stationsvägen|160|65520:13-129:14-102
+Stationsvägen|174|64230:5-95:38-98
+Stationsvägen|194|68600:1-5:
+Stationsvägen|187|68910:7-17:4-10
+Stationsvägen|216|10600:1-9:4-10
+Stationsvägen|248|04130:1-41:30-38
+Stationsvägen|249|02580:5-7:2-10
+Stationsvägen|274|20460::8-62
+Stationsvägen|283|66850:3-39:2-32
+Stationsåkersvägen|140|08500:33-33:
+Stationsåkervägen|140|08100::6-6,08500:1-31:4-36
+Stationvägen|274|20460::52-52
+Stavagränden|288|01400::6-6
+Stavamostersvägen|150|22100::2-2
+Stavas Svedjeskäret|286|65410::
+Stavasgränd|194|68600::4-4
+Stavasinkuja|194|68600::4-4
+Staversbyvägen|160|66520:83-301:20-304
+Stavertorgsvägen|216|10300:35-159:4-174
+Stavstigen|286|65280:1-7:2-8
+Stavtrissgränden|288|01280:1-5:2-6
+Stavurintie|187|68930::36-36
+Stavurvägen|187|68930::36-36
+Stavvägen|288|01360::4-4
+Staxvik|112|22820::
+Staxvik Ören|112|22820::
+Stedingkinkatu|274|20100:3-3:2-2
+Stedingkintie|61|51900:1-7:2-10
+Stedingksgatan|274|20100:3-3:2-2
+Steenlundintie|286|65410::6-6
+Stefan Löfvings gata|201|06100:5-13:2-10
+Stefanigatan|274|20400:1-17:2-4
+Stefaninkuja|140|08700::2-6
+Stefansgränden|140|08700::2-6
+Stefansgränden|201|06200:13-13:2-14
+Stegelbacken|288|01530:1-1:2-4
+Stegelgränd|216|10300:1-3:
+Stegelskäret|160|65460::,65930::14-38
+Stegkroken|11|02250::2-8
+Steglitsgränden|11|02660:1-3:4-8
+Stegpinnen|11|02250:3-3:4-6
+Stegskärsvägen|132|22160:9-9:4-4
+Stegvägen|11|02250:1-17:2-16
+Steinovägen|301|66820:165-165:146-172
+Steinpottintie|187|68820:3-13:2-12
+Steinpottvägen|187|68820:3-13:2-12
+Steirsbackantie|187|68930:7-23:8-46
+Steirsbackavägen|187|68930:7-23:8-46
+Stekelgränden|288|01490:1-3:2-4
+Stekelstigen|288|01490:1-13:2-14
+Stekelvägen|288|01490:1-5:2-8
+Stelet|301|66800::
+Stelfältsvägen|143|07900:5-5:
+Stellberginmäki|248|04130:7-45:10-56
+Stellbergsbacken|248|04130:7-45:10-56
+Sten-Korpholmen|248|01120::2-82
+Stenantie|101|95970:3-11:4-14
+Stenbacka|88|25840::
+Stenbacka|132|22160:7-13:
+Stenbackagatan|283|66900:1-13:4-16
+Stenbackagränd|216|10660:1-1:2-4
+Stenbackagränden|288|01620:3-5:2-6
+Stenbackagränden|94|02550:3-33:22-38
+Stenbackankuja|94|02550:3-33:22-38
+Stenbackankuja|216|10660:1-1:2-4
+Stenbackanpolku|50|10210:5-15:8-8
+Stenbackanpolku|216|10660:3-13:2-12
+Stenbackantie|11|02780:1-5:2-20
+Stenbackantie|39|05100:35-35:,05200:35-35:
+Stenbackantie|50|10210:33-33:,10230:101-105:60-60
+Stenbackantie|76|03600:15-41:26-40
+Stenbackantie|94|02550:1-263:24-220
+Stenbackantie|108|64300:29-147:4-158
+Stenbackantie|173|01830:11-17:6-20
+Stenbackantie|187|68920:29-53:14-18
+Stenbackantie|216|10660:1-11:2-10
+Stenbackantie|286|65280:9-9:2-12
+Stenbackastigen|50|10210:5-15:8-8
+Stenbackastigen|216|10660:3-13:2-12
+Stenbackavägen|11|02780:1-5:2-20
+Stenbackavägen|33|00670:29-71:36-78
+Stenbackavägen|288|01620:5-19:2-22
+Stenbackavägen|50|10210:33-33:,10230:101-105:60-60
+Stenbackavägen|56|22120:11-11:,22140:11-11:10-10
+Stenbackavägen|94|02550:1-263:24-220
+Stenbackavägen|88|25870:43-43:10-28
+Stenbackavägen|187|68920:29-53:14-18
+Stenbackavägen|216|10660:1-11:2-10
+Stenbacksvägen|160|65610:17-23:16-26
+Stenbacksvägen|286|65280:9-9:2-12
+Stenbackvägen|108|64300:29-147:4-158
+Stenbackvägen|160|65610::18-18
+Stenbackvägen|286|65280::6-6
+Stenberginkuja|82|02700:3-7:2-12
+Stenbergintie|42|91100:389-389:12-12,91110:5-389:32-32
+Stenbergintie|82|02700:11-31:12-28
+Stenbergsgränden|288|01620:1-5:2-4
+Stenbergsgränden|82|02700:3-7:2-12
+Stenbergsvägen|288|01620::4-14
+Stenbergsvägen|82|02700:11-31:12-28
+Stenbergsvägen|94|02820:1-3:2-4
+Stenbjörnsgatan|286|65300:1-25:2-34,65350:21-21:
+Stenbockens väg|33|00740:3-5:2-4
+Stenbockinkatu|201|06400:1-9:2-4
+Stenbocksbrinken|288|01480:1-13:
+Stenbocksgatan|201|06400:1-9:2-4
+Stenbocksgränden|274|20750:3-3:2-4
+Stenbocksstigen|288|01480:1-3:4-4
+Stenbocksvägen|11|02860:1-33:4-44
+Stenbocksvägen|288|01480:1-15:2-14
+Stenbraksgränden|288|01350::2-2
+Stenbranten|11|02760:5-15:4-12
+Stenbrink I|184|21710::
+Stenbrink II|184|21710::
+Stenbrinken|33|00760:1-1:2-4
+Stenbrinken|94|02400:1-5:2-8
+Stenbrinken|163|07600:15-17:
+Stenbrinken|216|10300:1-17:4-16
+Stenbrontie|50|10120:17-99:34-50,10140:237-355:196-350
+Stenbrottsbrinken|288|01390:1-15:2-10
+Stenbrottsgränden|288|01390:3-3:6-6
+Stenbrottsstigen|288|01390:1-5:2-8
+Stenbrottsvägen|288|01360::8-8,01390:1-23:2-22
+Stenbrottsvägen|88|25700:3-3:10-46
+Stenbrottsvägen|274|20540:1-5:2-2
+Stenbrovägen|50|10120:29-99:34-50,10140:237-355:196-350
+Stenbrovägen|94|02400:3-37:12-36
+Stenbrovägen|216|10300:1-23:
+Stenbruksgatan|11|02320::2-2,02330:5-5:
+Stenbryggsvägen|140|09120::10-10
+Stenbräckengränden|288|01350:1-3:2-4
+Stenbrännintie|187|68930:47-75:4-112
+Stenbrännsvägen|187|68930:47-75:4-112
+Stenbäckinkatu|33|00250:1-7:2-28,00290:9-11:
+Stenbäckintie|41|14500:3-3:2-2
+Stenbäcksgatan|33|00250:1-7:2-28,00290:9-11:
+Stenbärsstigen|201|06100:3-3:2-4
+Stenbågastigen|201|06200::24-24
+Stenbölebågen|33|00940::22-36
+Stendammsvägen|33|00640:5-13:2-6
+Stenfatsgränden|274|20540:1-3:2-2
+Stenfjärdsvägen|286|65410:57-87:
+Stenflisgränden|288|01600:1-3:
+Stenflisstigen|288|01600:1-1:2-4
+Stenflisvägen|288|01600::2-8
+Stenforsvägen|174|64220:157-181:156-156,64610:9-91:16-128
+Stenforsvägen|208|49270:19-27:24-36
+Stenforsvägen|201|07280:15-17:
+Stenfältsvägen|143|07900:1-13:2-12
+Stengropsholmen|201|07370::90-114
+Stengrund|160|65930::44-44
+Stengrundet|100|68550::
+Stengrundet|301|66710:313-313:
+Stengrundintie|109|68500:81-103:
+Stengrundsgränden|274|20900:25-41:12-34
+Stengrundsviken|174|64210:9-13:,64260:17-17:
+Stengrundsvägen|109|68500:81-103:
+Stengränd|109|68410:3-3:4-4
+Stengränd|143|07880:1-11:
+Stengränd|187|68600:1-5:2-6
+Stengränd|216|10330:3-3:4-4
+Stengränden|11|02760:1-5:4-8
+Stengränden|140|08700::4-4
+Stengränden|286|66510:1-1:4-4
+Stengärdet|88|25830::
+Stengärdsgränd|201|06100:1-7:2-8
+Stengärdsvägen|160|65520:3-7:2-8
+Stengärsholmen|88|25870::,25900::,25940::
+Stengårdintie|201|07350:1-39:30-30
+Stengårdsgatan|33|00260:1-9:2-2
+Stengårdsvägen|201|07350:1-39:30-30
+Stengårdsvägen|248|01190:5-77:
+Stenhagavägen|286|65300:1-1:2-16
+Stenhagen|184|21660:1-1:2-2
+Stenhagsgränden|33|00310:1-1:2-6
+Stenhagsstigen|33|00310:1-11:
+Stenhagsvägen|33|00310:1-15:2-16
+Stenhakavägen|300|22550:7-33:8-54
+Stenhallonsgränden|288|01350:1-7:4-10
+Stenhammargatan|286|65300:1-23:4-16
+Stenholm|143|07910::4-6
+Stenholm|184|21600::
+Stenholmantie|88|25820:1-19:24-42
+Stenholmen|33|00980::60-114
+Stenholmen|143|07910::2-2
+Stenholmen|248|01120::24-48
+Stenholmsvägen|33|00960:1-5:2-12
+Stenholmsvägen|88|25820:1-19:24-42
+Stenholmsvägen|174|66295:11-11:4-8
+Stenholmsvägen|201|07370:175-175:
+Stenhuggaregatan|26|10900:1-11:2-10
+Stenhuggaregatan|33|00120:1-3:,00150::2-4
+Stenhuggaregatan|201|06100:1-13:4-16
+Stenhuggaregatan|274|20700:1-3:2-4
+Stenhuggargatan|140|08100:1-27:2-26
+Stenhuggargatan|286|65230::2-2,65300:1-15:4-12
+Stenhuggargränden|11|02650:1-3:2-2
+Stenhuggarstigen|100|67700:5-9:2-6
+Stenhuggarstigen|140|08100:1-1:
+Stenhuggarvägen|100|67700:3-11:4-12
+Stenhuggarvägen|150|22100:1-9:2-20
+Stenhuggarvägen|249|02570:3-11:10-10
+Stenhölsterbrinken|33|00770:1-1:
+Stenhölsterstigen|33|00770:1-1:2-10
+Steninkuja|265|31340:7-17:4-18
+Stenintie|104|66200:95-95:102-102
+Stenintie|179|90540::2-14
+Stenintie|187|68920::28-28
+Stenintie|199|28240:1-135:2-136
+Steniuksenkatu|220|26100:1-5:2-14
+Steniuksenkuja|128|54120::4-4
+Steniuksentie|33|00320:3-49:2-28
+Steniusvägen|33|00320:3-49:2-28
+Stenkalvintie|94|02420:49-339:4-348
+Stenkalvsvägen|94|02420:49-339:4-348
+Stenkappan|143|07780:3-3:
+Stenkari / Kotolahti|154|29760::12-12
+Stenkarlsvägen|11|02150:1-5:2-4
+Stenkarsvägen|286|65380:9-9:12-12
+Stenkila|300|22550::72-72
+Stenkilsvägen|17|22710:187-211:178-178
+Stenklevsvägen|17|22710::28-50
+Stenkonvägen|274|20720:1-13:
+Stenkorpholmen|248|01120::
+Stenkulla|216|10570::
+Stenkulla|249|02570::,10140::
+Stenkullabågen|248|01150:3-33:8-18
+Stenkullagränden|288|01370:3-11:6-16
+Stenkullanpolku|288|01370:3-5:4-4
+Stenkullantie|50|10160:45-45:6-88
+Stenkullantie|94|02480:71-91:
+Stenkullantie|88|25870:3-9:
+Stenkullantie|184|21660:33-33:6-80
+Stenkullantie|201|07130:5-21:4-6
+Stenkullantie|248|04130::2-50
+Stenkullantie|249|02570:5-87:4-88,02580::4-4
+Stenkullastigen|288|01370:3-5:4-4
+Stenkullavägen|288|01370:1-43:4-40
+Stenkullavägen|50|10160:45-45:6-88
+Stenkullavägen|94|02480:71-91:
+Stenkullavägen|88|25870:3-9:
+Stenkullavägen|143|07900:27-27:,07955:1-29:2-6
+Stenkullavägen|184|21660:33-33:6-80
+Stenkullavägen|208|49270:25-25:
+Stenkullavägen|201|07130:5-21:4-6
+Stenkullavägen|248|04130::2-50
+Stenkullavägen|249|02570:5-87:4-88,02580::4-4
+Stenkullegränden|274|20960:7-19:14-18
+Stenkullsvägen|286|65280:7-33:4-30
+Stenkummelsvägen|125|07800:17-17:10-68
+Stenkällsvägen|274|20460:1-27:2-24
+Stenkärrsgatan|26|10960:7-7:
+Stenkärrsvägen|216|10360:5-15:8-20
+Stenlandsvägen|301|66800:1-11:10-12
+Stenliden|11|02760:3-3:2-8
+Stenlundinkuja|100|68300::4-4
+Stenlundintie|104|66210:3-185:14-190
+Stenlundintie|230|21290:5-5:2-4
+Stenlundintie|286|65410:17-23:2-16
+Stenlundsgränden|100|68300::4-4
+Stenlundsvägen|104|66210:3-185:14-190
+Stenlundsvägen|174|64250::44-86
+Stenlundsvägen|286|65410:17-23:2-16
+Stenmanintie|164|04660:31-41:22-72
+Stenmarintie|88|25950:1-69:4-40
+Stenmarsvägen|88|25950:1-69:4-40
+Stenmo|88|25700::
+Stenmontie|88|25700:5-29:22-40
+Stenmovägen|88|25700:5-29:22-40
+Stenmursvägen|194|68660:1-9:2-20
+Stennäsgränden|147|68560:1-3:2-2
+Stennäsinkuja|147|68560:1-3:2-2
+Stennäsintie|147|68560:3-3:2-6
+Stennäsrevelintie|147|68560:21-37:
+Stennäsrevelvägen|147|68560:21-37:
+Stennäsvägen|143|07900:61-61:58-58
+Stennäsvägen|147|68560:3-3:2-6
+Stenogrundet|109|68500::34-34
+Stenovägen|301|66820:163-163:
+Stenparsvägen|33|00920:1-9:2-6
+Stenportsvägen|33|00950:1-67:2-80
+Stenportsvägen|201|07130:31-31:6-42
+Stenpärlsvägen|286|65300:1-17:2-24
+Stenroos Yrjö|209|86170::
+Stenrörsstigen|33|00710:3-7:2-4
+Stenrörsvägen|33|00710:1-9:4-6
+Stenrösgränd|201|06150:1-3:2-6
+Stenrösstigen|201|06150:3-3:4-10
+Stenrösvägen|288|01260:1-11:2-12
+Stenrösvägen|100|67300:1-25:4-24
+Stenrösvägen|201|06150:1-9:2-4
+Stensbacken|11|02750:1-5:4-4
+Stensbölebågen|33|00940:1-49:2-42
+Stensbölegränden|33|00940:1-1:4-4
+Stensbölekanten|33|00940:5-51:2-42
+Stensbölentie|201|06200:19-19:14-34
+Stensböleparken|33|00940::
+Stensbölevägen|33|00940:1-1:2-2
+Stensbölevägen|201|06200:19-19:14-34
+Stensgränd|201|06750:1-7:
+Stensgård|11|02750:1-1:
+Stensholmsvägen|201|07370:175-225:24-220
+Stensinkuja|201|06750:1-7:
+Stensinmäki|11|02750:1-5:4-4
+Stensintie|11|02750::10-16
+Stensintie|216|10520:85-85:,25500:71-95:
+Stensintila|11|02750:1-1:
+Stensjö|216|10440::
+Stensjövägen|216|10470:3-55:
+Stenskatantie|283|66900:41-41:22-24
+Stenskatavägen|283|66900:41-41:22-24
+Stenskogsvägen|286|65380:143-143:
+Stenskvättan|108|64480:21-23:6-14
+Stenskvättsgatan|274|20240:1-9:2-8
+Stenskvättsgränden|288|01450:1-5:4-4
+Stenskvättsvägen|33|00780:1-3:2-8
+Stenskvättvägen|286|65320:1-11:2-2
+Stenskär|24|22240::
+Stenskär|184|21650::,21660::
+Stenskär|149|66100::
+Stenskär|216|10570::
+Stenskär Holme|24|22100::
+Stenskär Magnusskär|184|21650::,21660::
+Stenskäret|88|25950::
+Stenskäret|149|66220::
+Stenskäret i Rönnskären|149|66220::
+Stenskäret, Bodöarna|88|25950::
+Stenskärinpolku|184|21650:1-49:10-30
+Stenskärintie|104|66210:29-39:
+Stenskärintie|147|68560::18-74
+Stenskärsgrundet|104|66210::
+Stenskärsgrynnan|149|66100::
+Stenskärsstigen|184|21650:1-49:10-30
+Stenskärsvägen|104|66210:29-39:
+Stenskärsvägen|147|68560::18-74
+Stenskärsvägen|208|49220:15-55:
+Stensnäs|208|49220::
+Stensnäs Krokö|208|49220:201-201:
+Stensnäsvägen|208|49220:179-321:108-362
+Stenstigen|33|00760:1-3:2-2
+Stenstigen|100|68380:9-9:16-28
+Stenstrandintie|94|02420:9-49:6-44
+Stenstrandsvägen|94|02420:9-49:6-44
+Stenstrandsvägen|100|68550:39-43:
+Stenstrandsvägen|88|25730:95-97:66-100
+Stenstrandsvägen|143|07750:19-35:60-70
+Stenstrandsvägen|184|21630::28-32
+Stensträngsstigen|33|00940:1-1:
+Stensträngsvägen|33|00940:1-13:2-6
+Stenströmsvägen|194|68660:5-11:2-18
+Stensund|50|10270::
+Stensund|100|68550::
+Stensundinkuja|11|02380:1-7:2-2
+Stensundintie|100|68550::30-54
+Stensundintie|143|07780:5-365:6-352
+Stensundintie|216|10520:39-39:58-80,10600:55-55:,10820:35-63:20-82
+Stensundsgränden|11|02380:1-7:2-2
+Stensundsviken|174|64260:9-9:
+Stensundsvägen|100|68550::30-52
+Stensundsvägen|143|07780:5-365:6-352
+Stensundsvägen|201|07360::12-36
+Stensundsvägen|216|10520:39-39:58-80,10600:55-55:,10820:35-63:20-82
+Stensviksgatan|11|02320:1-11:2-12
+Stensviksvägen|11|02320::4-4
+Stensvägen|11|02750::10-16
+Stensvägen|174|66270::46-46
+Stensvägen|216|10520:85-85:,25500:71-95:
+Stensötegränden|248|01150:1-11:2-6
+Stensötevägen|33|00730::6-6
+Stensötevägen|100|67700:1-7:2-10
+Stensötevägen|248|01150:1-35:2-26
+Stensöteväten|248|01150::18-18
+Stensötsbrinken|288|01350:1-1:
+Stensötsgränden|288|01350::2-2
+Stensötsvägen|33|00730:1-3:2-6
+Stensötsvägen|288|01350:3-15:6-14
+Stentorgsstigen|100|68300::2-2
+Stentorpa|17|22710::
+Stentorpagränd|150|22100:1-5:2-6
+Stentorpsgränd|235|22410:3-3:
+Stentorpsvägen|33|00300::6-6,00330:1-5:2-2
+Stenträskvägen|286|65380:155-163:
+Stentältsgatan|33|00560:7-7:,00710:1-9:2-6
+Stentältstrappan|33|00710:1-5:2-2
+Stentåget|174|64200:11-93:4-144
+Stentågets skogsbilväg|174|64200::
+Stenuddens friluftspark|33|00810::
+Stenuddintie|184|21650:31-57:
+Stenuddsstigen|274|20900:7-7:
+Stenuddsvägen|33|00810:131-131:
+Stenuddsvägen|184|21650:31-57:
+Stenuddsvägen|201|07130:9-37:34-38
+Stenuddsvägen|300|22550::20-20,22630::24-24
+Stenvattenintie|187|68940:75-393:388-390,68970::390-390
+Stenvattensvägen|187|68940:75-393:388-390,68970::390-390
+Stenverkavägen|88|25900::2-2
+Stenvikarnas Högören|160|65760::30-30
+Stenvikintie|170|37310:13-41:44-44
+Stenvikintie|201|06200:7-17:2-6
+Stenviksvägen|201|06200:7-17:2-6
+Stenvilla|216|10360::
+Stenvägen|11|02240:1-33:2-30
+Stenvägen|33|00760:1-7:2-14
+Stenvägen|100|68230::4-4
+Stenvägen|104|66200:95-95:102-102
+Stenvägen|108|64300:29-203:8-224
+Stenvägen|160|66530:3-5:2-2
+Stenvägen|187|68920::28-28
+Stenvägen|208|49220::8-8
+Stenvägen|201|06750:1-19:22-24
+Stenyxgränden|288|01600:3-3:4-4
+Stenängsgränden|94|02430:1-5:2-4
+Stenåker|216|10300::
+Stenåkersgränd|216|10300:3-5:2-2
+Stenåkersgränd|283|66950:1-1:
+Stenåkersvägen|143|07945:33-39:30-44
+Stenåkersvägen|216|10300::8-10
+Stenåkersvägen|286|65410:11-17:16-16
+Stenåldersgatan|140|08200:1-15:2-14
+Stenåldersvägen|125|07800:1-9:
+Stenåsen|11|02330:3-3:
+Stenåsgatan|140|08200:15-15:2-10
+Stenåsgränden|11|02330::10-10
+Stenåsvägen|11|02330:1-5:2-6
+Stenåsvägen|56|22140:1-1:2-10
+Stenörarna|100|68550::
+Stenören|15|22330::
+Stenörenintie|283|66950:39-129:160-160
+Stenörnsvägen|160|66540::8-8
+Stenörsholmen|100|68550::
+Stenörsvägen|15|22330::14-22
+Stenörsvägen|160|66540:43-43:26-76
+Stenörsvägen|283|66950:39-129:160-160
+Stenövägen|174|64530:37-37:20-20
+Stickelbacken|33|00700:1-9:2-8
+Stickelbacksgränden|33|00700:1-1:2-4
+Stickelbrinken|33|00700::2-2
+Stickelbärsgatan|274|20720:1-7:2-6
+Stickelgrund|108|64100:1-1:2-2
+Stickelholmarna|88|25900::,25910::
+Stickelholmen|88|25910::
+Stickelstigen|33|00700::2-2
+Stickelvägen|33|00700:1-13:2-14
+Stickerskegatan|274|20400:1-13:2-20
+Stickfabriksgränden|274|20100::6-6,20300:1-5:2-6
+Stickgrund|160|65800::12-154
+Sticklingen|33|00790:1-1:2-2
+Sticklingsvägen|100|67700:1-7:2-6
+Sticklingsvägen|286|65280:1-19:2-22
+Sticksteninkuja|201|07390:27-27:
+Stickstensgränden|201|07390:27-27:
+Stickstigen|33|00750:1-5:2-8
+Sticksundsvägen|160|66540:5-9:8-8
+Stickvägen|33|00750:1-19:2-18
+Stickvägen|146|22630:49-49:
+Stickvägen|201|07320:23-31:
+Stiftsstigen|286|65380:1-7:4-4
+Stigabackaliden|11|02250:5-5:4-6
+Stigabackavägen|11|02250:1-25:2-32
+Stigaberget|11|02250:1-5:2-6
+Stigabranten|11|02250:3-3:
+Stigagränden|11|02250:3-3:2-4
+Stigaängsgränden|11|02250:1-13:4-14
+Stigaängsvägen|11|02250:1-23:4-18
+Stigellinkuja|140|08700:3-11:4-6
+Stigellsgränden|140|08700:3-11:4-6
+Stigen|216|10600::
+Stigfinnargränd|201|06100:1-9:2-12
+Stiginpolku|115|61600::2-2
+Stikanäsintie|208|49240::26-132
+Stikanäsintie/Ruohoranta|208|49240::116-116
+Stikanäsvägen|208|49240::40-132
+Stikuniitty|184|21600:1-35:8-34
+Stikuängen|184|21600:1-35:8-34
+Stillagatan|100|67100:1-15:4-16
+Stillahavsgatan|33|00220:1-25:2-14
+Stillebengatan|33|00430:1-3:2-8
+Stillebengränden|33|00430:3-3:2-2
+Stiltjen|184|21600:3-3:
+Stinsgatan|33|00520:1-11:2-14
+Stirrbågen|33|00730:1-5:4-4
+Stirrvägen|33|00730:1-1:
+Stjälpholmen|184|21600::
+Stjärnbergsvägen|11|02240:3-27:2-30
+Stjärnblomsgatan|274|20540:1-17:2-14
+Stjärnblomsvägen|288|01350:3-25:2-22
+Stjärnfallet|274|20900:1-27:2-34
+Stjärnfallet|283|66900:5-25:8-32
+Stjärnfallsgränden|11|02240:1-15:2-32
+Stjärnfallsvägen|11|02240:3-65:2-60
+Stjärngränd|26|10960::2-8
+Stjärngränd|88|25650:1-5:2-6
+Stjärngränd|184|21600:1-3:2-10
+Stjärnhimmelsgränden|288|01760:1-3:10-18
+Stjärnhimmelsvägen|288|01760:5-9:2-12
+Stjärnhjulsvägen|301|66600:3-3:4-4
+Stjärnlidintie|108|64440:57-95:104-194
+Stjärnlidvägen|108|64440:57-95:104-194
+Stjärnregnsplatsen|33|00930:1-1:2-4
+Stjärnstarrsgatan|140|08150:3-11:2-18
+Stjärnstarrsstigen|33|00940:1-3:2-4
+Stjärnstigen|216|10600:1-25:12-20
+Stjärnstigen|274|20400::
+Stjärnstigen|286|65300:3-3:,65380:3-5:6-6
+Stjärntydargatan|274|20400:1-13:4-4
+Stjärntåget|174|64510:11-35:26-70
+Stjärnvägen|33|00600:1-3:2-16
+Stjärnögas gränd|33|00960:1-3:2-8
+Stjärtgränden|11|02320::2-4
+Stockflötarvägen|201|06650:1-5:2-6
+Stockfors|216|10360::
+Stockfors B|208|49270:103-103:
+Stockgränd|194|68620:9-15:2-16
+Stockgränden|288|01680::2-6
+Stockgången|11|02710:3-5:
+Stockhamn|88|25900::
+Stockhamns harun|88|25900::
+Stockholmsgatan|33|00250::2-2,00270:1-23:,00290::4-10
+Stockholmsgatan|274|20200:1-3:
+Stockmanninkuja|82|02700:1-3:2-4
+Stockmannintie|33|00380::2-2
+Stockmannintie|82|02700:3-5:4-10
+Stockmannsgränden|82|02700:1-3:2-4
+Stockmannsvägen|33|00380::2-2
+Stockmannsvägen|82|02700:3-5:4-10
+Stockstaketsvägen|140|03850::18-26
+Stocksudden|216|10520:85-105:6-132
+Stocksundintie|160|65610:9-77:6-74
+Stocksundsvägen|160|65610:9-77:6-74
+Stockviksvägen|143|07955:11-15:36-70
+Stockvägen|194|68620:9-9:10-18
+Stockvägen|216|10470:3-3:2-2
+Stockögrundet|147|68560::2-16
+Stockön|147|68560:71-779:104-1180
+Stolpas|149|66140::
+Stolpasgrundsvägen|149|66100:39-39:36-60
+Stolpegatan|143|07900:3-5:6-6
+Stolpenkatu|143|07900:3-5:6-6
+Stolpgränden|286|66500::6-6
+Stolpvägen|201|06400:3-3:6-6
+Stoltgatan|274|20360:1-9:2-14
+Stoltinkatu|274|20360:1-9:2-14
+Stoltintie|292|37420:7-7:18-18
+Stoltsö|216|10600::
+Stoolinpolku|241|60320::66-66
+Stoolintie|241|60320:1-7:2-4
+Stopgränd|33|00420:1-1:
+Stoppargränden|33|00520:1-9:2-10
+Stoppesintie|100|67500:7-79:14-62
+Stoppesvägen|100|67500:7-79:14-62
+Stor Bässkär|216|10600::
+Stor Halsö I|50|10160::
+Stor Lövö|11|02380::
+Stor Täktarn|143|07900::
+Stor ramsjö|50|10270::
+Stor--Ramsjövägen|50|10250::472-472
+Stor-Andersvägen|33|00930:1-19:2-22
+Stor-Hallonkobben|11|02230::
+Stor-Heikkilävägen|274|20200:11-23:4-22
+Stor-Kastkoivisto|100|67100::
+Stor-Lövö|11|02380::
+Stor-Mistö|216|10600::
+Stor-Mistö Bergvik|216|10600::
+Stor-Ramsjö|50|10210::,10250::,10270::
+Stor-Ramsjövägen|50|10250::472-472
+Stor-Rösintie|248|01150:1-71:8-98
+Stor-Rösvägen|248|01150:1-71:8-98
+Stor-Sarvlax|143|07900::
+Stor-Täcktarn|143|07900:9-9:
+Stora Alkläppen|17|22710::2-2
+Stora Allen|33|00140:1-1:
+Stora Allén|33|00140:1-1:2-2
+Stora Alören|283|66900::
+Stora Andholmen|143|07750::12-30
+Stora Balgholm|50|10270:1-1:
+Stora Bastholmen|50|10210::
+Stora Bastholmen|216|10600::
+Stora Bergholmen|248|01120::4-116
+Stora Bergskär|132|22610::
+Stora Bergön|88|25900::
+Stora Bergören|160|65920::82-272
+Stora Bjurholmen|201|07370::46-46
+Stora Björholmen|216|10600::
+Stora Björkholmen|33|00930:3-15:2-2
+Stora Björkholmen|301|66730::
+Stora Björnholm|50|10270::42-86
+Stora Björnholmen|216|10570::,10600::
+Stora Björnsgränden|33|00740:1-13:4-14
+Stora Blindsund|11|02230::
+Stora Blixtör|257|22520:1-1:
+Stora Bocken|274|20100:1-13:2-12
+Stora Bockholm|11|02230::
+Stora Bockholm|301|66600::144-144
+Stora Bockholmen|11|02230::
+Stora Bockholmen|301|66710::144-144
+Stora Bodö|11|02380::10-160
+Stora Brokholmen|201|07370::124-124
+Stora Brändholmen|201|07370::14-86
+Stora Brändholmen|301|66640::,66710::
+Stora Buskär|88|25930::
+Stora Byttholmen|143|07780:51-51:
+Stora Byvägen|248|04130:1-51:6-38
+Stora Bärsskär|88|25950::
+Stora Bässholmen|184|21660::
+Stora Bässkär|216|10600::
+Stora Ekholmen|88|25900::
+Stora Elisgrund|149|66140::
+Stora Enskär|33|00190::
+Stora Fagerö|50|10210::116-360
+Stora Flackholmen|216|10600::
+Stora Flyxharun|88|25900::
+Stora Furuholm|184|23390::
+Stora Fårholmen|201|01180::2-134
+Stora Gloholm|184|23390::
+Stora Granholmen|88|25830::
+Stora Granskär|18|22340::
+Stora Granskär Karvat|301|66800::
+Stora Grytesholmen|201|07390::40-40
+Stora Grötholmen|11|02380::
+Stora Gåsören|201|06200::62-90
+Stora Hamnholmem|184|21660::
+Stora Hamnholmen|94|02480::
+Stora Hamnholmen|184|21660::
+Stora Hamnholmen|216|10820::
+Stora Hamnskäret|283|66970::,66980::
+Stora Hanklot|160|65760::,66540::
+Stora Herrö|11|02380::56-450
+Stora Herrö|94|02420:261-347:286-380
+Stora Häraholmen|301|66830::
+Stora Hästskär|201|01180::2-2
+Stora Hästskäret|88|25950::
+Stora Hästskäret|147|68560:11-161:146-146
+Stora Högen|184|21600::
+Stora Högholmen|201|06200::4-96
+Stora Högskäret|286|65280::,65380::
+Stora Iglo|33|00980::2-2
+Stora Järpholmen|26|10820::30-50
+Stora Järsö|132|22610::
+Stora Kalholmsvägen|283|66970:89-101:100-100
+Stora Kalkskär|301|66800::
+Stora Kalkskäret|301|66800::
+Stora Kalvholmen|11|02230::
+Stora Kalvholmen|143|07900::
+Stora Kassören|149|66100::,66240::
+Stora Kastkoivistontie|100|67100:29-29:26-26,67800:27-45:24-24
+Stora Kexören|301|66640::
+Stora Knappsholm|50|10160::198-198
+Stora Knapsholm|50|10160::90-90
+Stora Korpholmen|248|01120::20-204,06880::
+Stora Krokö|88|25940::
+Stora Krokö Hitis|88|25940::
+Stora Krokön|88|25870::,25940::
+Stora Kyrkogatan|216|10600:1-25:2-20
+Stora Kåtaskär|301|66730::,66800::
+Stora Lammholmen|88|25900::
+Stora Langö|50|10210::
+Stora Lappö|216|10520::
+Stora Lekholmen|33|00980::68-92
+Stora Lindholmen|88|25900::
+Stora Lusön|147|68560:1-305:4-390
+Stora Långö|50|10210::
+Stora Lövholmen|94|02480:9-9:74-74
+Stora Lövö|11|02380::
+Stora Lövö|50|10270::
+Stora Lövö|94|02470::
+Stora Marsar|234|25630:139-535:392-490
+Stora Mistö|216|10600::
+Stora Munkholmen|248|01120::32-32
+Stora Murgrund|174|64550::
+Stora Märagrundet|109|68500:45-55:2-2
+Stora Mörören|112|22830::
+Stora Nätiholmen|201|07390::14-14
+Stora Pälsen|300|22550::
+Stora Raggrund|160|65930::58-58
+Stora Ramsören|216|10600::,10710::
+Stora Rilot|184|21660::
+Stora Robertsgatan|33|00120:1-43:2-52
+Stora Rummelgrundet|147|68570:1-1:
+Stora Räntan|33|00140:3-5:2-2
+Stora Rävaskär|143|07910::2-2
+Stora Rågholmen|94|02420:25-25:80-80
+Stora Rönnskäret|283|66970::
+Stora Sandön|194|68620::
+Stora Sandören|283|66900::,66950::,66970::
+Stora Sandören|301|66640::
+Stora Sandören, Mickelsörarna|301|66640::
+Stora Segelsören|160|65870::
+Stora Själö|50|10270::
+Stora Skogskär|88|25900::
+Stora Sköldholmen|184|21710::
+Stora Skötkobben|17|22710:1-1:
+Stora Slätgrund|160|65930::10-198
+Stora Småholmen|143|07750:65-65:70-150
+Stora Svartbådan Kalvskinsgrund|286|65410::
+Stora Svartholmen|201|06200::18-124
+Stora Svedjeholmen|50|10210::38-38
+Stora Svedjeholmen|248|01120::14-122,01150::
+Stora Svedjeskäret|286|65410::
+Stora Svedjeören|286|65410::
+Stora Svärtesören|160|66540::74-74
+Stora Södö|184|21720::
+Stora Sölvskär|216|10600::
+Stora Tallholmen|88|25830::
+Stora Tistronholmen|146|22630::
+Stora Trutbulten|160|65870::10-42
+Stora Trutsten|174|66295::
+Stora Trutstenen|174|66295::
+Stora Träskesholmen|201|06200:1-1:
+Stora Tynnaren|94|02480:1-241:28-190
+Stora Täktaren|143|07900::
+Stora Täktarn|143|07900:7-7:
+Stora Ullholmen|33|00980::14-142
+Stora Ullholmsvägen|33|00960:1-7:2-12
+Stora Virskäret|201|07370::70-200
+Stora Vivasten|94|02420:1-17:10-26
+Stora bastholmen|50|10210::
+Stora björnsgränden|33|00740:15-15:
+Stora gatan|150|22100:3-11:4-4
+Stora kalkskäret|301|66800::
+Stora landsvägen|11|02770:35-39:16-18
+Stora lövö|11|02380::
+Stora sundskär|88|25900::
+Stora Ängeskär|88|25900::,25930::
+Stora Ängeskär Holma|88|25930::
+Stora Ängesö|88|25900::,25940::
+Stora Ängesön|88|25870::,25900::,25940::
+Stora Äskholmen|94|02480:11-11:34-34
+Stora Ådholmen|11|02160::20-170
+Stora Ådholmen|94|02480::
+Stora Ådskär|88|25950::
+Stora Ångestö|50|10210::14-254
+Stora Örskär Hastersboda|17|22710::
+Stora Östersvartö|33|00190::
+Storabborfors|208|49270::
+Storabocksvägen|274|20100:23-53:
+Storagatan|150|22100:5-23:2-22
+Storaisarn|11|02380::26-94
+Storakastkoivistovägen|100|67100:29-29:26-26,67800:27-45:24-24
+Storaleden|100|67300:3-3:
+Storalånggatan|286|65100:1-85:2-76
+Storasgränden|11|02200:1-11:2-8
+Storasvägen|11|02200:1-17:2-14
+Storbackankehä|109|68750::2-112
+Storbackantie|109|68750:25-267:56-200
+Storbackantie|187|68830::56-56,68930:1-1:
+Storbackaringen|109|68750::2-112
+Storbackavägen|50|10360:51-51:66-74
+Storbackavägen|109|68750:25-267:56-200
+Storbackavägen|187|68830::56-56,68930:1-5:
+Storbacken|11|02970:1-27:2-22
+Storbacken|300|22550:29-33:32-32
+Storbacksgränden|11|02970:1-7:2-4
+Storbacksvägen|125|07840:79-337:12-200
+Storbackvägen|149|66140:7-103:2-118
+Storbackvägen|301|66800:203-279:270-344
+Storbengtsintie|201|06830:11-51:10-110
+Storbengtsvägen|201|06830:11-51:10-110
+Storberg|216|10710::
+Storberget|15|22310::
+Storberget|50|10210:1-39:
+Storberget Bergögaddarna|149|66220::
+Storbergintie|199|29700:45-99:
+Storbergsrevet|160|66540::8-8,66550:59-63:62-64
+Storbergsviken|160|66550::
+Storbergsvägen|100|67100:7-7:,67600:3-79:4-6
+Storbergsvägen|174|66270:55-55:
+Storbergsvägen|201|06500:1-9:
+Storbergsvägen|286|65280:1-41:2-40
+Storbetesvägen|248|01190:17-25:8-58
+Storbondsvägen|248|04130:3-19:6-24
+Storbrinksvägen|24|22240:25-27:
+Storbrovägen|108|64140:13-75:26-80
+Storbrunninkuja|160|65610:1-5:2-6
+Storbrunnintie|160|65760::12-12
+Storbrunnsgränden|160|65610:1-5:2-6
+Storbrunnsstigen|33|00720::6-6
+Storbrunnsvägen|33|00720:1-7:2-8
+Storbrunnsvägen|160|65610:3-3:,65760::12-12
+Storbrännbackantie|187|68810:23-23:
+Storbrännbackavägen|187|68810:23-23:
+Storbunnintie|160|65760::12-12
+Storby|8|22270::
+Storby|100|67700::7530-7530
+Storby Hummelvik|8|22270::
+Storby Mellanön|8|22270::
+Storby Öjväg|8|22270:15-389:114-384
+Storby Öjvägen|8|22270::350-350
+Storbyvägen|208|48100:15-19:10-10
+Storbyvägen|286|65280:5-37:2-20
+Storbäcksgränden|11|02920::2-14
+Storbäcksvägen|11|02920:1-9:4-4
+Storbådan|104|66200::,66210:129-145:
+Storbådan|286|65410::
+Storbådavikvägen|160|66540:23-187:84-186
+Storbåtshamnen|274|20900::
+Storbåtsvägen|150|22100:1-13:2-14
+Storbötet skogsväg|283|66840::92-150
+Storbötetin metsätie|283|66840::92-150
+Stordalintie|249|02550:9-9:,02580:1-65:22-22
+Stordalsstigen|146|22630::40-40
+Stordalsvägen|249|02550:9-9:,02580:1-65:22-22
+Stordemasholmen|201|07370::10-10
+Storeksvägen|288|01730:7-13:2-4
+Storeksvägen|94|02400:3-75:12-94
+Storentie|143|07700:13-89:14-110,07720::40-40
+Storesvägen|143|07700:13-89:14-110,07720::40-40
+Storfaderviksvägen|257|22530:35-147:36-144
+Storfallan|88|25870::,25900::
+Storfallintie|143|07740:85-177:4-84
+Storfallintie|201|07320:207-269:
+Storfallsvägen|143|07740:85-177:4-84
+Storfallsvägen|201|07320:207-269:
+Storfallsvägen|286|65410:15-159:2-134
+Storfinhofva|88|25860::
+Storfjärdens Berggrund|160|65800::66-66
+Storfjärdens Storgrund|160|65930::
+Storfjärdintie|104|66210:49-49:30-30
+Storfjärdsvägen|104|66210:49-49:30-30
+Storfladan|104|66200::
+Storfladavägen|33|00840:3-3:4-8
+Storfllsvägen|286|65410::16-16
+Storgatan|100|67100:1-53:2-50
+Storgatan|194|68600:1-17:2-20
+Storgjutontie|187|68810:35-309:2-282,68820:269-269:
+Storgjutovägen|187|68810:35-309:2-282,68820:269-269:
+Storgrindsvägen|104|66210:99-171:112-170
+Storgrund|286|65280::
+Storgrund|300|22550::14-44
+Storgrund|301|66640::
+Storgrund 14|300|22550::14-14
+Storgrund, Replotfjärden|160|65760::
+Storgrundet|100|68550::
+Storgrundet Dömmasskäret|147|68560::260-260
+Storgrundet Söderholmen|147|68570:99-135:
+Storgrundet Söderstenarna|149|66220::
+Storgrundsgränd|174|64510:19-21:16-20
+Storgrundsundvägen|174|64510:19-65:
+Storgrundsvägen|17|22710:61-77:96-102
+Storgrundsvägen|100|67100::4-4,67900:1-3:4-6
+Storgrundsvägen|149|66100:43-43:48-48
+Storgrundön|147|68570:31-837:158-790
+Storgrynnan|149|66210::
+Storgrynnan|286|65410::
+Storgrynnintie|104|66210:5-25:24-24
+Storgrynnsvägen|104|66210:5-25:24-24
+Storgrynnsvägen|149|66210:109-109:30-96
+Storgrynnsvägen|174|64510:35-51:50-88
+Storgundsgränd|174|64510::20-20
+Storgärdantie|147|68570:19-19:42-50
+Storgärdsvägen|147|68570:19-19:42-50
+Storgärdsvägen|160|65630:11-13:2-22
+Storgådsvägen|286|65380::30-30
+Storgårdinkatu|184|21600:1-17:2-14
+Storgårdinkatu|187|68800:3-3:2-2
+Storgårdinkuja|11|02970:1-3:
+Storgårdinpolku|11|02970:3-5:2-4
+Storgårdintie|11|02970:1-9:2-14
+Storgårdintie|143|07870:165-165:28-152
+Storgårdintie|187|68870:41-59:26-60
+Storgårdintie|201|07410:15-59:10-10
+Storgårdintie|248|04130:53-59:30-102
+Storgårdintie|286|65380::4-30
+Storgårdsgatan|184|21600:1-17:2-14
+Storgårdsgatan|187|68800:3-3:2-2
+Storgårdsgränden|11|02970:1-3:
+Storgårdsstigen|11|02970:3-5:2-4
+Storgårdsvägen|11|02970:1-9:2-14
+Storgårdsvägen|143|07870:165-165:28-152
+Storgårdsvägen|187|68870:41-59:26-60
+Storgårdsvägen|201|07410:15-59:10-10
+Storgårdsvägen|216|10420:1-25:2-30
+Storgårdsvägen|248|04130:53-59:30-102
+Storgårdsvägen|286|65380::4-30
+Storhagagränd|109|68700:1-1:4-4
+Storhagankuja|109|68700:1-1:4-4
+Storhagantie|187|68930::8-116
+Storhagantie|283|66950:15-143:2-132
+Storhagavägen|160|65520:1-41:40-86
+Storhagavägen|187|68930::8-116
+Storhagavägen|283|66950:15-143:2-132
+Storhagen Öjskatan|301|66640::
+Storhagskroken|24|22240::62-96
+Storhagsvägen|24|22240::18-18
+Storhagsvägen|174|64250::24-34
+Storhamnsgrund|108|64490::
+Storhamnsvägen|108|64490::16-20
+Storharlaxvägen|274|20900:1-9:2-28
+Storhemtintie|11|02250::8-10
+Storhemtvägen|11|02250::8-10
+Storholm|7|22950::
+Storholmantie|143|07900::16-104
+Storholmen|88|25900::
+Storholmen|184|21600::,21750::
+Storholmen|201|06200::12-54
+Storholmen|216|10570::,10600::
+Storholmen|257|22530::
+Storholmen Horsbäck|216|10640::
+Storholmintie|184|21600:113-149:20-150
+Storholmsvägen|143|07900::16-104
+Storholmsvägen|184|21600:113-149:20-150
+Storholmsvägen|201|06880:7-7:16-40
+Storhällan|160|65870::122-122
+Storhällan|286|65410::
+Storhällan|301|66640::4-80
+Storigelkottsgränden|288|01450:1-3:2-4
+Storjätuvägen|201|06830:11-11:44-90
+Storkallan|149|66220::
+Storkanskogin Brändholmen|94|02480::14-14
+Storkanskogin Lilla Hamnholmen|94|02480::14-14
+Storkanskogin Långholmen|94|02480:73-197:6-180
+Storkanskogin Ormholmen|94|02480::4-126
+Storkanskogin Stora Hamnholmen|94|02480::40-62
+Storkanskogin Stora Ådholmen|94|02480:1-1:
+Storkanskogs Brändholmen|94|02480::14-14
+Storkanskogs Lilla Hamnholmen|94|02480::14-14
+Storkanskogs Långholmen|94|02480:73-197:6-180
+Storkanskogs Ormholmen|94|02480::4-126
+Storkanskogs Stora Hamnholmen|94|02480::40-62
+Storkanskogs Stora Ådholmen|94|02480:1-1:
+Storkarkmovägen|160|65520:3-81:6-62
+Storkassören|149|66240::
+Storkbrinken|288|01450:1-13:2-18
+Storkiskovägen|216|10470:1-25:4-14
+Storklocksgränden|33|00940:1-1:2-2
+Storklocksvägen|11|02270:1-5:6-14
+Storklovet|143|07900:27-27:
+Storklubb-Sb-Station Bråttö|17|22710::
+Storklubbinkuja|187|68810:1-5:6-6
+Storklubbintie|187|68810:3-9:2-10
+Storklubbsgränd|187|68810:1-5:6-6
+Storklubbsvägen|187|68810:3-9:2-10
+Storknutsintie|201|06200:19-125:30-112
+Storknutsvägen|201|06200:19-125:30-112
+Storkobban Bergögaddarna|149|66220::
+Storkobben|248|01180:1-1:
+Storkorshamnintie|104|66200::314-338
+Storkorshamnsvägen|104|66200::314-338
+Storkporten|11|02620::2-6
+Storkrokan|216|10600::,10680::
+Storkrokan Norrängen|216|10600::
+Storkroken|216|10600::
+Storkstigen|288|01450:1-9:2-6
+Storkullantie|108|64320:11-23:
+Storkullsvägen|108|64320:11-23:
+Storkvägen|26|10960:3-5:4-4
+Storkvägen|288|01450:5-19:2-14
+Storkvägen|216|10600::8-8,10710::10-20
+Storkyrkogränd|50|10210::2-6
+Storkyrkovägen|50|10210:7-61:2-62
+Storkärrbackantie|187|68920:93-579:
+Storkärrbackavägen|187|68920:93-579:
+Storkärrintie|50|10120:11-91:90-90
+Storkärrintie|109|68410:3-7:8-200
+Storkärrintie|88|25870:15-99:8-78
+Storkärrsbranten|11|02970:7-17:6-12
+Storkärrsgränd|248|04130:1-3:2-2
+Storkärrskanten|33|00630:1-3:2-8
+Storkärrsstigen|201|07110:7-27:
+Storkärrsvägen|11|02970:9-31:4-22
+Storkärrsvägen|33|00630:1-29:2-14
+Storkärrsvägen|50|10120:11-91:90-90
+Storkärrsvägen|88|25870:15-99:8-78
+Storkärrsvägen|143|07990:117-117:118-118
+Storkärrsvägen|160|65710:13-171:70-144
+Storkärrsvägen|208|49220:25-199:42-320
+Storkärrsvägen|201|07110:31-31:8-30
+Storkärrsvägen|248|04130:7-27:10-40
+Storkärrtået|160|65920:31-59:8-60
+Storkärrvägen|108|64480::4-30
+Storkärrvägen|109|68410:3-7:8-200
+Storkärrvägen|88|25870::78-78
+Storkärrvägen|149|66240:37-57:56-56
+Storland|88|25930::
+Storlandet|26|10900::
+Storlandet|56|22100::
+Storlandet|88|25930::
+Storlandet|147|68560:31-1253:8-1258,68570:293-1109:196-1048
+Storlandintie|94|02440:1-71:4-76
+Storlandsvägen|94|02440:1-71:4-76
+Storlidintie|248|01120::84-84,04130:129-129:50-50
+Storlidsvägen|248|01120::84-84,04130:129-129:50-50
+Storlidvägen|108|64460:31-53:18-28
+Storlidvägen|174|64220:45-47:
+Storlojogatan|140|08100:1-35:2-38
+Storlomsgränden|288|01450:1-5:4-8
+Storlomsjövägen|216|10300:11-45:14-60
+Storlomsvägen|288|01450:5-17:6-16
+Storlövöstigen|11|02380:15-23:2-22
+Stormalmenintie|201|06200:59-115:12-68
+Stormalmsvägen|201|06200:59-115:12-68
+Stormaren|286|65410:83-83:88-98
+Stormarjasintie|283|66900::
+Stormarjasvägen|283|66900::
+Stormarsholmen|216|10600::
+Stormastgränden|33|00980::4-6
+Stormastvägen|33|00980:1-17:2-12
+Stormastvägen|100|67100::28-28,67300:1-43:2-28
+Stormbackavägen|11|02820:1-3:4-18
+Stormbyn|274|20900:1-7:4-4
+Stormfågelvägen|286|65320:1-17:2-12
+Stormfågelvågen|286|65320::8-8
+Stormgränden|33|00990:1-1:2-2
+Stormhattsgränden|94|02390:1-5:4-4
+Stormintie|236|38220:47-143:40-142
+Stormintie|286|65280:21-21:8-8
+Stormistö|216|10600::
+Stormkullavägen|160|65520::20-42
+Stormlandintie|50|10160:3-27:18-18,10210::
+Stormlandsvägen|50|10160:3-27:18-18,10210::
+Stormnäsintie|88|25940:45-115:24-116
+Stormnäsintie 115C|88|25940::
+Stormnäsintie 28|88|25940::
+Stormnäsvägen|88|25940:45-115:24-116
+Stormnäsvägen 28|88|25940::
+Stormora skolväg|50|10360::48-64
+Stormora skolvägen|50|10360::48-48
+Stormoran koulutie|50|10360:147-147:48-64
+Stormoran skolväg|50|10360:147-147:
+Stormorantie|50|10230::,10360:83-537:200-468
+Stormoravägen|50|10230::,10360:83-537:200-468
+Stormosko|132|22610::
+Stormossantie|143|07970::6-6
+Stormossavägen|94|02400:13-131:
+Stormossavägen|143|07970::6-6
+Stormossen|26|10960::
+Stormossenintie|160|66530:3-3:56-140
+Stormossintie|104|66280:1-189:2-226
+Stormossvägen|26|10960:25-25:30-30
+Stormossvägen|104|66280:1-189:2-226
+Stormossvägen|160|66530:3-3:56-140
+Stormossvägen|174|66295:11-29:
+Stormvägen|26|10900:1-3:2-2
+Stormvägen|184|21600:1-33:12-28
+Stormvägen|286|65280:21-21:8-8
+Stormyrgränden|33|00320:1-1:4-4
+Stormyrstigen|33|00320:1-1:
+Stormyrvägen|33|00300::8-8,00320:1-41:2-28
+Stormälöntie|184|21600:39-93:18-130
+Stormälövägen|184|21600:39-93:18-130
+Stormåsalavägen|100|67400:1-15:4-14
+Stornäs villaväg|286|65410:45-141:
+Stornäsbyntie|249|02570:9-79:34-70
+Stornäsbyvägen|249|02570:9-79:34-70
+Stornäset|88|25870::
+Stornäsholm Pbb|216|10600:1-1:
+Stornäsin huvilatie|286|65410:45-141:
+Stornäsintie|109|68700:1-23:16-16
+Stornäsintie|216|10520:51-129:2-160
+Stornäsmoarna|286|65410::46-80
+Stornäsvägen|15|22410:5-327:30-274
+Stornäsvägen|109|68700:1-23:16-16
+Stornäsvägen|216|10520:51-129:2-160
+Stornätgrudet|104|66210::
+Storoby|8|22270::
+Storpaskarn|194|68620:53-63:
+Storpensar|184|21760:25-1077:
+Storpensarintie|184|21760:29-169:6-130
+Storpensarvägen|184|21760:29-169:6-130
+Storpetasvägen|288|01360::2-8
+Storpåvalsintie|163|07600:21-37:14-18
+Storpåvalsvägen|163|07600:21-37:18-18
+Storramsjö|50|10250::,10270::
+Storramsjöntie|50|10250:255-631:80-704,10270:665-665:
+Storramsjöväg|50|10250::478-478
+Storramsjövägen|50|10250:255-631:80-704,10270:665-665:
+Storramsö|50|10210::
+Storrytivägen|100|67400::2-12
+Storrånintie|100|67100:11-11:,67700::480-480
+Storrånsvägen|100|67100:11-11:,67700::480-480
+Storsand|194|68620::
+Storsanden|149|66100::
+Storsandgrundet|194|68620:9-9:
+Storsandintie|283|66970:3-401:14-400
+Storsandsgrundet|194|68620:9-35:
+Storsandsund|187|68600::
+Storsandsundintie|187|68600::18-18
+Storsandsundsgränd|187|68600:19-19:10-34
+Storsandsundsvägen|187|68600:33-131:18-130
+Storsandsundvägen|187|68600:9-9:
+Storsandsvägen|160|65800::30-94
+Storsandsvägen|194|68620:35-35:
+Storsandsvägen|283|66970:3-401:14-400
+Storsandviken|301|66640:43-49:46-48
+Storsandön|194|68600:217-233:,68620:15-271:
+Storsbacka|94|02510::
+Storsegelgränden|100|67300:1-7:4-6
+Storsegelsgränd|100|67300::8-8
+Storsegelsvägen|33|00890:3-9:
+Storsegelvägen|100|67300:1-29:2-42
+Storsjö|108|64490::
+Storsjö-Kärjenkoskentie|108|64320:31-31:
+Storsjö-Kärjenkoskivägen|108|64320:31-31:
+Storsjön|149|66140::
+Storsjönabbantie|109|68700:83-175:84-130
+Storsjönabbavägen|109|68700:83-175:84-130
+Storsjöntie|108|64490:103-557:94-352
+Storsjövägen|108|64490:103-557:94-352
+Storsjövägen|149|66100:195-195:,66140:443-609:220-618
+Storskatan|301|66560:303-413:418-418,66640:371-371:
+Storskatvägen|174|64210:15-59:
+Storskogsgränden|140|08500:1-5:2-2
+Storskogsvägen|33|00770:9-9:4-16
+Storskogsvägen|184|21600:203-203:,21630:185-241:198-218
+Storskrakevägen|286|65320:1-21:2-26
+Storskravägen|286|65320::10-10
+Storskär|56|22130:37-37:
+Storskär|149|66100::
+Storskär|286|65280::
+Storskär Blidgrundsfladan|286|65280::
+Storskär Djurvik|56|22130::
+Storskär Österudd|216|10600::
+Storskäret|56|22130:31-115:32-32
+Storskäret|149|66100::
+Storskärsuddsvägen|7|22930:15-15:22-22
+Storslättsvägen|208|49270:105-147:88-234
+Storslätvägen|160|65630:39-39:32-32
+Storspiggsvägen|94|02420::50-74
+Storsten|160|65930::24-24
+Storstenarna|100|68550::
+Storstensbådagrynnan|149|66220::
+Storstensbådan|149|66220::
+Storstensbådan|160|65870::
+Storstensgrund|286|65410::
+Storstensgrund, Grundgloppet|160|65870::
+Storstensgrundsvägen|149|66100:9-85:30-78
+Storstenshålets Långgrund|160|65760::22-22
+Storstensvägen|100|67300:1-19:2-30
+Storstensvägen|149|66220:39-39:4-4
+Storstensvägen|286|65300:1-11:2-10
+Storstensörarna|100|68550::
+Storstensören|283|66970::
+Storstensören|286|65280::
+Storstensörintie|100|68550::32-72
+Storstensörsvägen|100|68550::32-72
+Storstenören|160|65930::94-94
+Storstrandsvägen|184|21600:35-35:140-160
+Storströminkuja|147|68570:1-31:30-30
+Storströmintie|147|68580:13-17:10-20
+Storströmsgränden|147|68570:1-31:30-30
+Storströmsvägen|147|68580:13-17:10-20
+Storstuvägen|286|65280:1-3:2-2
+Storsundsgrundet|109|68500:1-1:
+Storsundsvägen|112|22820:81-81:32-34
+Storsundsvägen|160|66540::104-104
+Storsveden|33|00680:1-13:2-12
+Storsvedintie|108|64100:111-111:,64480:13-105:50-98
+Storsvedintie|283|66900::6-6,66950:59-111:2-120
+Storsvedsvägen|108|64100:111-111:,64480:13-105:50-98
+Storsvedsvägen|163|07890:15-35:
+Storsvedsvägen|283|66900::6-6,66950:59-111:2-120
+Storsvedsvägen|286|65410:15-39:4-40
+Storsvängen|33|00200:1-33:2-48
+Storsvängen|184|21600:1-11:2-6
+Storsvängen|216|10620:3-23:2-26
+Stortallsgränden|288|01690::2-14
+Stortallsvägen|288|01690:21-45:6-46
+Stortorget|108|64100:1-1:
+Storträsk|100|67800::
+Storträskberget|11|02940:3-3:
+Storträsket|174|64510::
+Storträskgränden|11|02940:3-9:2-10
+Storträskhörnet|11|02940::2-2
+Storträskintie|94|02550::40-40
+Storträskintie|248|04130:25-141:38-66
+Storträskstigen|109|68410:31-47:
+Storträskstranden|11|02940:1-7:2-6
+Storträsksvägen|201|06200:37-221:2-40
+Storträskvägen|11|02940:7-31:8-28
+Storträskvägen|94|02550::40-40
+Storträskvägen|109|68410:19-125:
+Storträskvägen|163|07600:19-19:8-30
+Storträskvägen|216|10520:1-1:,10680:1-23:2-8
+Storträskvägen|248|04130:25-141:38-66
+Storträskändan|11|02940:1-3:2-4
+Stortåget|100|67600:1-9:2-32
+Stortågsvägen|174|64250:15-119:12-18
+Storuddenintie|234|25640:21-101:12-102
+Storuddintie|104|66290::40-50
+Storuddintie|184|21600:31-115:40-104
+Storuddintie|201|06200:23-349:36-348
+Storuddintie|248|06880:1-503:20-502
+Storuddsvägen|104|66290::40-50
+Storuddsvägen|184|21600:31-115:40-104
+Storuddsvägen|201|06200:23-349:36-348
+Storuddsvägen|234|25640:21-101:12-102
+Storuddsvägen|248|06880:1-503:20-502
+Storvihtilä|274|20900:1-17:2-16
+Storviken|100|68550::
+Storvikgrundintie|109|68500:15-15:72-124
+Storvikgrundsvägen|109|68500:15-15:72-124
+Storvikintie|50|10210:9-27:28-30
+Storvikintie|100|68550::42-76
+Storvikintie|104|66200:5-17:2-18
+Storvikintie|88|25960:163-203:146-176
+Storvikintie|143|07900:87-87:,07955:85-85:
+Storviksgrundet|147|68555:9-9:
+Storviksgränd|24|22240:3-3:2-2
+Storviksgvägen|286|65230::8-8
+Storviksstigen|17|22710::110-166
+Storviksstranden|208|48100::2-8
+Storviksvägen|50|10210:9-27:28-30
+Storviksvägen|100|68550::42-76
+Storviksvägen|104|66200:5-17:2-18
+Storviksvägen|88|25960:163-203:146-176
+Storviksvägen|132|22610::2-10
+Storviksvägen|143|07900:87-87:,07955:85-85:
+Storviksvägen|160|65650:45-209:
+Storviksvägen|286|65230:1-39:2-40
+Storvuojärventie|109|68700::54-82
+Storvuojärvivägen|109|68700::54-82
+Storvuojärvvägen|187|68840:101-101:
+Storvägen|104|66200:27-27:,66290:27-27:
+Storängen|8|22270:105-105:68-68
+Storänginpolku|143|07780:29-57:88-88
+Storängintie|108|64300:49-49:68-102
+Storängintie|88|25700:7-33:
+Storängintie|143|07780:53-243:80-254
+Storängintie|149|66100:5-97:2-94
+Storängsback|160|65650::
+Storängsgatan|33|00520:3-9:,00610::4-6
+Storängsgatan|257|22530:37-37:96-124
+Storängsgränden|11|02270::2-2
+Storängsgränden|33|00890::2-16
+Storängsstigen|33|00890:3-5:2-18
+Storängsstigen|143|07780:29-57:88-88
+Storängsvägen|33|00890:15-29:2-42
+Storängsvägen|94|02540:135-181:2-150
+Storängsvägen|108|64300:49-49:68-102
+Storängsvägen|88|25700:7-33:
+Storängsvägen|125|07800:3-65:14-130
+Storängsvägen|143|07780:53-243:80-254
+Storängsvägen|184|21600:1-37:6-26
+Storängsvägen|149|66100:5-97:2-94
+Storängsvägen|160|66530:5-25:6-64
+Storängsvägen|174|64230:3-3:4-6
+Storängsvägen|201|06400:1-7:2-10
+Storängsvägen|257|22520:57-73:106-106
+Storänsgatan|33|00520:3-3:
+Storåkergränden|147|68555::6-6
+Storåkerinkuja|147|68555::6-8
+Storåkerintie|147|68555::4-8
+Storåkerns parkgata|11|02250:7-9:4-14
+Storåkersgatan|56|22130:1-35:
+Storåkersgränden|94|02880:1-5:2-6
+Storåkersgränden|147|68555::6-8
+Storåkersgränden|274|20880:1-3:
+Storåkersstigen|94|02880:5-5:
+Storåkerståget|174|64200:37-65:46-56
+Storåkersvägen|11|02250:3-7:
+Storåkersvägen|33|00720:3-11:2-6
+Storåkersvägen|94|02880:1-7:2-8
+Storåkersvägen|143|07700:1-29:2-14
+Storåkersvägen|147|68555::4-8
+Storåkersvägen|160|65870:35-39:12-78
+Storåkersvägen|174|66295::2-40
+Storåkersvägen|194|68600::10-10,68630:9-23:2-24
+Storåkersvägen|286|65280:17-95:2-98
+Storåsbådan|174|64510:29-51:22-34
+Storåsgrundet|174|64510:1-21:
+Storåsintie|100|67500:23-81:26-42
+Storåsvägen|100|67500:23-81:26-42
+Storåsvägen|174|66290::16-24,66295::16-54
+Storåvägen|108|64320:7-227:14-346,64810:617-625:576-658
+Storåvägen|109|68500:1-125:4-150
+Storö|50|10270::54-576
+Storö|88|25900::
+Storö|216|10600::
+Storö|274|20960:1-41:2-42
+Storö skatan|88|25900::
+Storöjvägen|160|66590:21-75:28-182
+Storön|88|25860::,25870::,25900::
+Storön|283|66970::,66980::
+Storöntie|216|10520:51-117:66-128
+Storören|50|10270:1-1:
+Storören|255|22720::
+Storören Töftö|300|22550::
+Storören, Norrvattnet|160|65970::
+Storörintie|248|01120:3-9:2-4
+Storörskatvägen|160|65800::48-74
+Storörsvägen|248|01120:3-9:2-4
+Storövägen|174|64100:83-139:104-130,64250::6-104
+Storövägen|216|10520:51-117:66-128
+Stottsgatan|274|20100::76-76
+Stovägen|286|65230:1-9:2-12
+Strand|50|10160::,10210::
+Strand alle´n|216|10600:3-9:4-6
+Strandaksentie|125|07810:65-67:62-78
+Strandaksentie|143|07900:11-13:,07955:13-13:
+Strandallén|109|68700:3-3:4-12
+Strandantie|201|06950:3-17:22-22
+Strandarsinpolku|184|21660:41-43:10-30
+Strandarsintie|184|21660:63-115:40-106
+Strandarsstigen|184|21660:41-43:10-30
+Strandarsvägen|184|21660:63-115:40-106
+Strandasvägen|125|07810:65-67:62-78
+Strandasvägen|143|07900:11-13:,07955:13-13:
+Strandavägen|201|06950:3-17:22-22
+Strandbackantie|201|06200:41-41:22-46
+Strandbackavägen|88|25900:9-17:
+Strandbackavägen|201|06200:41-41:22-46
+Strandbacken|11|02230:1-3:2-4
+Strandbacken|56|22100:21-21:,22140:19-23:20-28
+Strandbacken|184|21600:3-11:
+Strandbacksvägen|146|22630::6-20
+Strandbackvägen|149|66240:3-89:4-46
+Strandbackvägen|160|65760:7-7:4-24
+Strandbastu|88|25860::
+Strandberginkatu|216|10300:11-45:10-50
+Strandbergintie|143|07890:33-63:14-14
+Strandbergsgatan|216|10300:11-45:10-50
+Strandbergsvägen|17|22710::170-170
+Strandbergsvägen|143|07890:33-63:14-14
+Strandbergsvägen|201|06200:19-19:18-38
+Strandbergsvägen|216|10300::
+Strandbergvägen|201|06200::38-38
+Strandbodavägen|143|07900:21-21:24-24,07970:21-21:
+Strandbodsvägen|184|21650:43-59:28-50
+Strandbodsvägen|248|01180:25-51:6-54
+Strandbogränden|82|02700::4-6
+Strandbontie|216|10600:85-121:
+Strandbovägen|82|02700:1-9:2-14
+Strandbovägen|174|64250:13-31:36-36
+Strandbovägen|216|10600:85-121:
+Strandbrinken|184|21600:1-7:
+Strandbrinken I|174|64200::
+Strandbrinken II|174|64200::
+Strandbrinksvägen|109|68410:3-7:2-10
+Strandbrinkvägen|108|64300:3-3:28-34
+Strandbulevarden|216|10410::2-2
+Strandby gårdsväg|184|21670:25-49:16-48
+Strandbyn|301|66800::
+Strandbyn tilatie|184|21670:25-49:16-48
+Strandbyntie|184|21660:47-47:,21670:37-141:72-138
+Strandbystigen|201|06850:29-29:18-30
+Strandbyvägen|140|08700::4-4
+Strandbyvägen|184|21660:47-47:,21670:37-141:72-138
+Strandbyvägen|201|06850:143-143:40-40
+Strandbyvägen|248|01150:3-55:8-46
+Strandbyvägen|301|66800:33-129:8-108
+Strandbäcksvägen|11|02740:1-3:2-16
+Strandbågen|100|68300:1-13:2-6
+Stranddynsvägen|100|67800:3-7:
+Strandenskanttensväg|282|41240::76-76
+Strandfältsvägen|7|22920:19-57:30-30
+Strandgatan|26|10900:1-9:
+Strandgatan|100|67100:1-39:2-24
+Strandgatan|108|64100:1-87:2-62
+Strandgatan|140|08100::2-24
+Strandgatan|150|22100:1-37:2-20
+Strandgatan|201|06100:7-9:4-4
+Strandgatan|286|65100:3-29:2-30
+Strandgrundsvägen|160|65920:41-55:
+Strandgränd|88|25650:5-41:38-38
+Strandgränd|150|22100:1-1:2-2
+Strandgränd|160|65920:1-89:8-98
+Strandgränd|216|10420:3-3:4-4
+Strandgränd|301|66640::6-8
+Strandgränden|11|02170:1-1:4-10
+Strandgränden|288|01510:1-5:2-6
+Strandgränden|147|68580:11-19:2-18
+Strandgränden|163|07600:1-5:4-4
+Strandgränden|208|49220::4-6
+Strandgränden|249|02580:1-9:
+Strandgärdaninkuja|174|64230:7-31:52-52
+Strandgärdståget|174|64230:7-31:52-52
+Strandgårdsstigen|184|21610:11-39:38-38
+Strandgårdsvägen|33|00910:1-21:2-12
+Strandgårdsvägen|184|21610:37-77:60-64
+Strandhagavägen|286|65280:7-7:6-6
+Strandhagsvägen|150|22100:1-11:2-10
+Strandhemsvägen|132|22160:11-23:
+Strandhuggsvägen|132|22610::8-8
+Strandhyddantie|104|66210:9-37:
+Strandhyddvägen|104|66210:9-37:
+Strandhäggsgränden|201|06400:1-1:
+Strandhällsvägen|33|00980:1-7:
+Strandhällsvägen|94|02480:5-25:24-24
+Strandhällsvägen|100|68320:13-25:
+Strandhörnet|11|02730:1-5:4-4
+Strandin kylä|50|10210::
+Strandintie|100|67400::42-42
+Strandintie|187|68970:27-53:16-22
+Strandintie|283|66900::14-14,68970::
+Strandkajsvägen|100|67900:47-47:
+Strandkroken|108|64100::
+Strandkullantie|288|01760:1-21:2-10
+Strandkullantie|108|64300:5-15:2-2
+Strandkullantie|143|07955:19-19:18-18
+Strandkullastigen|143|07970:57-57:,07980:17-57:16-58
+Strandkullavägen|288|01760:1-21:2-10
+Strandkullavägen|143|07955:19-19:18-18
+Strandkullvägen|108|64300:5-15:2-2
+Strandkärrvägen|149|66240:3-3:
+Strandkärrvägen|174|64220:159-233:166-166
+Strandlandsvägen|286|65100:1-1:6-8,65350:5-39:2-42
+Strandleden|143|07750:13-61:36-60
+Strandliden|33|00570:1-7:2-6
+Strandlindan|184|21770:15-29:22-28
+Strandlottsvägen|100|68230:1-87:
+Strandlyckan|24|22240::10-10
+Strandlöparstigen|11|02740::4-4
+Strandmagasinsvägen|33|00860::2-6
+Strandmaninkuja|33|00690:1-1:
+Strandmaninlenkki|33|00690:1-5:2-2
+Strandmanintie|88|25870:9-69:18-50
+Strandmanintie|291|72300:1-19:2-22
+Strandmannintie|291|72300:7-7:
+Strandmansgränden|33|00690:1-1:
+Strandmanslänken|33|00690:1-5:2-2
+Strandmansvägen|88|25870:9-69:18-50
+Strandmossavägen|104|66280:217-509:218-524,66290:23-59:22-28
+Strandmossintie|104|66280:217-509:218-524,66290:23-59:22-28
+Strandnotsgränden|11|02230::2-4
+Strandnäs|150|22100::
+Strandnäs Norrboda|146|22630::
+Strandnäsintie|184|21600:23-239:26-240
+Strandnäsvägen|146|22630:1-83:
+Strandnäsvägen|184|21600:23-239:26-240
+Strandparken|140|08100:1-45:8-30
+Strandpipargränden|288|01450:1-7:2-8
+Strandpromenaden|274|20100:51-59:22-22
+Strandskatevägen|100|67200:1-27:2-18
+Strandskogsvägen|274|20960::22-22
+Strandslingan|56|22130:5-61:2-48
+Strandstensstigen|33|00960:1-7:2-2
+Strandstensvägen|33|00960:1-13:2-38
+Strandstigen|11|02170:1-3:2-2
+Strandstigen|33|00330:1-21:2-22
+Strandstigen|288|01510:1-5:4-6
+Strandstigen|50|10160:15-25:6-6
+Strandstigen|56|22140:9-9:
+Strandstigen|100|67700:3-5:2-16
+Strandstigen|88|25730::80-124,25870:9-11:12-12
+Strandstigen|132|22610:5-21:
+Strandstigen|143|07880:15-35:
+Strandstigen|184|21660:1-7:2-6
+Strandstigen|160|65970:13-67:28-78
+Strandstigen|274|20900:1-7:4-16
+Strandsvedsvägen|160|66520:55-55:12-26
+Strandsviksparken|286|65280::
+Strandsviksvägen|286|65280::2-2
+Strandsvängen|216|10680:9-27:16-16
+Strandsängsstigen|249|02580::12-12
+Strandtorpintie|201|06200:13-59:24-24
+Strandtorpsvägen|201|06200:13-59:24-24
+Strandtorpsvägen|274|20100:7-25:4-30
+Strandtåget|11|02230:5-5:
+Strandvallsbågen|100|67800:5-5:18-18,67900::12-12
+Strandvallsvägen|11|02780:1-5:
+Strandvikintie|26|10900:7-41:
+Strandviksgränden|286|65230:3-9:
+Strandviksparken|286|65280::
+Strandviksvägen|26|10900:7-41:
+Strandviksvägen|112|22820::24-24
+Strandviksvägen|286|65280:1-3:2-2
+Strandvägen|11|02730:1-11:2-16
+Strandvägen|15|22410:1-3:2-4
+Strandvägen|288|01510:1-7:2-8
+Strandvägen|50|10210:1-15:6-8,10270::
+Strandvägen|94|02880:7-41:6-40
+Strandvägen|100|67800:263-401:216-292,67900::20-20,68550:227-823:294-1018
+Strandvägen|104|66200:3681-4469:3762-4496,66210:3127-3681:3120-3370,66230:3847-3847:,66290:4981-5095:4980-5100,66295::
+Strandvägen|109|68500:1-21:2-6
+Strandvägen|88|25650:5-37:,25900:1-7:2-22
+Strandvägen|125|07800:1-5:
+Strandvägen|132|22610::8-20
+Strandvägen|143|07880:25-25:,07900:5-11:8-58,07920:1-3:4-6
+Strandvägen|147|68570::48-48,68580:113-139:2-140
+Strandvägen|184|21600:1-7:2-32
+Strandvägen|149|66100:1093-2179:1092-2118,66240:2421-2571:2270-2854
+Strandvägen|160|65450:627-1001:594-716,65460:467-467:350-352,65480:163-163:72-208,65520:1-1:
+Strandvägen|163|07600:1-17:2-26
+Strandvägen|174|64200:1-95:100-100,64210:159-469:162-400,64510:743-965:668-1150,64530:1425-1781:1460-1684,64550:2131-2131:2018-2180,66290:2837-2837:2862-2862,66295:2339-2591:2330-2800
+Strandvägen|194|68620:7-13:12-14
+Strandvägen|187|68970:27-53:16-22
+Strandvägen|200|07150:11-17:10-16
+Strandvägen|208|49290:3-19:30-30
+Strandvägen|216|10420:3-39:6-36
+Strandvägen|248|01150:1-87:2-64,01180::64-64
+Strandvägen|257|22530:13-17:10-10
+Strandvägen|283|66900::14-14,68970::
+Strandvägen|286|65350:5-5:
+Strandvägen|301|66640:3-73:6-32
+Strandäng|184|21600:1-5:4-6
+Strandäng 1|174|64200::
+Strandäng 2|174|64200::
+Strandängsstigen|249|02580:1-5:2-12
+Strandängsvägen|18|22340:43-43:
+Strandängsvägen|288|01690:5-7:6-8
+Strandängsvägen|50|10160:9-29:18-26
+Strandängsvägen|94|02390:5-5:10-10
+Strandängsvägen|194|68620::120-122
+Strandängsvägen|249|02580:3-13:
+Strandängsvägen|286|65280:1-15:
+Strandåkersvägen|194|68600:3-21:2-26
+Strandåkersvägen|201|06150:11-15:6-6
+Strandåkervägen|100|67400:11-17:4-20
+Strandångsvägen|286|65280:13-13:
+Strandåsen|11|02230::2-10
+Strandåsvägen|149|66210::28-98
+Stranginpolku|187|68800:1-13:4-6
+Strangintie|100|67100::36-36,67400:1-39:4-46
+Stranglandsvägen|187|68940:21-21:
+Strangstigen|187|68800:1-13:4-6
+Strangsvägen|100|67100::36-36,67400:1-39:4-46
+Strangvägen|100|67400::42-42
+Strengberginkatu|194|68600:1-7:
+Strengbergsgatan|194|68600:1-7:
+Stridsbanevägen|33|00860::2-2
+Stridsyxgränden|288|01700:1-15:2-6
+Strikantie|154|29790:3-211:2-238,29900:15-669:24-664
+Strikantie|199|29700:45-143:134-146
+Stroa Lappö|216|10520::
+Strobergsvägen|201|06500:1-1:
+Strrandgränd|160|65920:7-7:
+Struerintie|16|30100:1-11:2-12
+Struka|208|49270::
+Strukantie|208|49270:11-375:24-242
+Strutsitie|216|10600:13-13:,10710:13-55:2-68
+Strutsvägen|216|10600:13-13:,10710:13-55:2-68
+Struvenpolku|62|41800:101-101:50-80
+Strykfågelsvägen|11|02660:1-15:2-20
+Strämsnäsvägen|88|25830::120-120
+Stränggränden|288|01660:1-9:2-12
+Stränggränden|184|21600::4-4
+Stränörintie|147|68570:5-13:30-30
+Stränörsvägen|147|68570:5-13:30-30
+Stråhalmsvägen|33|00740:3-13:2-16
+Stråhlegränden|140|08700:3-13:2-10
+Stråhlenkuja|140|08700:3-13:2-10
+Stråka-Micksvägen|187|68810:113-113:114-114,68820:105-105:58-114
+Stråka-Mikkintie|187|68810:113-113:114-114,68820:105-105:58-114
+Stråkan|286|65410::
+Stråkantie|187|68910:17-33:14-14
+Stråkantie|286|65410:15-209:2-222
+Stråkaviken|301|66640:7-45:8-78
+Stråkavägen|187|68910:17-33:14-14
+Stråkavägen|208|49270:11-375:24-242
+Stråkavägen|286|65410:15-209:2-222
+Stråkavägen|301|66560:317-351:250-250,66640::
+Stråkharpstigen|33|00420::8-10
+Stråkängen|286|65410:1-1:16-20
+Strålvägen|216|10420:43-43:20-70
+Stråstigen|288|01370:3-3:
+Stråvägen|248|04130:1-7:2-2
+Ström|50|10210::
+Ström Bergkulla|50|10210::
+Ström Hjelmarne|50|10210::
+Ström Merili|50|10210::
+Strömarsvägen|112|22820:47-71:2-22,22830:47-149:2-2
+Strömbacksvägen|160|65930:13-13:24-24
+Strömberg parkvägen|286|65320:1-15:2-20
+Strömbergin aukio|33|00380:17-17:30-32
+Strömbergin puistotie|286|65320:1-15:2-20
+Strömberginkatu|286|65100::2-2,65320:1-7:2-2
+Strömberginkuja|33|00380:3-3:2-2
+Strömberginpolku|33|00380:1-5:2-12
+Strömbergintie|33|00380:1-1:2-14
+Strömbergintie|80|61850::2-4
+Strömbergintie|88|25700::20-34
+Strömbergsgatan|286|65100::2-2,65320:1-7:2-2
+Strömbergsgränden|33|00380:3-3:2-2
+Strömbergsplatsen|33|00380:17-17:30-32
+Strömbergsstigen|33|00380:1-5:2-12
+Strömbergsvägen|33|00380:1-1:2-14
+Strömbergsvägen|88|25700::20-34
+Strömbergsvägen|235|22430:27-49:6-52
+Strömbolstad|257|22530::
+Strömbolstadvägen|257|22520:9-81:6-80
+Strömbontie|143|07720:43-53:54-54
+Strömbovägen|143|07720:43-53:54-54
+Strömbäckintie|194|68620:27-35:6-6
+Strömbäcksvägen|194|68620:27-35:6-6
+Strömdragsstigen|208|49290:33-33:2-34
+Strömforsintie|88|25700:3-31:16-32
+Strömforsvägen|33|00950:1-5:4-8
+Strömforsvägen|88|25700:3-31:16-32
+Strömfårabrinken|288|01600:1-5:2-2
+Strömfåragränden|288|01600:3-5:2-6,01620::12-12
+Strömfåravägen|288|01600:1-15:
+Strömgatan|286|65320:1-1:2-4
+Strömgränden|147|68570:1-1:4-4
+Strömintie|50|10210:87-413:10-424
+Strömkarlsgränd|216|10300:1-7:4-8
+Strömkarlsgränden|33|00530:1-9:4-8
+Strömkarlsgränden|288|01420:1-3:2-4
+Strömkarlsstigen|33|00530::2-2
+Strömkarlsstigen|94|02400:1-13:2-10
+Strömkarlsvägen|11|02150:1-5:2-4
+Strömkarlsvägen|94|02400:9-19:6-12
+Strömkröken|288|01600:3-9:2-4
+Strömlandet|147|68560:77-77:
+Strömlinjen|286|65320:9-11:8-16
+Strömma|24|22100:1-1:,22240::
+Strömma|184|21710::
+Strömma|235|22320::,22430::
+Strömma By|24|22240::
+Strömmantie|184|21600::272-272,21710:11-267:10-286
+Strömmavägen|184|21600::272-272,21710:11-267:10-286
+Strömmavägen|235|22320:75-179:180-220
+Strömmerinkuja|138|91900:1-1:2-4
+Strömmingsbådan Norrstenarna|149|66220::
+Strömmingsbådan Övre Rönnskär|149|66220::
+Strömmingsgrynnan|149|66220::
+Strömmingsgränden|288|01490:1-11:10-12
+Strömmingsholmen|201|06200::6-6
+Strömmingsholmen|248|01180::16-136
+Strömmingsvägen|108|64100:1-15:2-14
+Strömmingsvägen|194|68620:7-21:6-18
+Strömmingvägen|234|25630:1-37:2-80
+Strömmintie|241|61650:57-57:22-58
+Strömnäs|132|22100:11-11:6-6
+Strömnäsintie|88|25830::120-122
+Strömnäsvägen|88|25830::120-122
+Strömossgränden|140|08500:1-5:2-4
+Strömsbackvägen|160|65930:3-35:8-32
+Strömsbergsvägen|201|06500:31-75:34-46
+Strömsbryggan|33|00820::
+Strömsby|300|22550::
+Strömsbyntie|94|02480:95-107:116-116
+Strömsbyvägen|94|02480:95-107:116-116
+Strömsbäck Skogsväg|149|66240:5-5:
+Strömsbäck skogsväg|149|66240:5-5:
+Strömsgrundintie|194|68660:21-25:10-24
+Strömsgrundsvägen|194|68660:21-25:10-24
+Strömsholmintie|147|68570:19-185:6-198
+Strömsholmsvägen|147|68570:19-185:6-198
+Strömsinlahdenkuja|33|00820:1-3:2-2
+Strömsinlahdenpolku|33|00820:1-11:2-110
+Strömsinlahdenpuisto|33|00820::
+Strömsinlaituri|33|00820::
+Strömsintie|33|00930:1-33:2-22
+Strömsintie|201|06200:9-199:50-204
+Strömsintie|216|10600:73-73:62-76
+Strömsland|143|07900::
+Strömslandin villa|143|07900:89-89:108-108
+Strömslandintie|143|07900:191-193:222-226
+Strömslands villa|143|07900:89-89:108-108
+Strömslandsvägen|143|07900:191-193:222-226
+Strömsnäsintie|88|25830:39-87:2-140
+Strömsnäsintie|184|21610::28-86,21630:71-87:
+Strömsnäsvägen|88|25830:39-87:2-140
+Strömsnäsvägen|184|21610::28-86,21630:71-87:
+Strömstadinkuja|33|00320:1-9:
+Strömstadsgränden|33|00320:1-9:
+Strömstaregränden|288|01450:1-7:2-4
+Strömstigen|149|66100::2-2
+Strömstrandsvägen|208|49200:37-55:60-60
+Strömsuddintie|184|21650:123-123:136-136
+Strömsuddsvägen|184|21650:123-123:136-136
+Strömsvik|15|22310::
+Strömsvik Kårböle|216|10570::
+Strömsvikintie|283|66970:117-177:
+Strömsviksgränden|33|00820:1-3:2-2
+Strömsviksparken|33|00820::
+Strömsviksstigen|33|00820:1-11:2-110
+Strömsvikståget|286|65280:1-5:
+Strömsviksvägen|283|66970:117-177:
+Strömsviksvägen|286|65280:3-23:2-2
+Strömsvägen|33|00930:1-33:2-22
+Strömsvägen|201|06200:9-199:50-204
+Strömsvägen|216|10600:73-73:62-76
+Strömsvägen|300|22550:1-13:10-10
+Strömsängarna|15|22410:43-83:146-146
+Strömsängsvägen|7|22840::34-70
+Strömsängsvägen|15|22410:49-49:50-180
+Strömsö|216|10270::,10600::,10710::
+Strömsö Grisselklobben|216|10600::
+Strömsö Hummelskär|216|10270::,10600::
+Strömsö Kammarholmen|216|10600::
+Strömsö Lindskär|216|10600::
+Strömsö Lingonsö|216|10600::
+Strömsö Långholmen|216|10600::
+Strömsö Marholmen|216|10600::,10710::
+Strömsö Strömsö|216|10600:1-1:
+Strömsönpolku|286|65280:25-25:10-26
+Strömsöntie|286|65280:9-35:10-14
+Strömsöstigen|286|65280:25-25:10-26
+Strömsövägen|286|65280:9-35:10-14
+Strömtorpantie|88|25870:29-29:,25900:3-43:4-42
+Strömtorpsvägen|88|25870:29-29:,25900:3-43:4-42
+Strömvikintie|216|10600:3-95:4-24,10650:53-53:
+Strömviksvägen|17|22710:43-43:12-90
+Strömviksvägen|216|10600:3-95:4-24,10650:53-53:
+Strömvägen|50|10210:87-413:10-424
+Strömvägen|104|66210:7-7:12-18
+Strömvägen|184|21600:11-11:56-70
+Strömvägen|187|68910::44-44
+Strömängsvägen|15|22410::50-50
+Strööminkari|116|23360:1-1:
+Ströömintie|116|23360:3-23:12-12
+Stubbackagränden|288|01740:1-1:4-4
+Stubbackavägen|288|01740:1-23:2-32
+Stubbacken|94|02410:1-1:
+Stubbans|94|02420::
+Stubbansintie|94|02480:19-91:20-132
+Stubbansvägen|94|02480:19-91:20-132
+Stubbfällontie|100|67500:7-15:16-16
+Stubbfällsvägen|100|67500:7-15:16-16
+Stubbgränd|201|06450:1-5:2-6
+Stubbgränden|11|02340:3-7:2-12
+Stubbgränden|288|01360:3-15:2-14
+Stubbgärdesgränden|33|00390:1-5:2-6
+Stubbgärdesvägen|33|00390:1-23:2-28
+Stubbgången|11|02340::2-4
+Stubbhagen|94|02400::6-6,02410:1-3:2-4
+Stubbhagsvägen|174|66270:9-233:70-96
+Stubbholmen|249|02490::
+Stubbklevsvägen|17|22710:33-53:38-42
+Stubbkvarnsgränden|33|00920:1-3:
+Stubbkärr|216|10600::
+Stubbkärrsvägen|112|22830::8-28
+Stubbkålen|88|25900::
+Stubblandsvägen|174|64510:11-21:2-34
+Stubbmarksgränden|288|01620:3-3:4-10
+Stubbmarksvägen|288|01620:3-5:4-8
+Stubbnäs|88|25940::,25950::
+Stubbnäsintie|88|25940::100-126,25950::82-126
+Stubbnäsvägen|88|25940::100-126,25950::82-126
+Stubbrösel|301|66830::
+Stubbröslintie|301|66830:7-27:22-30
+Stubbröslvägen|301|66830:7-27:22-30
+Stubbskär|50|10270::
+Stubbstigen|88|25830::54-74
+Stubbsvansen|94|02400:3-3:
+Stubbsvansen|274|20750:1-1:2-6
+Stubbsveden|11|02340:1-15:4-12
+Stubbsvedsgången|11|02340:3-5:2-6
+Stubbvägen|288|01730::4-8
+Stubbvägen|88|25830:73-73:
+Stubbvägen|286|65280:1-9:2-10
+Stubbäng|216|10710::
+Stubbängintie|184|21670:5-33:26-152
+Stubbängsgränden|248|04130:5-47:44-44
+Stubbängsvägen|184|21670:5-33:26-152
+Stubbängsvägen|248|04130:55-55:8-40
+Stubbö Bärsskär|88|25900::
+Stubböle|50|10160::
+Stubböle|216|10600::
+Stubbölegränden|50|10160:3-27:
+Stubbölenkuja|50|10160:3-27:
+Stubbölentie|50|10160:31-33:10-36
+Stubbölevägen|50|10160:31-33:10-36
+Studentbyn|274|20540:1-49:2-84
+Studiegränden|11|02100:1-1:2-4
+Studievägen|11|02100:1-1:2-2
+Studievägen|274|20210:1-15:2-8
+Studioaukio|33|00240:1-1:2-2
+Studiokatu|85|94600:3-3:6-6
+Studioplatsen|33|00240:1-1:2-2
+Studiotie|81|62220:9-19:20-20
+Stuertinkatu|199|28900:41-51:64-76
+Stufengintie|154|29790:95-107:106-106,29900:9-9:
+Stugbacksgränden|274|21330:1-11:2-8
+Stugberget|33|00570:1-3:2-6
+Stugbyvägen|146|22630::24-90
+Stuggränd|184|21600:3-3:2-4
+Stuggränd|235|22410:1-21:2-28
+Stuggränden|140|08700:1-7:2-2
+Stugklippsgränden|286|66500:11-17:2-20
+Stugstigen|143|07955::16-92,07970::78-78
+Stugugränden|11|02380:5-5:
+Stuguviksvägen|94|02470::
+Stuguvägen|201|06530:9-13:10-26
+Stugvägen|50|10250::2-18
+Stugvägen|132|22610::6-18
+Stugvägen|143|07955::12-12
+Stugvägen|286|65280::14-44
+Stugängsgränden|274|21330:1-87:2-42
+Stugövägen|33|00570::2-4
+Stuistesholma|199|28900::62-62
+Stukantie|208|49270:365-365:
+Stukkrunni|154|29900:17-63:
+Stumpen|94|02400:1-7:2-6
+Stumpen|174|66270:3-3:
+Stundarsgränden|160|65450:3-3:2-4
+Stundarsinkuja|160|65450:3-3:2-4
+Stundarsinraitti|160|65450::4-4
+Stundarsintie|160|65450:3-11:2-12
+Stundarstået|160|65450::4-4
+Stundarsvägen|160|65450:3-11:2-12
+Stunsgränd|301|66710::4-6
+Stunsinkuja|301|66710::4-6
+Stuorra avtsin autiotupa|281|99950::
+Stuorraluobbal|281|99980:7-7:6-6
+Stupgränden|33|00940:1-1:2-4
+Stupvägen|11|02360:1-9:4-8
+Sturegatan|33|00510:3-29:2-28,00550:31-49:30-40
+Sturenkatu|33|00510:3-29:2-28,00550:31-49:30-40
+Sturstuvägen|174|66270:15-49:50-50
+Stusnäsintie|88|25870:33-89:10-136
+Stusnäsvägen|88|25870:33-89:10-136
+Stutsvägen|94|02880:1-3:4-6
+Stutviken|300|22550::
+Stuustesholma|199|29700:1-1:
+Stuvaregatan|26|10940:3-7:4-8
+Stuvaregatan|79|64260:1-13:8-8
+Stuvarvägen|100|67900::2-2
+Stuverivägen|160|65610:5-5:
+Stuvik Torsö|216|10600::
+Stuvikintie|26|10820::54-54
+Stuvikintie|216|10300::30-30,10600:3-71:18-72
+Stuviksvägen|216|10300::30-30,10600:3-71:18-72
+Stuvikvägen|26|10820::54-54
+Stuvsundintie|234|25640:5-55:80-80
+Stuvsundsvägen|234|25640:5-55:80-80
+Stuvuksentie|143|07880:15-39:30-30
+Stuvunäsintie|248|01120:11-161:12-162
+Stuvunäsvägen|248|01120:11-161:12-162
+Stuvusvägen|143|07880:15-39:30-30
+Stuvuvägen|125|07800:11-11:4-24
+Stylterö Skären|184|21760::
+Styningsholmarna|201|07370::10-10
+Styrbordssidan|11|02330::2-6
+Styrbordsvägen|100|67300:1-15:2-8
+Styrelsevägen|88|25700:1-5:12-12
+Styresstigen|33|00980:1-3:
+Styresvägen|33|00980:1-15:2-18
+Styret|11|02320:3-3:2-2
+Styrmannen|100|67300:1-11:2-22
+Styrmansgatan|26|10900:1-21:2-26,10960:25-27:24-28
+Styrmansgatan|33|00150:1-15:2-10
+Styrmansgatan|79|64260:1-1:2-2
+Styrmansgatan|108|64100:1-1:
+Styrmansgatan|150|22100:1-17:2-18
+Styrmansgatan|194|68600:1-19:4-16
+Styrmansgatan|274|20810:7-15:6-12
+Styrmansgatan|286|65200:9-19:10-26
+Styrmansgrundet|147|68570::114-158
+Styrmansgränd|143|07900:1-9:2-6
+Styrmansgränd|184|21600:1-3:2-2
+Styrmansgränd|216|10660:1-1:2-4
+Styrmansholmen|143|07780:1-1:34-44
+Styrmansholmen|201|07360::38-38
+Styrmansvägen|184|21600:3-3:2-6
+Styrmansvägen|201|06100::2-6
+Styrsholmen|50|10160::64-126
+Styrsingsvägen|8|22270:217-235:
+Styrsvikintie|88|25960:125-125:130-130
+Styrsvikintie|201|06950:31-115:110-116
+Styrsviksvägen|88|25960:125-125:130-130
+Styrsviksvägen|201|06950:31-115:110-116
+Styrsö|150|22160::
+Styrsövägen|150|22100::6-6,22160:75-75:6-28
+Styvervägen|274|20460:1-11:2-14
+Styyrpuuri|167|21100:23-23:
+Städet|11|02750:1-7:2-6
+Städjegränden|33|00720:1-1:2-2
+Städslingsgränden|11|02780:1-5:2-2
+Städslingsporten|11|02780:1-11:2-2
+Städslingsvägen|11|02780:1-11:6-18
+Städtået|33|00730::2-2
+Städvägen|94|02400:11-11:2-2
+Ställgränden|288|01510::2-2,01520::2-2
+Ställverksvägen|146|22100:75-75:,22630::
+Stälpanvägen|15|22330:191-191:
+Stälpvägen|24|22240::54-54
+Stämjärnsgränden|288|01650:1-5:2-6
+Stämjärnsgränden|216|10470:3-3:
+Stämjärnsvägen|288|01630:7-7:,01650:3-9:4-16
+Stämningsmansvägen|33|00690:1-1:2-8
+Stämpelgatan|33|00240:1-15:2-4
+Stängselåsgatan|140|08200:1-11:8-8
+Stänkbordsstigen|33|00980:1-1:2-2
+Stäppvägen|201|07220:13-13:10-10
+Stävbrinken|94|02460:1-5:2-6
+Stävgränden|11|02320:1-9:2-6
+Stävgränden|33|00430:3-5:2-2
+Stävgränden|288|01360:1-7:4-6
+Stävgränden|94|02460:1-3:2-4
+Stävgränden|100|67900:3-9:2-10
+Stävstigen|11|02770:1-5:2-2
+Stävvägen|11|02770:5-13:4-18
+Stävvägen|201|07410::6-12
+Stävö|50|10160::
+Stävöbergintie|50|10160::4-12
+Stävöbergsvägen|50|10160::4-12
+Stävölundinpolku|50|10160:3-17:16-16
+Stävölundintie|50|10160:3-39:2-38
+Stävölundsstigen|50|10160:3-17:16-16
+Stävölundsvägen|50|10160:3-39:2-38
+Stävöntie|50|10160:23-231:30-226,10210::96-96
+Stävösandintie|50|10160:35-61:6-72,10210::54-54
+Stävösandsvägen|50|10160:35-61:6-72,10210::54-54
+Stävövikintie|50|10160:35-45:12-30
+Stävöviksvägen|50|10160:35-45:12-30
+Stävövägen|50|10160:23-231:30-226,10210::96-96
+Ståbacka|174|64250::
+Ståbacka sjöväg|174|64240:269-279:150-270
+Ståbackavägen|174|64240:1-45:2-26
+Ståhlasvägen|174|66270:5-5:8-30
+Ståhlberginkatu|19|85800:1-7:2-10
+Ståhlberginkatu|122|15110::2-10
+Ståhlberginkuja|33|00570:1-1:2-2
+Ståhlberginkuja|258|89800:1-7:2-6
+Ståhlbergintie|33|00570:1-3:2-6
+Ståhlbergsgränden|33|00570:1-1:2-2
+Ståhlbergsvägen|33|00570:1-3:2-6
+Ståhlentie|11|02920:1-17:2-14
+Ståhles väg|11|02920:1-17:2-14
+Stålarminkatu|274|20810:1-55:2-42
+Stålarmsgatan|274|20810:1-55:2-42
+Stålasintie|194|68620:7-33:12-28
+Stålasvägen|194|68620:7-33:12-28
+Stålbacka|216|10410:175-175:22-22
+Stålbackabrinken|216|10410::16-16
+Stålbackanrinne|216|10410::16-16
+Stålbackantie|216|10410:1-73:14-76
+Stålbackavägen|216|10410:1-73:14-76
+Stålbergsgrundet|301|66800::
+Stålgatan|274|20520:1-23:8-32
+Stålgränden|11|02750:1-3:2-6
+Stålgränden|147|68570::
+Stålhanentie|65|04400::26-26
+Stålsby|15|22330::
+Stålvägen|11|02750:1-15:2-14
+Stålvägen|26|10820:11-13:
+Stålvägen|147|68570:5-5:
+Stålvägen|216|10410:31-35:4-34
+Stångbackan|8|22270:7-19:10-26
+Stångbacken|8|22270:19-19:
+Stångbacksbrinken|33|00950:9-19:18-18
+Stångbacksgatan|33|00950:3-11:4-14
+Stångbacksgränden|33|00950:1-7:2-4
+Stångbergintie|50|10140:13-111:8-106
+Stångbergsvägen|50|10140:13-111:8-106
+Stånggrund|108|64480:19-19:
+Stånggrund|149|66100::
+Stånggrund|160|65870::46-46
+Stånggrund|286|65280::
+Stånggrund, Eskilsö|174|64260::
+Stånggrund, Norrnäs|174|64530::
+Stånggrundet|216|10600::
+Stånggrynnan|286|65410::
+Stångholm|50|10270:1-1:
+Stångholmen|143|07900::
+Stångholmen|201|06100::8-8
+Stångjärnsvägen|33|00700:1-1:2-6
+Stångklubb|132|22100::,22160::
+Stångklubben|132|22160::
+Stångkobban|174|64530::,64550::
+Stångskär|300|22550::
+Stångvägen|286|65350::2-6
+Stångören|94|02420::
+Stångören|160|65760::
+Stångörsgrundet|160|65760::28-28
+Ståthållarvägen|33|00620::48-48,00640:5-47:8-44
+Stödningsskärsvägen|160|65760:71-207:176-176
+Stölingsgränden|33|00720:1-5:2-2
+Stömsängsvägen|15|22410::98-98
+Stöpslevsvägen|11|01640:1-9:
+Stöpslevsvägen|288|01640:11-27:2-24
+Störbrinken|288|01490:1-11:2-6
+Störgränden|11|02260:1-9:2-12
+Störgränden|288|01490:3-9:2-12
+Störporten|11|02260:1-3:2-4
+Störsby|249|02590:17-17:24-24
+Störstigen|11|02260:1-7:2-8
+Störsvik|249|02580::
+Störsvikintie|248|01150:35-35:42-42
+Störsvikintie|249|02490:171-171:,02580:165-275:
+Störsviksvägen|248|01150:35-35:42-42
+Störsviksvägen|249|02490:171-171:,02580:165-275:
+Störviken|248|01150::
+Störvägen|11|02260:1-9:2-12
+Stöttingskobbarna Sommarö|17|22710::
+Stövelklippan|274|20900:1-17:2-14
+Stövelklippansgränden|274|20900:1-7:2-4
+Stöveludden|184|21600:41-85:84-84
+stoppesvägen|100|67500:79-79:

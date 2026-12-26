@@ -1,0 +1,93 @@
+A 700 Metsola|219|97700::
+A 700 Vilmilä|219|97700::
+A 701 Kössö|268|95300::
+A 723 Keränen Pj|219|97700::
+A 723 Kuvajan Pl|219|97665::
+A 723 Perätalo Pl|227|97680::
+A 723 Piittisvaara Pj|219|97665::
+A 723 Sääski|219|97700::
+A 723 Välttämö|219|97700::
+A 725 Kaihua|227|97630::
+A 725 Kaihua Pl|227|97630::
+A 725 Oilunkaniemi|86|98100::
+A 726 Hyypiön koulu|86|98100::
+A 726 evilehto|227|97510::
+A 726 lautavaara|227|96900::
+A 727 Ahola|227|97520::
+A 727 Iso-Poikela|250|99600::
+A 727 Karjalampi|250|99600::
+A 727 Kerola|227|97530::
+A 727 Kesäpuro|281|99980::
+A 727 Kevon Tutkimusasema|281|99980::
+A 727 Mehtälä Pl|227|97520::
+A 727 Mierasjärvi|281|99800::
+A 727 Vetsikko|281|99980::
+A 727 Vuojärvi|250|99510::,99600::
+A 728 Sassali|250|99600::
+A 729 Latolehto|96|99110::
+A 729 Maijanen Pp|227|97340::
+A 729 Pättikkä|10|99300::
+A 729 Ropinsalmi|10|99300::
+A 729 Taalovaara|96|99130::
+A 729 mikkola pj|227|97340::
+A 730 Palojärvi|227|97240::
+A 730 Sinetänsalmi|227|97220::
+A 735 Tarsakangas|227|97220::
+A 752 Ainijärven Vartio|240|98840::
+A 757 Karhujärvi|233|98790::
+A 758 Kairosmaja|188|98530::
+A 763 Välitalo|250|99600::
+A 764 Välisuvanto|250|99600::
+A 775 Kaamasmukka|281|99950::
+A 775 Kaamasmukka Pajuniemi|281|99950::
+A 775 Koivula|281|99800::
+A 777 Kenestupa|281|99800::,99980::
+A 777 Kevo|281|99800::
+A 777 Korretoja|281|99980::
+A 777 Mantojärvi|281|99800::
+A 777 Pj Puksala Utsjoentie|281|99800::
+A 777 Puksala|281|99800::
+A 777 Talvitupa|49|99800::
+A 777 Tsieskula|281|99980::
+A 777 Vetsikko|281|99980::
+A 778 Akulahti|49|99910::
+A 778 Luusua|49|99800::
+A 778 Nilijoki|49|99930::
+A 778 Paloniemi|49|99800::
+A 778 Palttoniemi|49|99800::
+A 778 Partakko|49|99870::
+A 778 Pl 12 Sevettijärvi|49|99800::
+A 778 Pl 2|49|99800::
+A 778 Saunaranta|49|99800::,99930::
+A 778 Sevettijärvi|49|99870::
+A 778 Supru|49|99800::
+A 778 Väylä|49|99800::
+A 779 Ahvenjoki|49|99800::
+A 779 Honkalahti|49|99870::
+A 779 Jurmukoski|49|99800::
+A 779 Kortamo-Oja|49|99870::
+A 779 Kuivajärvi|49|99800::
+A 779 Lemmenjoki|49|99800::
+A 779 Menesjärvi|49|99800::
+A 779 Solojärvi|49|99870::
+A 779 Solojärvi Pj|49|99800::
+A 780 Vellivaara|49|99800::
+A 788 Mellaniemi|49|99870::
+A 791 Kätkäsuvanto|159|99320::
+A 792 Veneranta|10|99300::
+A723 Joutenrimpi|219|97760::
+A727 Leppälä,|281|99980::
+A727 Purnumukka|250|99690::
+A729 Pousujärvi|10|99490::
+A775 Peltojoki|49|99800::
+A777 Kevo|281|99980::
+A777 Kevo Pj|281|99800::
+A777 Lehto|281|99980::
+A777 Puksala Pj|281|99800::
+A777 Vetsikko|281|99800::,99980::
+A778 Kirakkakannas|49|99800::
+A778 Näätämö|49|99930::
+A778 Palttoniemi|49|99800::
+A778 Viekonelo|49|99800::
+A779 Kuivajärvi|49|99800::
+A779 Lemmenjoki|49|99800::

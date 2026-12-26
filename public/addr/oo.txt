@@ -1,0 +1,33 @@
+O. Oksasentie|142|12540:3-19:2-26
+Oodeeklopintie|199|28900:25-29:22-22
+Ook|179|91910::
+Ook|245|92700::
+Ookarintie|279|31650:61-61:24-42
+Ookilantie|36|32700:17-39:
+Ookilantie|241|61400:3-227:2-200,61450:225-437:250-430
+Oolanginsaari|130|41370:1-1:
+Oolanninpolku|288|01520:3-3:4-4
+Oolannintie|288|01520:7-19:2-12
+Oomispakantie|14|62500::30-30
+Oopakankuja|0|37830::4-4
+Ooperinrinne|201|06500:17-17:2-16
+Ooperintie|66|21500::38-38
+Oorlahdentie|66|21500:113-117:
+Oosinharjuntie|83|69600::2-16
+Oosinkuja|293|69730:1-1:4-4
+Oosinselän tuulivoimapuisto|13|29100::
+Oosinseläntie|13|29100:119-119:
+Oosintie|293|69700:3-9:8-8,69730:1-11:2-8
+Oositie|293|69700:3-3:
+Oostajärvi|159|99300::
+Oostatie|159|99300:9-21:8-14
+Ootajoentie|41|14300:9-11:
+Ootoistentie|66|21500:147-147:36-148
+Ö öster om Nygrunden|149|66240::
+Öölanninkatu|274|20240::4-4
+Öölannintie|301|66810::34-34
+Öölantinsaari|70|36120::2-2
+Öörninkarintie|69|85100:3-53:20-60
+Öörninlahdentie|69|85100:41-41:40-40
+Öörninpolku|69|85100:3-3:2-20
+Öörnintie|179|90460:1-9:8-18

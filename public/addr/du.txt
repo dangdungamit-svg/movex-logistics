@@ -1,0 +1,51 @@
+Dubbeltallsvägen|288|01760:21-21:
+Dubbeltrastgränden|288|01450:3-7:2-8
+Dubbeltrastvägen|288|01450:3-3:
+Dubbeltrastvägen|201|06200:1-5:2-8
+Duffikuja|96|99130::8-8
+Dukaatintie|199|28900:17-49:6-20
+Dumpperitie|128|53650:59-59:
+Dunckergatan|33|00260:1-1:2-4
+Dunckerinkatu|33|00260:1-1:2-4
+Dunckerinkatu|113|70500:1-7:8-8
+Dunckerinkatu|156|50170:1-41:6-30
+Dunckerinkatu|266|33580:1-3:2-4
+Dunckerintie|156|52300:1-21:2-16
+Dunderbäcksvägen|143|07900:1-21:4-6
+Dundergränd|33|00750:1-3:4-4
+Dunderintie|187|68820::60-210
+Dunderkärretin metsätie|109|68500::
+Dunderkärrets skogsväg|109|68500::
+Dunderkärrintie|109|68500:5-395:28-406
+Dunderkärrvägen|109|68500:5-395:28-406
+Dundersvägen|187|68820::60-210
+Dungränden|288|01450:1-3:2-2
+Dunkarsören|160|65930::4-124
+Dunkatie|143|07880:1-5:4-4
+Dunkavägen|143|07880:1-5:4-4
+Duntravsvägen|100|67400:1-13:2-22
+Duntravsvägen|286|65280:1-21:4-20
+Dunungens gränd|33|00820:1-3:2-4
+Dunungens stig|33|00820:1-1:2-2
+Dunungens väg|33|00820:1-13:2-10
+Dunörtsgränd|33|00930:1-5:2-10
+Dunörtsgränden|288|01300:1-1:2-10
+Dunörtsvägen|140|08500:21-21:
+Durkvägen|194|68620:1-5:
+Duvagrund|149|66100::
+Duvaldtintie|286|65170:1-1:6-6
+Duvaldtsvägen|286|65170:1-1:6-6
+Duvbacken|11|02650:1-15:2-24
+Duvbrinken|288|01450:1-5:4-6
+Duvgatan|286|65320::2-6
+Duvgränd|149|66100::2-2
+Duvgränd|216|10640:1-15:2-18
+Duvgränden|33|00760:1-3:2-2
+Duvgränden|288|01450:3-7:4-4
+Duvgränden|140|08500:1-3:2-4
+Duvholmen|88|25900::
+Duvhöksvägen|208|49220:3-19:4-22
+Duvkullavägen|184|21610:27-65:34-34
+Duvstigen|33|00760:1-7:2-8
+Duvstigen|184|21600:1-1:2-4
+Duvvägen|288|01450:1-3:4-14
