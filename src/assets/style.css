@@ -91,9 +91,6 @@ details{border-bottom:1px solid var(--line)}details:first-of-type{border-top:1px
 summary{display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:64px;padding:12px 0;cursor:pointer;color:var(--ink);font-weight:650;font-size:1.1rem;list-style:none}
 summary::-webkit-details-marker{display:none}summary:after{content:"+";font:500 1.7rem/1 Manrope;color:var(--green)}details[open] summary:after{content:"–"}
 details p{padding:0 40px 22px 0;max-width:46em}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-.contact .links a{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:62px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:650;color:var(--ink)}
-.contact .links a span{color:var(--text);font-weight:500}.contact .links a:hover{color:var(--green)}
 .prose{max-width:46em;padding:64px 0 0}.prose h2{font-size:1.4rem;margin:36px 0 10px}.prose h1{font-size:clamp(2.1rem,4.4vw,3rem);margin-bottom:18px}.prose ul{padding-left:20px;margin:8px 0}
 footer{margin-top:104px;background:var(--paper);padding:52px 0 40px}
 footer .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
@@ -102,14 +99,15 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px
 .bar{display:none}
 @media(max-width:940px){.cards{grid-template-columns:1fr 1fr}.top nav{display:none}}
 @media(max-width:860px){
- body{font-size:16px}.hero{padding-top:36px}.hero .wrap,.band,.contact{grid-template-columns:1fr;gap:30px}
+ body{font-size:16px}.hero{padding-top:36px}.hero .wrap,.band{grid-template-columns:1fr;gap:30px}
  .chips{grid-template-columns:1fr 1fr}.grid,.grid.two,ol.steps,ul.tick{grid-template-columns:1fr}
  ol.steps{gap:26px}form.card{padding:24px 18px;border-radius:22px}.quote{padding-top:36px}
  .svc{grid-template-columns:1fr}.cards h3{font-size:1.12rem}.cards .btn{padding:0 8px;min-height:48px}.cards{gap:30px 14px}.cards img{border-radius:14px;margin-bottom:12px}.svc a,.svc a:nth-child(even){padding:22px 0;border-left:0}
  section.s{padding-top:68px}.band{padding:34px 24px;border-radius:22px}.intro{margin-bottom:26px}
  footer{margin-top:72px;padding-bottom:104px}footer .wrap{grid-template-columns:1fr 1fr;gap:26px}footer .about{grid-column:1/-1}
  .top .wrap{gap:10px;min-height:66px}.top .btn{display:none}
- .bar{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;position:fixed;inset:auto 0 0;z-index:6;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
- .bar .btn{min-height:50px;padding:0 12px}.bar.off{display:none}
+ .bar{display:grid;grid-template-columns:auto auto 1fr;gap:8px;position:fixed;inset:auto 0 0;z-index:6;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+ .bar .btn{min-height:50px;padding:0 13px;white-space:nowrap}@media(max-width:350px){.bar .btn{padding:0 8px;font-size:.9rem}}.bar.off{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media(max-width:350px){footer .wrap,.chips:not(.auto){grid-template-columns:1fr}.cards .btn,.chips label{font-size:.92rem;padding:6px}}

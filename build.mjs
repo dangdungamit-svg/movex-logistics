@@ -12,7 +12,7 @@ const L = {
   fi: {
     home: '/', privacy: '/tietosuoja/', other: 'English', otherShort: 'In English',
     nav: [['palvelut', 'Palvelut'], ['nain', 'Näin toimii'], ['ukk', 'Usein kysyttyä'], ['yhteys', 'Yhteystiedot']],
-    sw: ['Siivous', 'Muutto ja kuljetus'], ask: 'Pyydä tarjous', call: 'Soita', skip: 'Siirry sisältöön',
+    sw: ['Siivous', 'Muutto ja kuljetus'], wa: 'Hei! Haluaisin tilata siivouksen.', ask: 'Pyydä tarjous', call: 'Soita', skip: 'Siirry sisältöön',
     title: 'MoveX Clean – kotisiivous ja muuttosiivous Tampere, Helsinki, Espoo, Vantaa',
     desc: 'Kotisiivous, muuttosiivous, tehosiivous ja toimistosiivous Tampereella, Helsingissä, Espoossa ja Vantaalla. Kerro kohteesta ja pyydä tarjous.',
     h1: 'Puhdas koti. Enemmän elämää.',
@@ -28,11 +28,9 @@ const L = {
       ['Mitä siivous maksaa?', 'Säännöllinen kotisiivous maksaa 35 €/h. Kertasiivous, muuttosiivous ja tehosiivous maksavat 40 €/h. Hinta on yhden siivoojan tuntihinta ja sisältää arvonlisäveron. Vähimmäisveloitus on 2 tuntia. Toimistoille teemme tarjouksen.'],
       ['Kuka tuo siivousvälineet?', 'Sovimme välineistä ja puhdistusaineista ennen siivousta. Kerro, jos kotona on allergioita.'],
       ['Voinko siirtää tai perua ajan?', 'Ilmoita muutoksesta mahdollisimman pian. Peruutusehdot kerromme ennen kuin vahvistat varauksen.'],
-      ['Voitteko hoitaa myös muuton?', 'Kyllä. Valitse lomakkeessa muuttosiivous ja rastita muuttopalvelu, niin saat tarjouksen molemmista.'],
       ['Saako siivouksesta kotitalousvähennyksen?', 'Kotisiivouksesta sen voi yleensä saada. Vähennys haetaan itse Verohallinnolta. Erittelemme työn osuuden laskulla.'],
     ],
-    conH: 'Kysy meiltä', conP: 'Jos et ole varma, mitä tarvitset, soita tai lähetä viesti.', phone: 'Puhelin', mail: 'Sähköposti',
-    foot: 'Siivouspalvelut kotiin ja työpaikalle.', footBy: `MoveX Clean on MoveX Logisticsin siivouspalvelu. Y-tunnus ${YT}, Tampere.`, fS: 'Palvelut', fC: 'Yhteys', priv: 'Tietosuoja', movers: 'Muutot: movexlogistics.fi',
+        foot: 'Siivouspalvelut kotiin ja työpaikalle.', footBy: `MoveX Clean on MoveX Logisticsin siivouspalvelu. Y-tunnus ${YT}, Tampere.`, fS: 'Palvelut', fC: 'Yhteys', priv: 'Tietosuoja',
     inc: 'Siivoukseen kuuluu yleensä', incNote: 'Tämä on esimerkki. Sovimme tarkat tehtävät, välineet ja lisätyöt tarjouksessa.', others: 'Muut palvelut',
     f: { h: 'Pyydä tarjous', service: 'Mitä siivotaan?', city: 'Kaupunki', size: 'Koko', freq: 'Kuinka usein?', pick: 'Valitse', otherCity: 'Muu paikkakunta',
       freqs: [['once', 'Kerran'], ['weekly', 'Joka viikko'], ['biweekly', 'Joka toinen viikko'], ['monthly', 'Joka neljäs viikko']],
@@ -75,7 +73,7 @@ const L = {
   en: {
     home: '/en/', privacy: '/en/privacy/', other: 'Suomi', otherShort: 'Suomeksi',
     nav: [['palvelut', 'Services'], ['nain', 'How it works'], ['ukk', 'Questions'], ['yhteys', 'Contact']],
-    sw: ['Cleaning', 'Moving and transport'], ask: 'Request a quote', call: 'Call', skip: 'Skip to content',
+    sw: ['Cleaning', 'Moving and transport'], wa: 'Hi! I would like to book cleaning.', ask: 'Request a quote', call: 'Call', skip: 'Skip to content',
     title: 'MoveX Clean – home and move-out cleaning in Tampere and the Helsinki area',
     desc: 'Home, move-out, deep and office cleaning in Tampere, Helsinki, Espoo and Vantaa. Tell us about your place and request a quote.',
     h1: 'A cleaner home. More life.',
@@ -91,11 +89,9 @@ const L = {
       ['How much does cleaning cost?', 'Regular home cleaning is €35/h. One-off, move-out and deep cleaning are €40/h. The price is per cleaner per hour and includes VAT. The minimum charge is 2 hours. Offices get a quote.'],
       ['Who brings the equipment?', 'We agree on equipment and cleaning products before the visit. Tell us if anyone at home has allergies.'],
       ['Can I move or cancel my time?', 'Let us know as early as you can. We tell you the cancellation terms before you confirm the booking.'],
-      ['Can you handle the move too?', 'Yes. Choose move-out cleaning in the form and tick the moving service, and you get a quote for both.'],
       ['Can I get the household tax deduction?', 'Usually yes for home cleaning. You apply for it yourself from the Finnish Tax Administration. We show the labour cost separately on the invoice.'],
     ],
-    conH: 'Ask us', conP: 'If you are not sure what you need, call or send a message.', phone: 'Phone', mail: 'Email',
-    foot: 'Cleaning for homes and workplaces.', footBy: `MoveX Clean is the cleaning service of MoveX Logistics. Business ID ${YT}, Tampere.`, fS: 'Services', fC: 'Contact', priv: 'Privacy', movers: 'Moving: movexlogistics.fi',
+        foot: 'Cleaning for homes and workplaces.', footBy: `MoveX Clean is the cleaning service of MoveX Logistics. Business ID ${YT}, Tampere.`, fS: 'Services', fC: 'Contact', priv: 'Privacy',
     inc: 'Usually included', incNote: 'This is an example. We agree on the exact tasks, equipment and extras in the quote.', others: 'Other services',
     f: { h: 'Request a quote', service: 'What needs cleaning?', city: 'City', size: 'Size', freq: 'How often?', pick: 'Choose', otherCity: 'Another town',
       freqs: [['once', 'Once'], ['weekly', 'Every week'], ['biweekly', 'Every 2 weeks'], ['monthly', 'Every 4 weeks']],
@@ -137,6 +133,7 @@ const L = {
 };
 
 const MARK = '<svg class="mark" viewBox="0 0 38 38" aria-hidden="true"><path fill="#205b43" d="M9 2h1a7 7 0 0 1 7 7v8H9A7.500 7.500 0 0 1 9 2Z"/><path fill="#a6bb73" d="M29 2h-1a7 7 0 0 0-7 7v8h8a7.500 7.500 0 0 0 0-15Z"/><path fill="#8fae5d" d="M12 21h8a7.500 7.500 0 0 1 0 15h-1a7 7 0 0 1-7-7Z"/></svg>';
+const WA = (t) => `https://wa.me/${TEL.slice(1)}?text=${encodeURIComponent(t.wa)}`;
 const brand = (t) => `<a class="brand" href="${t.home}" aria-label="MoveX Clean">${MARK}<span>Move<b>X</b><small>CLEAN</small></span></a>`;
 const sizes = ['0–40 m²', '41–60 m²', '61–80 m²', '81–100 m²', '101–150 m²', '150+ m²'];
 
@@ -167,7 +164,6 @@ function form(t, sel) {
 const services = (t, skip) => `<div class="svc">${t.svc.filter((s) => s.k !== skip).map((s) => `<a href="/${s.s}/"><h3>${s.n}</h3><p>${s.c}</p><span>${t.more}</span></a>`).join('')}</div>`;
 const cards = (t) => `<div class="cards">${t.svc.map((s) => `<article><a class="pic" href="/${s.s}/"><img src="/assets/s-${s.k}.webp" width="656" height="436" loading="lazy" alt=""><h3>${s.n}</h3></a><p class="pr">${s.pr}</p><p>${s.cc}</p><a class="btn alt" href="#tarjous" data-s="${s.k}" aria-label="${t.ask}: ${s.n}">${t.ask}</a></article>`).join('')}</div>`;
 const band = (t) => `<section class="s"><div class="wrap"><div class="band"><h2>${t.bandH}</h2><div><p>${t.bandP}</p><a class="btn light" href="/${t.svc[1].s}/">${t.bandB}</a></div></div></div></section>`;
-const contact = (t) => `<section class="s" id="yhteys"><div class="wrap contact"><div><h2>${t.conH}</h2><p style="margin-top:14px;font-size:1.1rem">${t.conP}</p></div><div class="links"><a href="tel:${TEL}"><span>${t.phone}</span>${TELTXT}</a><a href="https://wa.me/${TEL.slice(1)}"><span>WhatsApp</span>${TELTXT}</a><a href="mailto:${MAIL}"><span>${t.mail}</span>${MAIL}</a></div></div></section>`;
 const steps = (t) => `<section class="s" id="nain"><div class="wrap"><div class="intro"><h2>${t.stepsH}</h2></div><ol class="steps">${t.steps.map(([a, b]) => `<li><h3>${a}</h3><p>${b}</p></li>`).join('')}</ol></div></section>`;
 
 const biz = (t) => ({ '@type': 'LocalBusiness', '@id': `${ORIGIN}/#business`, name: 'MoveX Clean', legalName: 'MoveX Logistics', taxID: YT, url: ORIGIN + '/', image: `${ORIGIN}/assets/og.jpg`, telephone: TEL, email: MAIL, description: t.desc,
@@ -187,8 +183,8 @@ function page({ lang, path, alt, title, desc, body, ld, cls = '', js = true, ind
 <div class="switch"><nav class="wrap" aria-label="MoveX"><a href="${t.home}" aria-current="true">${t.sw[0]}</a><a href="https://movexlogistics.fi/${lang === 'en' ? 'en/' : ''}">${t.sw[1]}</a></nav></div>
 <header class="top"><div class="wrap">${brand(t)}<nav aria-label="${t.fS}">${t.nav.map(([h, n]) => `<a href="${t.home}#${h}">${n}</a>`).join('')}</nav><a class="lang" href="${alt}" lang="${lang === 'fi' ? 'en' : 'fi'}">${t.other}</a><a class="btn" href="${js ? '' : t.home}#tarjous">${t.ask}</a></div></header>
 <main id="main">${body}</main>
-<footer><div class="wrap"><div class="about">${brand(t)}<p>${t.foot}</p></div><div><h3>${t.fS}</h3>${t.svc.map((s) => `<a href="/${s.s}/">${s.n}</a>`).join('')}</div><div><h3>${t.fC}</h3><a href="tel:${TEL}">${TELTXT}</a><a href="mailto:${MAIL}">${MAIL}</a><a href="https://movexlogistics.fi/">${t.movers}</a></div><div class="legal"><span>${t.footBy}</span><a href="${t.privacy}">${t.priv}</a></div></div></footer>
-${js ? `<div class="bar"><a class="btn alt" href="tel:${TEL}">${t.call}</a><a class="btn" href="#tarjous">${t.ask}</a></div><script type="module" src="/assets/form.js?v=${v.js}"></script>` : ''}</body></html>`;
+<footer><div class="wrap"><div class="about">${brand(t)}<p>${t.foot}</p></div><div><h3>${t.fS}</h3>${t.svc.map((s) => `<a href="/${s.s}/">${s.n}</a>`).join('')}</div><div><h3 id="yhteys">${t.fC}</h3><a href="tel:${TEL}">${TELTXT}</a><a href="${WA(t)}">WhatsApp</a><a href="mailto:${MAIL}">${MAIL}</a></div><div class="legal"><span>${t.footBy}</span><a href="${t.privacy}">${t.priv}</a></div></div></footer>
+${js ? `<div class="bar"><a class="btn alt" href="tel:${TEL}">${t.call}</a><a class="btn alt" href="${WA(t)}">WhatsApp</a><a class="btn" href="#tarjous">${t.ask}</a></div><script type="module" src="/assets/form.js?v=${v.js}"></script>` : ''}</body></html>`;
 }
 const pic = (s) => `<img src="/assets/s-${s.k}.webp" width="656" height="436" alt="${s.n}" fetchpriority="high">`;
 const img = (t) => `<img src="/assets/hero-1320.webp" srcset="/assets/hero-720.webp 720w, /assets/hero-1320.webp 1320w" sizes="(max-width:860px) 94vw, 600px" width="1320" height="882" alt="${t.alt}" fetchpriority="high">`;
@@ -204,14 +200,14 @@ for (const lang of ['fi', 'en']) {
   put(t.home, page({ lang, path: t.home, alt: o.home, title: t.title, desc: t.desc,
     ld: [biz(t), { '@type': 'WebSite', name: 'MoveX Clean', url: ORIGIN + '/', inLanguage: lang }, { '@type': 'FAQPage', mainEntity: t.faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) }],
     body: `<section class="hero"><div class="wrap"><div><h1>${t.h1}</h1><p class="lead">${t.lead}</p><p class="from">${t.from}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a><a class="btn alt" href="#palvelut">${t.see}</a></div></div>${img(t)}</div></section>${form(t)}
-<section class="s" id="palvelut"><div class="wrap"><div class="intro"><h2>${t.svcH}</h2><p>${t.svcP}</p></div>${cards(t)}</div></section>${steps(t)}${band(t)}${faq}${contact(t)}` }), o.home);
+<section class="s" id="palvelut"><div class="wrap"><div class="intro"><h2>${t.svcH}</h2><p>${t.svcP}</p></div>${cards(t)}</div></section>${steps(t)}${band(t)}${faq}` }), o.home);
   t.svc.forEach((s, i) => {
     const path = `/${s.s}/`, alt = `/${o.svc[i].s}/`;
     put(path, page({ lang, path, alt, title: s.t, desc: s.d, cls: 'sub',
       ld: [biz(t), { '@type': 'Service', name: s.n, serviceType: s.n, description: s.d, url: ORIGIN + path, provider: { '@id': `${ORIGIN}/#business` }, areaServed: ['Tampere', 'Helsinki', 'Espoo', 'Vantaa'] }, { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'MoveX Clean', item: ORIGIN + t.home }, { '@type': 'ListItem', position: 2, name: s.n, item: ORIGIN + path }] }],
       body: `<section class="hero"><div class="wrap hero-in"><div><h1>${s.h}</h1><p class="lead">${s.p}</p><p class="from">${t.pl[s.k]}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a></div></div>${pic(s)}</div></section>
 <section class="s"><div class="wrap"><div class="intro"><h2>${t.inc}</h2></div><ul class="tick">${s.i.map((x) => `<li>${x}</li>`).join('')}</ul><p class="note">${t.incNote}</p></div></section>${form(t, s.k)}
-<section class="s"><div class="wrap"><div class="intro"><h2>${t.others}</h2></div>${services(t, s.k)}</div></section>${contact(t)}` }), alt);
+<section class="s"><div class="wrap"><div class="intro"><h2>${t.others}</h2></div>${services(t, s.k)}</div></section>` }), alt);
   });
   put(t.privacy, page({ lang, path: t.privacy, alt: o.privacy, title: t.pt, desc: t.pd, js: false, body: `<div class="wrap"><div class="prose">${t.pb}</div></div>` }), o.privacy);
 }
