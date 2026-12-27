@@ -12,7 +12,7 @@ const L = {
   fi: {
     home: '/', privacy: '/tietosuoja/', other: 'English', otherShort: 'In English',
     nav: [['palvelut', 'Palvelut'], ['nain', 'Näin toimii'], ['ukk', 'Usein kysyttyä'], ['yhteys', 'Yhteystiedot']],
-    ask: 'Pyydä tarjous', call: 'Soita', skip: 'Siirry sisältöön',
+    sw: ['Siivous', 'Muutto ja kuljetus'], ask: 'Pyydä tarjous', call: 'Soita', skip: 'Siirry sisältöön',
     title: 'MoveX Clean – kotisiivous ja muuttosiivous Tampere, Helsinki, Espoo, Vantaa',
     desc: 'Kotisiivous, muuttosiivous, tehosiivous ja toimistosiivous Tampereella, Helsingissä, Espoossa ja Vantaalla. Kerro kohteesta ja pyydä tarjous.',
     h1: 'Puhdas koti. Enemmän elämää.',
@@ -78,7 +78,7 @@ const L = {
   en: {
     home: '/en/', privacy: '/en/privacy/', other: 'Suomi', otherShort: 'Suomeksi',
     nav: [['palvelut', 'Services'], ['nain', 'How it works'], ['ukk', 'Questions'], ['yhteys', 'Contact']],
-    ask: 'Request a quote', call: 'Call', skip: 'Skip to content',
+    sw: ['Cleaning', 'Moving and transport'], ask: 'Request a quote', call: 'Call', skip: 'Skip to content',
     title: 'MoveX Clean – home and move-out cleaning in Tampere and the Helsinki area',
     desc: 'Home, move-out, deep and office cleaning in Tampere, Helsinki, Espoo and Vantaa. Tell us about your place and request a quote.',
     h1: 'A cleaner home. More life.',
@@ -189,6 +189,7 @@ function page({ lang, path, alt, title, desc, body, ld, cls = '', js = true, ind
 <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/style.css?v=${v.css}">${ld ? `
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld })}</script>` : ''}</head>
 <body class="${cls}"><a class="skip" href="#main">${t.skip}</a>
+<div class="switch"><nav class="wrap" aria-label="MoveX"><a href="${t.home}" aria-current="true">${t.sw[0]}</a><a href="https://movexlogistics.fi/${lang === 'en' ? 'en/' : ''}">${t.sw[1]}</a></nav></div>
 <header class="top"><div class="wrap">${brand(t)}<nav aria-label="${t.fS}">${t.nav.map(([h, n]) => `<a href="${t.home}#${h}">${n}</a>`).join('')}</nav><a class="lang" href="${alt}" lang="${lang === 'fi' ? 'en' : 'fi'}">${t.other}</a><a class="btn" href="${js ? '' : t.home}#tarjous">${t.ask}</a></div></header>
 <main id="main">${body}</main>
 <footer><div class="wrap"><div class="about">${brand(t)}<p>${t.foot}</p></div><div><h3>${t.fS}</h3>${t.svc.map((s) => `<a href="/${s.s}/">${s.n}</a>`).join('')}</div><div><h3>${t.fC}</h3><a href="tel:${TEL}">${TELTXT}</a><a href="mailto:${MAIL}">${MAIL}</a><a href="https://movexlogistics.fi/">${t.movers}</a></div><div class="legal"><span>${t.footBy}</span><a href="${t.privacy}">${t.priv}</a></div></div></footer>
