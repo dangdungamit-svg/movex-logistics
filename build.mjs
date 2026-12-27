@@ -1,6 +1,8 @@
 // Builds the MoveX Clean site into dist/. No dependencies: `node build.mjs`.
 import { cpSync, mkdirSync, rmSync, writeFileSync, readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { X, BANDS, FIXED, EXTRA, BRING, VAT, RATE, MINH, MAXH } from './extra.mjs';
+const PREVIEW = !!process.env.PREVIEW;
 
 const ORIGIN = 'https://clean.movexlogistics.fi';
 const TEL = '+358413286939', TELTXT = '+358 41 328 6939', MAIL = 'clean@movexlogistics.fi', YT = '3615629-3';
@@ -134,38 +136,64 @@ const L = {
   },
 };
 
+for (const k of ['fi', 'en']) {
+  const t = L[k], x = X[k]; t.x = x; t.title = x.title; t.desc = x.desc; t.from = x.from; t.svcP = x.svcP; t.pl = x.pl; t.svc.forEach((s) => { s.pr = x.pr[s.k]; s.t = `${x.st[s.k]} | MoveX Clean`; });
+  t.faq = [[t.faq[0][0], x.faqCost], x.faqEst, [t.faq[1][0], x.faqSup], t.faq[2], [t.faq[3][0], x.faqCan], x.faqPay];
+  t.pb = t.pb.replace(k === 'fi' ? 'toimii sähköpostina ja kalenterina.</li>' : 'provides our email and calendar.</li>', (m) => `${m}<li>${x.privPay}</li>`);
+  t.js.eFrequency = k === 'fi' ? 'Valitse, kuinka usein.' : 'Choose how often.';
+  t.pb = t.pb.replace(/(<h2>(?:Evästeet|Cookies)<\/h2><p>[^<]*)<\/p>/, `$1 <span>${x.privAdd}</span></p>`).replace('27.12.2026.', '27.12.2026.');
+}
 const MARK = '<svg class="mark" viewBox="0 0 38 38" aria-hidden="true"><path fill="#205b43" d="M9 2h1a7 7 0 0 1 7 7v8H9A7.500 7.500 0 0 1 9 2Z"/><path fill="#a6bb73" d="M29 2h-1a7 7 0 0 0-7 7v8h8a7.500 7.500 0 0 0 0-15Z"/><path fill="#8fae5d" d="M12 21h8a7.500 7.500 0 0 1 0 15h-1a7 7 0 0 1-7-7Z"/></svg>';
 const WA = (t) => `https://wa.me/${TEL.slice(1)}?text=${encodeURIComponent(t.wa)}`;
 const brand = (t) => `<a class="brand" href="${t.home}" aria-label="MoveX Clean">${MARK}<span>Move<b>X</b><small>CLEAN</small></span></a>`;
-const sizes = ['0–40 m²', '41–60 m²', '61–80 m²', '81–100 m²', '101–150 m²', '150+ m²'];
+const sizes = BANDS;
 
 function form(t, sel) {
-  const f = t.f;
-  return `<section class="quote" id="tarjous"><div class="wrap"><form class="card" id="quote" novalidate>
+  const f = { ...t.f, ...t.x.f }, x = t.x.f;
+  const chips = (type, name, list, first) => list.map(([k, n], i) => `<label><input type="${type}" name="${name}" value="${k}"${first && !i ? ' checked' : ''}>${n}</label>`).join('');
+  return `<section class="quote" id="tarjous"><div class="wrap"><form class="card" id="quote" novalidate${PREVIEW ? ' data-preview' : ''}>
 <div class="fhead"><h2>${f.h}</h2><span id="count">1 / 2</span></div>
 <div id="step1">
-<fieldset><legend>${f.service}</legend><div class="chips">${t.svc.map((s) => `<label><input type="radio" name="service" value="${s.k}"${sel === s.k ? ' checked' : ''}>${s.n}</label>`).join('')}</div><p class="e" id="e-service" role="alert"></p></fieldset>
+<fieldset><legend>${f.service}</legend><div class="chips">${chips('radio', 'service', t.svc.map((s) => [s.k, s.n])).replace(`value="${sel}"`, `value="${sel}" checked`)}</div><p class="e" id="e-service" role="alert"></p></fieldset>
 <div class="grid two"><div><label class="l" for="city">${f.city}</label><select class="f" id="city" name="city"><option value="">${f.pick}</option>${['Tampere', 'Helsinki', 'Espoo', 'Vantaa'].map((c) => `<option>${c}</option>`).join('')}<option value="Other">${f.otherCity}</option></select><p class="e" id="e-city" role="alert"></p></div>
 <div><label class="l" for="size">${f.size}</label><select class="f" id="size" name="size"><option value="">${f.pick}</option>${sizes.map((c) => `<option>${c}</option>`).join('')}</select><p class="e" id="e-size" role="alert"></p></div></div>
-<fieldset id="freq" hidden><legend>${f.freq}</legend><div class="chips auto">${f.freqs.map(([k, n], i) => `<label><input type="radio" name="frequency" value="${k}"${i ? '' : ' checked'}>${n}</label>`).join('')}</div></fieldset>
-<label class="check" id="move" hidden><input type="checkbox" name="needs_move">${f.move}</label>
-<div class="row"><button class="btn" type="button" id="next">${f.next}</button><strong id="price" aria-live="polite"></strong></div></div>
+<fieldset id="freq" hidden><legend>${f.freq}</legend><div class="chips auto">${chips('radio', 'frequency', f.freqs)}</div><p class="e" id="e-frequency" role="alert"></p></fieldset>
+<fieldset id="mode" hidden><legend>${x.modeH}</legend><div class="chips auto">${chips('radio', 'mode', x.modes, true)}</div>
+<div class="hrs" id="hrs" hidden><span id="hl">${x.hoursQ}</span><div><button type="button" id="less" aria-label="${x.less}">−</button><output id="hv" aria-labelledby="hl" aria-live="polite"></output><button type="button" id="plus" aria-label="${x.plus}">+</button></div></div></fieldset>
+<details class="opt" id="refine" hidden><summary>${x.refine}</summary><fieldset id="cond"><legend>${x.cond}</legend><div class="chips auto">${chips('radio', 'condition', x.conds, true)}</div></fieldset>
+<fieldset id="exs"><legend>${x.ex}</legend><div class="chips auto multi">${chips('checkbox', 'extras', x.exs)}</div></fieldset>
+<fieldset id="sup"><legend>${x.sup}</legend><div class="chips auto">${chips('radio', 'supplies', x.sups, true)}</div></fieldset></details>
+<label class="check" id="move" hidden><input type="checkbox" name="needs_move"><span>${x.move}<small>${x.moveNote}</small></span></label>
+<div class="est" id="price" aria-live="polite" data-ok="2"></div>
+<div class="row"><button class="btn" type="button" id="next">${f.next}</button></div></div>
 <div id="step2" hidden>
+<div class="sum"><div><strong>${x.sumH}</strong><p id="sum"></p></div><button class="link" type="button" id="back">${x.edit}</button></div>
 <div class="grid two"><div><label class="l" for="name">${f.name}</label><input class="f" id="name" name="name" autocomplete="name" maxlength="120"><p class="e" id="e-name" role="alert"></p></div>
 <div><label class="l" for="phone">${f.phone}</label><input class="f" id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"><p class="e" id="e-phone" role="alert"></p></div></div>
+<div class="grid two" id="addrs" hidden><div><label class="l" for="from">${x.fromA}</label><input class="f" id="from" name="from" maxlength="200"></div><div><label class="l" for="to">${x.toA}</label><input class="f" id="to" name="to" maxlength="200"></div></div>
 <details class="opt"><summary>${f.more}</summary><div class="grid"><div><label class="l" for="email">${f.email}</label><input class="f" id="email" name="email" type="email" autocomplete="email" maxlength="254"><p class="e" id="e-email" role="alert"></p></div>
-<div><label class="l" for="address">${f.addr}</label><input class="f" id="address" name="address" autocomplete="street-address" maxlength="200"></div>
+<div id="addr1"><label class="l" for="address">${f.addr}</label><input class="f" id="address" name="address" autocomplete="street-address" maxlength="200"></div>
 <div><label class="l" for="date">${f.date}</label><input class="f" id="date" name="date" type="date"></div></div>
-<label class="l" for="message">${f.msg}</label><textarea class="f" id="message" name="message" maxlength="2000" placeholder="${f.ph}"></textarea></details>
+<label class="l" for="message">${f.msg}</label><textarea class="f" id="message" name="message" maxlength="1200" placeholder="${f.ph}"></textarea></details>
+<fieldset id="pay"><legend>${x.payH}</legend><div class="pays">${x.pays.map(([k, h, d], i) => `<label><input type="radio" name="pay" value="${k}"${i ? '' : ' checked'}><span><b>${h}</b><small>${d}</small></span></label>`).join('')}</div><p class="fine" id="sec" hidden>${x.secure}</p></fieldset>
 <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
-<div class="row"><button class="btn alt" type="button" id="back">${f.back}</button><button class="btn" type="submit" id="send">${f.send}</button><p>${f.small} <a href="${t.privacy}">${f.privl}</a></p></div>
+<div class="row"><button class="btn" type="submit" id="send">${f.send}</button><p>${f.small} <a href="${t.privacy}">${f.privl}</a> · <a href="${t.x.terms.path}">${t.x.terms.n}</a></p></div>
 <p class="msg" id="fail" role="alert" tabindex="-1" hidden>${f.fail} <a href="tel:${TEL}">${TELTXT}</a>.</p></div>
-<div class="done" id="done" tabindex="-1" role="status" hidden><h2>${f.doneH}</h2><p>${f.doneP}</p></div>
-</form><script type="application/json" id="t">${JSON.stringify(t.js)}</script></div></section>`;
+<div class="done" id="done" tabindex="-1" role="status" hidden><h2>${f.doneH}</h2><ol>${t.x.doneNext.map((d) => `<li>${d}</li>`).join('')}</ol><p id="pv"></p></div>
+</form><script type="application/json" id="t">${JSON.stringify({ ...t.js, ...t.x.js, table: FIXED, extra: EXTRA, bring: BRING, vat: VAT, rate: RATE, minh: MINH, maxh: MAXH })}</script></div></section>`;
 }
 const services = (t, skip) => `<div class="svc">${t.svc.filter((s) => s.k !== skip).map((s) => `<a href="/${s.s}/"><h3>${s.n}</h3><p>${s.c}</p><span>${t.more}</span></a>`).join('')}</div>`;
-const cards = (t) => `<div class="cards">${t.svc.map((s) => `<article><a class="pic" href="/${s.s}/"><img src="/assets/s-${s.k}.webp" width="656" height="436" loading="lazy" alt=""><h3>${s.n}</h3></a><p class="pr">${s.pr}</p><p>${s.cc}</p><a class="btn alt" href="#tarjous" data-s="${s.k}" aria-label="${t.ask}: ${s.n}">${t.ask}</a></article>`).join('')}</div>`;
+const cards = (t) => `<div class="cards">${t.svc.map((s) => `<article><a class="pic" href="/${s.s}/"><img src="/assets/s-${s.k}.webp" width="656" height="436" loading="lazy" alt=""><h3>${s.n}</h3></a><p class="pr">${s.pr}</p><p>${s.cc}</p><p class="mn">${t.x.min[s.k]}</p><a class="btn alt" href="#tarjous" data-s="${s.k}" aria-label="${t.ask}: ${s.n}">${t.ask}</a></article>`).join('')}</div>`;
 const band = (t) => `<section class="s"><div class="wrap"><div class="band"><h2>${t.bandH}</h2><div><p>${t.bandP}</p><a class="btn light" href="/${t.svc[1].s}/">${t.bandB}</a></div></div></div></section>`;
+const trust = (t) => `<section class="s"><div class="wrap"><div class="care"><div><h2>${t.x.trustH}</h2><p>${t.x.trustL}</p><p class="fine">${t.x.trustP}</p></div><ol>${t.x.trustSteps.map(([a, b]) => `<li><h3>${a}</h3><p>${b}</p></li>`).join('')}</ol></div></div></section>`;
+const money = (t, n) => n === null ? t.x.ask : t === L.fi ? `${n} €` : `€${n}`;
+const prices = (t, k) => { const cols = k === 'home' ? [FIXED.regular, FIXED.once] : [FIXED[k]];
+  const rows = BANDS.map((b, i) => [b, ...cols.map((c) => c[i])]).reduce((a, r) => { const p = a.at(-1); if (p && k === 'office' && p[1] === r[1]) p[0] = `${p[0].split('–')[0]}–${r[0].split('–')[1]}`; else a.push(r); return a; }, []);
+  return `<section class="s" id="hinnat" data-ok="2"><div class="wrap"><div class="ptab"><div><h2>${t.x.tblH}</h2><p>${t.x.tblN[k]}</p><a class="btn" href="#tarjous">${t.ask}</a></div><table><thead><tr>${(k === 'home' ? t.x.colH : t.x.col).map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(([b, ...c]) => `<tr><th scope="row">${b}</th>${c.map((n) => `<td>${money(t, n)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div></section>`; };
+const area = (t) => `<section class="s"><div class="wrap"><div class="zone"><h2>${t.x.areaH}</h2>${t.x.areas.map(([a, b], i) => `<div><h3>${a}</h3><p>${b}</p>${i ? '' : `<a href="${t.x.tre.path}">${t.x.tre.n}</a>`}</div>`).join("")}</div></div></section>`;
+const list = (a, c) => `<ul class="${c}">${a.map((i) => `<li>${i}</li>`).join('')}</ul>`;
+const rooms = (t, k) => { const x = t.x, c = x.rooms[k]; return `<section class="s"><div class="wrap"><div class="intro"><h2>${x.incl}</h2></div><div class="rooms">${c.r.map(([h, i]) => `<div><h3>${h}</h3>${list(i, 'tk')}</div>`).join('')}</div>
+<div class="rooms more"><div><h3>${x.extraH}</h3><p>${x.extraP}</p>${list(c.x, 'pl')}</div><div><h3>${x.notH}</h3>${list(c.n, 'no')}</div><div><h3>${x.prepH}</h3>${list(c.p, 'dot')}</div></div></div></section>`; };
 const steps = (t) => `<section class="s" id="nain"><div class="wrap"><div class="intro"><h2>${t.stepsH}</h2></div><ol class="steps">${t.steps.map(([a, b]) => `<li><h3>${a}</h3><p>${b}</p></li>`).join('')}</ol></div></section>`;
 
 const biz = (t) => ({ '@type': 'LocalBusiness', '@id': `${ORIGIN}/#business`, name: 'MoveX Clean', legalName: 'MoveX Logistics', taxID: YT, url: ORIGIN + '/', image: `${ORIGIN}/assets/og.jpg`, telephone: TEL, email: MAIL, description: t.desc,
@@ -183,9 +211,9 @@ function page({ lang, path, alt, title, desc, body, ld, cls = '', js = true, ind
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld })}</script>` : ''}</head>
 <body class="${cls}"><a class="skip" href="#main">${t.skip}</a>
 <div class="switch"><nav class="wrap" aria-label="MoveX"><a href="${t.home}" aria-current="true">${t.sw[0]}</a><a href="https://movexlogistics.fi/${lang === 'en' ? 'en/' : ''}">${t.sw[1]}</a></nav></div>
-<header class="top"><div class="wrap">${brand(t)}<nav aria-label="${t.fS}">${t.nav.map(([h, n]) => `<a href="${t.home}#${h}">${n}</a>`).join('')}</nav><a class="lang" href="${alt}" lang="${lang === 'fi' ? 'en' : 'fi'}">${t.other}</a><a class="btn" href="${js ? '' : t.home}#tarjous">${t.ask}</a></div></header>
+<header class="top"><div class="wrap">${brand(t)}<details class="menu"><summary>${t.x.menu}</summary><div>${t.svc.map((s) => `<a href="/${s.s}/">${s.n}</a>`).join('')}${t.nav.slice(1).map(([h, n]) => `<a href="${t.home}#${h}">${n}</a>`).join('')}</div></details><nav aria-label="${t.fS}">${t.nav.map(([h, n]) => `<a href="${t.home}#${h}">${n}</a>`).join('')}</nav><a class="lang" href="${alt}" lang="${lang === 'fi' ? 'en' : 'fi'}">${t.other}</a><a class="btn" href="${js ? '' : t.home}#tarjous">${t.ask}</a></div></header>
 <main id="main">${body}</main>
-<footer><div class="wrap"><div class="about">${brand(t)}<p>${t.foot}</p></div><div><h3>${t.fS}</h3>${t.svc.map((s) => `<a href="/${s.s}/">${s.n}</a>`).join('')}</div><div><h3 id="yhteys">${t.fC}</h3><a href="tel:${TEL}">${TELTXT}</a><a href="${WA(t)}">WhatsApp</a><a href="mailto:${MAIL}">${MAIL}</a></div><div class="legal"><span>${t.footBy}</span><a href="${t.privacy}">${t.priv}</a></div></div></footer>
+<footer><div class="wrap"><div class="about">${brand(t)}<p>${t.foot}</p></div><div><h3>${t.fS}</h3>${t.svc.map((s) => `<a href="/${s.s}/">${s.n}</a>`).join('')}</div><div><h3 id="yhteys">${t.fC}</h3><a href="tel:${TEL}">${TELTXT}</a><a href="${WA(t)}">WhatsApp</a><!--email_off--><a href="mailto:${MAIL}">${MAIL}</a><!--/email_off--></div><div class="legal"><span>${t.footBy}</span><a href="${t.x.terms.path}">${t.x.terms.n}</a><a href="${t.privacy}">${t.priv}</a></div></div></footer>
 ${js ? `<div class="bar"><a class="btn alt" href="tel:${TEL}">${t.call}</a><a class="btn alt" href="${WA(t)}">WhatsApp</a><a class="btn" href="#tarjous">${t.ask}</a></div><script type="module" src="/assets/form.js?v=${v.js}"></script>` : ''}</body></html>`;
 }
 const pic = (s) => `<img src="/assets/s-${s.k}.webp" width="656" height="436" alt="${s.n}" fetchpriority="high">`;
@@ -194,37 +222,47 @@ const img = (t) => `<img src="/assets/hero-1320.webp" srcset="/assets/hero-720.w
 rmSync('dist', { recursive: true, force: true }); mkdirSync('dist');
 cpSync('src/assets', 'dist/assets', { recursive: true });
 const urls = [];
-const put = (path, html, pair) => { const d = 'dist' + path; mkdirSync(d, { recursive: true }); writeFileSync(d + 'index.html', html); if (pair) urls.push([path, pair]); };
+const put = (path, html, pair) => { const d = 'dist' + path; mkdirSync(d, { recursive: true }); writeFileSync(d + 'index.html', PREVIEW ? html : html.replace(/ data-ok="\d"/g, '')); if (pair) urls.push([path, pair]); };
 
 for (const lang of ['fi', 'en']) {
   const t = L[lang], o = L[lang === 'fi' ? 'en' : 'fi'];
-  const faq = `<section class="s" id="ukk"><div class="wrap"><div class="intro"><h2>${t.faqH}</h2></div>${t.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></section>`;
+  const faq = `<section class="s" id="ukk"><div class="wrap"><div class="intro"><h2>${t.faqH}</h2></div>${t.faq.map(([q, a, n]) => `<details${n ? ` data-ok="${n}"` : ''}><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></section>`;
   put(t.home, page({ lang, path: t.home, alt: o.home, title: t.title, desc: t.desc,
     ld: [biz(t), { '@type': 'WebSite', name: 'MoveX Clean', url: ORIGIN + '/', inLanguage: lang }, { '@type': 'FAQPage', mainEntity: t.faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) }],
     body: `<section class="hero"><div class="wrap"><div><h1>${t.h1}</h1><p class="lead">${t.lead}</p><p class="from">${t.from}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a><a class="btn alt" href="#palvelut">${t.see}</a></div><ul class="pts">${t.pts.map((x) => `<li>${x}</li>`).join('')}</ul></div>${img(t)}</div></section>${form(t)}
-<section class="s" id="palvelut"><div class="wrap"><div class="intro"><h2>${t.svcH}</h2><p>${t.svcP}</p></div>${cards(t)}</div></section>${steps(t)}${band(t)}${faq}` }), o.home);
+<section class="s" id="palvelut"><div class="wrap"><div class="intro"><h2>${t.svcH}</h2><p>${t.svcP}</p></div>${cards(t)}</div></section>${steps(t)}${band(t)}${trust(t)}${faq}${area(t)}` }), o.home);
   t.svc.forEach((s, i) => {
     const path = `/${s.s}/`, alt = `/${o.svc[i].s}/`;
     put(path, page({ lang, path, alt, title: s.t, desc: s.d, cls: 'sub',
-      ld: [biz(t), { '@type': 'Service', name: s.n, serviceType: s.n, description: s.d, url: ORIGIN + path, provider: { '@id': `${ORIGIN}/#business` }, areaServed: ['Tampere', 'Helsinki', 'Espoo', 'Vantaa'] }, { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'MoveX Clean', item: ORIGIN + t.home }, { '@type': 'ListItem', position: 2, name: s.n, item: ORIGIN + path }] }],
+      ld: [biz(t), { '@type': 'Service', name: s.n, serviceType: s.n, description: s.d, url: ORIGIN + path, provider: { '@id': `${ORIGIN}/#business` }, areaServed: ['Tampere', 'Helsinki', 'Espoo', 'Vantaa'], offers: BANDS.slice(0, -1).map((b, i) => ({ '@type': 'Offer', name: `${s.n} ${b}`, price: FIXED[s.k === 'home' ? 'regular' : s.k][i], priceCurrency: 'EUR', priceSpecification: { '@type': 'PriceSpecification', price: FIXED[s.k === 'home' ? 'regular' : s.k][i], priceCurrency: 'EUR', valueAddedTaxIncluded: s.k !== 'office' } })) }, { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'MoveX Clean', item: ORIGIN + t.home }, { '@type': 'ListItem', position: 2, name: s.n, item: ORIGIN + path }] }],
       body: `<section class="hero"><div class="wrap hero-in"><div><h1>${s.h}</h1><p class="lead">${s.p}</p><p class="from">${t.pl[s.k]}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a></div></div>${pic(s)}</div></section>
-<section class="s"><div class="wrap"><div class="intro"><h2>${t.inc}</h2></div><ul class="tick">${s.i.map((x) => `<li>${x}</li>`).join('')}</ul><p class="note">${t.incNote}</p></div></section>${form(t, s.k)}
+${prices(t, s.k)}${rooms(t, s.k)}${form(t, s.k)}
 <section class="s"><div class="wrap"><div class="intro"><h2>${t.others}</h2></div>${services(t, s.k)}</div></section>` }), alt);
   });
+  const c = t.x.tre, cols = [FIXED.regular, FIXED.once, FIXED.moveout];
+  put(c.path, page({ lang, path: c.path, alt: o.x.tre.path, title: c.t, desc: c.d, cls: 'sub',
+    ld: [biz(t), { '@type': 'Service', name: c.h, serviceType: t.svc.map((s) => s.n), description: c.d, url: ORIGIN + c.path, provider: { '@id': `${ORIGIN}/#business` }, areaServed: ['Tampere', 'Nokia', 'Pirkkala', 'Ylöjärvi', 'Lempäälä', 'Kangasala'].map((name) => ({ '@type': 'City', name })) }, { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'MoveX Clean', item: ORIGIN + t.home }, { '@type': 'ListItem', position: 2, name: c.h, item: ORIGIN + c.path }] }],
+    body: `<section class="hero"><div class="wrap hero-in"><div><h1>${c.h}</h1><p class="lead">${c.p}</p><p class="from">${c.from}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a></div></div><img src="/assets/s-home.webp" width="656" height="436" alt="${c.alt}" fetchpriority="high"></div></section>${form(t)}
+<section class="s"><div class="wrap"><div class="intro"><h2>${t.x.tblH}</h2><p>${c.tn}</p></div><div class="ptab wide"><table><thead><tr>${c.th.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${BANDS.map((b, i) => `<tr><th scope="row">${b}</th>${cols.map((k) => `<td>${money(t, k[i])}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div></section>
+<section class="s"><div class="wrap"><div class="intro"><h2>${t.fS}</h2></div>${services(t)}</div></section>
+<section class="s"><div class="wrap"><div class="intro"><h2>${t.faqH}</h2></div>${c.q.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></section>` }), o.x.tre.path);
+  put(t.x.terms.path, page({ lang, path: t.x.terms.path, alt: o.x.terms.path, title: t.x.terms.t, desc: t.x.terms.d, js: false, body: `<div class="wrap"><div class="prose">${t.x.terms.b}</div></div>` }), o.x.terms.path);
   put(t.privacy, page({ lang, path: t.privacy, alt: o.privacy, title: t.pt, desc: t.pd, js: false, body: `<div class="wrap"><div class="prose">${t.pb}</div></div>` }), o.privacy);
 }
 const n = L.fi.nf;
 writeFileSync('dist/404.html', page({ lang: 'fi', path: '/404', alt: '/en/', title: n[0] + ' | MoveX Clean', desc: n[1], js: false, index: false, body: `<div class="wrap"><div class="prose"><h1>${n[0]}</h1><p style="margin-bottom:24px">${n[1]}</p><a class="btn" href="/">${n[2]}</a></div></div>` }));
 writeFileSync('dist/favicon.svg', MARK.replace('<svg class="mark"', '<svg xmlns="http://www.w3.org/2000/svg"'));
+const inow = readFileSync('indexnow-key.txt', 'utf8').trim(); // proves to Bing and others that the site is ours
+writeFileSync(`dist/${inow}.txt`, inow);
 writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
-writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([p]) => `<url><loc>${ORIGIN}${p}</loc></url>`).join('\n')}\n</urlset>\n`);
+writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([p]) => `<url><loc>${ORIGIN}${p}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 writeFileSync('dist/_headers', `/*
   Strict-Transport-Security: max-age=15552000
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://engxpijppqnlzlxxztjc.supabase.co; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://engxpijppqnlzlxxztjc.supabase.co https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
 
 /assets/*
   Cache-Control: public, max-age=604800

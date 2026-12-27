@@ -114,3 +114,51 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px
 .pts{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px}
 .pts li{padding-left:24px;color:var(--ink);font-weight:550;font-size:1rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='12' fill='none' stroke='%23205b43' stroke-width='2.4'%3E%3Cpath d='m1 6 4 4 9-9'/%3E%3C/svg%3E") no-repeat 0 8px}
 details.opt,details.opt:first-of-type{border:0;margin-bottom:18px}.opt summary{min-height:48px;justify-content:flex-start;gap:10px;color:var(--green);font-size:1rem}.opt .grid{margin-top:8px}
+
+/* proposed */
+.hero .from{line-height:1.7}.cards .mn{font-size:.95rem;margin-bottom:16px}.cards .pr+p{margin-bottom:6px}.area{margin-top:28px;color:var(--ink);font-weight:550}
+.chips.multi label:has(:checked):before{content:"✓";margin-right:8px;color:var(--green);font-weight:800}
+.check small{display:block;font-weight:400;font-size:.95rem;color:var(--text)}
+.est{background:var(--sage);border-radius:18px;padding:18px 22px;margin:0 0 20px;color:var(--ink)}
+#price.est{font:400 1rem/1.5 "DM Sans",sans-serif;color:var(--ink)}
+.est span,.est strong,.est small{display:block}.est span{font-weight:650}.est strong{font:800 2rem/1.25 Manrope,sans-serif;color:var(--green);letter-spacing:-.03em}.est small{font-size:.95rem}
+.sum{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;background:var(--sage);border-radius:18px;padding:16px 22px;margin-bottom:22px;color:var(--ink)}
+.link{min-height:44px;border:0;background:none;padding:0 4px;font:650 1rem "DM Sans",sans-serif;color:var(--green);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.done ol{display:inline-block;text-align:left;margin:18px 0 0;padding-left:22px;color:var(--ink)}
+.chips label:has([aria-invalid=true]){border-color:var(--err)}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.rooms>div{background:var(--paper);border-radius:22px;padding:26px}
+.rooms.more{margin-top:22px}.rooms.more>div{background:none;border:1px solid var(--line)}
+.rooms ul{list-style:none;margin:14px 0 0;padding:0}.rooms li{padding:5px 0 5px 28px;color:var(--ink);position:relative}.rooms li:before{position:absolute;left:2px;font-weight:800;color:var(--green)}
+.tk li:before{content:"✓"}.pl li:before{content:"+"}.no li:before{content:"–"}.dot li:before{content:"•"}.rooms p{margin-top:10px;font-size:1rem}
+.care{border:1px solid var(--line);border-radius:28px;padding:48px;display:grid;grid-template-columns:1fr 1.3fr;gap:48px}.care h2+p{margin-top:16px}
+.care ol{margin:0;padding:0;list-style:none;counter-reset:c}.care li{counter-increment:c;position:relative;padding:0 0 22px 54px}.care li:last-child{padding-bottom:0}
+.care li:before{content:counter(c);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--green);color:#fff;font:700 1rem/36px Manrope,sans-serif;text-align:center}
+.menu{display:none;border:0!important;position:relative}.menu summary{min-height:44px;padding:0 8px;font-size:1rem}.menu summary:after{font-size:1.2rem}
+.menu div{position:absolute;right:0;top:52px;width:240px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px -20px rgba(18,57,45,.4);padding:10px 18px}
+.menu div a{display:flex;align-items:center;min-height:46px;color:var(--ink);font-weight:600;text-decoration:none}
+@media(max-width:940px){.menu{display:block}}
+@media(max-width:860px){.rooms,.care{grid-template-columns:1fr;gap:16px}.care{padding:28px 22px;border-radius:22px;gap:24px}.rooms.more{margin-top:16px}.top .lang{padding:0 4px}.est strong{font-size:1.7rem}}
+@media(max-width:380px){.brand{font-size:1.35rem;gap:8px}.mark{width:32px;height:32px}}
+
+.care .fine{font-size:.95rem;margin-top:12px}
+.zone{border-top:1px solid var(--line);padding-top:40px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:36px}.zone h2{font-size:1.7rem}.zone p{margin-top:8px;color:var(--ink)}
+#pay{margin-bottom:20px}.pays{display:grid;gap:10px}
+.pays label{display:flex;gap:14px;align-items:flex-start;padding:14px 18px;border:1.5px solid var(--line);border-radius:14px;color:var(--ink);cursor:pointer}
+.pays label:has(:checked){background:var(--sage);border-color:var(--green)}.pays label:has(:focus-visible){outline:3px solid var(--leaf);outline-offset:2px}
+.pays input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--green);flex:none}.pays b{font-weight:650;display:block}.pays small{font-size:.95rem;color:var(--text)}
+.hrs{margin-top:10px;background:var(--sage);border-radius:14px;padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;color:var(--ink)}
+.hrs div{display:flex;align-items:center;gap:8px}.hrs output{min-width:64px;text-align:center;font-weight:700}.hrs small{flex-basis:100%;font-size:.95rem}
+.hrs button{width:46px;height:46px;border-radius:12px;border:1.5px solid var(--green);background:#fff;color:var(--green);font:700 1.4rem/1 Manrope,sans-serif;cursor:pointer}.hrs button:disabled{opacity:.4;cursor:default}
+.hrs strong{font:800 1.5rem/1 Manrope,sans-serif;color:var(--green)}
+@media(max-width:860px){.zone{grid-template-columns:1fr;gap:20px;padding-top:32px}}
+.care h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+
+.ptab{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}.ptab p{margin:16px 0 24px}
+.ptab table{width:100%;border-collapse:collapse;color:var(--ink);font-size:1.08rem}.ptab th,.ptab td{padding:13px 16px;text-align:right;border-bottom:1px solid var(--line)}
+.ptab th:first-child{text-align:left;padding-left:0;font-weight:550}.ptab thead th{font-weight:650;font-size:1rem;color:var(--text)}.ptab td{font:750 1.1rem Manrope,sans-serif;color:var(--green);white-space:nowrap}
+#mode{margin-bottom:20px}#mode .chips{margin-bottom:0}#sec{margin-top:10px;font-size:.95rem}
+@media(max-width:860px){.ptab{grid-template-columns:1fr;gap:26px}.ptab th,.ptab td{padding:11px 10px}}
+
+.ptab.wide{display:block}.zone a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+@media(max-width:600px){.ptab.wide th,.ptab.wide td{padding:10px 5px;font-size:.93rem}.ptab.wide thead th{font-size:.82rem;line-height:1.3;vertical-align:bottom;hyphens:auto}}
+.ptab.wide th[scope=row]{white-space:nowrap}
