@@ -4,6 +4,7 @@ import { getWhatsAppLink, useLanguage } from '@/i18n/LanguageContext';
 import { COMPANY } from '@/i18n/translations';
 import { landingPages, getLocalizedPath, type LandingPage as LandingPageData } from '@/i18n/landing';
 import { movingGuides, nationwide } from '@/i18n/movingGuides';
+import { guideForService } from '@/i18n/pageLinks';
 import { REVIEWS, REVIEWS_URL } from '@/lib/reviews';
 import { setHreflangLinks } from '@/lib/seo';
 import { submitQuote } from '@/lib/submitQuote';
@@ -79,6 +80,7 @@ export default function LandingPage({ page }: { page: LandingPageData }) {
 
   const faq = page.faq[lang];
   const relatedPages = landingPages.filter((other) => related(page, other));
+  const guide = guideForService(page.path, lang);
   const jsonLd = [
     {
       '@context': 'https://schema.org',
@@ -161,6 +163,7 @@ export default function LandingPage({ page }: { page: LandingPageData }) {
                   </a>
                 </li>
               ))}
+              {guide && <li><a href={guide.href} className={textLinkClass}>{guide.label}</a></li>}
             </ul>
           </section>
         </div>
