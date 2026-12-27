@@ -1,7 +1,6 @@
 import { Truck, Phone, Mail, Clock, Facebook, Instagram } from 'lucide-react';
 import { SERVICES, servicesPath } from '@/i18n/servicesPage';
 import { PRIVACY, TERMS, legalPath } from '@/i18n/legal';
-import { otherLanguagePath } from '@/i18n/pageLinks';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { COMPANY, SOCIAL_LINKS } from '@/i18n/translations';
 
@@ -148,7 +147,6 @@ export default function Footer() {
         <div className="mt-10 border-t border-white/10 pt-6">
           <p className="mb-3 flex flex-wrap gap-x-6 gap-y-2 text-sm">
             {[PRIVACY, TERMS].map((page) => <a key={page.path} href={legalPath(page, lang)} className="py-1 underline transition-colors hover:text-white">{page.h1[lang]}</a>)}
-            <a href={otherLanguagePath(window.location.pathname, lang)} hrefLang={lang === 'fi' ? 'en' : 'fi'} lang={lang === 'fi' ? 'en' : 'fi'} className="py-1 underline transition-colors hover:text-white">{lang === 'fi' ? 'In English' : 'Suomeksi'}</a>
           </p>
           {t.footer.legalNote && <p className="text-xs text-slate-500">{t.footer.legalNote}</p>}
         </div>
