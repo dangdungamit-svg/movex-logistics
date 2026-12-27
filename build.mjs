@@ -3,7 +3,7 @@ import { cpSync, mkdirSync, rmSync, writeFileSync, readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto';
 
 const ORIGIN = 'https://clean.movexlogistics.fi';
-const TEL = '+358413286939', TELTXT = '+358 41 328 6939', MAIL = 'info@movexlogistics.fi', YT = '3615629-3';
+const TEL = '+358413286939', TELTXT = '+358 41 328 6939', MAIL = 'clean@movexlogistics.fi', YT = '3615629-3';
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const ver = (f) => createHash('md5').update(readFileSync(`src/assets/${f}`)).digest('hex').slice(0, 8);
 const v = { css: ver('style.css'), js: ver('form.js') };
@@ -16,15 +16,13 @@ const L = {
     title: 'MoveX Clean – kotisiivous ja muuttosiivous Tampere, Helsinki, Espoo, Vantaa',
     desc: 'Kotisiivous, muuttosiivous, tehosiivous ja toimistosiivous Tampereella, Helsingissä, Espoossa ja Vantaalla. Kerro kohteesta ja pyydä tarjous.',
     h1: 'Puhdas koti. Enemmän elämää.',
-    lead: 'Siivous kotiin, muuttoon ja työpaikalle Tampereella, Helsingissä, Espoossa ja Vantaalla. Kerro, mitä pitää siivota, niin saat hinnan ennen kuin päätät.',
-    see: 'Katso palvelut', tax: 'Kotisiivouksesta voit saada kotitalousvähennyksen.', taxl: 'Lue lisää',
+    lead: 'Me imuroimme, pyyhimme ja pesemme, sinä saat vapaapäivän takaisin. Kotisiivous, muuttosiivous ja toimistosiivous Tampereella, Helsingissä, Espoossa ja Vantaalla.',
+    see: 'Katso palvelut', trust: 'MoveX Logisticsin muuttopalvelulla on 20 viiden tähden arvostelua Googlessa',
+    bandH: 'Muutto ja loppusiivous samalla kertaa', bandP: 'MoveX kuljettaa tavarat uuteen kotiin ja siivoaa vanhan asunnon. Yhdellä pyynnöllä saat tarjouksen molemmista.', bandB: 'Katso muuttosiivous',
     alt: 'Ruokapöydän pyyhintä valoisassa kodissa',
-    svcH: 'Valitse siivous tarpeesi mukaan', svcP: 'Kertaluontoinen käynti tai säännöllinen siivous. Tehtävät sovitaan aina etukäteen.', more: 'Mitä kuuluu',
+    svcH: 'Mitä siivoamme', svcP: 'Tästä näet, mitä kuhunkin siivoukseen yleensä kuuluu. Voit lisätä tai jättää pois tehtäviä.', more: 'Lue lisää',
     stepsH: 'Näin se toimii',
     steps: [['Kerro kohteesta', 'Palvelu, kaupunki ja koko riittävät alkuun.'], ['Saat tarjouksen', 'Näet hinnan ja sovitut tehtävät. Kuluttajahinnat sisältävät arvonlisäveron.'], ['Sovitaan aika', 'Varaus on voimassa vasta, kun olemme vahvistaneet ajan yhdessä.']],
-    taxH: 'Kotitalousvähennys pienentää siivouksen hintaa',
-    taxP: 'Vuosina 2026–2027 voit vähentää verotuksessa 40 % kotisiivouksen työn osuudesta, enintään 2 100 € henkilöä kohti vuodessa. Omavastuu on 150 € vuodessa. MoveX Logistics on ennakkoperintärekisterissä, ja erittelemme työn osuuden laskulla.',
-    taxS: 'Vähennyksen hakee asiakas itse Verohallinnolta, joka myös päättää siitä.', taxL: 'Tarkista ehdot vero.fi-sivulta', taxU: 'https://www.vero.fi/henkiloasiakkaat/vahennykset/kotitalousvahennys/',
     faqH: 'Usein kysyttyä',
     faq: [
       ['Mitä siivous maksaa?', 'Hinta riippuu palvelusta, kohteen koosta ja kunnosta sekä sovituista tehtävistä. Saat hinnan ennen kuin päätät. Tarjouspyyntö ei sido sinua mihinkään.'],
@@ -33,6 +31,7 @@ const L = {
       ['Kuka tuo siivousvälineet?', 'Sovimme välineistä ja puhdistusaineista tarjouksessa. Kerro, jos sinulla on omat välineet tai jos kotona on allergioita.'],
       ['Voinko siirtää tai perua ajan?', 'Ilmoita muutoksesta mahdollisimman pian. Peruutusehdot kerromme ennen kuin vahvistat varauksen.'],
       ['Voitteko hoitaa myös muuton?', 'Kyllä. MoveX Logistics hoitaa muuton ja kuljetukset, joten voit pyytää muuton ja muuttosiivouksen samalla kertaa.'],
+      ['Saako siivouksesta kotitalousvähennyksen?', 'Kotisiivouksesta sen voi yleensä saada. Vähennys haetaan itse Verohallinnolta. Erittelemme työn osuuden laskulla.'],
       ['Tuletteko muihin kaupunkeihin?', 'Valitse lomakkeessa ”Muu paikkakunta” ja kerro osoite, niin tarkistamme.'],
     ],
     conH: 'Kysy meiltä', conP: 'Jos et ole varma, mitä tarvitset, soita tai lähetä viesti.', phone: 'Puhelin', mail: 'Sähköposti',
@@ -48,7 +47,7 @@ const L = {
     js: { eService: 'Valitse palvelu.', eCity: 'Valitse kaupunki.', eSize: 'Valitse koko.', eName: 'Kirjoita nimesi.', ePhone: 'Tarkista puhelinnumero.', eEmail: 'Tarkista sähköpostiosoite.', sending: 'Lähetetään…', send: 'Lähetä tarjouspyyntö' },
     svc: [
       { k: 'home', s: 'kotisiivous', n: 'Kotisiivous', c: 'Säännöllinen tai kertaluontoinen siivous, jotta arki pysyy raikkaana.', h: 'Kotisiivous, joka helpottaa arkea',
-        t: 'Kotisiivous Tampere, Helsinki, Espoo ja Vantaa | MoveX Clean', d: 'Kotisiivous kerran tai säännöllisesti Tampereella, Helsingissä, Espoossa ja Vantaalla. Kotitalousvähennys mahdollinen. Pyydä tarjous.',
+        t: 'Kotisiivous Tampere, Helsinki, Espoo ja Vantaa | MoveX Clean', d: 'Kotisiivous kerran tai säännöllisesti Tampereella, Helsingissä, Espoossa ja Vantaalla. Pyydä tarjous.',
         p: 'Imurointi, pyyhkiminen ja kylpyhuoneen pesu vievät helposti koko vapaapäivän. Me hoidamme ne puolestasi kerran, joka viikko tai harvemmin. Sinä päätät, mihin huoneisiin ja tehtäviin keskitytään.',
         i: ['Pölyjen pyyhintä', 'Lattioiden imurointi ja pyyhintä', 'Keittiön tasojen pyyhintä', 'WC:n ja kylpyhuoneen siivous', 'Peilien puhdistus', 'Roskien tyhjennys'] },
       { k: 'moveout', s: 'muuttosiivous', n: 'Muuttosiivous', c: 'Vanha koti siistiksi ennen avainten luovutusta.', h: 'Muuttosiivous ennen avainten luovutusta',
@@ -82,15 +81,13 @@ const L = {
     title: 'MoveX Clean – home and move-out cleaning in Tampere and the Helsinki area',
     desc: 'Home, move-out, deep and office cleaning in Tampere, Helsinki, Espoo and Vantaa. Tell us about your place and request a quote.',
     h1: 'A cleaner home. More life.',
-    lead: 'Cleaning for homes, moves and workplaces in Tampere, Helsinki, Espoo and Vantaa. Tell us what needs cleaning and get a price before you decide.',
-    see: 'See services', tax: 'Home cleaning can qualify for the Finnish household tax deduction.', taxl: 'Read more',
+    lead: 'We vacuum, wipe and scrub, and you get your day off back. Home, move-out and office cleaning in Tampere, Helsinki, Espoo and Vantaa.',
+    see: 'See services', trust: 'The MoveX Logistics moving service has 20 five-star reviews on Google',
+    bandH: 'Your move and final cleaning together', bandP: 'MoveX takes your things to the new home and cleans the old one. One request gets you a quote for both.', bandB: 'See move-out cleaning',
     alt: 'Wiping a dining table in a bright home',
-    svcH: 'Choose the cleaning you need', svcP: 'A single visit or regular cleaning. The tasks are always agreed in advance.', more: 'What is included',
+    svcH: 'What we clean', svcP: 'This is what each service usually includes. You can add or leave out tasks.', more: 'Read more',
     stepsH: 'How it works',
     steps: [['Tell us about the place', 'The service, city and size are enough to start.'], ['Get your quote', 'You see the price and the agreed tasks. Consumer prices include VAT.'], ['Agree on a time', 'The booking is valid only after we have confirmed the time together.']],
-    taxH: 'The household tax deduction lowers your cost',
-    taxP: 'In 2026–2027 you can deduct 40% of the labour cost of home cleaning in your taxes, up to €2,100 per person per year. The yearly deductible is €150. MoveX Logistics is in the prepayment register, and we show the labour cost separately on the invoice.',
-    taxS: 'You apply for the deduction yourself. The Finnish Tax Administration makes the decision.', taxL: 'Check the terms at vero.fi', taxU: 'https://www.vero.fi/henkiloasiakkaat/vahennykset/kotitalousvahennys/',
     faqH: 'Common questions',
     faq: [
       ['How much does cleaning cost?', 'The price depends on the service, the size and condition of the place, and the agreed tasks. You get a price before you decide. Requesting a quote does not commit you to anything.'],
@@ -99,6 +96,7 @@ const L = {
       ['Who brings the equipment?', 'We agree on equipment and cleaning products in the quote. Tell us if you have your own, or if anyone at home has allergies.'],
       ['Can I move or cancel my time?', 'Let us know as early as you can. We tell you the cancellation terms before you confirm the booking.'],
       ['Can you handle the move too?', 'Yes. MoveX Logistics handles moving and transport, so you can request the move and the move-out cleaning together.'],
+      ['Can I get the household tax deduction?', 'Usually yes for home cleaning. You apply for it yourself from the Finnish Tax Administration. We show the labour cost separately on the invoice.'],
       ['Do you work in other cities?', 'Choose “Another town” in the form and give the address, and we will check.'],
     ],
     conH: 'Ask us', conP: 'If you are not sure what you need, call or send a message.', phone: 'Phone', mail: 'Email',
@@ -114,7 +112,7 @@ const L = {
     js: { eService: 'Choose a service.', eCity: 'Choose a city.', eSize: 'Choose a size.', eName: 'Enter your name.', ePhone: 'Check the phone number.', eEmail: 'Check the email address.', sending: 'Sending…', send: 'Send request' },
     svc: [
       { k: 'home', s: 'en/home-cleaning', n: 'Home cleaning', c: 'Regular or one-off cleaning that keeps everyday life fresh.', h: 'Home cleaning that frees up your day',
-        t: 'Home cleaning in Tampere, Helsinki, Espoo and Vantaa | MoveX Clean', d: 'One-off or regular home cleaning in Tampere, Helsinki, Espoo and Vantaa. Household tax deduction possible. Request a quote.',
+        t: 'Home cleaning in Tampere, Helsinki, Espoo and Vantaa | MoveX Clean', d: 'One-off or regular home cleaning in Tampere, Helsinki, Espoo and Vantaa. Request a quote.',
         p: 'Vacuuming, wiping and washing the bathroom can easily take a whole day off. We do it for you once, every week or less often. You decide which rooms and tasks matter most.',
         i: ['Dusting', 'Vacuuming and mopping floors', 'Wiping kitchen surfaces', 'Cleaning the toilet and bathroom', 'Cleaning mirrors', 'Emptying bins'] },
       { k: 'moveout', s: 'en/move-out-cleaning', n: 'Move-out cleaning', c: 'Your old home clean before you hand over the keys.', h: 'Move-out cleaning before you hand over the keys',
@@ -171,7 +169,8 @@ function form(t, sel) {
 </form><script type="application/json" id="t">${JSON.stringify(t.js)}</script></div></section>`;
 }
 const services = (t, skip) => `<div class="svc">${t.svc.filter((s) => s.k !== skip).map((s) => `<a href="/${s.s}/"><h3>${s.n}</h3><p>${s.c}</p><span>${t.more}</span></a>`).join('')}</div>`;
-const tax = (t) => `<section class="s" id="vahennys"><div class="wrap"><div class="band"><h2>${t.taxH}</h2><div><p>${t.taxP}</p><small>${t.taxS} <a href="${t.taxU}">${t.taxL}</a></small></div></div></div></section>`;
+const detailed = (t) => `<div class="full">${t.svc.map((s) => `<div><h3>${s.n}</h3><p>${s.c}</p><ul>${s.i.map((x) => `<li>${x}</li>`).join('')}</ul><a href="/${s.s}/" aria-label="${t.more}: ${s.n}">${t.more}</a></div>`).join('')}</div>`;
+const band = (t) => `<section class="s"><div class="wrap"><div class="band"><h2>${t.bandH}</h2><div><p>${t.bandP}</p><a class="btn light" href="/${t.svc[1].s}/">${t.bandB}</a></div></div></div></section>`;
 const contact = (t) => `<section class="s" id="yhteys"><div class="wrap contact"><div><h2>${t.conH}</h2><p style="margin-top:14px;font-size:1.1rem">${t.conP}</p></div><div class="links"><a href="tel:${TEL}"><span>${t.phone}</span>${TELTXT}</a><a href="https://wa.me/${TEL.slice(1)}"><span>WhatsApp</span>${TELTXT}</a><a href="mailto:${MAIL}"><span>${t.mail}</span>${MAIL}</a></div></div></section>`;
 const steps = (t) => `<section class="s" id="nain"><div class="wrap"><div class="intro"><h2>${t.stepsH}</h2></div><ol class="steps">${t.steps.map(([a, b]) => `<li><h3>${a}</h3><p>${b}</p></li>`).join('')}</ol></div></section>`;
 
@@ -207,14 +206,14 @@ for (const lang of ['fi', 'en']) {
   const faq = `<section class="s" id="ukk"><div class="wrap"><div class="intro"><h2>${t.faqH}</h2></div>${t.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></section>`;
   put(t.home, page({ lang, path: t.home, alt: o.home, title: t.title, desc: t.desc,
     ld: [biz(t), { '@type': 'WebSite', name: 'MoveX Clean', url: ORIGIN + '/', inLanguage: lang }, { '@type': 'FAQPage', mainEntity: t.faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) }],
-    body: `<section class="hero"><div class="wrap"><div><h1>${t.h1}</h1><p class="lead">${t.lead}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a><a class="btn alt" href="#palvelut">${t.see}</a></div><p class="taxline">${t.tax} <a href="#vahennys">${t.taxl}</a></p></div>${img(t)}</div></section>${form(t)}
-<section class="s" id="palvelut"><div class="wrap"><div class="intro"><h2>${t.svcH}</h2><p>${t.svcP}</p></div>${services(t)}</div></section>${steps(t)}${tax(t)}${faq}${contact(t)}` }), o.home);
+    body: `<section class="hero"><div class="wrap"><div><h1>${t.h1}</h1><p class="lead">${t.lead}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a><a class="btn alt" href="#palvelut">${t.see}</a></div><a class="trust" href="https://www.google.com/maps/search/?api=1&query=MoveX+Logistics+Tampere"><span aria-hidden="true">★★★★★</span>${t.trust}</a></div>${img(t)}</div></section>${form(t)}
+<section class="s" id="palvelut"><div class="wrap"><div class="intro"><h2>${t.svcH}</h2><p>${t.svcP}</p></div>${detailed(t)}</div></section>${steps(t)}${band(t)}${faq}${contact(t)}` }), o.home);
   t.svc.forEach((s, i) => {
     const path = `/${s.s}/`, alt = `/${o.svc[i].s}/`;
     put(path, page({ lang, path, alt, title: s.t, desc: s.d, cls: 'sub',
       ld: [biz(t), { '@type': 'Service', name: s.n, serviceType: s.n, description: s.d, url: ORIGIN + path, provider: { '@id': `${ORIGIN}/#business` }, areaServed: ['Tampere', 'Helsinki', 'Espoo', 'Vantaa'] }, { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'MoveX Clean', item: ORIGIN + t.home }, { '@type': 'ListItem', position: 2, name: s.n, item: ORIGIN + path }] }],
       body: `<section class="hero"><div class="wrap hero-in"><div><h1>${s.h}</h1><p class="lead">${s.p}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a></div></div>${img(t)}</div></section>
-<section class="s"><div class="wrap"><div class="intro"><h2>${t.inc}</h2></div><ul class="tick">${s.i.map((x) => `<li>${x}</li>`).join('')}</ul><p class="note">${t.incNote}</p></div></section>${form(t, s.k)}${s.k === 'home' ? tax(t) : ''}
+<section class="s"><div class="wrap"><div class="intro"><h2>${t.inc}</h2></div><ul class="tick">${s.i.map((x) => `<li>${x}</li>`).join('')}</ul><p class="note">${t.incNote}</p></div></section>${form(t, s.k)}
 <section class="s"><div class="wrap"><div class="intro"><h2>${t.others}</h2></div>${services(t, s.k)}</div></section>${contact(t)}` }), alt);
   });
   put(t.privacy, page({ lang, path: t.privacy, alt: o.privacy, title: t.pt, desc: t.pd, js: false, body: `<div class="wrap"><div class="prose">${t.pb}</div></div>` }), o.privacy);
