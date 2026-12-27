@@ -123,12 +123,11 @@ type LocalGuide = {
   intro: Pair;
   plan: Pair;
   advice: Pair;
-  example: Pair;
   q: Pair;
   a: Pair;
 };
 
-function localGuide({ city, kind, heading, description, intro, plan, advice, example, q, a }: LocalGuide): Guide {
+function localGuide({ city, kind, heading, description, intro, plan, advice, q, a }: LocalGuide): Guide {
   const student = kind === 'student';
   const slug = city.toLowerCase();
   const fi = (student ? 'Opiskelijamuutto ' : 'Edullinen muuttopalvelu ') + city;
@@ -142,11 +141,11 @@ function localGuide({ city, kind, heading, description, intro, plan, advice, exa
     sections: {
       fi: [
         section(plan[0], advice[0]),
-        section('Esimerkki paikallismuuton hinnasta', example[0], 'Esimerkin hinta sisältää alv:n. Laskutus alkaa noutopaikalla ja päättyy, kun tavarat on purettu. Vähimmäisaika on tunti, sen jälkeen laskutus jatkuu puolen tunnin jaksoissa.'),
+        section('Miten tuntihinta toimii?', 'Pakettiauto ja kuljettaja maksavat 50 €/h, kun kannat itse. Kantoavun kanssa hinta on alkaen 75 €/h. Hinnat sisältävät alv:n.', 'Laskutus alkaa noutopaikalla ja päättyy, kun tavarat on purettu. Vähimmäisaika on tunti, sen jälkeen laskutus jatkuu puolen tunnin jaksoissa. Voit pyytää myös kiinteän hinnan.'),
       ],
       en: [
         section(plan[1], advice[1]),
-        section('Example cost for a local move', example[1], 'The example includes VAT. Time runs from arrival at pickup until unloading is complete. The minimum is one hour, then we bill in half-hour steps.'),
+        section('How does the hourly price work?', 'A van and driver cost €50/h if you carry everything yourself. With carrying help, prices start from €75/h. VAT is included.', 'Time runs from arrival at pickup until unloading is complete. The minimum is one hour, then we bill in half-hour steps. You can also ask for a fixed price.'),
       ],
     },
     faq: {
@@ -164,18 +163,16 @@ export const localMoves = [
     intro: ['Muutatko Kalliosta opiskelija-asuntoon Viikkiin? Tarkista ensin, onko uudessa huoneessa sänky ja työpöytä. Jos mukaan lähtee vain laatikoita, matkalaukku ja pyörä, pakettiauto kuljettajineen voi riittää.', 'Moving from Kallio to student housing in Viikki? Check whether your room comes with a bed and desk. If you only have boxes, a suitcase and a bike, a van with a driver may be enough.'],
     plan: ['Mitä soluasunnosta lähtee mukaan?', 'What belongs to you in a shared flat?'],
     advice: ['Merkitse omat tavarasi myös keittiössä ja varastossa. Tarkista, että saat pyörävaraston auki ennen kuin palautat avaimet. Jos kaveri auttaa vain lähtöpäässä, mainitse, kuka kantaa uudessa osoitteessa.', 'Label your kitchen items as well as anything in shared storage. Collect your bike before handing back the keys. If your friend can only help at pickup, tell us who will unload at the new building.'],
-    example: ['Jos kannatte itse ja koko muutto kestää 1,5 tuntia, pakettiauto kuljettajineen maksaa 75 € (1,5 × 50 €).', 'If you load and unload and the whole move takes 1½ hours, the van and driver cost €75 (1½ × €50).'],
     q: ['Voinko tehdä tarjouspyynnön englanniksi?', 'Can I arrange my student move in English?'],
     a: ['Kyllä. Vaihda kieleksi EN ja täytä tiedot englanniksi. Kirjoita osoitteet siinä muodossa kuin ne ovat vuokrasopimuksessa.', 'Yes. Complete the form in English. Use the street names as written on your lease so we can identify the right entrance.'],
   }),
   localGuide({
     city: 'Espoo', kind: 'student',
     heading: ['Opiskelijamuutto Espoossa', 'Student moving in Espoo'],
-    description: ['Muutto Otaniemeen tai pois opiskelija-asunnosta Espoossa. Suunnittele nouto, kalusteiden kuljetus ja kantoapu. Katso hintaesimerkki.', 'Moving into or out of a student flat in Otaniemi, Espoo? Plan furniture pickup, carrying help and room access. See an example price.'],
+    description: ['Muutto Otaniemeen tai pois opiskelija-asunnosta Espoossa. Suunnittele nouto, kalusteiden kuljetus ja kantoapu. Pyydä tarjous.', 'Moving into or out of a student flat in Otaniemi, Espoo? Plan furniture pickup, carrying help and room access. Request a quote.'],
     intro: ['Muutatko Otaniemeen ja haet samalla käytetyn työpöydän Tapiolasta? Kerro molemmat noutopaikat jo tarjouspyynnössä, jotta osaamme varata tilaa myös pöydälle.', 'Moving to Otaniemi and picking up a second-hand desk in Tapiola? Tell us about both stops in the quote request so we can plan space for the desk.'],
     plan: ['Sovi huonekalun nouto ennen muuttopäivää', 'Coordinate a furniture pickup'],
     advice: ['Pyydä myyjältä pöytälevyn mitat ja kysy, irtoavatko jalat. Tarkista, että myyjä on paikalla sovittuna aikana. Kirjoita lisänoudon osoite ja aika isojen tavaroiden kenttään. Varmista myös uuden asuntosi rakennus ja rappu.', 'Ask the seller for the desktop dimensions and whether the legs come off. Confirm when someone can open the door. Put the extra address and time in the large items field, then check the building and staircase for your new room.'],
-    example: ['Jos autat itse kantamisessa ja tarvitset yhden muuttomiehen sekä auton kahdeksi tunniksi, esimerkkihinta on 150 € (2 × 75 €). Mukana on myös pysähdyksiin käytetty aika.', 'If you help carry and need one mover with a van for two hours, the example total is €150 (2 × €75). Time spent at stops counts towards the total.'],
     q: ['Entä jos saan huoneen avaimet vasta iltapäivällä?', 'What if I only get my keys in the afternoon?'],
     a: ['Valitse iltapäivä ja lisää avainten tarkka luovutusaika tavaralistan alkuun. Sovitaan nouto niin, että odotusta jää mahdollisimman vähän.', 'Choose afternoon and put the key collection time at the top of your item list. We can agree on a pickup time that minimises waiting.'],
   }),
@@ -186,7 +183,6 @@ export const localMoves = [
     intro: ['Oletko muuttamassa vanhempien luota ensimmäiseen omaan kotiin Vantaalla? Kirjoita ensin, mitä otat mukaan ja mitä hankit vasta muuton jälkeen. Esimerkiksi patjan koko ratkaisee enemmän kuin huoneen neliömäärä.', 'Moving into your first place in Vantaa? Separate the things you are taking from the pieces you plan to buy later. The size of your mattress can tell us more about the load than the floor area of your room.'],
     plan: ['Kun saat apua vain toisessa osoitteessa', 'When friends can only help at one end'],
     advice: ['Jos perhe lastaa auton Myyrmäessä ja purat kuorman yksin Tikkurilassa, valitse kantoapu. Kerro, pystytkö kantamaan patjan yhdessä muuttomiehen kanssa. Mittaa hissi ja tarkista matka ulko-ovelta rappuun.', 'If family loads the van in Myyrmäki but you will be alone in Tikkurila, choose carrying help. Say whether you can carry the mattress with one mover. Measure the lift and check the walk from the unloading point to the stairwell.'],
-    example: ['Jos yksi muuttomies ja auto ovat käytössä 1,5 tuntia, hinta on 112,50 € (1,5 × 75 €). Pelkän kuljettajan vaihtoehdossa hoidat lastauksen ja purun itse.', 'One mover and a van for 1½ hours would cost €112.50 (1½ × €75). With the driver-only option you handle both loading and unloading.'],
     q: ['Saako polkupyörän samaan kuormaan?', 'Can my bike travel with the rest of the load?'],
     a: ['Ilmoita pyörän lisäksi mahdollinen kori tai lastenistuin. Tarkistamme, mahtuuko pyörä muiden tavaroiden kanssa.', 'Include the bike and any basket or child seat on the list. We will check the available space alongside your other items.'],
   }),
@@ -197,7 +193,6 @@ export const localMoves = [
     intro: ['Töölöstä Kamppiin muuttavan kannattaa tarkistaa kaksi asiaa ennen auton valintaa. Kuinka lähelle rappua auton saa ja mahtuuko suurin kaluste hissiin? Lyhyelläkin matkalla kantaminen voi viedä eniten aikaa.', 'For a move from Töölö to Kamppi, check how close the van can stop to each entrance and whether your largest item fits the lift. Even on a short trip, carrying can take more time than driving.'],
     plan: ['Milloin toinen kantaja kannattaa?', 'When is a second mover worth it?'],
     advice: ['Jos ystäväsi voivat kantaa molemmissa päissä, pakettiauto ja kuljettaja maksavat 50 €/h. Jos sohva on vietävä portaissa etkä pysty auttamaan, kerro portaikon leveys ja sohvan mitat. Pyydä hinta riittävälle määrälle kantajia.', 'If friends can carry at both ends, a van and driver cost €50/h. If the sofa must go up the stairs and you cannot help, include the stair width and sofa dimensions. Ask for enough people to carry it.'],
-    example: ['Yksi muuttomies ja auto kahdeksi tunniksi maksavat 150 €. Samalla summalla saat kaksi muuttomiestä ja auton 1,5 tunniksi. Kesto riippuu kohteesta, joten lisäkantaja ei automaattisesti lyhennä aikaa puolella tunnilla.', 'One mover and a van for two hours cost €150. The same amount pays for two movers and a van for 1½ hours. The extra mover may save time, but the actual difference depends on access and what you are moving.'],
     q: ['Mitä kannattaa tarkistaa sisäpihalta?', 'What should I check about courtyard access?'],
     a: ['Kysy taloyhtiöltä, missä saa lastata. Kerro, onko reitillä matala porttikäytävä ja miten pitkä kantomatka kadulta on.', 'Ask the building manager where loading is allowed. Mention low gateways and estimate the carrying distance from the street.'],
   }),
@@ -208,7 +203,6 @@ export const localMoves = [
     intro: ['Kun muutat Leppävaarasta Matinkylään ja haet samalla kalusteita, lisänoudon ajankohta voi vaikuttaa hintaan. Ilmoita kaikki pysähdykset ennen kuin valitset tuntihinnan tai kiinteän tarjouksen.', 'Moving from Leppävaara to Matinkylä with a furniture pickup on the way? The timing of that stop can affect the total. List all stops before choosing an hourly rate or fixed quote.'],
     plan: ['Yksi kuorma vai toinen ajokerta?', 'Will you need a second trip?'],
     advice: ['Mittaa sohvan pisin osa, laske muuttolaatikot ja tarkista myös varasto. Jos haet kalusteita esimerkiksi IKEA Espoosta, lisää pakkausten määrä ja pisin mitta. Kysy etukäteen, mahtuuko kaikki kerralla ja onko tilaus noutovalmis.', 'Measure the longest section of the sofa, count your boxes and check storage. For an IKEA Espoo pickup, include the number of packages and the longest dimension. Check that the order is ready and ask whether it will all fit in one load.'],
-    example: ['Kun kannatte itse, kahden tunnin kuljetus maksaa 100 € (2 × 50 €). Jos lisänouto pidentää kokonaisajan 2,5 tuntiin, hinta on 125 €. Esimerkki koskee pakettiautoa ja kuljettajaa.', 'With your own helpers, two hours of van and driver time cost €100 (2 × €50). If the extra collection brings the total to 2½ hours, the price becomes €125.'],
     q: ['Miten vertaan tuntihintaa ja kiinteää tarjousta?', 'How do I compare hourly and fixed prices?'],
     a: ['Tarkista, että molemmissa on samat osoitteet, tavarat ja kantoapu. Vertaa koko muuton arvioitua tuntiveloitusta kiinteään summaan.', 'Check that both options cover the same stops, items and carrying help. Compare the estimated charge for the full duration with the fixed total.'],
   }),
@@ -219,7 +213,6 @@ export const localMoves = [
     intro: ['Muutossa Kivistöstä Tikkurilaan hinta riippuu myös siitä, missä tavarat ovat. Jos haemme laatikoita kellarista ja kalusteita asunnosta, arvioi kantomatka kummastakin paikasta autolle.', 'For a move from Kivistö to Tikkurila, the cost also depends on where your items are. If boxes are in the basement and furniture is upstairs, estimate the walk from each space to the van.'],
     plan: ['Miten vältät turhaa odottelua?', 'How can you reduce waiting time?'],
     advice: ['Pakkaa irtotavarat ennen auton saapumista. Pidä varaston avain käsillä ja sovi, kuka avaa uuden asunnon. Jos luovutukseen on tarkka aika, kerro se jo tarjousta pyytäessäsi. Valitse pelkkä kuljettaja vain, jos saat kantajat molempiin osoitteisiin.', 'Pack loose items before the van arrives, keep the storage key handy and agree who will open the new flat. Include any handover deadline in the request. Only choose the driver-only option if you have help at both addresses.'],
-    example: ['Kaksi muuttomiestä ja auto maksavat 100 €/h. Kahden tunnin esimerkissä hinta on 200 €, ja 2,5 tunnissa 250 €. Jos hoidatte kaiken kantamisen itse, pakettiauto kuljettajineen maksaa 50 €/h.', 'Two movers and a van cost €100/h. A two-hour move would cost €200 and a 2½-hour move €250. If you handle all carrying, a van and driver cost €50/h.'],
     q: ['Entä jos tarvitsen apua vain pesukoneen kantamiseen?', 'What if I only need help carrying a washing machine?'],
     a: ['Ilmoita koneen mitat, arvioitu paino, portaat ja hissit molemmissa osoitteissa. Pyydä kiinteä tarjous, jos haluat tietää kuljetuksen kokonaishinnan etukäteen.', 'Give the dimensions, approximate weight and stair and lift details for both buildings. Request a fixed quote if you want to agree on the total in advance.'],
   }),
@@ -251,11 +244,11 @@ export const nationwide: Guide = {
   faq: {
     fi: [
       question('Mitä tietoja tarjouspyyntöön kannattaa lisätä?', 'Esimerkiksi “Joensuusta Tampereelle, 14 laatikkoa, 120 cm sänky, työpöytä ja pyörä. Lähtö 3. kerros ilman hissiä, kohteessa hissi. Tarvitsemme kantajat vain lähtöön.” Lisää myös päivämäärä ja molemmat osoitteet.'),
-      question('Mistä tiedän, mahtuuko kaikki autoon?', 'Pakettiauton kuormatila on noin 13 m³. Tavaroiden muoto ja paino vaikuttavat siihen, mitä saamme mukaan. Lähetä suurimpien kalusteiden mitat ja kuvia ennen varauksen vahvistamista.'),
+      question('Mistä tiedän, mahtuuko kaikki autoon?', 'Kerro tavaroiden määrä ja suurimpien kalusteiden mitat tai lähetä kuvia. Valitsemme auton kuorman mukaan ja kerromme tarjouksessa, tarvitaanko useampi ajokerta.'),
     ],
     en: [
       question('What should I put in the request?', 'For example, “Joensuu to Tampere, 14 boxes, a 120 cm bed, desk and bike. Third floor with no lift at pickup, lift at delivery. We need help loading only.” Add the date and both addresses.'),
-      question('How do I know if everything will fit?', 'The van has about 13 m³ of cargo space. Shape and weight matter too. Send dimensions and photos of the largest pieces before confirming the booking.'),
+      question('How do I know if everything will fit?', 'Tell us how much you have and the dimensions of the largest pieces, or send photos. We choose the vehicle to suit the load and say in the quote if more than one trip is needed.'),
     ],
   },
 };

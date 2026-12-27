@@ -4,6 +4,7 @@ import { getWhatsAppLink, useLanguage } from '@/i18n/LanguageContext';
 import { COMPANY } from '@/i18n/translations';
 import { SERVICES, servicesPath } from '@/i18n/servicesPage';
 import { blogArticles, getBlogArticle, type BlogArticle } from '@/i18n/blog';
+import { serviceForGuide } from '@/i18n/pageLinks';
 import { setHreflangLinks } from '@/lib/seo';
 
 const blogAccent = '#8f3b46';
@@ -124,6 +125,7 @@ export function BlogArticle({ slug }: { slug: string }) {
     setPageMetadata(article.seoTitle[lang], article.excerpt[lang], currentPath, !article.published, `/blog/${slug}`, `/en/blog/${slug}`);
   }, [article, lang, currentPath]);
 
+  const service = serviceForGuide(slug, lang);
   const articleUrl = `${blogOrigin}${currentPath}/`;
   const jsonLd = article ? {
     '@context': 'https://schema.org',
@@ -152,7 +154,7 @@ export function BlogArticle({ slug }: { slug: string }) {
           <div className="mt-10 space-y-9">
             {article.sections[lang].map((section) => <section key={section.heading}><h2 className="font-display text-2xl font-bold text-slate-900">{section.heading}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph} className="mt-3 text-base leading-8 text-slate-600">{paragraph}</p>)}</section>)}
           </div>
-          <div className="mt-10 flex flex-wrap gap-x-5 gap-y-2 border-t border-slate-200 pt-6 text-sm font-semibold"><a href={lang === "en" ? "/en/#services" : "/#services"} className="transition-colors hover:text-slate-900" style={{ color: blogAccent }}>{lang === 'fi' ? 'Tutustu palveluihin' : 'Explore services'}</a><a href={lang === "en" ? "/en/#pricing" : "/#pricing"} className="transition-colors hover:text-slate-900" style={{ color: blogAccent }}>{lang === 'fi' ? 'Katso hinnat' : 'See prices'}</a><a href={lang === "en" ? "/en/#faq" : "/#faq"} className="transition-colors hover:text-slate-900" style={{ color: blogAccent }}>FAQ</a><a href={servicesPath(lang)} className="transition-colors hover:text-slate-900" style={{ color: blogAccent }}>{SERVICES.h1[lang]}</a></div>
+          <div className="mt-10 flex flex-wrap gap-x-5 gap-y-2 border-t border-slate-200 pt-6 text-sm font-semibold">{service && <a href={service.href} className="transition-colors hover:text-slate-900" style={{ color: blogAccent }}>{service.label}</a>}<a href={lang === "en" ? "/en/#services" : "/#services"} className="transition-colors hover:text-slate-900" style={{ color: blogAccent }}>{lang === 'fi' ? 'Tutustu palveluihin' : 'Explore services'}</a><a href={lang === "en" ? "/en/#pricing" : "/#pricing"} className="transition-colors hover:text-slate-900" style={{ color: blogAccent }}>{lang === 'fi' ? 'Katso hinnat' : 'See prices'}</a><a href={lang === "en" ? "/en/#faq" : "/#faq"} className="transition-colors hover:text-slate-900" style={{ color: blogAccent }}>FAQ</a><a href={servicesPath(lang)} className="transition-colors hover:text-slate-900" style={{ color: blogAccent }}>{SERVICES.h1[lang]}</a></div>
         </div>
         <BlogCTA />
       </article>

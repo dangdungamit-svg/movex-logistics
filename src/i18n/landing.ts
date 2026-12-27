@@ -42,8 +42,8 @@ const area = {
 };
 
 const areaHki = {
-  fi: 'Pääkaupunkiseudulla palvelemme tuntihinnalla Helsingissä, Espoossa, Vantaalla ja lähikunnissa, kuten Kauniaisissa ja Keravalla. Nopeatkin keikat onnistuvat usein samana tai seuraavana päivänä. Kaukomuutot muualle Suomeen, esimerkiksi Tampereelle, hinnoitellaan kiinteällä tarjouksella.',
-  en: 'In the Helsinki capital region we work at hourly rates in Helsinki, Espoo, Vantaa and nearby towns such as Kauniainen and Kerava. Even urgent jobs are often possible the same or next day. Long-distance moves elsewhere in Finland, for example to Tampere, are priced as a fixed quote.',
+  fi: 'Pääkaupunkiseudulla palvelemme tuntihinnalla Helsingissä, Espoossa, Vantaalla ja lähikunnissa, kuten Kauniaisissa, Keravalla, Tuusulassa, Sipoossa ja Kirkkonummella. Nopeatkin keikat onnistuvat usein samana tai seuraavana päivänä. Kaukomuutot muualle Suomeen, esimerkiksi Tampereelle, hinnoitellaan kiinteällä tarjouksella.',
+  en: 'In the Helsinki capital region we work at hourly rates in Helsinki, Espoo, Vantaa and nearby towns such as Kauniainen, Kerava, Tuusula, Sipoo and Kirkkonummi. Even urgent jobs are often possible the same or next day. Long-distance moves elsewhere in Finland, for example to Tampere, are priced as a fixed quote.',
 };
 
 export const landingPages: LandingPage[] = [
@@ -72,7 +72,7 @@ export const landingPages: LandingPage[] = [
           ],
         },
         { heading: 'Muuttopalvelun hinnat', paragraphs: [...prices.fi, priceNote.fi] },
-        { heading: 'Toiminta-alue', paragraphs: [area.fi] },
+        { heading: 'Toiminta-alue', paragraphs: ['Palvelemme koko Tampereella, esimerkiksi keskustassa, Kalevassa, Kaupissa, Tammelassa, Hatanpäällä, Härmälässä, Hervannassa, Linnainmaalla, Lielahdessa ja Tesomalla.', area.fi] },
         {
           heading: 'Näin muutto etenee',
           paragraphs: [
@@ -88,7 +88,7 @@ export const landingPages: LandingPage[] = [
           ],
         },
         { heading: 'Moving service prices', paragraphs: [...prices.en, priceNote.en] },
-        { heading: 'Service area', paragraphs: [area.en] },
+        { heading: 'Service area', paragraphs: ['We cover all of Tampere, for example the city centre, Kaleva, Kauppi, Tammela, Hatanpää, Härmälä, Hervanta, Linnainmaa, Lielahti and Tesoma.', area.en] },
         {
           heading: 'How a move works',
           paragraphs: [
@@ -1398,10 +1398,12 @@ export const landingPages: LandingPage[] = [
     sections: {
       fi: [
         { heading: 'Palvelut Helsingissä', paragraphs: [
-          'Asunto-, opiskelija- ja pienmuutot sekä pienyritysten muutot.',
-          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
-          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
-          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen. Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
+          'Muutamme yksiöitä, kaksioita ja perheasuntoja sekä pieniä toimistoja ja liiketiloja. Voit tilata pelkän pakettiauton kuljettajineen tai 1–3 muuttomiestä kantamaan.',
+          'Kuljetamme myös yksittäiset sohvat, sängyt ja kodinkoneet sekä haemme Tori.fi- ja Marketplace-ostokset. Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
+        ] },
+        { heading: 'Muutto kantakaupungissa tai esikaupungissa', paragraphs: [
+          'Kalliossa, Töölössä ja Kampissa ratkaisevat usein sisäpiha, vanhan talon pieni hissi ja paikka, johon auton saa pysäyttää. Mittaa hissin ovi ja suurin kaluste sekä kerro, kuljetaanko asuntoon kadulta vai pihan kautta.',
+          'Vuosaaressa, Kontulassa ja Malmilla kantomatka pihatieltä rappuun voi olla pitkä. Kerro arvio metreinä, niin osaamme ehdottaa sopivaa määrää kantajia.',
         ] },
         { heading: 'Alueet', paragraphs: [
           'Palvelemme koko Helsingin alueella, esimerkiksi: Kallio, Kamppi, Töölö, Pasila, Herttoniemi, Itäkeskus, Vuosaari, Kontula, Malmi, Oulunkylä, Munkkiniemi ja Lauttasaari.',
@@ -1411,10 +1413,12 @@ export const landingPages: LandingPage[] = [
       ],
       en: [
         { heading: 'Services in Helsinki', paragraphs: [
-          'Apartment, student and small moves, plus small business moves.',
-          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
-          'Old furniture taken to the waste station, by the hour or for a fixed price.',
-          'Van and driver, or 1–3 movers for carrying. Goods are protected with moving blankets and the load is strapped carefully.',
+          'We move studios, one-bedroom and family homes, as well as small offices and shops. Book just a van with a driver, or 1–3 movers to do the carrying.',
+          'We also deliver single sofas, beds and appliances and collect Tori.fi and Marketplace purchases. Items are wrapped in moving blankets and the load is strapped down carefully.',
+        ] },
+        { heading: 'Moving in the inner city or the suburbs', paragraphs: [
+          'In Kallio, Töölö and Kamppi, the courtyard, a small lift in an old building and a place to stop the van often matter most. Measure the lift door and your largest piece, and tell us if the entrance is from the street or through the yard.',
+          'In Vuosaari, Kontula and Malmi the walk from the access road to the stairwell can be long. Give us an estimate in metres so we can suggest how many movers you need.',
         ] },
         { heading: 'Areas', paragraphs: [
           'We cover all of Helsinki, for example: Kallio, Kamppi, Töölö, Pasila, Herttoniemi, Itäkeskus, Vuosaari, Kontula, Malmi, Oulunkylä, Munkkiniemi and Lauttasaari.',
@@ -1447,10 +1451,12 @@ export const landingPages: LandingPage[] = [
     sections: {
       fi: [
         { heading: 'Palvelut Espoossa', paragraphs: [
-          'Asunto-, opiskelija- ja pienmuutot sekä pienyritysten muutot.',
-          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
-          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
-          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen. Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
+          'Hoidamme muutot kerrostaloista, rivitaloista ja omakotitaloista. Jos sinulla on omat kantajat, pakettiauto ja kuljettaja riittävät. Muuten saat mukaan 1–3 muuttomiestä.',
+          'Haemme kalusteet IKEA Espoosta, muista myymälöistä tai yksityiseltä myyjältä ja viemme vanhan huonekalun pois samalla käynnillä, kun siitä sovitaan etukäteen.',
+        ] },
+        { heading: 'Rivitalosta, omakotitalosta vai kampukselta?', paragraphs: [
+          'Rivi- ja omakotitaloissa tavaraa kertyy myös autotalliin, varastoon ja pihalle. Laske mukaan polkupyörät, renkaat ja puutarhakalusteet, jotta kuorman koko arvioidaan oikein.',
+          'Otaniemessä ja Tapiolassa kannattaa tarkistaa, mille ovelle autolla pääsee ja milloin avaimet saa. Matinkylän ja Leppävaaran kerrostaloissa hissin voi joskus varata muuttoa varten, joten kysy asiasta taloyhtiöltä.',
         ] },
         { heading: 'Alueet', paragraphs: [
           'Palvelemme koko Espoon alueella, esimerkiksi: Leppävaara, Tapiola, Otaniemi, Matinkylä, Olari, Espoonlahti, Kivenlahti, Espoon keskus, Kauklahti ja Niittykumpu.',
@@ -1460,10 +1466,12 @@ export const landingPages: LandingPage[] = [
       ],
       en: [
         { heading: 'Services in Espoo', paragraphs: [
-          'Apartment, student and small moves, plus small business moves.',
-          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
-          'Old furniture taken to the waste station, by the hour or for a fixed price.',
-          'Van and driver, or 1–3 movers for carrying. Goods are protected with moving blankets and the load is strapped carefully.',
+          'We move people from apartments, terraced houses and detached homes. If you have your own helpers, a van and driver will do. If not, we bring 1–3 movers.',
+          'We collect furniture from IKEA Espoo, other stores or a private seller, and can take an old piece away on the same visit if agreed beforehand.',
+        ] },
+        { heading: 'Terraced house, detached home or campus?', paragraphs: [
+          'Houses tend to have extra items in the garage, shed and garden. Include bikes, tyres and garden furniture so the size of the load is estimated correctly.',
+          'In Otaniemi and Tapiola, check which door a van can reach and when you get your keys. Some apartment buildings in Matinkylä and Leppävaara let residents reserve the lift for a move, so ask your housing company.',
         ] },
         { heading: 'Areas', paragraphs: [
           'We cover all of Espoo, for example: Leppävaara, Tapiola, Otaniemi, Matinkylä, Olari, Espoonlahti, Kivenlahti, Espoon keskus, Kauklahti and Niittykumpu.',
@@ -1496,10 +1504,12 @@ export const landingPages: LandingPage[] = [
     sections: {
       fi: [
         { heading: 'Palvelut Vantaalla', paragraphs: [
-          'Asunto-, opiskelija- ja pienmuutot sekä pienyritysten muutot.',
-          'Huonekalujen ja kodinkoneiden kuljetus sekä IKEA-, Tori.fi- ja Marketplace-noudot.',
-          'Vanhojen huonekalujen vienti jäteasemalle tuntihinnalla tai kiinteällä hinnalla.',
-          'Pakettiauto ja kuljettaja tai 1–3 muuttomiestä kantamiseen. Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
+          'Teemme koti- ja opiskelijamuutot sekä pienten yritysten kuljetukset. Valitse kuljettaja ja pakettiauto tai pyydä lisäksi 1–3 muuttomiestä.',
+          'Noudamme huonekaluja ja kodinkoneita myymälöistä, varastoista ja yksityisiltä myyjiltä. Suojaamme tavarat muuttopeitoilla ja kiinnitämme kuorman ennen lähtöä.',
+        ] },
+        { heading: 'Asunto, varasto vai yritystila?', paragraphs: [
+          'Jos osa tavaroista on asunnossa Tikkurilassa tai Myyrmäessä ja osa pienvarastossa, tee kaksi listaa. Kerro varaston aukioloaika ja kumpi osoite tyhjennetään ensin.',
+          'Aviapoliksen toimistoissa ja yritystiloissa tarvitaan usein sovittu lastausaika ja henkilö, joka päästää sisään. Kivistössä ja Koivukylässä tarkista hissin koko ja kantomatka parkkipaikalta.',
         ] },
         { heading: 'Alueet', paragraphs: [
           'Palvelemme koko Vantaan alueella, esimerkiksi: Tikkurila, Myyrmäki, Martinlaakso, Koivukylä, Hakunila, Korso, Aviapolis, Kivistö ja Länsimäki.',
@@ -1509,10 +1519,12 @@ export const landingPages: LandingPage[] = [
       ],
       en: [
         { heading: 'Services in Vantaa', paragraphs: [
-          'Apartment, student and small moves, plus small business moves.',
-          'Furniture and appliance transport, plus IKEA, Tori.fi and Marketplace pickups.',
-          'Old furniture taken to the waste station, by the hour or for a fixed price.',
-          'Van and driver, or 1–3 movers for carrying. Goods are protected with moving blankets and the load is strapped carefully.',
+          'We handle home and student moves and transport for small businesses. Choose a van with a driver, or add 1–3 movers.',
+          'We collect furniture and appliances from stores, storage units and private sellers. Everything is covered with moving blankets and secured before we drive.',
+        ] },
+        { heading: 'Flat, storage unit or business premises?', paragraphs: [
+          'If some of your things are in a flat in Tikkurila or Myyrmäki and the rest in storage, make two lists. Tell us when the storage is open and which address to empty first.',
+          'Offices and business premises in Aviapolis often need an agreed loading time and someone to let us in. In Kivistö and Koivukylä, check the size of the lift and the walk from the parking area.',
         ] },
         { heading: 'Areas', paragraphs: [
           'We cover all of Vantaa, for example: Tikkurila, Myyrmäki, Martinlaakso, Koivukylä, Hakunila, Korso, Aviapolis, Kivistö and Länsimäki.',
@@ -1538,10 +1550,10 @@ export const landingPages: LandingPage[] = [
     path: '/muuttofirma-helsinki',
     area: true,
     navLabel: { fi: 'Muuttofirma Helsinki', en: 'Moving company Helsinki' },
-    title: { fi: 'Muuttofirma Helsinki, Espoo, Vantaa – edullinen muutto | MoveX', en: 'Moving Company Helsinki, Espoo & Vantaa – Movers & Van | MoveX' },
-    description: { fi: 'Edullinen muuttofirma pääkaupunkiseudulla: muuttomiehet ja pakettiauto Helsingissä, Espoossa ja Vantaalla. Alk. 50 €/h sis. alv, myös kiinteä hinta. Pyydä tarjous.', en: 'Affordable moving company in the Helsinki region: movers and a van in Helsinki, Espoo and Vantaa. From €50/h incl. VAT, fixed prices available. Request a quote.' },
+    title: { fi: 'Muuttofirma Helsinki, Espoo ja Vantaa | MoveX Logistics', en: 'Moving Company Helsinki, Espoo & Vantaa – Movers & Van | MoveX' },
+    description: { fi: 'Muuttofirma pääkaupunkiseudulla: muuttomiehet ja pakettiauto koti- ja yritysmuuttoihin. Alk. 50 €/h sis. alv, myös kiinteä hinta. Pyydä tarjous.', en: 'Moving company in the Helsinki region: movers and a van for home and business moves. From €50/h incl. VAT, fixed prices available. Request a quote.' },
     h1: { fi: 'Muuttofirma Helsinki ja pääkaupunkiseutu', en: 'Moving company in Helsinki and the capital region' },
-    intro: { fi: 'Etsitkö edullista ja luotettavaa muuttofirmaa Helsingistä, Espoosta tai Vantaalta? MoveX Logistics hoitaa yksiöiden, kaksioiden ja perheasuntojen muutot sekä pienyritysten muutot koko pääkaupunkiseudulla. Hinnat ovat selkeät: pakettiauto + kuljettaja 50 €/h ja muuttomies + auto 75 €/h (sis. alv 25,5 %). Halutessasi saat kiinteän hinnan etukäteen.', en: 'Looking for an affordable and reliable moving company in Helsinki, Espoo or Vantaa? MoveX Logistics handles studio, one-bedroom and family moves as well as small business moves across the capital region. Prices are clear: van + driver €50/h and mover + van €75/h (Finnish VAT 25.5% included). If you prefer, you get a fixed price in advance.' },
+    intro: { fi: 'Etsitkö muuttofirmaa Helsingistä, Espoosta tai Vantaalta? MoveX Logistics hoitaa yksiöiden, kaksioiden ja perheasuntojen muutot sekä pienyritysten muutot koko pääkaupunkiseudulla. Hinnat ovat selkeät: pakettiauto + kuljettaja 50 €/h ja muuttomies + auto 75 €/h (sis. alv 25,5 %). Halutessasi saat kiinteän hinnan etukäteen.', en: 'Looking for a moving company in Helsinki, Espoo or Vantaa? MoveX Logistics handles studio, one-bedroom and family moves as well as small business moves across the capital region. Prices are clear: van + driver €50/h and mover + van €75/h (Finnish VAT 25.5% included). If you prefer, you get a fixed price in advance.' },
     sections: {
       fi: [
         { heading: 'Miksi MoveX?', paragraphs: [
@@ -1566,12 +1578,12 @@ export const landingPages: LandingPage[] = [
     },
     faq: {
       fi: [
-        { q: 'Mikä on halvin tapa muuttaa Helsingissä?', a: 'Jos kannat itse, pakettiauto + kuljettaja maksaa 50 €/h. Jos haluat kantoapua, 1 muuttomies + auto on 75 €/h ja 2 muuttomiestä + auto 100 €/h (sis. alv).' },
+        { q: 'Paljonko muuttofirma maksaa Helsingissä?', a: 'Jos kannat itse, pakettiauto + kuljettaja maksaa 50 €/h. Jos haluat kantoapua, 1 muuttomies + auto on 75 €/h ja 2 muuttomiestä + auto 100 €/h (sis. alv).' },
         { q: 'Saako kiinteän hinnan?', a: 'Kyllä. Kerro osoitteet, kerrokset ja hissit sekä tavaramäärä, niin lähetämme kiinteän hinnan ennen muuttoa.' },
         { q: 'Onko aloitusmaksua?', a: 'Ei. Tuntityössä laskutus alkaa, kun työ alkaa asiakkaan osoitteessa.' },
       ],
       en: [
-        { q: 'What is the cheapest way to move in Helsinki?', a: 'If you carry yourself, van + driver is €50/h. If you want carrying help, 1 mover + van is €75/h and 2 movers + van €100/h (incl. VAT).' },
+        { q: 'How much does a moving company cost in Helsinki?', a: 'If you carry yourself, van + driver is €50/h. If you want carrying help, 1 mover + van is €75/h and 2 movers + van €100/h (incl. VAT).' },
         { q: 'Can I get a fixed price?', a: 'Yes. Send the addresses, floors and lifts and the amount of items, and we send a fixed price before the move.' },
         { q: 'Is there a start fee?', a: 'No. For hourly jobs, billing starts when the work starts at your address.' },
       ],

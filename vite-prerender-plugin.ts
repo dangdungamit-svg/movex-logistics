@@ -558,14 +558,14 @@ const routes = [
   },
   {
     path: "/muuttofirma-helsinki",
-    title: "Muuttofirma Helsinki, Espoo, Vantaa – edullinen muutto | MoveX",
-    description: "Edullinen muuttofirma pääkaupunkiseudulla: muuttomiehet ja pakettiauto Helsingissä, Espoossa ja Vantaalla. Alk. 50 €/h sis. alv, myös kiinteä hinta. Pyydä tarjous.",
+    title: "Muuttofirma Helsinki, Espoo ja Vantaa | MoveX Logistics",
+    description: "Muuttofirma pääkaupunkiseudulla: muuttomiehet ja pakettiauto koti- ja yritysmuuttoihin. Alk. 50 €/h sis. alv, myös kiinteä hinta. Pyydä tarjous.",
     canonical: `${origin}/muuttofirma-helsinki/`,
   },
   {
     path: "/en/moving-company-helsinki",
     title: "Moving Company Helsinki, Espoo & Vantaa – Movers & Van | MoveX",
-    description: "Affordable moving company in the Helsinki region: movers and a van in Helsinki, Espoo and Vantaa. From €50/h incl. VAT, fixed prices available. Request a quote.",
+    description: "Moving company in the Helsinki region: movers and a van for home and business moves. From €50/h incl. VAT, fixed prices available. Request a quote.",
     canonical: `${origin}/en/moving-company-helsinki/`,
   },
   {
