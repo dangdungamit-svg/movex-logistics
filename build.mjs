@@ -16,23 +16,20 @@ const L = {
     title: 'MoveX Clean – kotisiivous ja muuttosiivous Tampere, Helsinki, Espoo, Vantaa',
     desc: 'Kotisiivous, muuttosiivous, tehosiivous ja toimistosiivous Tampereella, Helsingissä, Espoossa ja Vantaalla. Kerro kohteesta ja pyydä tarjous.',
     h1: 'Puhdas koti. Enemmän elämää.',
-    lead: 'Me imuroimme, pyyhimme ja pesemme, sinä saat vapaapäivän takaisin. Kotisiivous, muuttosiivous ja toimistosiivous Tampereella, Helsingissä, Espoossa ja Vantaalla.',
-    see: 'Katso palvelut', trust: 'MoveX Logisticsin muuttopalvelulla on 20 viiden tähden arvostelua Googlessa',
+    lead: 'Me siivoamme, sinä saat vapaapäivän takaisin. Tampereella, Helsingissä, Espoossa ja Vantaalla.',
+    see: 'Katso palvelut', from: 'Kotisiivous alkaen <b>35 €/h</b>, sis. alv',
     bandH: 'Muutto ja loppusiivous samalla kertaa', bandP: 'MoveX kuljettaa tavarat uuteen kotiin ja siivoaa vanhan asunnon. Yhdellä pyynnöllä saat tarjouksen molemmista.', bandB: 'Katso muuttosiivous',
     alt: 'Ruokapöydän pyyhintä valoisassa kodissa',
-    svcH: 'Mitä siivoamme', svcP: 'Tästä näet, mitä kuhunkin siivoukseen yleensä kuuluu. Voit lisätä tai jättää pois tehtäviä.', more: 'Lue lisää',
+    svcH: 'Palvelut ja hinnat', svcP: 'Hinnat sisältävät arvonlisäveron. Vähimmäisveloitus on 2 tuntia.', more: 'Lue lisää',
     stepsH: 'Näin se toimii',
-    steps: [['Kerro kohteesta', 'Palvelu, kaupunki ja koko riittävät alkuun.'], ['Saat tarjouksen', 'Näet hinnan ja sovitut tehtävät. Kuluttajahinnat sisältävät arvonlisäveron.'], ['Sovitaan aika', 'Varaus on voimassa vasta, kun olemme vahvistaneet ajan yhdessä.']],
+    steps: [['Kerro kohteesta', 'Palvelu, kaupunki ja koko riittävät alkuun.'], ['Saat tarjouksen', 'Näet hinnan ja sovitut tehtävät ennen kuin päätät.'], ['Sovitaan aika', 'Varaus on voimassa vasta, kun olemme vahvistaneet ajan yhdessä.']],
     faqH: 'Usein kysyttyä',
     faq: [
-      ['Mitä siivous maksaa?', 'Hinta riippuu palvelusta, kohteen koosta ja kunnosta sekä sovituista tehtävistä. Saat hinnan ennen kuin päätät. Tarjouspyyntö ei sido sinua mihinkään.'],
-      ['Mitä muuttosiivoukseen kuuluu?', 'Yleensä lattiat, pinnat, keittiö, kaapit ja kylpyhuone. Uunin, ikkunat ja muut lisätyöt sovimme erikseen. Kerro toiveet tarjouspyynnössä.'],
-      ['Tuletteko säännöllisesti?', 'Kyllä. Kotisiivouksen ja toimistosiivouksen voi sopia viikoittain, joka toinen viikko tai neljän viikon välein.'],
-      ['Kuka tuo siivousvälineet?', 'Sovimme välineistä ja puhdistusaineista tarjouksessa. Kerro, jos sinulla on omat välineet tai jos kotona on allergioita.'],
+      ['Mitä siivous maksaa?', 'Säännöllinen kotisiivous maksaa 35 €/h. Kertasiivous, muuttosiivous ja tehosiivous maksavat 40 €/h. Hinta on yhden siivoojan tuntihinta ja sisältää arvonlisäveron. Vähimmäisveloitus on 2 tuntia. Toimistoille teemme tarjouksen.'],
+      ['Kuka tuo siivousvälineet?', 'Sovimme välineistä ja puhdistusaineista ennen siivousta. Kerro, jos kotona on allergioita.'],
       ['Voinko siirtää tai perua ajan?', 'Ilmoita muutoksesta mahdollisimman pian. Peruutusehdot kerromme ennen kuin vahvistat varauksen.'],
-      ['Voitteko hoitaa myös muuton?', 'Kyllä. MoveX Logistics hoitaa muuton ja kuljetukset, joten voit pyytää muuton ja muuttosiivouksen samalla kertaa.'],
+      ['Voitteko hoitaa myös muuton?', 'Kyllä. Valitse lomakkeessa muuttosiivous ja rastita muuttopalvelu, niin saat tarjouksen molemmista.'],
       ['Saako siivouksesta kotitalousvähennyksen?', 'Kotisiivouksesta sen voi yleensä saada. Vähennys haetaan itse Verohallinnolta. Erittelemme työn osuuden laskulla.'],
-      ['Tuletteko muihin kaupunkeihin?', 'Valitse lomakkeessa ”Muu paikkakunta” ja kerro osoite, niin tarkistamme.'],
     ],
     conH: 'Kysy meiltä', conP: 'Jos et ole varma, mitä tarvitset, soita tai lähetä viesti.', phone: 'Puhelin', mail: 'Sähköposti',
     foot: 'Siivouspalvelut kotiin ja työpaikalle.', footBy: `MoveX Clean on MoveX Logisticsin siivouspalvelu. Y-tunnus ${YT}, Tampere.`, fS: 'Palvelut', fC: 'Yhteys', priv: 'Tietosuoja', movers: 'Muutot: movexlogistics.fi',
@@ -44,21 +41,22 @@ const L = {
       send: 'Lähetä tarjouspyyntö', small: 'Pyyntö ei ole vielä varaus. Käytämme tietojasi vain tarjouksen tekemiseen.', privl: 'Tietosuoja',
       doneH: 'Kiitos, pyyntö on perillä!', doneP: 'Otamme sinuun yhteyttä ja lähetämme tarjouksen. Aika on varattu vasta, kun olemme vahvistaneet sen.',
       fail: 'Pyynnön lähetys ei onnistunut. Yritä uudelleen tai soita' },
-    js: { eService: 'Valitse palvelu.', eCity: 'Valitse kaupunki.', eSize: 'Valitse koko.', eName: 'Kirjoita nimesi.', ePhone: 'Tarkista puhelinnumero.', eEmail: 'Tarkista sähköpostiosoite.', sending: 'Lähetetään…', send: 'Lähetä tarjouspyyntö' },
+    pl: { home: 'Säännöllinen 35 €/h, kertasiivous 40 €/h. Sis. alv, vähintään 2 tuntia.', moveout: '40 €/h. Sis. alv, vähintään 2 tuntia.', deep: '40 €/h. Sis. alv, vähintään 2 tuntia.', office: 'Hinta tarjouksen mukaan.' },
+    js: { p35: 'Hinta 35 €/h, sis. alv', p40: 'Hinta 40 €/h, sis. alv', pq: 'Teemme sinulle tarjouksen', eService: 'Valitse palvelu.', eCity: 'Valitse kaupunki.', eSize: 'Valitse koko.', eName: 'Kirjoita nimesi.', ePhone: 'Tarkista puhelinnumero.', eEmail: 'Tarkista sähköpostiosoite.', sending: 'Lähetetään…', send: 'Lähetä tarjouspyyntö' },
     svc: [
-      { k: 'home', s: 'kotisiivous', n: 'Kotisiivous', c: 'Säännöllinen tai kertaluontoinen siivous, jotta arki pysyy raikkaana.', h: 'Kotisiivous, joka helpottaa arkea',
+      { k: 'home', pr: 'alk. 35 €/h', cc: 'Pölyt, lattiat, keittiö ja kylpyhuone.', s: 'kotisiivous', n: 'Kotisiivous', c: 'Säännöllinen tai kertaluontoinen siivous, jotta arki pysyy raikkaana.', h: 'Kotisiivous, joka helpottaa arkea',
         t: 'Kotisiivous Tampere, Helsinki, Espoo ja Vantaa | MoveX Clean', d: 'Kotisiivous kerran tai säännöllisesti Tampereella, Helsingissä, Espoossa ja Vantaalla. Pyydä tarjous.',
         p: 'Imurointi, pyyhkiminen ja kylpyhuoneen pesu vievät helposti koko vapaapäivän. Me hoidamme ne puolestasi kerran, joka viikko tai harvemmin. Sinä päätät, mihin huoneisiin ja tehtäviin keskitytään.',
         i: ['Pölyjen pyyhintä', 'Lattioiden imurointi ja pyyhintä', 'Keittiön tasojen pyyhintä', 'WC:n ja kylpyhuoneen siivous', 'Peilien puhdistus', 'Roskien tyhjennys'] },
-      { k: 'moveout', s: 'muuttosiivous', n: 'Muuttosiivous', c: 'Vanha koti siistiksi ennen avainten luovutusta.', h: 'Muuttosiivous ennen avainten luovutusta',
+      { k: 'moveout', pr: '40 €/h', cc: 'Tyhjä koti siistiksi, kaapit mukaan lukien.', s: 'muuttosiivous', n: 'Muuttosiivous', c: 'Vanha koti siistiksi ennen avainten luovutusta.', h: 'Muuttosiivous ennen avainten luovutusta',
         t: 'Muuttosiivous Tampere, Helsinki, Espoo ja Vantaa | MoveX Clean', d: 'Muuttosiivous Tampereella, Helsingissä, Espoossa ja Vantaalla. Pyydä muutto ja loppusiivous samalla kertaa MoveXilta.',
         p: 'Kun asunto on tyhjä, siivotaan myös kaapit, listat ja paikat, joihin ei arjessa pääse. Tarkista vuokranantajalta, mitä loppusiivoukselta vaaditaan, ja kerro se tarjouspyynnössä. Jos muutto on vielä järjestämättä, MoveX hoitaa senkin.',
         i: ['Lattiat ja listat', 'Keittiön pinnat', 'Kaapit sisältä ja ulkoa', 'Kylpyhuone ja WC', 'Ovet ja kahvat', 'Lopputarkistus'] },
-      { k: 'deep', s: 'tehosiivous', n: 'Tehosiivous', c: 'Perusteellinen siivous, kun tavallinen viikkosiivous ei riitä.', h: 'Tehosiivous, kun arkisiivous ei riitä',
+      { k: 'deep', pr: '40 €/h', cc: 'Rasva, kalkki, listat ja kulmat.', s: 'tehosiivous', n: 'Tehosiivous', c: 'Perusteellinen siivous, kun tavallinen viikkosiivous ei riitä.', h: 'Tehosiivous, kun arkisiivous ei riitä',
         t: 'Tehosiivous Tampere, Helsinki, Espoo ja Vantaa | MoveX Clean', d: 'Perusteellinen tehosiivous kotiin Tampereella, Helsingissä, Espoossa ja Vantaalla. Kerro tarpeesi ja pyydä tarjous.',
         p: 'Sopii ennen juhlia, remontin jälkeen tai kun koti kaipaa uutta alkua. Käymme läpi myös kohdat, jotka jäävät viikkosiivouksessa väliin. Kerro, mikä kohta vaatii eniten työtä, niin varaamme siihen riittävästi aikaa.',
         i: ['Lattiat, listat ja kulmat', 'Keittiön pinnat ja rasvatahrat', 'Kalkin poisto kylpyhuoneesta', 'Ovet, kahvat ja katkaisijat', 'Pölyt korkeilta pinnoilta', 'Kodinkoneiden ulkopinnat'] },
-      { k: 'office', s: 'toimistosiivous', n: 'Toimistosiivous', c: 'Siistit työtilat sovitussa rytmissä.', h: 'Toimistosiivous yrityksesi rytmissä',
+      { k: 'office', pr: 'Tarjous', cc: 'Työpisteet, keittiö ja WC-tilat.', s: 'toimistosiivous', n: 'Toimistosiivous', c: 'Siistit työtilat sovitussa rytmissä.', h: 'Toimistosiivous yrityksesi rytmissä',
         t: 'Toimistosiivous Tampere, Helsinki, Espoo ja Vantaa | MoveX Clean', d: 'Toimistosiivous yrityksille Tampereella, Helsingissä, Espoossa ja Vantaalla. Sovittu rytmi ja selkeä tarjous.',
         p: 'Toimistot, myymälät ja muut pienet työtilat. Sovimme käyntipäivät, kellonajat ja tehtävät niin, että siivous ei häiritse työtä. Jos sinulla on useampi tila, voit kertoa ne samassa pyynnössä.',
         i: ['Työpisteiden pinnat sovitusti', 'Lattioiden imurointi ja pyyhintä', 'Keittiö ja taukotila', 'WC-tilat', 'Roskien tyhjennys', 'Ovet, kahvat ja lasipinnat'] },
@@ -81,23 +79,20 @@ const L = {
     title: 'MoveX Clean – home and move-out cleaning in Tampere and the Helsinki area',
     desc: 'Home, move-out, deep and office cleaning in Tampere, Helsinki, Espoo and Vantaa. Tell us about your place and request a quote.',
     h1: 'A cleaner home. More life.',
-    lead: 'We vacuum, wipe and scrub, and you get your day off back. Home, move-out and office cleaning in Tampere, Helsinki, Espoo and Vantaa.',
-    see: 'See services', trust: 'The MoveX Logistics moving service has 20 five-star reviews on Google',
+    lead: 'We clean, and you get your day off back. In Tampere, Helsinki, Espoo and Vantaa.',
+    see: 'See services', from: 'Home cleaning from <b>€35/h</b>, VAT included',
     bandH: 'Your move and final cleaning together', bandP: 'MoveX takes your things to the new home and cleans the old one. One request gets you a quote for both.', bandB: 'See move-out cleaning',
     alt: 'Wiping a dining table in a bright home',
-    svcH: 'What we clean', svcP: 'This is what each service usually includes. You can add or leave out tasks.', more: 'Read more',
+    svcH: 'Services and prices', svcP: 'Prices include VAT. The minimum charge is 2 hours.', more: 'Read more',
     stepsH: 'How it works',
-    steps: [['Tell us about the place', 'The service, city and size are enough to start.'], ['Get your quote', 'You see the price and the agreed tasks. Consumer prices include VAT.'], ['Agree on a time', 'The booking is valid only after we have confirmed the time together.']],
+    steps: [['Tell us about the place', 'The service, city and size are enough to start.'], ['Get your quote', 'You see the price and the agreed tasks before you decide.'], ['Agree on a time', 'The booking is valid only after we have confirmed the time together.']],
     faqH: 'Common questions',
     faq: [
-      ['How much does cleaning cost?', 'The price depends on the service, the size and condition of the place, and the agreed tasks. You get a price before you decide. Requesting a quote does not commit you to anything.'],
-      ['What does move-out cleaning include?', 'Usually floors, surfaces, kitchen, cupboards and bathroom. The oven, windows and other extras are agreed separately. Tell us what you need in the request.'],
-      ['Do you offer regular cleaning?', 'Yes. Home and office cleaning can be weekly, every two weeks or every four weeks.'],
-      ['Who brings the equipment?', 'We agree on equipment and cleaning products in the quote. Tell us if you have your own, or if anyone at home has allergies.'],
+      ['How much does cleaning cost?', 'Regular home cleaning is €35/h. One-off, move-out and deep cleaning are €40/h. The price is per cleaner per hour and includes VAT. The minimum charge is 2 hours. Offices get a quote.'],
+      ['Who brings the equipment?', 'We agree on equipment and cleaning products before the visit. Tell us if anyone at home has allergies.'],
       ['Can I move or cancel my time?', 'Let us know as early as you can. We tell you the cancellation terms before you confirm the booking.'],
-      ['Can you handle the move too?', 'Yes. MoveX Logistics handles moving and transport, so you can request the move and the move-out cleaning together.'],
+      ['Can you handle the move too?', 'Yes. Choose move-out cleaning in the form and tick the moving service, and you get a quote for both.'],
       ['Can I get the household tax deduction?', 'Usually yes for home cleaning. You apply for it yourself from the Finnish Tax Administration. We show the labour cost separately on the invoice.'],
-      ['Do you work in other cities?', 'Choose “Another town” in the form and give the address, and we will check.'],
     ],
     conH: 'Ask us', conP: 'If you are not sure what you need, call or send a message.', phone: 'Phone', mail: 'Email',
     foot: 'Cleaning for homes and workplaces.', footBy: `MoveX Clean is the cleaning service of MoveX Logistics. Business ID ${YT}, Tampere.`, fS: 'Services', fC: 'Contact', priv: 'Privacy', movers: 'Moving: movexlogistics.fi',
@@ -109,21 +104,22 @@ const L = {
       send: 'Send request', small: 'This is not a booking yet. We use your details only to prepare the quote.', privl: 'Privacy',
       doneH: 'Thank you, we got your request!', doneP: 'We will contact you with a quote. The time is booked only after we have confirmed it.',
       fail: 'The request could not be sent. Please try again or call' },
-    js: { eService: 'Choose a service.', eCity: 'Choose a city.', eSize: 'Choose a size.', eName: 'Enter your name.', ePhone: 'Check the phone number.', eEmail: 'Check the email address.', sending: 'Sending…', send: 'Send request' },
+    pl: { home: 'Regular €35/h, one-off €40/h. VAT included, minimum 2 hours.', moveout: '€40/h. VAT included, minimum 2 hours.', deep: '€40/h. VAT included, minimum 2 hours.', office: 'Price by quote.' },
+    js: { p35: 'Price €35/h, VAT included', p40: 'Price €40/h, VAT included', pq: 'We will send you a quote', eService: 'Choose a service.', eCity: 'Choose a city.', eSize: 'Choose a size.', eName: 'Enter your name.', ePhone: 'Check the phone number.', eEmail: 'Check the email address.', sending: 'Sending…', send: 'Send request' },
     svc: [
-      { k: 'home', s: 'en/home-cleaning', n: 'Home cleaning', c: 'Regular or one-off cleaning that keeps everyday life fresh.', h: 'Home cleaning that frees up your day',
+      { k: 'home', pr: 'from €35/h', cc: 'Dusting, floors, kitchen and bathroom.', s: 'en/home-cleaning', n: 'Home cleaning', c: 'Regular or one-off cleaning that keeps everyday life fresh.', h: 'Home cleaning that frees up your day',
         t: 'Home cleaning in Tampere, Helsinki, Espoo and Vantaa | MoveX Clean', d: 'One-off or regular home cleaning in Tampere, Helsinki, Espoo and Vantaa. Request a quote.',
         p: 'Vacuuming, wiping and washing the bathroom can easily take a whole day off. We do it for you once, every week or less often. You decide which rooms and tasks matter most.',
         i: ['Dusting', 'Vacuuming and mopping floors', 'Wiping kitchen surfaces', 'Cleaning the toilet and bathroom', 'Cleaning mirrors', 'Emptying bins'] },
-      { k: 'moveout', s: 'en/move-out-cleaning', n: 'Move-out cleaning', c: 'Your old home clean before you hand over the keys.', h: 'Move-out cleaning before you hand over the keys',
+      { k: 'moveout', pr: '€40/h', cc: 'Your empty home clean, cupboards included.', s: 'en/move-out-cleaning', n: 'Move-out cleaning', c: 'Your old home clean before you hand over the keys.', h: 'Move-out cleaning before you hand over the keys',
         t: 'Move-out cleaning in Tampere, Helsinki, Espoo and Vantaa | MoveX Clean', d: 'Move-out cleaning in Tampere, Helsinki, Espoo and Vantaa. Request your move and final cleaning together from MoveX.',
         p: 'When the home is empty, we also clean the cupboards, skirting boards and places you cannot reach day to day. Ask your landlord what the final cleaning must cover and tell us in the request. If you still need movers, MoveX can handle that too.',
         i: ['Floors and skirting boards', 'Kitchen surfaces', 'Cupboards inside and out', 'Bathroom and toilet', 'Doors and handles', 'Final check'] },
-      { k: 'deep', s: 'en/deep-cleaning', n: 'Deep cleaning', c: 'A thorough clean when the weekly routine is not enough.', h: 'Deep cleaning when the routine is not enough',
+      { k: 'deep', pr: '€40/h', cc: 'Grease, limescale, skirting boards and corners.', s: 'en/deep-cleaning', n: 'Deep cleaning', c: 'A thorough clean when the weekly routine is not enough.', h: 'Deep cleaning when the routine is not enough',
         t: 'Deep cleaning in Tampere, Helsinki, Espoo and Vantaa | MoveX Clean', d: 'Thorough deep cleaning for homes in Tampere, Helsinki, Espoo and Vantaa. Tell us what you need and request a quote.',
         p: 'Good before a celebration, after a renovation or when your home needs a fresh start. We also go through the spots that weekly cleaning misses. Tell us which area needs the most work so we can set aside enough time.',
         i: ['Floors, skirting boards and corners', 'Kitchen surfaces and grease', 'Limescale in the bathroom', 'Doors, handles and switches', 'Dust on high surfaces', 'Outside of appliances'] },
-      { k: 'office', s: 'en/office-cleaning', n: 'Office cleaning', c: 'Tidy workspaces on an agreed schedule.', h: 'Office cleaning on your schedule',
+      { k: 'office', pr: 'By quote', cc: 'Desks, kitchen and toilets.', s: 'en/office-cleaning', n: 'Office cleaning', c: 'Tidy workspaces on an agreed schedule.', h: 'Office cleaning on your schedule',
         t: 'Office cleaning in Tampere, Helsinki, Espoo and Vantaa | MoveX Clean', d: 'Office cleaning for businesses in Tampere, Helsinki, Espoo and Vantaa. An agreed schedule and a clear quote.',
         p: 'For offices, shops and other small workspaces. We agree on the days, times and tasks so that cleaning does not disturb your work. If you have several premises, you can list them in one request.',
         i: ['Desk surfaces as agreed', 'Vacuuming and mopping floors', 'Kitchen and break room', 'Toilets', 'Emptying bins', 'Doors, handles and glass'] },
@@ -154,7 +150,7 @@ function form(t, sel) {
 <div><label class="l" for="size">${f.size}</label><select class="f" id="size" name="size"><option value="">${f.pick}</option>${sizes.map((c) => `<option>${c}</option>`).join('')}</select><p class="e" id="e-size" role="alert"></p></div></div>
 <fieldset id="freq" hidden><legend>${f.freq}</legend><div class="chips auto">${f.freqs.map(([k, n], i) => `<label><input type="radio" name="frequency" value="${k}"${i ? '' : ' checked'}>${n}</label>`).join('')}</div></fieldset>
 <label class="check" id="move" hidden><input type="checkbox" name="needs_move">${f.move}</label>
-<button class="btn" type="button" id="next">${f.next}</button></div>
+<div class="row"><button class="btn" type="button" id="next">${f.next}</button><strong id="price" aria-live="polite"></strong></div></div>
 <div id="step2" hidden>
 <div class="grid"><div><label class="l" for="name">${f.name}</label><input class="f" id="name" name="name" autocomplete="name" maxlength="120"><p class="e" id="e-name" role="alert"></p></div>
 <div><label class="l" for="phone">${f.phone}</label><input class="f" id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"><p class="e" id="e-phone" role="alert"></p></div>
@@ -169,7 +165,7 @@ function form(t, sel) {
 </form><script type="application/json" id="t">${JSON.stringify(t.js)}</script></div></section>`;
 }
 const services = (t, skip) => `<div class="svc">${t.svc.filter((s) => s.k !== skip).map((s) => `<a href="/${s.s}/"><h3>${s.n}</h3><p>${s.c}</p><span>${t.more}</span></a>`).join('')}</div>`;
-const detailed = (t) => `<div class="full">${t.svc.map((s) => `<div><h3>${s.n}</h3><p>${s.c}</p><ul>${s.i.map((x) => `<li>${x}</li>`).join('')}</ul><a href="/${s.s}/" aria-label="${t.more}: ${s.n}">${t.more}</a></div>`).join('')}</div>`;
+const cards = (t) => `<div class="cards">${t.svc.map((s) => `<article><a class="pic" href="/${s.s}/"><img src="/assets/s-${s.k}.webp" width="656" height="436" loading="lazy" alt=""><h3>${s.n}</h3></a><p class="pr">${s.pr}</p><p>${s.cc}</p><a class="btn alt" href="#tarjous" data-s="${s.k}" aria-label="${t.ask}: ${s.n}">${t.ask}</a></article>`).join('')}</div>`;
 const band = (t) => `<section class="s"><div class="wrap"><div class="band"><h2>${t.bandH}</h2><div><p>${t.bandP}</p><a class="btn light" href="/${t.svc[1].s}/">${t.bandB}</a></div></div></div></section>`;
 const contact = (t) => `<section class="s" id="yhteys"><div class="wrap contact"><div><h2>${t.conH}</h2><p style="margin-top:14px;font-size:1.1rem">${t.conP}</p></div><div class="links"><a href="tel:${TEL}"><span>${t.phone}</span>${TELTXT}</a><a href="https://wa.me/${TEL.slice(1)}"><span>WhatsApp</span>${TELTXT}</a><a href="mailto:${MAIL}"><span>${t.mail}</span>${MAIL}</a></div></div></section>`;
 const steps = (t) => `<section class="s" id="nain"><div class="wrap"><div class="intro"><h2>${t.stepsH}</h2></div><ol class="steps">${t.steps.map(([a, b]) => `<li><h3>${a}</h3><p>${b}</p></li>`).join('')}</ol></div></section>`;
@@ -194,6 +190,7 @@ function page({ lang, path, alt, title, desc, body, ld, cls = '', js = true, ind
 <footer><div class="wrap"><div class="about">${brand(t)}<p>${t.foot}</p></div><div><h3>${t.fS}</h3>${t.svc.map((s) => `<a href="/${s.s}/">${s.n}</a>`).join('')}</div><div><h3>${t.fC}</h3><a href="tel:${TEL}">${TELTXT}</a><a href="mailto:${MAIL}">${MAIL}</a><a href="https://movexlogistics.fi/">${t.movers}</a></div><div class="legal"><span>${t.footBy}</span><a href="${t.privacy}">${t.priv}</a></div></div></footer>
 ${js ? `<div class="bar"><a class="btn alt" href="tel:${TEL}">${t.call}</a><a class="btn" href="#tarjous">${t.ask}</a></div><script type="module" src="/assets/form.js?v=${v.js}"></script>` : ''}</body></html>`;
 }
+const pic = (s) => `<img src="/assets/s-${s.k}.webp" width="656" height="436" alt="${s.n}" fetchpriority="high">`;
 const img = (t) => `<img src="/assets/hero-1320.webp" srcset="/assets/hero-720.webp 720w, /assets/hero-1320.webp 1320w" sizes="(max-width:860px) 94vw, 600px" width="1320" height="882" alt="${t.alt}" fetchpriority="high">`;
 
 rmSync('dist', { recursive: true, force: true }); mkdirSync('dist');
@@ -206,13 +203,13 @@ for (const lang of ['fi', 'en']) {
   const faq = `<section class="s" id="ukk"><div class="wrap"><div class="intro"><h2>${t.faqH}</h2></div>${t.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></section>`;
   put(t.home, page({ lang, path: t.home, alt: o.home, title: t.title, desc: t.desc,
     ld: [biz(t), { '@type': 'WebSite', name: 'MoveX Clean', url: ORIGIN + '/', inLanguage: lang }, { '@type': 'FAQPage', mainEntity: t.faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) }],
-    body: `<section class="hero"><div class="wrap"><div><h1>${t.h1}</h1><p class="lead">${t.lead}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a><a class="btn alt" href="#palvelut">${t.see}</a></div><a class="trust" href="https://www.google.com/maps/search/?api=1&query=MoveX+Logistics+Tampere"><span aria-hidden="true">★★★★★</span>${t.trust}</a></div>${img(t)}</div></section>${form(t)}
-<section class="s" id="palvelut"><div class="wrap"><div class="intro"><h2>${t.svcH}</h2><p>${t.svcP}</p></div>${detailed(t)}</div></section>${steps(t)}${band(t)}${faq}${contact(t)}` }), o.home);
+    body: `<section class="hero"><div class="wrap"><div><h1>${t.h1}</h1><p class="lead">${t.lead}</p><p class="from">${t.from}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a><a class="btn alt" href="#palvelut">${t.see}</a></div></div>${img(t)}</div></section>${form(t)}
+<section class="s" id="palvelut"><div class="wrap"><div class="intro"><h2>${t.svcH}</h2><p>${t.svcP}</p></div>${cards(t)}</div></section>${steps(t)}${band(t)}${faq}${contact(t)}` }), o.home);
   t.svc.forEach((s, i) => {
     const path = `/${s.s}/`, alt = `/${o.svc[i].s}/`;
     put(path, page({ lang, path, alt, title: s.t, desc: s.d, cls: 'sub',
       ld: [biz(t), { '@type': 'Service', name: s.n, serviceType: s.n, description: s.d, url: ORIGIN + path, provider: { '@id': `${ORIGIN}/#business` }, areaServed: ['Tampere', 'Helsinki', 'Espoo', 'Vantaa'] }, { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'MoveX Clean', item: ORIGIN + t.home }, { '@type': 'ListItem', position: 2, name: s.n, item: ORIGIN + path }] }],
-      body: `<section class="hero"><div class="wrap hero-in"><div><h1>${s.h}</h1><p class="lead">${s.p}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a></div></div>${img(t)}</div></section>
+      body: `<section class="hero"><div class="wrap hero-in"><div><h1>${s.h}</h1><p class="lead">${s.p}</p><p class="from">${t.pl[s.k]}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a></div></div>${pic(s)}</div></section>
 <section class="s"><div class="wrap"><div class="intro"><h2>${t.inc}</h2></div><ul class="tick">${s.i.map((x) => `<li>${x}</li>`).join('')}</ul><p class="note">${t.incNote}</p></div></section>${form(t, s.k)}
 <section class="s"><div class="wrap"><div class="intro"><h2>${t.others}</h2></div>${services(t, s.k)}</div></section>${contact(t)}` }), alt);
   });

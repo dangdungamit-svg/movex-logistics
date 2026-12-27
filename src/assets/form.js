@@ -14,6 +14,7 @@ function sync() {
   const s = val('service');
   $('#freq').hidden = !(s === 'home' || s === 'office');
   $('#move').hidden = s !== 'moveout';
+  $('#price').textContent = !s ? '' : s === 'office' ? T.pq : s === 'home' && val('frequency') !== 'once' ? T.p35 : T.p40;
 }
 form.addEventListener('change', sync);
 window.addEventListener('pageshow', sync);
@@ -79,6 +80,12 @@ form.addEventListener('submit', async (ev) => {
   steps[1].hidden = true; $('.fhead').hidden = true; $('#done').hidden = false; $('#done').focus();
   form.scrollIntoView({ block: 'start' });
 });
+
+document.querySelectorAll('[data-s]').forEach((a) => a.addEventListener('click', () => {
+  if (!$('#done').hidden) return;
+  $(`[value=${a.dataset.s}]`).checked = true; error('service', ''); sync();
+  if (steps[0].hidden) show(0);
+}));
 
 const bar = document.querySelector('.bar');
 new IntersectionObserver(([e]) => bar.classList.toggle('off', e.isIntersecting), { rootMargin: '-15% 0px -15%' }).observe(form);
