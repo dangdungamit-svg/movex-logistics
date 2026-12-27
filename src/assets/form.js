@@ -31,7 +31,7 @@ const rules = {
   size: (v) => v ? '' : T.eSize,
   name: (v) => v.length > 1 ? '' : T.eName,
   phone: (v) => v.replace(/\D/g, '').length > 5 ? '' : T.ePhone,
-  email: (v) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v) ? '' : T.eEmail,
+  email: (v) => !v || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v) ? '' : T.eEmail,
 };
 function check(names) {
   let first;
@@ -39,6 +39,7 @@ function check(names) {
     const t = rules[n](val(n)); error(n, t);
     if (t && !first) first = form.elements[n];
   }
+  if (first && first.name === 'email') $('.opt').open = true;
   if (first) (first instanceof RadioNodeList ? first[0] : first).focus();
   return !first;
 }

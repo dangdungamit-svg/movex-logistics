@@ -17,7 +17,8 @@ const L = {
     desc: 'Kotisiivous, muuttosiivous, tehosiivous ja toimistosiivous Tampereella, Helsingissä, Espoossa ja Vantaalla. Kerro kohteesta ja pyydä tarjous.',
     h1: 'Puhdas koti. Enemmän elämää.',
     lead: 'Me siivoamme, sinä saat vapaapäivän takaisin. Tampereella, Helsingissä, Espoossa ja Vantaalla.',
-    see: 'Katso palvelut', from: 'Kotisiivous alkaen <b>35 €/h</b>',
+    see: 'Katso palvelut', pts: ['Hinta selvillä ennen siivousta', 'Ei määräaikaista sopimusta', 'Pyyntö parissa minuutissa'],
+    from: 'Kotisiivous alkaen <b>35 €/h</b>',
     bandH: 'Muutto ja loppusiivous samalla kertaa', bandP: 'MoveX kuljettaa tavarat uuteen kotiin ja siivoaa vanhan asunnon. Yhdellä pyynnöllä saat tarjouksen molemmista.', bandB: 'Katso muuttosiivous',
     alt: 'Ruokapöydän pyyhintä valoisassa kodissa',
     svcH: 'Palvelut ja hinnat', svcP: 'Hinnat sisältävät arvonlisäveron. Vähimmäisveloitus on 2 tuntia.', more: 'Lue lisää',
@@ -34,7 +35,7 @@ const L = {
     f: { h: 'Pyydä tarjous', service: 'Mitä siivotaan?', city: 'Kaupunki', size: 'Koko', freq: 'Kuinka usein?', pick: 'Valitse', otherCity: 'Muu paikkakunta',
       freqs: [['once', 'Kerran'], ['weekly', 'Joka viikko'], ['biweekly', 'Joka toinen viikko'], ['monthly', 'Joka neljäs viikko']],
       move: 'Tarvitsen myös muuttopalvelun', next: 'Jatka', back: 'Takaisin', name: 'Nimi', phone: 'Puhelin', email: 'Sähköposti',
-      addr: 'Osoite tai postinumero (ei pakollinen)', date: 'Toivottu päivä (ei pakollinen)', msg: 'Lisätietoja (ei pakollinen)', ph: 'Esim. uuni, ikkunat, lemmikit',
+      more: 'Lisää tietoja (ei pakollinen)', addr: 'Osoite tai postinumero', date: 'Toivottu päivä', msg: 'Viesti', ph: 'Esim. uuni, ikkunat, lemmikit',
       send: 'Lähetä tarjouspyyntö', small: 'Pyyntö ei ole vielä varaus. Käytämme tietojasi vain tarjouksen tekemiseen.', privl: 'Tietosuoja',
       doneH: 'Kiitos, pyyntö on perillä!', doneP: 'Otamme sinuun yhteyttä ja lähetämme tarjouksen. Aika on varattu vasta, kun olemme vahvistaneet sen.',
       fail: 'Pyynnön lähetys ei onnistunut. Yritä uudelleen tai soita' },
@@ -77,7 +78,8 @@ const L = {
     desc: 'Home, move-out, deep and office cleaning in Tampere, Helsinki, Espoo and Vantaa. Tell us about your place and request a quote.',
     h1: 'A cleaner home. More life.',
     lead: 'We clean, and you get your day off back. In Tampere, Helsinki, Espoo and Vantaa.',
-    see: 'See services', from: 'Home cleaning from <b>€35/h</b>',
+    see: 'See services', pts: ['You know the price first', 'No fixed-term contract', 'Request takes two minutes'],
+    from: 'Home cleaning from <b>€35/h</b>',
     bandH: 'Your move and final cleaning together', bandP: 'MoveX takes your things to the new home and cleans the old one. One request gets you a quote for both.', bandB: 'See move-out cleaning',
     alt: 'Wiping a dining table in a bright home',
     svcH: 'Services and prices', svcP: 'Prices include VAT. The minimum charge is 2 hours.', more: 'Read more',
@@ -94,7 +96,7 @@ const L = {
     f: { h: 'Request a quote', service: 'What needs cleaning?', city: 'City', size: 'Size', freq: 'How often?', pick: 'Choose', otherCity: 'Another town',
       freqs: [['once', 'Once'], ['weekly', 'Every week'], ['biweekly', 'Every 2 weeks'], ['monthly', 'Every 4 weeks']],
       move: 'I also need a moving service', next: 'Continue', back: 'Back', name: 'Name', phone: 'Phone', email: 'Email',
-      addr: 'Address or postcode (optional)', date: 'Preferred date (optional)', msg: 'More details (optional)', ph: 'E.g. oven, windows, pets',
+      more: 'Add details (optional)', addr: 'Address or postcode', date: 'Preferred date', msg: 'Message', ph: 'E.g. oven, windows, pets',
       send: 'Send request', small: 'This is not a booking yet. We use your details only to prepare the quote.', privl: 'Privacy',
       doneH: 'Thank you, we got your request!', doneP: 'We will contact you with a quote. The time is booked only after we have confirmed it.',
       fail: 'The request could not be sent. Please try again or call' },
@@ -147,12 +149,12 @@ function form(t, sel) {
 <label class="check" id="move" hidden><input type="checkbox" name="needs_move">${f.move}</label>
 <div class="row"><button class="btn" type="button" id="next">${f.next}</button><strong id="price" aria-live="polite"></strong></div></div>
 <div id="step2" hidden>
-<div class="grid"><div><label class="l" for="name">${f.name}</label><input class="f" id="name" name="name" autocomplete="name" maxlength="120"><p class="e" id="e-name" role="alert"></p></div>
-<div><label class="l" for="phone">${f.phone}</label><input class="f" id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"><p class="e" id="e-phone" role="alert"></p></div>
-<div><label class="l" for="email">${f.email}</label><input class="f" id="email" name="email" type="email" autocomplete="email" maxlength="254"><p class="e" id="e-email" role="alert"></p></div></div>
-<div class="grid two"><div><label class="l" for="address">${f.addr}</label><input class="f" id="address" name="address" autocomplete="street-address" maxlength="200"></div>
+<div class="grid two"><div><label class="l" for="name">${f.name}</label><input class="f" id="name" name="name" autocomplete="name" maxlength="120"><p class="e" id="e-name" role="alert"></p></div>
+<div><label class="l" for="phone">${f.phone}</label><input class="f" id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"><p class="e" id="e-phone" role="alert"></p></div></div>
+<details class="opt"><summary>${f.more}</summary><div class="grid"><div><label class="l" for="email">${f.email}</label><input class="f" id="email" name="email" type="email" autocomplete="email" maxlength="254"><p class="e" id="e-email" role="alert"></p></div>
+<div><label class="l" for="address">${f.addr}</label><input class="f" id="address" name="address" autocomplete="street-address" maxlength="200"></div>
 <div><label class="l" for="date">${f.date}</label><input class="f" id="date" name="date" type="date"></div></div>
-<div style="margin-bottom:22px"><label class="l" for="message">${f.msg}</label><textarea class="f" id="message" name="message" maxlength="2000" placeholder="${f.ph}"></textarea></div>
+<label class="l" for="message">${f.msg}</label><textarea class="f" id="message" name="message" maxlength="2000" placeholder="${f.ph}"></textarea></details>
 <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
 <div class="row"><button class="btn alt" type="button" id="back">${f.back}</button><button class="btn" type="submit" id="send">${f.send}</button><p>${f.small} <a href="${t.privacy}">${f.privl}</a></p></div>
 <p class="msg" id="fail" role="alert" tabindex="-1" hidden>${f.fail} <a href="tel:${TEL}">${TELTXT}</a>.</p></div>
@@ -197,7 +199,7 @@ for (const lang of ['fi', 'en']) {
   const faq = `<section class="s" id="ukk"><div class="wrap"><div class="intro"><h2>${t.faqH}</h2></div>${t.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></section>`;
   put(t.home, page({ lang, path: t.home, alt: o.home, title: t.title, desc: t.desc,
     ld: [biz(t), { '@type': 'WebSite', name: 'MoveX Clean', url: ORIGIN + '/', inLanguage: lang }, { '@type': 'FAQPage', mainEntity: t.faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) }],
-    body: `<section class="hero"><div class="wrap"><div><h1>${t.h1}</h1><p class="lead">${t.lead}</p><p class="from">${t.from}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a><a class="btn alt" href="#palvelut">${t.see}</a></div></div>${img(t)}</div></section>${form(t)}
+    body: `<section class="hero"><div class="wrap"><div><h1>${t.h1}</h1><p class="lead">${t.lead}</p><p class="from">${t.from}</p><div class="cta"><a class="btn" href="#tarjous">${t.ask}</a><a class="btn alt" href="#palvelut">${t.see}</a></div><ul class="pts">${t.pts.map((x) => `<li>${x}</li>`).join('')}</ul></div>${img(t)}</div></section>${form(t)}
 <section class="s" id="palvelut"><div class="wrap"><div class="intro"><h2>${t.svcH}</h2><p>${t.svcP}</p></div>${cards(t)}</div></section>${steps(t)}${band(t)}${faq}` }), o.home);
   t.svc.forEach((s, i) => {
     const path = `/${s.s}/`, alt = `/${o.svc[i].s}/`;
