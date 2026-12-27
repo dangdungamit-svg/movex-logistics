@@ -1,3 +1,4 @@
+import { localMoves, nationwide, routesFromTampere } from './movingGuides';
 import type { Lang } from './landing';
 
 // The one page that lists every service and town page, so the homepage and the footer stay short.
@@ -18,5 +19,6 @@ export const SERVICE_GROUPS: { name: Record<Lang, string>; paths: string[] }[] =
   { name: { fi: 'Kuljetukset ja noudot', en: 'Transport and pickups' }, paths: ['/huonekalukuljetus-tampere', '/huonekalukuljetus-helsinki', '/ikea-kuljetus-tampere', '/tori-nouto-tampere', '/kodinkonekuljetus-tampere', '/kaatopaikkakuljetus-tampere', '/kuljetuspalvelu-tampere', '/edullinen-kuljetus-tampere'] },
   { name: { fi: 'Pirkanmaa', en: 'Tampere region' }, paths: ['/muutto-hervanta', '/muutto-pirkkala', '/muutto-nokia', '/muutto-ylojarvi', '/muutto-lempaala', '/muutto-kangasala', '/muuttopalvelu-pirkanmaa', '/muuttofirma-pirkanmaa'] },
   { name: { fi: 'Pääkaupunkiseutu', en: 'Helsinki region' }, paths: ['/muuttopalvelu-helsinki', '/muutto-espoo', '/muutto-vantaa', '/muuttofirma-helsinki'] },
-  { name: { fi: 'Muutot kaupungista toiseen', en: 'Moves from one city to another' }, paths: ['/muutto-tampere-helsinki', '/muutto-tampere-turku', '/muutto-tampere-oulu'] },
+  { name: { fi: 'Opiskelijamuutot ja edulliset muutot pääkaupunkiseudulla', en: 'Student and affordable moves in the Helsinki region' }, paths: localMoves.map((page) => page.path) },
+  { name: { fi: 'Muutot kaupungista toiseen', en: 'Moves from one city to another' }, paths: [nationwide.path, '/muutto-tampere-helsinki', '/muutto-tampere-turku', '/muutto-tampere-oulu', ...routesFromTampere.map((page) => page.path)] },
 ];

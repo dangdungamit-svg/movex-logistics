@@ -3,10 +3,32 @@ import { MessageCircle, Phone } from 'lucide-react';
 import { getWhatsAppLink, useLanguage } from '@/i18n/LanguageContext';
 import { COMPANY } from '@/i18n/translations';
 import { landingPages, getLocalizedPath, type LandingPage as LandingPageData } from '@/i18n/landing';
+import { movingGuides, nationwide } from '@/i18n/movingGuides';
 import { REVIEWS, REVIEWS_URL } from '@/lib/reviews';
 import { setHreflangLinks } from '@/lib/seo';
 import { submitQuote } from '@/lib/submitQuote';
 import SmartBooking from '@/components/SmartBooking';
+
+const guidePaths = new Set(movingGuides.map((guide) => guide.path));
+const isRoute = (path: string) => path.startsWith('/muutto-tampere-');
+const capitalCity = (path: string) => path.match(/-(helsinki|espoo|vantaa)$/)?.[1];
+
+function related(page: LandingPageData, other: LandingPageData) {
+  const a = page.path, b = other.path;
+  if (a === b) return false;
+  // Preserve links between existing pages. Only add guides relevant to this service or route.
+  if (!guidePaths.has(a) && !guidePaths.has(b)) return true;
+  if (a === nationwide.path || b === nationwide.path) {
+    const target = a === nationwide.path ? b : a;
+    return isRoute(target) || target === '/muuttopalvelu-tampere';
+  }
+  if (capitalCity(a) && capitalCity(a) === capitalCity(b)) return true;
+  if (isRoute(a) || isRoute(b)) {
+    const otherPath = isRoute(a) ? b : a;
+    return otherPath === '/muuttopalvelu-tampere' || (isRoute(otherPath) && !!capitalCity(a) && !!capitalCity(b));
+  }
+  return a.replace(/-[^-]+$/, '') === b.replace(/-[^-]+$/, '');
+}
 
 const origin = 'https://movexlogistics.fi';
 
@@ -56,9 +78,7 @@ export default function LandingPage({ page }: { page: LandingPageData }) {
   }, [page, lang]);
 
   const faq = page.faq[lang];
-  const relatedPages = landingPages.filter(
-    (relatedPage) => relatedPage.path !== page.path
-  );
+  const relatedPages = landingPages.filter((other) => related(page, other));
   const jsonLd = [
     {
       '@context': 'https://schema.org',
@@ -67,7 +87,7 @@ export default function LandingPage({ page }: { page: LandingPageData }) {
       description: page.description[lang],
       url: window.location.pathname.startsWith('/en') ? `https://movexlogistics.fi${window.location.pathname.replace(/\/+$/, '')}/` : canonicalUrl(page.path),
       provider: { '@id': `${origin}/#business` },
-      areaServed: ['Tampere', 'Pirkanmaa', 'Nokia', 'Ylöjärvi', 'Pirkkala', 'Lempäälä', 'Kangasala', 'Helsinki', 'Espoo', 'Vantaa'],
+      areaServed: page.areas ?? ['Tampere', 'Pirkanmaa', 'Nokia', 'Ylöjärvi', 'Pirkkala', 'Lempäälä', 'Kangasala', 'Helsinki', 'Espoo', 'Vantaa'],
     },
     {
       '@context': 'https://schema.org',

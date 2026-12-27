@@ -1,3 +1,5 @@
+import { movingGuides } from './movingGuides';
+
 export type Lang = 'fi' | 'en';
 
 export interface LandingPage {
@@ -11,6 +13,7 @@ export interface LandingPage {
   faq: Record<Lang, { q: string; a: string }[]>;
   /** Town/district page: listed in the footer and related links, not in the header menu. */
   area?: boolean;
+  areas?: string[];
 }
 
 const prices = {
@@ -1297,7 +1300,7 @@ export const landingPages: LandingPage[] = [
   },
   {
     path: "/muutto-tampere-helsinki",
-    area: true,
+    area: true, areas: ['Tampere', 'Helsinki'],
     navLabel: {"fi": "Muutto Tampere–Helsinki", "en": "Moving Tampere–Helsinki"},
     title: {"fi": "Muutto Tampere–Helsinki – muuttopalvelu, kiinteä hinta | MoveX", "en": "Moving Tampere–Helsinki – Fixed-Price Moving Service | MoveX"},
     description: {"fi": "Muutto Tampereelta Helsinkiin tai Helsingistä Tampereelle kiinteällä hinnalla. Pakettiauto, kuljettaja ja tarvittaessa muuttomiehet. Pyydä tarjous – vastaamme yleensä samana päivänä.", "en": "Moving from Tampere to Helsinki or from Helsinki to Tampere at a fixed price. Van, driver and movers if needed. Request a quote – we usually reply the same day."},
@@ -1305,6 +1308,7 @@ export const landingPages: LandingPage[] = [
     intro: {"fi": "Muutatko Tampereelta Helsinkiin tai Helsingistä Tampereelle? Matkaa on noin 180 km suuntaansa, ja ajoon kuluu noin 2 tuntia. Teemme kaukomuutot aina kiinteällä hinnalla, joten tiedät kokonaishinnan etukäteen – ei yllätyksiä tuntien tai kilometrien kanssa.", "en": "Moving from Tampere to Helsinki or from Helsinki to Tampere? The distance is about 180 km one way and the drive takes about 2 hours. Long-distance moves are always priced as a fixed price, so you know the total in advance – no surprises with hours or kilometres."},
     sections: {
       fi: [
+        { heading: "Muutto Helsingistä Tampereelle", paragraphs: ["Muutatteko kahdesta asunnosta yhteen kotiin? Jos noudamme tavarat esimerkiksi Töölöstä ja Munkkiniemestä, erittele kummankin asunnon kalusteet ja laatikot. Kerro, milloin pääsemme sisään kumpaankin osoitteeseen ja milloin avaimet pitää palauttaa."] },
         { heading: "Mitä hintaan sisältyy?", paragraphs: ["Pakettiauto ja kuljettaja koko matkalle sekä ajo- ja polttoainekulut.", "Kantoapu valintasi mukaan: pelkkä kuljettaja tai 1–3 muuttomiestä.", "Kuorman suojaus ja sidonta. Hinta sisältää alv 25,5 %."] },
         { heading: "Mistä hinta muodostuu?", paragraphs: ["Tavaramäärä (asunnon koko tai lista isoista tavaroista) ja se, mahtuuko kaikki yhteen kuormaan.", "Kerrokset, hissit ja kantomatkat molemmissa päissä.", "Tarvittavien muuttomiesten määrä ja muuttopäivä."] },
         { heading: "Paluukuorma voi laskea hintaa", paragraphs: ["Jos automme ajaa jo samaa reittiä, voimme ottaa tavarasi paluukuormaan edullisemmin kuin erikseen ajettavalla matkalla. Tämä sopii hyvin yksittäisille huonekaluille ja pienille muutoille.", "Kerro tarjouspyynnössä kaikki sinulle sopivat päivät. Mitä joustavampi aikataulu, sitä helpommin löydämme sopivan kuorman. Paluukuorma riippuu ajoistamme, joten vahvistamme sen aina erikseen."] },
@@ -1312,6 +1316,7 @@ export const landingPages: LandingPage[] = [
         { heading: 'Toiminta-alue', paragraphs: [area.fi] },
       ],
       en: [
+        { heading: "Moving from Helsinki to Tampere", paragraphs: ["Combining two flats into one home? For pickups in Töölö and Munkkiniemi, for example, list the furniture and boxes separately for each flat. Tell us when we can enter each address and when you must return the keys."] },
         { heading: "What does the price include?", paragraphs: ["Van and driver for the whole trip, plus driving and fuel costs.", "Carrying help as you choose: just the driver or 1–3 movers.", "Load protection and strapping. The price includes Finnish VAT 25.5%."] },
         { heading: "What affects the price?", paragraphs: ["Amount of items (size of the home or list of large items) and whether everything fits in one load.", "Floors, lifts and carrying distances at both ends.", "Number of movers needed and the moving date."] },
         { heading: "A return load can lower the price", paragraphs: ["If our van is already driving the same route, we can take your things as a return load for less than a separate trip. This works well for single pieces of furniture and small moves.", "Tell us every date that suits you. The more flexible you are, the easier it is to find a matching load. Return loads depend on our schedule, so we always confirm them separately."] },
@@ -1326,7 +1331,7 @@ export const landingPages: LandingPage[] = [
   },
   {
     path: "/muutto-tampere-turku",
-    area: true,
+    area: true, areas: ['Tampere', 'Turku'],
     navLabel: {"fi": "Muutto Tampere–Turku", "en": "Moving Tampere–Turku"},
     title: {"fi": "Muutto Tampere–Turku – muuttopalvelu kiinteällä hinnalla | MoveX", "en": "Moving Tampere–Turku – Fixed-Price Moving Service | MoveX"},
     description: {"fi": "Muutto Tampereelta Turkuun tai Turusta Tampereelle kiinteällä hinnalla. Pakettiauto, kuljettaja ja tarvittaessa muuttomiehet. Pyydä tarjous – vastaamme yleensä samana päivänä.", "en": "Moving from Tampere to Turku or from Turku to Tampere at a fixed price. Van, driver and movers if needed. Request a quote – we usually reply the same day."},
@@ -1334,12 +1339,14 @@ export const landingPages: LandingPage[] = [
     intro: {"fi": "Muutatko Tampereelta Turkuun tai Turusta Tampereelle? Matkaa on noin 160 km suuntaansa, ja ajoon kuluu noin 2 tuntia. Teemme kaukomuutot aina kiinteällä hinnalla, joten tiedät kokonaishinnan etukäteen – ei yllätyksiä tuntien tai kilometrien kanssa.", "en": "Moving from Tampere to Turku or from Turku to Tampere? The distance is about 160 km one way and the drive takes about 2 hours. Long-distance moves are always priced as a fixed price, so you know the total in advance – no surprises with hours or kilometres."},
     sections: {
       fi: [
+        { heading: "Muutto Turusta Tampereelle", paragraphs: ["Jos muutat Turun keskustasta ja autolle on pitkä kantomatka sisäpihalta, kerro lähin sallittu lastauspaikka. Kun osa tavaroista menee Tampereella asuntoon ja osa varastoon, merkitse laatikot eri väreillä ja ilmoita erillinen varasto-osoite etukäteen."] },
         { heading: "Mitä hintaan sisältyy?", paragraphs: ["Pakettiauto ja kuljettaja koko matkalle sekä ajo- ja polttoainekulut.", "Kantoapu valintasi mukaan: pelkkä kuljettaja tai 1–3 muuttomiestä.", "Kuorman suojaus ja sidonta. Hinta sisältää alv 25,5 %."] },
         { heading: "Mistä hinta muodostuu?", paragraphs: ["Tavaramäärä (asunnon koko tai lista isoista tavaroista) ja se, mahtuuko kaikki yhteen kuormaan.", "Kerrokset, hissit ja kantomatkat molemmissa päissä.", "Tarvittavien muuttomiesten määrä ja muuttopäivä."] },
         { heading: "Pyydä tarjous", paragraphs: ["Lähetä lähtö- ja määräosoite, muuttopäivä, asunnon koko tai tavaralista sekä tieto kerroksista ja hisseistä. Lähetämme kiinteän hinnan yleensä samana päivänä."] },
         { heading: 'Toiminta-alue', paragraphs: [area.fi] },
       ],
       en: [
+        { heading: "Moving from Turku to Tampere", paragraphs: ["For a courtyard flat in central Turku, tell us where loading is allowed and how far the entrance is from the van. If part of the load goes into storage in Tampere, mark those boxes in another colour and include any separate storage address in advance."] },
         { heading: "What does the price include?", paragraphs: ["Van and driver for the whole trip, plus driving and fuel costs.", "Carrying help as you choose: just the driver or 1–3 movers.", "Load protection and strapping. The price includes Finnish VAT 25.5%."] },
         { heading: "What affects the price?", paragraphs: ["Amount of items (size of the home or list of large items) and whether everything fits in one load.", "Floors, lifts and carrying distances at both ends.", "Number of movers needed and the moving date."] },
         { heading: "Request a quote", paragraphs: ["Send the pickup and delivery addresses, moving date, home size or item list, and floors and lifts. We usually send a fixed price the same day."] },
@@ -1353,20 +1360,22 @@ export const landingPages: LandingPage[] = [
   },
   {
     path: "/muutto-tampere-oulu",
-    area: true,
+    area: true, areas: ['Tampere', 'Oulu'],
     navLabel: {"fi": "Muutto Tampere–Oulu", "en": "Moving Tampere–Oulu"},
     title: {"fi": "Muutto Tampere–Oulu – muuttopalvelu kiinteällä hinnalla | MoveX", "en": "Moving Tampere–Oulu – Fixed-Price Moving Service | MoveX"},
     description: {"fi": "Muutto Tampereelta Ouluun tai Oulusta Tampereelle kiinteällä hinnalla. Pakettiauto, kuljettaja ja tarvittaessa muuttomiehet. Pyydä tarjous – vastaamme yleensä samana päivänä.", "en": "Moving from Tampere to Oulu or from Oulu to Tampere at a fixed price. Van, driver and movers if needed. Request a quote – we usually reply the same day."},
     h1: {"fi": "Muutto Tampere–Oulu", "en": "Moving between Tampere and Oulu"},
-    intro: {"fi": "Muutatko Tampereelta Ouluun tai Oulusta Tampereelle? Matkaa on noin 490 km suuntaansa, ja ajoon kuluu noin noin 6 tuntia. Teemme kaukomuutot aina kiinteällä hinnalla, joten tiedät kokonaishinnan etukäteen – ei yllätyksiä tuntien tai kilometrien kanssa.", "en": "Moving from Tampere to Oulu or from Oulu to Tampere? The distance is about 490 km one way and the drive takes about 6 hours. Long-distance moves are always priced as a fixed price, so you know the total in advance – no surprises with hours or kilometres."},
+    intro: {"fi": "Muutatko Tampereelta Ouluun tai Oulusta Tampereelle? Matkaa on noin 490 km suuntaansa, ja ajoon kuluu noin 6 tuntia. Teemme kaukomuutot aina kiinteällä hinnalla, joten tiedät kokonaishinnan etukäteen – ei yllätyksiä tuntien tai kilometrien kanssa.", "en": "Moving from Tampere to Oulu or from Oulu to Tampere? The distance is about 490 km one way and the drive takes about 6 hours. Long-distance moves are always priced as a fixed price, so you know the total in advance – no surprises with hours or kilometres."},
     sections: {
       fi: [
+        { heading: "Muutto Oulusta Tampereelle", paragraphs: ["Tarkista ennen lähtöä, että myös varaston tavarat, kuten renkaat ja polkupyörät, ovat mukana tavaralistassa. Jos ajat itse Tampereelle, sovi kuka avaa oven, jos saavut muuttoauton jälkeen. Vahvistamme purkuajan erikseen."] },
         { heading: "Mitä hintaan sisältyy?", paragraphs: ["Pakettiauto ja kuljettaja koko matkalle sekä ajo- ja polttoainekulut.", "Kantoapu valintasi mukaan: pelkkä kuljettaja tai 1–3 muuttomiestä.", "Kuorman suojaus ja sidonta. Hinta sisältää alv 25,5 %."] },
         { heading: "Mistä hinta muodostuu?", paragraphs: ["Tavaramäärä (asunnon koko tai lista isoista tavaroista) ja se, mahtuuko kaikki yhteen kuormaan.", "Kerrokset, hissit ja kantomatkat molemmissa päissä.", "Tarvittavien muuttomiesten määrä ja muuttopäivä."] },
         { heading: "Pyydä tarjous", paragraphs: ["Lähetä lähtö- ja määräosoite, muuttopäivä, asunnon koko tai tavaralista sekä tieto kerroksista ja hisseistä. Lähetämme kiinteän hinnan yleensä samana päivänä."] },
         { heading: 'Toiminta-alue', paragraphs: [area.fi] },
       ],
       en: [
+        { heading: "Moving from Oulu to Tampere", paragraphs: ["Count stored items such as spare tyres and bikes before finalising the list. If you drive separately to Tampere, arrange who will open the door if the van gets there first. We agree on the unloading time separately."] },
         { heading: "What does the price include?", paragraphs: ["Van and driver for the whole trip, plus driving and fuel costs.", "Carrying help as you choose: just the driver or 1–3 movers.", "Load protection and strapping. The price includes Finnish VAT 25.5%."] },
         { heading: "What affects the price?", paragraphs: ["Amount of items (size of the home or list of large items) and whether everything fits in one load.", "Floors, lifts and carrying distances at both ends.", "Number of movers needed and the moving date."] },
         { heading: "Request a quote", paragraphs: ["Send the pickup and delivery addresses, moving date, home size or item list, and floors and lifts. We usually send a fixed price the same day."] },
@@ -1611,9 +1620,11 @@ export const landingPages: LandingPage[] = [
       ],
     },
   },
+  ...movingGuides,
 ];
 
 const englishSlugs: Record<string, string> = {
+  ...Object.fromEntries(movingGuides.map((guide) => [guide.path, guide.enPath])),
   '/muuttopalvelu-tampere': '/en/moving-service-tampere',
   '/muuttofirma-tampere': '/en/moving-company-tampere',
   '/huonekalukuljetus-tampere': '/en/furniture-transport-tampere',
