@@ -17,7 +17,7 @@ const L = {
     desc: 'Kotisiivous, muuttosiivous, tehosiivous ja toimistosiivous Tampereella, Helsingissä, Espoossa ja Vantaalla. Kerro kohteesta ja pyydä tarjous.',
     h1: 'Puhdas koti. Enemmän elämää.',
     lead: 'Me siivoamme, sinä saat vapaapäivän takaisin. Tampereella, Helsingissä, Espoossa ja Vantaalla.',
-    see: 'Katso palvelut', pts: ['Hinta selvillä ennen siivousta', 'Ei määräaikaista sopimusta', 'Pyyntö parissa minuutissa'],
+    see: 'Katso palvelut', pts: ['Hinta selvillä ennen siivousta', 'Ei määräaikaista sopimusta', 'Et ole tyytyväinen? Siivoamme uudelleen maksutta'],
     from: 'Kotisiivous alkaen <b>35 €/h</b>',
     bandH: 'Muutto ja loppusiivous samalla kertaa', bandP: 'MoveX kuljettaa tavarat uuteen kotiin ja siivoaa vanhan asunnon. Yhdellä pyynnöllä saat tarjouksen molemmista.', bandB: 'Katso muuttosiivous',
     alt: 'Ruokapöydän pyyhintä valoisassa kodissa',
@@ -28,6 +28,7 @@ const L = {
     faq: [
       ['Mitä siivous maksaa?', 'Säännöllinen kotisiivous maksaa 35 €/h. Kertasiivous, muuttosiivous ja tehosiivous maksavat 40 €/h. Hinta on yhden siivoojan tuntihinta. Vähimmäisveloitus on 2 tuntia. Toimistoille teemme tarjouksen.'],
       ['Kuka tuo siivousvälineet?', 'Sovimme välineistä ja puhdistusaineista ennen siivousta. Kerro, jos kotona on allergioita.'],
+      ['Mitä jos en ole tyytyväinen siivoukseen?', 'Kerro siitä meille mieluiten 24 tunnin kuluessa. Siivoamme kohdan uudelleen maksutta.'],
       ['Voinko siirtää tai perua ajan?', 'Ilmoita muutoksesta mahdollisimman pian. Peruutusehdot kerromme ennen kuin vahvistat varauksen.'],
     ],
         foot: 'Siivouspalvelut kotiin ja työpaikalle.', footBy: `MoveX Clean on MoveX Logisticsin siivouspalvelu. Y-tunnus ${YT}, Tampere.`, fS: 'Palvelut', fC: 'Yhteys', priv: 'Tietosuoja',
@@ -78,7 +79,7 @@ const L = {
     desc: 'Home, move-out, deep and office cleaning in Tampere, Helsinki, Espoo and Vantaa. Tell us about your place and request a quote.',
     h1: 'A cleaner home. More life.',
     lead: 'We clean, and you get your day off back. In Tampere, Helsinki, Espoo and Vantaa.',
-    see: 'See services', pts: ['You know the price first', 'No fixed-term contract', 'Request takes two minutes'],
+    see: 'See services', pts: ['You know the price first', 'No fixed-term contract', 'Not happy? We clean it again for free'],
     from: 'Home cleaning from <b>€35/h</b>',
     bandH: 'Your move and final cleaning together', bandP: 'MoveX takes your things to the new home and cleans the old one. One request gets you a quote for both.', bandB: 'See move-out cleaning',
     alt: 'Wiping a dining table in a bright home',
@@ -89,6 +90,7 @@ const L = {
     faq: [
       ['How much does cleaning cost?', 'Regular home cleaning is €35/h. One-off, move-out and deep cleaning are €40/h. The price is per cleaner per hour. The minimum charge is 2 hours. Offices get a quote.'],
       ['Who brings the equipment?', 'We agree on equipment and cleaning products before the visit. Tell us if anyone at home has allergies.'],
+      ['What if I am not happy with the cleaning?', 'Tell us, preferably within 24 hours. We clean that part again for free.'],
       ['Can I move or cancel my time?', 'Let us know as early as you can. We tell you the cancellation terms before you confirm the booking.'],
     ],
         foot: 'Cleaning for homes and workplaces.', footBy: `MoveX Clean is the cleaning service of MoveX Logistics. Business ID ${YT}, Tampere.`, fS: 'Services', fC: 'Contact', priv: 'Privacy',
