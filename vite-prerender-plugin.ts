@@ -1,3 +1,4 @@
+import { movingGuides } from './src/i18n/movingGuides';
 import { build as esbuildBuild } from 'esbuild';
 import path from 'node:path';
 import fs from 'node:fs';
@@ -23,6 +24,8 @@ const languagePairs = [
   ['/kodinkonekuljetus-tampere', '/en/appliance-transport-tampere'],
   ['/opiskelijamuutto-tampere', '/en/student-move-tampere'],
   ['/kaatopaikkakuljetus-tampere', '/en/junk-removal-tampere'],
+  ['/edullinen-muuttopalvelu-tampere', '/en/cheap-movers-tampere'],
+  ['/edullinen-kuljetus-tampere', '/en/cheap-transport-tampere'],
   ['/muutto-nokia', '/en/moving-nokia'],
   ['/muutto-ylojarvi', '/en/moving-ylojarvi'],
   ['/muutto-pirkkala', '/en/moving-pirkkala'],
@@ -41,7 +44,7 @@ const languagePairs = [
   ["/muutto-vantaa", "/en/moving-vantaa"],
   ["/muuttofirma-helsinki", "/en/moving-company-helsinki"],
   ["/huonekalukuljetus-helsinki", "/en/furniture-transport-helsinki"],
-  ...[PRIVACY, TERMS, SERVICES].map((page) => [page.path, page.enPath] as const),
+  ...[PRIVACY, TERMS, SERVICES, ...movingGuides].map((page) => [page.path, page.enPath] as const),
   ['/blog', '/en/blog'],
   ...blogArticles.filter((article) => article.published).map((article) => [`/blog/${article.slug}`, `/en/blog/${article.slug}`] as const),
 ] as const;
@@ -577,7 +580,7 @@ const routes = [
     description: "Sofa, bed, wardrobe or appliance transport in the Helsinki region. IKEA, Tori.fi and Marketplace pickups. Van + driver €50/h incl. VAT.",
     canonical: `${origin}/en/furniture-transport-helsinki/`,
   },
-  ...[PRIVACY, TERMS, SERVICES].flatMap((page) => (['fi', 'en'] as const).map((lang) => {
+  ...[PRIVACY, TERMS, SERVICES, ...movingGuides].flatMap((page) => (['fi', 'en'] as const).map((lang) => {
     const path = lang === 'en' ? page.enPath : page.path;
     return { path, title: page.title[lang], description: page.description[lang], canonical: `${origin}${path}/` };
   })),
