@@ -1,5 +1,5 @@
 // Quote requests, bookings and online payments from clean.movexlogistics.fi: saves the request, emails the owner
-// and, when the customer pays now, opens a Stripe Checkout page. The price is always worked out here, never taken from the browser.
+// and, when the customer pays now, sends them to the Stripe Payment Link of that price. The price is always worked out here, never taken from the browser.
 // Separate from submit-quote on purpose, so the moving bookings are never affected.
 const OWNER_EMAIL = 'dangdung.amit@gmail.com';
 const ORIGIN = 'https://clean.movexlogistics.fi';
@@ -13,10 +13,6 @@ const reply = (body: Record<string, unknown>, status = 200) =>
 const no = (status: number) => reply({ success: false }, status);
 
 const services: Record<string, string> = { home: 'Kotisiivous (home)', moveout: 'Muuttosiivous (move-out)', deep: 'Tehosiivous (deep)', office: 'Toimistosiivous (office)' };
-const names: Record<string, Record<string, string>> = {
-  fi: { home: 'Kotisiivous', moveout: 'Muuttosiivous', deep: 'Tehosiivous', office: 'Toimistosiivous' },
-  en: { home: 'Home cleaning', moveout: 'Move-out cleaning', deep: 'Deep cleaning', office: 'Office cleaning' },
-};
 const cities = new Set(['Tampere', 'Helsinki', 'Espoo', 'Vantaa', 'Other']);
 const frequencies: Record<string, string> = { once: 'Once', weekly: 'Every week', biweekly: 'Every 2 weeks', monthly: 'Every 4 weeks' };
 const extraNames: Record<string, string> = { oven: 'Oven inside', fridge: 'Fridge inside', sauna: 'Sauna', balcony: 'Balcony', windows: 'Windows (price in quote)' };
@@ -60,33 +56,28 @@ const text = (v: unknown, max: number): string | null =>
 const tooLong = (v: unknown, max: number) => typeof v === 'string' && v.trim().length > max;
 const euros = (cents: number) => `€${(cents / 100).toFixed(2)}`;
 
-async function openCheckout(key: string, id: string, cents: number, o: Order, lang: 'fi' | 'en', email: string | null): Promise<{ id: string; url: string } | null> {
-  const home = `${ORIGIN}/${lang === 'en' ? 'en/' : ''}`;
-  const form = new URLSearchParams({
-    mode: 'payment', locale: lang,
-    'line_items[0][quantity]': '1',
-    'line_items[0][price_data][currency]': 'eur',
-    'line_items[0][price_data][unit_amount]': String(cents),
-    'line_items[0][price_data][product_data][name]': `MoveX Clean – ${names[lang][o.service]}, ${o.service !== 'office' && o.pricing === 'hours' ? `${o.hours} h` : o.size}`,
-    success_url: `${home}?payment=success&session_id={CHECKOUT_SESSION_ID}`,
-    cancel_url: `${home}?payment=cancelled`,
-    'metadata[cleaning_id]': id,
-    'payment_intent_data[metadata][cleaning_id]': id,
-    'payment_intent_data[description]': `MoveX Clean ${o.service}`,
-    ...(email ? { customer_email: email } : {}),
-  });
-  try {
-    const r = await fetch('https://api.stripe.com/v1/checkout/sessions', {
-      method: 'POST', signal: AbortSignal.timeout(12_000), body: form,
-      headers: { Authorization: `Bearer ${key}`, 'Idempotency-Key': `clean-${id}` },
-    });
-    const s = await r.json();
-    if (r.ok && typeof s.url === 'string') return { id: s.id, url: s.url };
-    console.error('Stripe Checkout was not opened.', r.status, s?.error?.code ?? s?.error?.type ?? '');
-  } catch {
-    console.error('Stripe Checkout could not be reached.');
-  }
-  return null;
+// Stripe Payment Links, one for every total up to 350 €. No API key is needed. Bigger jobs are paid after the cleaning.
+// The booking id goes along with a "clean-" prefix, so the moving site's stripe-webhook never takes it for a moving booking.
+const LINKS: Record<number, string> = {
+  4393: '00w9AVb5J7sP5eV7ApeZ20K', 6000: '8x2cN74HlcN922Jf2ReZ20I', 6500: 'dRm00l6PtcN936N8EteZ20L', 7000: 'fZueVfehVbJ57n37ApeZ20M',
+  7500: 'dRmdRbgq3eVh8r72g5eZ20N', 8000: '14AeVf3Dh3cz7n3g6VeZ20O', 8158: '4gMaEZgq3bJ5bDj8EteZ20P', 8500: '28EaEZ2zdaF14aRdYNeZ20Q',
+  9000: 'aFafZj8XBfZlfTzg6VeZ20R', 9500: '00wdRbddR00nePvaMBeZ20S', 10000: '14AaEZb5JfZl4aR7ApeZ20T', 10500: '4gMeVf7TxaF136N6wleZ20U',
+  10668: '14AdRbddR00n0YF9IxeZ20V', 11000: '3cIeVfddRdRdfTz07XeZ20W', 11500: 'fZubJ38XB5kHdLrcUJeZ20X', 12000: '8x2aEZ3DhaF19vb3k9eZ20Y',
+  12500: 'dRm28tehVaF1cHn1c1eZ20Z', 13000: 'bJeeVfc9N28v36NcUJeZ210', 13500: 'eVqeVf7TxdRd6iZ4odeZ211', 14000: '14A6oJ7TxdRddLraMBeZ212',
+  14500: 'dRmaEZddR3cz22J7ApeZ213', 15000: '3cIcN7a1FcN922J07XeZ214', 15500: '6oU14p5Lp7sPdLr1c1eZ215', 16000: 'eVq5kF0r5fZl36NdYNeZ216',
+  16500: '28E5kFb5J28v5eV6wleZ217', 17000: 'dRm6oJc9NbJ522JcUJeZ218', 17500: 'bJefZjb5JaF1ePvcUJeZ219', 18000: '6oUbJ38XBeVh7n34odeZ21a',
+  18500: 'eVq9AV5LpeVhfTz3k9eZ21b', 19000: 'fZuaEZ1v96oLdLr9IxeZ21c', 19500: 'cNiaEZ7Tx14rfTz2g5eZ21d', 20000: 'cNi9AV5LpdRd0YF4odeZ21e',
+  20500: '9B65kFb5J7sP8r72g5eZ21f', 21000: '4gM7sN8XB7sP9vbcUJeZ21g', 21500: '3cIfZj1v99AXazfcUJeZ21h', 22000: 'aFa3cxehV5kHdLr2g5eZ21i',
+  22500: '4gMfZj6Pt3czazf4odeZ21j', 23000: 'eVq5kF6Pt4gD0YFcUJeZ21k', 23500: 'bJefZj8XBbJ5azfdYNeZ21l', 24000: '14AcN77Tx6oLcHng6VeZ21m',
+  24500: '8x2aEZ6PtbJ5azf8EteZ21n', 25000: '5kQ5kF4Hl14r8r7cUJeZ21o', 25500: '7sY4gB4Hl6oLfTzg6VeZ21p', 26000: 'bJe7sN5LpbJ5dLr4odeZ21q',
+  26500: 'dRm00lgq34gD5eVcUJeZ21r', 27000: '6oU8wRb5J00n0YF3k9eZ21s', 27500: 'cNi28tb5JfZlfTzf2ReZ21x', 28000: 'aFabJ30r56oLdLr3k9eZ21t',
+  28500: '00w5kF1v98wTfTz3k9eZ21A', 29000: '6oU6oJ5Lp5kH8r76wleZ21y', 29500: '28E6oJddR28v6iZcUJeZ21z', 30000: 'bJe5kFb5J8wT7n307XeZ21u',
+  30500: 'bJe4gB6Pt8wT4aR4odeZ21B', 31500: '3cI00l3DhdRd8r72g5eZ21C', 32000: '28EcN71v96oL0YF9IxeZ21v', 32500: '28E00lc9NeVh6iZ3k9eZ21D',
+  33000: '5kQbJ34Hl7sP4aR07XeZ21E', 34000: 'cNi4gB2zd8wT5eV3k9eZ21F', 34500: '5kQeVf8XB6oLgXD6wleZ21G', 35000: '9B6fZj7Tx6oL4aRaMBeZ21w',
+};
+function paymentUrl(id: string, cents: number, lang: 'fi' | 'en', email: string | null): string | null {
+  const code = LINKS[cents];
+  return code ? `https://buy.stripe.com/${code}?${new URLSearchParams({ client_reference_id: `clean-${id}`, locale: lang, ...(email ? { prefilled_email: email } : {}) })}` : null;
 }
 
 Deno.serve(async (req) => {
@@ -129,7 +120,7 @@ Deno.serve(async (req) => {
   const cents = priceCents(order);
   // The customer must be charged exactly what the page showed.
   if (typeof b.shown_cents === 'number' && b.shown_cents !== cents) return no(409);
-  if (pay === 'now' && (cents === null || city === 'Other' || extras.includes('windows') || b.shown_cents !== cents)) return no(400);
+  if (pay === 'now' && (cents === null || !LINKS[cents] || city === 'Other' || extras.includes('windows') || b.shown_cents !== cents)) return no(400);
 
   const lang = b.lang === 'en' ? 'en' : 'fi';
   const row = {
@@ -164,7 +155,7 @@ Deno.serve(async (req) => {
         to: [OWNER_EMAIL], ...(email ? { reply_to: email } : {}),
         subject: `SIIVOUS – ${kind}: ${name.replace(/[\r\n]+/g, ' ')}`,
         text: Object.entries({
-          Type: pay === 'quote' ? 'CLEANING PRICE REQUEST – not a booking' : pay === 'after' ? 'CLEANING BOOKING – customer pays after the cleaning. Confirm the time.' : 'CLEANING BOOKING – customer is paying online now. Wait for the PAID email.',
+          Type: pay === 'quote' ? 'CLEANING PRICE REQUEST – not a booking' : pay === 'after' ? 'CLEANING BOOKING – customer pays after the cleaning. Confirm the time.' : `CLEANING BOOKING – customer went to pay ${euros(cents!)} online. Check in Stripe that ${euros(cents!)} has arrived before you confirm the time.`,
           Name: name, Phone: phone, Email: email ?? '- (not given: call or WhatsApp)', Service: services[service], City: city === 'Other' ? 'Other town (see address)' : city, Size: size,
           'How often': frequencies[frequency],
           Price: cents === null ? 'Needs a quote' : `${euros(cents)} incl. VAT (${pricing === 'hours' ? `${hours} h by the hour` : 'fixed price'}${service === 'office' ? ', per weekly visit' : ''})`,
@@ -183,13 +174,8 @@ Deno.serve(async (req) => {
     return no(502);
   }
 
-  const patch: Record<string, unknown> = { email_sent: true };
-  let checkout: { id: string; url: string } | null = null;
-  if (pay === 'now') {
-    const stripe = Deno.env.get('CLEAN_STRIPE_KEY')?.trim();
-    checkout = stripe ? await openCheckout(stripe, row.id, cents!, order, lang, email) : null;
-    if (checkout) patch.stripe_session_id = checkout.id; else patch.payment_status = 'unpaid';
-  }
-  await db(`?id=eq.${row.id}`, { method: 'PATCH', body: JSON.stringify(patch) }).catch(() => {});
-  return reply(pay === 'now' ? (checkout ? { success: true, checkout_url: checkout.url } : { success: true, checkout_error: true }) : { success: true });
+  await db(`?id=eq.${row.id}`, { method: 'PATCH', body: JSON.stringify({ email_sent: true }) }).catch(() => {});
+  if (pay !== 'now') return reply({ success: true });
+  const checkout = paymentUrl(row.id, cents!, lang, email);
+  return reply(checkout ? { success: true, checkout_url: checkout } : { success: true, checkout_error: true });
 });

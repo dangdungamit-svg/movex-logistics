@@ -17,8 +17,6 @@ const label = (n, v) => form.querySelector(`[name=${n}][value="${v}"]`)?.closest
 const eur = new Intl.NumberFormat(document.documentElement.lang === 'fi' ? 'fi-FI' : 'en-IE', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
 const num = (h) => String(h).replace('.', document.documentElement.lang === 'fi' ? ',' : '.');
 let hours = T.minh;
-let payReady = preview; // online payment is offered only when the server says that Stripe answers
-let wantNow = false;
 const line = (tag, text) => { const e = document.createElement(tag); e.textContent = text; return e; };
 const euro = (n) => Number.isInteger(n) ? eur.format(n) : eur2.format(n);
 const eur2 = new Intl.NumberFormat(document.documentElement.lang === 'fi' ? 'fi-FI' : 'en-IE', { style: 'currency', currency: 'EUR' });
@@ -41,7 +39,8 @@ function price() {
 }
 const priceText = (p) => `${euro(p.sum)}${p.per ? T.per : ''}`;
 function syncPay(p) {
-  const now = form.querySelector('[name=pay][value=now]'), off = !payReady || !p || p.quote || val('city') === 'Other' || (val('mode') !== 'hours' && extras().includes('windows'));
+  const now = form.querySelector('[name=pay][value=now]'), off = !p || p.quote || p.pay > 350 || // Stripe links exist up to 350 €
+     val('city') === 'Other' || (val('mode') !== 'hours' && extras().includes('windows'));
   now.closest('label').hidden = off;
   if (off && now.checked) form.querySelector('[name=pay][value=quote]').checked = true;
   const v = val('pay'); $('#sec').hidden = v !== 'now';
@@ -80,14 +79,6 @@ function summary() {
   if (p && !p.quote) parts.push(`${val('mode') === 'hours' && s !== 'office' ? T.hourly : T.fixed} ${priceText(p)}`);
   return parts.join(' · ');
 }
-let asked = preview;
-async function askReady() {
-  if (asked) return; asked = true;
-  try { payReady = (await (await fetch(`${FN}clean-stripe`, { signal: AbortSignal.timeout(9000) })).json()).ready === true; } catch { /* stays hidden */ }
-  if (payReady && wantNow) form.querySelector('[name=pay][value=now]').checked = true;
-  sync();
-}
-form.addEventListener('change', askReady);
 form.addEventListener('change', sync);
 window.addEventListener('pageshow', sync);
 sync();
@@ -167,8 +158,10 @@ form.addEventListener('submit', async (ev) => {
   } catch { /* shown below */ }
   b.disabled = false; syncPay(p);
   if (!answer) { $('#fail').hidden = false; $('#fail').focus(); return; }
-  if (pay === 'now' && typeof answer.checkout_url === 'string' && answer.checkout_url.startsWith('https://checkout.stripe.com/')) {
-    finish(T.payDone, T.toPay); location.href = answer.checkout_url; return;
+  if (pay === 'now' && typeof answer.checkout_url === 'string' && answer.checkout_url.startsWith('https://buy.stripe.com/')) {
+    finish(T.payDone, T.toPay);
+    window.addEventListener('pageshow', () => finish(T.bookH, T.bookNote)); // the customer came back with the back button
+    location.href = answer.checkout_url; return;
   }
   if (pay === 'now') finish(T.bookH, T.payErr);
   else if (pay === 'after') finish(T.bookH, T.bookNote);
@@ -191,29 +184,9 @@ try {
   if (k) {
     if (k.h >= T.minh && k.h <= T.maxh) hours = k.h;
     for (const e of named()) { const m = k.v.find(([n, v, c]) => n === e.name && (c === null || v === e.value)); if (m) m[2] === null ? (e.value = m[1]) : (e.checked = m[2]); }
-    wantNow = k.v.some(([n, v, c]) => n === 'pay' && v === 'now' && c); askReady();
     sync(); if (k.step) show(1);
   }
 } catch { /* storage off */ }
 
 const bar = document.querySelector('.bar');
 new IntersectionObserver(([e]) => bar.classList.toggle('off', e.isIntersecting), { rootMargin: '-15% 0px -15%' }).observe(form);
-
-// Back from Stripe: the page says "paid" only when Stripe has told our server so.
-const back = new URLSearchParams(location.search);
-if (back.has('payment')) {
-  const id = back.get('session_id'); history.replaceState(null, '', location.pathname);
-  const say = (h, t) => { $('#done h2').textContent = h; $('#pv').textContent = t; };
-  steps.forEach((x) => { x.hidden = true; }); $('.fhead').hidden = true; $('#done ol').hidden = true; $('#done').hidden = false;
-  form.scrollIntoView({ block: 'start' });
-  if (back.get('payment') !== 'success' || !id) say(T.stopH, T.stopP);
-  else {
-    say(T.checkH, T.checkP);
-    let paid = false;
-    for (let n = 0; n < 5 && !paid; n++) {
-      if (n) await new Promise((x) => setTimeout(x, 2500));
-      try { paid = (await (await fetch(`${FN}clean-stripe`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: id }) })).json()).paid === true; } catch { /* asked again */ }
-    }
-    if (paid) say(T.paidH, T.paidP); else say(T.checkH, T.lateP);
-  }
-}
