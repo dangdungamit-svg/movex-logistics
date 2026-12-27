@@ -142,7 +142,29 @@ async function sendOwnerEmail(subject: string, fields: Record<string, string>) {
   }
 }
 
-async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: number; hours: number }, note?: string) {
+// The page the form was sent from, or null. Never a reason to refuse a request.
+function sourcePage(value: unknown): string | null {
+  return typeof value === 'string' && value.length <= 200 && /^\/[a-z0-9/_-]*$/i.test(value) ? value : null;
+}
+
+// Saved after the booking and in its own table: if this fails, the booking is not affected.
+async function saveSourcePage(supabaseUrl: string, quoteId: string, page: string | null) {
+  const key = runtime?.env.get('SUPABASE_SERVICE_ROLE_KEY');
+  if (!page || !key) return;
+  try {
+    const response = await fetch(`${supabaseUrl}/rest/v1/booking_sources`, {
+      method: 'POST',
+      headers: { apikey: key, Authorization: 'Bearer ' + key, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      body: JSON.stringify({ quote_id: quoteId, page }),
+      signal: AbortSignal.timeout(3_000),
+    });
+    if (!response.ok) console.error('Source page could not be saved.', response.status);
+  } catch {
+    console.error('Source page could not be saved.');
+  }
+}
+
+async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: number; hours: number }, note?: string, page?: string | null) {
   const isQuote = request.number_of_movers === null;
   const label = isQuote ? 'TARJOUSPYYNTÖ (ei varaus)' : payment ? 'UUSI VARAUS – odottaa maksua' : 'UUSI VARAUS – vahvista aika';
   await sendOwnerEmail(`${label}: ${request.name.replace(/[\r\n]+/g, ' ').trim()}`, {
@@ -161,6 +183,7 @@ async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: num
       ? `Customer is paying the booking advance €${(payment.amountCents / 100).toFixed(2)} (${payment.hours} h) online (wait for the PAID email)`
       : isQuote ? '-' : 'No – the customer pays after the move',
     Message: request.message ?? '-',
+    ...(page ? { 'Sent from page': `https://movexlogistics.fi${page}` } : {}),
   });
 }
 
@@ -250,6 +273,7 @@ runtime?.serve(async (request) => {
   }
 
   const quoteId = crypto.randomUUID();
+  const page = sourcePage(body.return_path);
   const advanceCents = payOnline && numberOfMovers !== null ? advanceCentsByMovers.get(numberOfMovers)! * (advanceHours as number) : null;
 
   const quote: QuoteRequest = {
@@ -310,7 +334,11 @@ runtime?.serve(async (request) => {
     return jsonResponse({ success: false }, 500);
   }
 
-  await notifyByEmail(quote, advanceCents !== null ? { amountCents: advanceCents, hours: advanceHours as number } : undefined, note);
+  // Side by side, so the customer does not wait longer than before.
+  await Promise.all([
+    notifyByEmail(quote, advanceCents !== null ? { amountCents: advanceCents, hours: advanceHours as number } : undefined, note, page),
+    saveSourcePage(supabaseUrl, quoteId, page),
+  ]);
 
   if (advanceCents !== null && numberOfMovers !== null) {
     const checkoutUrl = paymentLinkUrl({ quoteId, movers: numberOfMovers, hours: advanceHours as number, email: quote.email, lang });
