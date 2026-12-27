@@ -99,6 +99,7 @@ export default function Footer() {
                 </li>
               ))}
               <li><a href={servicesPath(lang)} className="transition-colors hover:text-white">{SERVICES.h1[lang]}</a></li>
+              <li><a href={lang === 'fi' ? 'https://clean.movexlogistics.fi/' : 'https://clean.movexlogistics.fi/en/'} className="transition-colors hover:text-white">{lang === 'fi' ? 'Siivouspalvelut' : 'Cleaning services'}</a></li>
               <li>
                 <a
                   href="https://g.page/r/CTGqc8Xz2oTHEAE/review"
