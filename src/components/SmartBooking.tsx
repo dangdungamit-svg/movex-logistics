@@ -8,6 +8,7 @@ import type { Place } from '@/lib/places';
 import { WHATSAPP_NUMBER } from '@/i18n/translations';
 import { count } from '@/lib/analytics';
 import { fullDateText, isFullDate } from '@/lib/fullDates';
+import { CREWS, START_TIMES, busyTimes, clock, heldMinutes, isFree } from '@/lib/slots';
 
 export type L = 'fi' | 'en';
 type P = [string, string];
@@ -49,16 +50,11 @@ const WHAT: P[] = [['Koti', 'Home'], ['Yksittäinen tavara', 'Single item'], ['Y
 
 export interface Preset { pack?: string; n: number }
 
-// Every time can always be asked for. The exact time is agreed with the customer afterwards.
-const TIMES: { v: string | null; n: P }[] = [
-  { v: '09:00', n: ['Aamupäivä', 'Morning'] }, { v: '13:00', n: ['Iltapäivä', 'Afternoon'] },
-  { v: '17:00', n: ['Ilta', 'Evening'] }, { v: null, n: ['Joustava', 'Flexible'] },
-];
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 const showDate = (s: string) => s.split('-').reverse().map(Number).join('.');
 
 const empty = {
-  what: 0, from: '', to: '', date: '', time: 0,
+  what: 0, from: '', to: '', date: '', time: '',
   f1: '', l1: '', f2: '', l2: '', m2: '', boxes: '', items: '', fix: false,
   name: '', phone: '', email: '', website: '', consent: false,
 };
@@ -105,11 +101,19 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const cFrom = places.from?.city ?? '';
   const cTo = places.to?.city ?? '';
   const local = isLocal(places.from, places.to);
-  const at = TIMES[f.time].n[i].toLowerCase();
   const chosen = local ? pack : FIXED;
   const hourly = PACKS.find((p) => p.value === chosen);
   const pk = pay === 'quote' ? undefined : hourly;
   const isQuote = !pk;
+  const floorNr = (x: string) => parseInt(x.replace(/^\D+/, ''), 10) || 0;
+  const area = !places.from ? null : TAMPERE.includes(places.from.city) ? 'tampere' as const : CAPITAL.includes(places.from.city) ? 'capital' as const : null;
+  const held = heldMinutes({ what: f.what, m2: parseInt(f.m2, 10) || 0, boxes: parseInt(f.boxes, 10) || 0, fix: f.fix, movers: hourly ? hourly.movers : null, floors: [{ floor: floorNr(f.f1), lift: f.l1 }, { floor: floorNr(f.f2), lift: f.l2 }] });
+  const busyDay = busyTimes(area, f.date);
+  const canStart = (min: number) => !area || isFree(busyDay, min, held, CREWS[area]);
+  // A time chosen earlier no longer counts if the day or the size of the job has changed so that it does not fit.
+  const time = f.time === 'flex' || START_TIMES.some((x) => clock(x) === f.time && canStart(x)) ? f.time : '';
+  const at = time === 'flex' ? t('joustava aika', 'flexible time') : time && t(`klo ${time.replace(/^0/, '').replace(':', '.')}`, time);
+  const when = `${showDate(f.date)}${at ? `, ${at}` : ''}`;
   const advance = pay === 'now' ? hours : 0;
   // 112.5 → "112,50 €" in Finnish and "€112.50" in English
   const euro = (n: number) => { const x = Number.isInteger(n) ? String(n) : n.toFixed(2); return i ? `€${x}` : `${x.replace('.', ',')} €`; };
@@ -167,6 +171,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
       if (!/\d/.test(f.f1) || !/\d/.test(f.f2)) return setErr(t('Lisää kerros molempiin osoitteisiin.', 'Please add the floor for both addresses.'));
       if ((parseInt(f.f1.replace(/^\D+/, ''), 10) > 1 && !f.l1) || (parseInt(f.f2.replace(/^\D+/, ''), 10) > 1 && !f.l2)) return setErr(t('Kerro, onko talossa hissi.', 'Please tell us if there is a lift.'));
       if (!f.items.trim()) return setErr(t('Kerro lyhyesti, mitä muutetaan.', 'Please tell us briefly what we are moving.'));
+      if (!time) return setErr(t('Valitse aloitusaika.', 'Please choose a start time.'));
       count('step3');
       return go(3);
     }
@@ -184,7 +189,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
         request_type: kind === 'quote' ? 'quote' : 'booking',
         name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim(), service: pk ? chosen : FIXED,
         pickup_location: pickup.slice(0, 300), destination: dest.slice(0, 300),
-        preferred_date: f.date, preferred_time: TIMES[f.time].v, number_of_movers: pk ? pk.movers : null,
+        preferred_date: f.date, preferred_time: time === 'flex' ? null : time, number_of_movers: pk ? pk.movers : null,
         number_of_rooms: null,
         large_items: f.items.trim(), message: [WHAT[f.what][i], carry && CARRY.find((c) => c.k === carry)?.note[i], extraText].filter(Boolean).join(' · '),
         elevator_available: null, stairs: null, parking_info: null,
@@ -243,7 +248,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
           : done === 'pay'
             ? t(`Maksat ennakkoon ${hourText(hours)}. Maksu vähennetään loppulaskusta.`, `You pay ${hourText(hours)} in advance. The payment is deducted from the final bill.`)
             : t('Varaus ei ole vielä vahvistettu. Otamme sinuun yhteyttä, sovimme tarkan ajan ja vahvistamme varauksen.', 'Your booking is not confirmed yet. We will contact you, agree the exact time and confirm the booking.')}</p>
-        <dl className="sb-sum"><dt>{t('Reitti', 'Route')}</dt><dd>{cFrom} → {cTo}</dd><dt>{t('Päivä', 'Date')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? `${pk.price} €/h, ${pk.n[i]}` : t('Kiinteä tarjous', 'Fixed quote')}</dd></dl>
+        <dl className="sb-sum"><dt>{t('Reitti', 'Route')}</dt><dd>{cFrom} → {cTo}</dd><dt>{t('Päivä', 'Date')}</dt><dd>{when}</dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? `${pk.price} €/h, ${pk.n[i]}` : t('Kiinteä tarjous', 'Fixed quote')}</dd></dl>
         <button type="button" className="mx-btn mx-gray" onClick={() => { setDone(null); setPay('after'); setHours(1); onMode?.(null); setF({ ...empty, what }); setPack(''); setCarry(''); floorFor.current = { from: '', to: '' }; setPlaces({ from: null, to: null }); go(1); }}>{t('Tee uusi pyyntö', 'Make another request')}</button>
       </div></div>
     );
@@ -254,14 +259,13 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
       <form onSubmit={next} noValidate>
         <div className="sb-bar" role="progressbar" aria-valuemin={1} aria-valuemax={3} aria-valuenow={step} aria-label={t('Vaihe', 'Step')}><i style={{ width: `${(step / 3) * 100}%` }} /></div>
         <div className="sb-h"><h2 tabIndex={-1}>{titles[step - 1][i]}</h2><span>{step}/3</span></div>
-        {step > 1 && <p className="sb-route">{cFrom} → {cTo} · {showDate(f.date)}, {at}</p>}
+        {step > 1 && <p className="sb-route">{cFrom} → {cTo} · {when}</p>}
 
         {step === 1 && <>
           <div className="mx-seg" role="group" aria-label={t('Mitä muutetaan', 'What are we moving')}>{WHAT.map((w, n) => <button type="button" key={w[1]} aria-pressed={n === f.what} className={n === f.what ? 'on' : ''} onClick={() => set('what', n)}>{w[i]}</button>)}</div>
           {addressField('from', t('Mistä', 'From'))}{addressField('to', t('Minne', 'To'))}
-          <div className="sb-g2 sb-when">
+          <div className="sb-when">
             <div className="mx-f"><label htmlFor="sb-date" id="sb-date-l">{t('Päivä', 'Date')}</label><DateField id="sb-date" value={f.date} min={minDay} en={lang === 'en'} onChange={(v) => { set('date', v); setErr(''); }} /></div>
-            <div className="mx-f"><label htmlFor="sb-time">{t('Aika', 'Time')}</label><select id="sb-time" value={f.time} onChange={(e) => set('time', Number(e.target.value))}>{TIMES.map((x, n) => <option key={x.n[1]} value={n}>{x.n[i]}</option>)}</select></div>
           </div>
           <p className="sb-hint" role="status">{isFullDate(f.date) ? fullDateText(lang === 'fi') : !cFrom || !cTo ? t('Ala kirjoittaa katua ja valitse osoite listalta.', 'Start typing the street and choose the address from the list.') : local ? t('Paikallinen muutto: valitse tuntihinta tai kiinteä hinta.', 'Local move: choose an hourly rate or a fixed price.') : t('Muutto toiseen kaupunkiin: lähetämme sinulle kiinteän hinnan.', 'Moving to another city: we send you a fixed price.')}</p>
         </>}
@@ -290,6 +294,13 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
             <div className="mx-f"><label htmlFor="sb-m2">{t('Koko, m² (jos tiedät)', 'Size, m² (if known)')}</label><input id="sb-m2" inputMode="numeric" value={f.m2} onChange={(e) => set('m2', e.target.value)} placeholder="45" maxLength={4} /></div>
             <div className="mx-f"><label htmlFor="sb-boxes">{t('Laatikoita (arvio)', 'Boxes (a guess)')}</label><input id="sb-boxes" inputMode="numeric" value={f.boxes} onChange={(e) => set('boxes', e.target.value)} placeholder="15" maxLength={3} /></div>
           </div>}
+          <div className="sb-times" role="group" aria-labelledby="sb-time-l">
+            <div className="sb-tl" id="sb-time-l">{t('Aloitusaika', 'Start time')} {showDate(f.date)}</div>
+            <div className="sb-slots">
+              <button type="button" className={`flex${time === 'flex' ? ' on' : ''}`} aria-pressed={time === 'flex'} onClick={() => { set('time', 'flex'); setErr(''); }}>{t('Aika on joustava', 'My time is flexible')}</button>
+              {START_TIMES.map((x) => { const c = clock(x), ok = canStart(x); return <button type="button" key={x} disabled={!ok} className={time === c ? 'on' : ''} aria-pressed={time === c} aria-label={ok ? c : `${c}, ${t('ei varattavissa', 'not available')}`} onClick={() => { set('time', c); setErr(''); }}>{c}</button>; })}
+            </div>
+          </div>
         </>}
 
         {step === 3 && <>
@@ -299,7 +310,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
             <div className="mx-f"><label htmlFor="sb-email">{t('Sähköposti', 'Email')}</label><input id="sb-email" type="email" value={f.email} onChange={(e) => set('email', e.target.value)} autoComplete="email" maxLength={254} /></div>
           </div>
           <label className="sb-hp" aria-hidden="true">Website<input tabIndex={-1} autoComplete="off" value={f.website} onChange={(e) => set('website', e.target.value)} /></label>
-          <dl className="sb-sum"><dt>{t('Aika', 'Time')}</dt><dd>{showDate(f.date)}, {at}</dd><dt>{t('Mistä', 'From')}</dt><dd>{f.from}<br /><small>{floorText(f.f1, f.l1)}</small></dd><dt>{t('Minne', 'To')}</dt><dd>{f.to}<br /><small>{floorText(f.f2, f.l2)}</small></dd>
+          <dl className="sb-sum"><dt>{t('Aika', 'Time')}</dt><dd>{when}</dd><dt>{t('Mistä', 'From')}</dt><dd>{f.from}<br /><small>{floorText(f.f1, f.l1)}</small></dd><dt>{t('Minne', 'To')}</dt><dd>{f.to}<br /><small>{floorText(f.f2, f.l2)}</small></dd>
             <dt>{t('Tavarat', 'Items')}</dt><dd className="sb-items">{f.items.trim()}{extraText && <><br /><small>{extraText}</small></>}<br /><button type="button" className="sb-edit" onClick={() => go(2)}>{t('Muuta tietoja', 'Edit details')}</button></dd><dt>{t('Hinta', 'Price')}</dt><dd>{pk ? <><b>{pk.price} €/h</b> {pk.n[i]}<br /><small>{t('Sis. alv. Laskutus alkaa noutopaikalla ja päättyy, kun purku on valmis. Vähintään 1 h, sitten 30 min jaksot.', 'Incl. VAT. Billing starts at the pickup and ends when unloading is done. Minimum 1 h, then 30 min steps.')}</small></> : <><b>{t('Kiinteä tarjous', 'Fixed quote')}</b></>}</dd></dl>
           {hourly && <div className="sb-opts" role="radiogroup" aria-label={t('Maksutapa', 'Payment')}>
             <div className="sb-tl">{t('Miten haluat jatkaa?', 'How would you like to continue?')}</div>
