@@ -6,6 +6,7 @@ import { exactAddress, loadAddresses, needsNumber, type Address } from '@/lib/ad
 import type { Place } from '@/lib/places';
 import { WHATSAPP_NUMBER } from '@/i18n/translations';
 import { count } from '@/lib/analytics';
+import { fullDateText, isFullDate } from '@/lib/fullDates';
 
 export type L = 'fi' | 'en';
 type P = [string, string];
@@ -155,6 +156,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
       setBad(null);
       confirmPlace('from', found.from!.place); confirmPlace('to', found.to!.place);
       if (!f.date || f.date < today()) return setErr(t('Valitse muuttopäivä.', 'Please choose the moving date.'));
+      if (isFullDate(f.date)) { setErr(''); document.getElementById('sb-date')?.focus(); return; }
       count('step2');
       return go(2);
     }
@@ -260,7 +262,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
             <div className="mx-f"><label htmlFor="sb-date">{t('Päivä', 'Date')}</label><input id="sb-date" type="date" min={minDay} value={f.date} onChange={(e) => set('date', e.target.value)} /></div>
             <div className="mx-f"><label htmlFor="sb-time">{t('Aika', 'Time')}</label><select id="sb-time" value={f.time} onChange={(e) => set('time', Number(e.target.value))}>{TIMES.map((x, n) => <option key={x.n[1]} value={n}>{x.n[i]}</option>)}</select></div>
           </div>
-          <p className="sb-hint">{!cFrom || !cTo ? t('Ala kirjoittaa katua ja valitse osoite listalta.', 'Start typing the street and choose the address from the list.') : local ? t('Paikallinen muutto: valitse tuntihinta tai kiinteä hinta.', 'Local move: choose an hourly rate or a fixed price.') : t('Muutto toiseen kaupunkiin: lähetämme sinulle kiinteän hinnan.', 'Moving to another city: we send you a fixed price.')}</p>
+          <p className="sb-hint" role="status">{isFullDate(f.date) ? fullDateText(lang === 'fi') : !cFrom || !cTo ? t('Ala kirjoittaa katua ja valitse osoite listalta.', 'Start typing the street and choose the address from the list.') : local ? t('Paikallinen muutto: valitse tuntihinta tai kiinteä hinta.', 'Local move: choose an hourly rate or a fixed price.') : t('Muutto toiseen kaupunkiin: lähetämme sinulle kiinteän hinnan.', 'Moving to another city: we send you a fixed price.')}</p>
         </>}
 
         {step === 2 && <>

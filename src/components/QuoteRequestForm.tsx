@@ -3,6 +3,7 @@ import { useEffect, useState, type FormEvent } from 'react';
 import { CreditCard, MessageCircle, Mail } from 'lucide-react';
 import { trackContactConversion } from '@/lib/analytics';
 import { supabase } from '@/lib/supabase';
+import { fullDateText, isFullDate } from '@/lib/fullDates';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { COMPANY, WHATSAPP_NUMBER } from '@/i18n/translations';
 import { QUOTE_PREF_EVENT } from '@/components/FixedPriceQuote';
@@ -95,6 +96,7 @@ export default function QuoteRequestForm() {
       if (get('name').length < 2 || (pref === 'hourly' && !get('package')) || (!phone && !email) || !get('pickup') || !get('delivery') || !get('date') || form.get('consent') !== 'on') {
         return q.errDirectRequired;
       }
+      if (isFullDate(get('date'))) return fullDateText(lang === 'fi');
     } else if (!phone && !email) {
       return q.errContact;
     }
