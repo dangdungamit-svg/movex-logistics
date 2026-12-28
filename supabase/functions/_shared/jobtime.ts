@@ -55,8 +55,7 @@ export function workMinutes(j: Job) {
   return Math.ceil((min * (CREW_SPEED[j.movers ?? 2] ?? 1) - 1) / 30) * 30;
 }
 
-export const START_TIMES = Array.from({ length: 29 }, (_, n) => 420 + n * 30); // 7:00–21:00
-export const DAY_END = 22 * 60; // work should be finished by 22:00, when quiet hours start in most buildings
+export const START_TIMES = Array.from({ length: 31 }, (_, n) => 420 + n * 30); // 7:00–22:00
 export const clock = (min: number) => `${String(Math.floor(min / 60)).padStart(2, '0')}:${String(min % 60).padStart(2, '0')}`;
 
 /** True if one more job of this length fits in the area from this start time, with the gap kept before and after it. */

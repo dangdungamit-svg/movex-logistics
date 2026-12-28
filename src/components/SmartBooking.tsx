@@ -8,7 +8,7 @@ import type { Place } from '@/lib/places';
 import { WHATSAPP_NUMBER } from '@/i18n/translations';
 import { count } from '@/lib/analytics';
 import { fullDateText, isFullDate } from '@/lib/fullDates';
-import { CREWS, DAY_END, START_TIMES, clock, isFree, loadBusy, workMinutes, type AreaBusy } from '@/lib/slots';
+import { CREWS, START_TIMES, clock, isFree, loadBusy, workMinutes, type AreaBusy } from '@/lib/slots';
 
 export type L = 'fi' | 'en';
 type P = [string, string];
@@ -109,8 +109,8 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const floorNr = (x: string) => parseInt(x.replace(/^\D+/, ''), 10) || 0;
   const area = !places.from ? null : TAMPERE.includes(places.from.city) ? 'tampere' as const : CAPITAL.includes(places.from.city) ? 'capital' as const : null;
   const job = { what: f.what, items: f.items, m2: parseInt(f.m2, 10) || 0, boxes: parseInt(f.boxes, 10) || 0, fix: f.fix, movers: hourly ? hourly.movers : null, floors: [{ floor: floorNr(f.f1), lift: f.l1 }, { floor: floorNr(f.f2), lift: f.l2 }] };
-  const work = workMinutes(job), lastStart = Math.max(START_TIMES[0], DAY_END - work);
-  const fits = (taken: AreaBusy, min: number) => min <= lastStart && (!area || isFree(taken[area]?.[f.date] ?? [], min, work, CREWS[area]));
+  const work = workMinutes(job);
+  const fits = (taken: AreaBusy, min: number) => !area || isFree(taken[area]?.[f.date] ?? [], min, work, CREWS[area]);
   const canStart = (min: number) => fits(taken, min);
   // A time chosen earlier no longer counts if the day or the size of the job has changed so that it does not fit.
   const time = f.time === 'flex' || START_TIMES.some((x) => clock(x) === f.time && canStart(x)) ? f.time : '';
