@@ -7,7 +7,7 @@ export type Area = 'tampere' | 'capital';
 
 // Jobs that can run at the same time in one area.
 export const CREWS: Record<Area, number> = { tampere: 1, capital: 1 };
-const GAP = 60; // if a job runs half an hour late, there is still time to reach the next customer
+const GAP = 30; // to reach the next customer. If a job runs late, the customer gets a message.
 // Home size in m² → minutes for two movers, driving inside the city included.
 const SIZE: [number, number][] = [[15, 60], [20, 90], [30, 120], [45, 150], [60, 195], [80, 255], [100, 330], [130, 420]];
 const CREW_SPEED: Record<number, number> = { 0: 1.2, 1: 1.4, 2: 1, 3: 0.8 };
@@ -48,7 +48,8 @@ export function itemMinutes(text: string, boxes: number) {
 /** Working time in minutes, rounded up to the next half hour. */
 export function workMinutes(j: Job) {
   // The listed items and boxes decide. The size of the home is used only if nothing in the list is recognised.
-  let min = itemMinutes(j.items, j.boxes) || (j.what === 1 ? 60 : j.m2 > 0 ? sizeMinutes(j.m2) : 150);
+  // Before anything is written, a short job is assumed, so no time looks closed without a reason.
+  let min = itemMinutes(j.items, j.boxes) || (j.what === 1 ? 60 : j.m2 > 0 ? sizeMinutes(j.m2) : j.items.trim() ? 150 : 60);
   min = Math.max(min, 45);
   for (const { floor, lift } of j.floors) if (lift === 'n' && floor > 1) min += Math.min(45, (floor - 1) * 15);
   if (j.fix) min += 30;
