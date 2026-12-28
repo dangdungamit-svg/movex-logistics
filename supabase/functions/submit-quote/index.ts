@@ -52,7 +52,6 @@ const allowedServices = new Set([
   'Not sure — recommend an option',
 ]);
 
-const partOfDay: Record<string, string> = { '09:00': 'Morning', '13:00': 'Afternoon', '17:00': 'Evening' };
 // Package names as the owner reads them in the email.
 const packageNames = ['Pakettiauto + kuljettaja – 50 €/h', '1 muuttomies + auto – 75 €/h', '2 muuttomiestä + auto – 100 €/h', '3 muuttomiestä + auto – 125 €/h'];
 
@@ -178,7 +177,7 @@ async function notifyByEmail(request: QuoteRequest, payment?: { amountCents: num
     Pickup: request.pickup_location ?? '-',
     Destination: request.destination ?? '-',
     'Preferred date': request.preferred_date ?? '-',
-    'Preferred time': partOfDay[request.preferred_time ?? ''] ?? request.preferred_time ?? 'Flexible',
+    'Preferred time': request.preferred_time ?? 'Flexible',
     'Large items': request.large_items ?? '-',
     'Online payment': payment
       ? `Customer is paying the booking advance €${(payment.amountCents / 100).toFixed(2)} (${payment.hours} h) online (wait for the PAID email)`
