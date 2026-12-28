@@ -1,4 +1,5 @@
-import { alreadyBooked, getBusy } from '../_shared/availability.ts';
+import { alreadyBooked, getAreaBusy, getBusy, jobOf } from '../_shared/availability.ts';
+import { areaOf, clock, workMinutes } from '../_shared/jobtime.ts';
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -266,8 +267,16 @@ runtime?.serve(async (request) => {
   // A busy calendar never stops a request: the owner only sees it in the email and agrees the time with the customer.
   let note: string | undefined;
   try {
-    const taken = alreadyBooked(await getBusy(true), preferredDate, preferredTime ?? null);
-    note = taken ? `Your calendar already has something at ${taken} that day.` : 'Your calendar is free at that time.';
+    const area = preferredTime ? areaOf(pickup.replace(/\([^)]*\)\s*$/, '')) : null;
+    if (area && preferredTime && numberOfMovers !== null) {
+      const [h, m] = preferredTime.split(':').map(Number), start = h * 60 + m;
+      const work = workMinutes(jobOf({ pickup, destination, items: largeItems, message, movers: numberOfMovers }));
+      const hits = ((await getAreaBusy())[area][preferredDate] ?? []).filter(([x, y]) => x < start + work && y > start);
+      note = `${hits.length ? `Another job in this area at ${hits.map(([x, y]) => `${clock(x)}–${clock(y)}`).join(', ')} that day.` : 'This time is free in this area.'} Estimated work ${work / 60} h (${clock(start)}–${clock(start + work)}).`;
+    } else {
+      const taken = alreadyBooked(await getBusy(true), preferredDate, preferredTime ?? null);
+      note = taken ? `Your calendar already has something at ${taken} that day.` : 'Your calendar is free at that time.';
+    }
   } catch (error) {
     console.error('Calendar check failed.', error instanceof Error ? error.message : 'unknown error');
   }

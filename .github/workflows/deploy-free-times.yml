@@ -1,0 +1,33 @@
+name: Deploy free-times Edge Function
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "supabase/functions/free-times/**"
+      - "supabase/functions/_shared/**"
+      - ".github/workflows/deploy-free-times.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-free-times
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_PROJECT_ID: engxpijppqnlzlxxztjc
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Deploy free-times
+        run: supabase functions deploy free-times --project-ref "$SUPABASE_PROJECT_ID" --yes

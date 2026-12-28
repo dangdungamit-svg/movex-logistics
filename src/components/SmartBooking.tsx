@@ -8,7 +8,7 @@ import type { Place } from '@/lib/places';
 import { WHATSAPP_NUMBER } from '@/i18n/translations';
 import { count } from '@/lib/analytics';
 import { fullDateText, isFullDate } from '@/lib/fullDates';
-import { CREWS, DAY_END, START_TIMES, busyTimes, clock, heldMinutes, isFree, workMinutes } from '@/lib/slots';
+import { CREWS, DAY_END, START_TIMES, clock, isFree, loadBusy, workMinutes, type AreaBusy } from '@/lib/slots';
 
 export type L = 'fi' | 'en';
 type P = [string, string];
@@ -82,6 +82,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const [places, setPlaces] = useState<{ from: Address | null; to: Address | null }>({ from: null, to: null });
   const [bad, setBad] = useState<'from' | 'to' | null>(null);
   const [minDay, setMinDay] = useState<string>();
+  const [taken, setTaken] = useState<AreaBusy>({});
   const card = useRef<HTMLDivElement>(null);
 
   // Set after mount, because the page HTML is built ahead of time.
@@ -108,9 +109,9 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const floorNr = (x: string) => parseInt(x.replace(/^\D+/, ''), 10) || 0;
   const area = !places.from ? null : TAMPERE.includes(places.from.city) ? 'tampere' as const : CAPITAL.includes(places.from.city) ? 'capital' as const : null;
   const job = { what: f.what, items: f.items, m2: parseInt(f.m2, 10) || 0, boxes: parseInt(f.boxes, 10) || 0, fix: f.fix, movers: hourly ? hourly.movers : null, floors: [{ floor: floorNr(f.f1), lift: f.l1 }, { floor: floorNr(f.f2), lift: f.l2 }] };
-  const held = heldMinutes(job), lastStart = Math.max(START_TIMES[0], DAY_END - workMinutes(job));
-  const busyDay = busyTimes(area, f.date);
-  const canStart = (min: number) => min <= lastStart && (!area || isFree(busyDay, min, held, CREWS[area]));
+  const work = workMinutes(job), lastStart = Math.max(START_TIMES[0], DAY_END - work);
+  const fits = (taken: AreaBusy, min: number) => min <= lastStart && (!area || isFree(taken[area]?.[f.date] ?? [], min, work, CREWS[area]));
+  const canStart = (min: number) => fits(taken, min);
   // A time chosen earlier no longer counts if the day or the size of the job has changed so that it does not fit.
   const time = f.time === 'flex' || START_TIMES.some((x) => clock(x) === f.time && canStart(x)) ? f.time : '';
   const at = time === 'flex' ? t('joustava aika', 'flexible time') : time && t(`klo ${time.replace(/^0/, '').replace(':', '.')}`, time);
@@ -163,6 +164,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
       confirmPlace('from', found.from!.place); confirmPlace('to', found.to!.place);
       if (!f.date || f.date < today()) return setErr(t('Valitse muuttopäivä.', 'Please choose the moving date.'));
       if (isFullDate(f.date)) { setErr(''); document.getElementById('sb-date')?.focus(); return; }
+      void loadBusy().then(setTaken);
       count('step2');
       return go(2);
     }
@@ -183,6 +185,12 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
     if (f.name.trim().length < 2 || !f.phone.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.trim())) return setErr(t('Lisää nimi, puhelin ja toimiva sähköposti.', 'Please add your name, phone and a valid email.'));
     if (!f.consent) return setErr(t('Rastita ruutu, niin voit lähettää pyynnön.', 'Please tick the box to send your request.'));
     setErr(''); setBusy(true);
+    if (time !== 'flex' && area) {
+      // Someone else may have taken the time while this form was being filled in.
+      const now = await loadBusy(), [h, m] = time.split(':').map(Number);
+      setTaken(now);
+      if (!fits(now, h * 60 + m)) { setBusy(false); go(2); return setErr(t('Tämä aika ehdittiin juuri varata. Valitse toinen aika.', 'This time was just taken. Please choose another time.')); }
+    }
     const pickup = `${f.from.trim()} (${floorText(f.f1, f.l1)})`;
     const dest = `${f.to.trim()} (${floorText(f.f2, f.l2)})`;
     try {
