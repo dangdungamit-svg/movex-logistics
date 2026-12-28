@@ -297,7 +297,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
           <div className="sb-times" role="group" aria-labelledby="sb-time-l">
             <div className="sb-tl" id="sb-time-l">{t('Aloitusaika', 'Start time')} {showDate(f.date)}</div>
             <div className="sb-slots">
-              <button type="button" className={`flex${time === 'flex' ? ' on' : ''}`} aria-pressed={time === 'flex'} onClick={() => { set('time', 'flex'); setErr(''); }}>{t('Aika on joustava', 'My time is flexible')}</button>
+              <button type="button" className={`sb-any${time === 'flex' ? ' on' : ''}`} aria-pressed={time === 'flex'} onClick={() => { set('time', 'flex'); setErr(''); }}>{t('Aika on joustava', 'My time is flexible')}</button>
               {START_TIMES.map((x) => { const c = clock(x), ok = canStart(x); return <button type="button" key={x} disabled={!ok} className={time === c ? 'on' : ''} aria-pressed={time === c} aria-label={ok ? c : `${c}, ${t('ei varattavissa', 'not available')}`} onClick={() => { set('time', c); setErr(''); }}>{c}</button>; })}
             </div>
           </div>
