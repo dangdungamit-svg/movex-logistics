@@ -115,14 +115,23 @@ export function jobOf(h: Pick<Hold, 'pickup' | 'destination' | 'items' | 'messag
   };
 }
 
+const DRIVE_MIN = 180; // Tampere to a pickup in the capital area, with some margin
+// The delivery address in a calendar entry: its own line and the two below it, or the end of "Helsinki → Tampere" in the title.
+const deliveryOf = (e: ICAL.Event) => (e.description ?? '').match(/^\W*(?:delivery|destination|to)\b.*(?:\n.+){0,2}/im)?.[0] ?? (e.summary ?? '').split('→')[1] ?? '';
+
 export function areaBusyFrom(ics: string, recent: Hold[], now = Date.now()): AreaBusy {
   const out: AreaBusy = { tampere: {}, capital: {} };
   const known = new Set<string>();
   const isJob = (e: ICAL.Event) => /movex|apukuski/i.test(`${e.summary ?? ''}`) || /^\s*(pickup|customer)\b/im.test(e.description ?? '');
   const each = (e: ICAL.Event, day: string) => { for (const m of (e.description ?? '').matchAll(/\+?\d[\d ()-]{6,}\d/g)) known.add(`${day}|${digits(m[0])}`); };
+  // A move from the capital area to Tampere is done with the Tampere van, which first has to drive there.
+  const toTampere = (e: ICAL.Event) => areaOf(e.location ?? '') === 'capital' && areaOf(deliveryOf(e)) === 'tampere';
   for (const area of ['tampere', 'capital'] as const) {
-    const busy = busyFromIcs(ics, now, (e) => isJob(e) && areaOf(e.location ?? '') === area, each);
+    const busy = busyFromIcs(ics, now, (e) => isJob(e) && areaOf(e.location ?? '') === area && !toTampere(e), each);
     for (const [day, list] of Object.entries(busy)) out[area][day] = [...list];
+  }
+  for (const [day, list] of Object.entries(busyFromIcs(ics, now, (e) => isJob(e) && toTampere(e)))) {
+    for (const [a, b] of list) add(out.tampere, day, Math.max(0, a - DRIVE_MIN), b);
   }
   for (const h of recent) {
     // Already in the calendar: the time there has been checked by a person, so it counts instead.

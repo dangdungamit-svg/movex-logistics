@@ -111,7 +111,9 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const job = { what: f.what, items: f.items, m2: parseInt(f.m2, 10) || 0, boxes: parseInt(f.boxes, 10) || 0, fix: f.fix, movers: hourly ? hourly.movers : null, floors: [{ floor: floorNr(f.f1), lift: f.l1 }, { floor: floorNr(f.f2), lift: f.l2 }] };
   const work = workMinutes(job);
   const fits = (taken: AreaBusy, min: number) => !area || isFree(taken[area]?.[f.date] ?? [], min, work, CREWS[area]);
-  const canStart = (min: number) => fits(taken, min);
+  // Today only times at least an hour from now can be chosen.
+  const passed = (min: number) => { const d = new Date(); return f.date === today() && min < d.getHours() * 60 + d.getMinutes() + 60; };
+  const canStart = (min: number) => !passed(min) && fits(taken, min);
   // A time chosen earlier no longer counts if the day or the size of the job has changed so that it does not fit.
   const time = f.time === 'flex' || START_TIMES.some((x) => clock(x) === f.time && canStart(x)) ? f.time : '';
   const at = time === 'flex' ? t('joustava aika', 'flexible time') : time && t(`klo ${time.replace(/^0/, '').replace(':', '.')}`, time);
