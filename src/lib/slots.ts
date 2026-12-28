@@ -1,6 +1,7 @@
 // How long a job keeps a crew busy, and which start times are still free in each area.
 // The customer never sees the estimate. It only decides which times can be chosen.
-export interface Job { what: number; m2: number; boxes: number; fix: boolean; movers: number | null; floors: { floor: number; lift: string }[] }
+export type Amount = 'little' | 'normal' | 'lots';
+export interface Job { what: number; items: string; amount: Amount; m2: number; boxes: number; fix: boolean; movers: number | null; floors: { floor: number; lift: string }[] }
 export type Busy = [number, number][]; // minutes from midnight
 export type Area = 'tampere' | 'capital';
 
@@ -20,11 +21,40 @@ function sizeMinutes(m2: number) {
   return SIZE[SIZE.length - 1][1];
 }
 
+// Minutes for two movers to carry one item out, secure it and carry it in. The last part of a Finnish compound decides:
+// "sohvapöytä" is a table and "pöytälamppu" is a lamp.
+const ITEMS: [string, number][] = [
+  ['piano|flyygeli', 45], ['huonekalu|furniture', 15],
+  ['sohva|sofa|couch|divaani', 12],
+  ['sänk|säng|bed(?!side)|pesukone|pesutorni|washing machine|dishwasher|washer|dryer|kuivausrum|jääkaap|fridge|refrigerator|pakast|freezer|(?<!aalto)uuni|liesi|kaap|kaapp|wardrobe|closet|cabinet', 10],
+  ['pöy|table|desk|lipasto|drawers|dresser|hylly|shelf|shelves|bookcase|senk|sideboard|vitriini', 6],
+  ['taso|stand|bench|penk|nojatuol|armchair|recliner', 5], ['patja|mattress|renka|tires|tyres', 4], ['pyör|bike|bicycle|ratta|stroller', 3],
+  ['tuol|chair|jakkar|stool|lamp|valaisi|tv|televisio|näyttö|näytö|monitor|tietokone|computer|matto|matot|rug|carpet|peili|mirror|kasvi|plant|taulu|mikro|microwave|aaltouuni', 2],
+];
+const FIND = new RegExp(`(?:(?<![\\dx])(\\d{1,2})\\s*(?:x|kpl|pcs)?\\s+(?:\\p{L}+\\s+)??)?[\\p{L}-]*(?:${ITEMS.map(([w]) => `(${w})`).join('|')})\\p{L}*`, 'giu');
+const BOXES = /(?<!\d)(\d{1,3})\s*(?:x\s*)?(?:\p{L}+\s+)??\p{L}*(?:laatik|boxes|säkk|säkin|kass|bags)/giu;
+
+/** Minutes for the listed items and boxes, or 0 if nothing in the text is recognised. */
+export function itemMinutes(text: string, boxes: number) {
+  let min = 0;
+  for (const m of text.matchAll(FIND)) {
+    const kind = m.slice(2).findIndex((x) => x !== undefined), one = ITEMS[kind][1];
+    min += one * (one === 4 || one === 15 ? 1 : Math.min(20, Number(m[1]) || 1)); // tyres are one set
+  }
+  const n = boxes || [...text.matchAll(BOXES)].reduce((a, m) => a + Number(m[1]), 0);
+  return min || n ? 25 + min + n * 1.2 : 0;
+}
+
 /** Working time in minutes, rounded up to the next half hour. */
 export function workMinutes(j: Job) {
-  let min = j.what === 1 ? 60 : j.m2 > 0 ? sizeMinutes(j.m2) : 150;
+  // What is moved decides. The size of the home only fills in what the customer has not listed.
+  const listed = itemMinutes(j.items, j.boxes), home = j.m2 > 0 ? sizeMinutes(j.m2) : 0;
+  let min = j.what === 1 ? listed || 60
+    : j.amount === 'little' ? listed || Math.min(home || 90, 90)
+      : j.amount === 'lots' ? Math.max(listed, home * 1.25) || 210
+        : Math.max(listed, home) || 150;
+  min = Math.max(min, 45);
   for (const { floor, lift } of j.floors) if (lift === 'n' && floor > 1) min += Math.min(45, (floor - 1) * 15);
-  if (j.what !== 1) min += Math.max(0, j.boxes - 25);
   if (j.fix) min += 30;
   return Math.ceil((min * (CREW_SPEED[j.movers ?? 2] ?? 1) - 1) / 30) * 30;
 }
