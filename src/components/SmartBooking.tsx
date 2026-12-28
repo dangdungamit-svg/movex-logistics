@@ -8,7 +8,7 @@ import type { Place } from '@/lib/places';
 import { WHATSAPP_NUMBER } from '@/i18n/translations';
 import { count } from '@/lib/analytics';
 import { fullDateText, isFullDate } from '@/lib/fullDates';
-import { CREWS, START_TIMES, busyTimes, clock, heldMinutes, isFree, type Amount } from '@/lib/slots';
+import { CREWS, START_TIMES, busyTimes, clock, heldMinutes, isFree } from '@/lib/slots';
 
 export type L = 'fi' | 'en';
 type P = [string, string];
@@ -55,7 +55,7 @@ const showDate = (s: string) => s.split('-').reverse().map(Number).join('.');
 
 const empty = {
   what: 0, from: '', to: '', date: '', time: '',
-  f1: '', l1: '', f2: '', l2: '', m2: '', boxes: '', amount: 'normal' as Amount, items: '', fix: false,
+  f1: '', l1: '', f2: '', l2: '', m2: '', boxes: '', items: '', fix: false,
   name: '', phone: '', email: '', website: '', consent: false,
 };
 
@@ -107,7 +107,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const isQuote = !pk;
   const floorNr = (x: string) => parseInt(x.replace(/^\D+/, ''), 10) || 0;
   const area = !places.from ? null : TAMPERE.includes(places.from.city) ? 'tampere' as const : CAPITAL.includes(places.from.city) ? 'capital' as const : null;
-  const held = heldMinutes({ what: f.what, items: f.items, amount: f.amount, m2: parseInt(f.m2, 10) || 0, boxes: parseInt(f.boxes, 10) || 0, fix: f.fix, movers: hourly ? hourly.movers : null, floors: [{ floor: floorNr(f.f1), lift: f.l1 }, { floor: floorNr(f.f2), lift: f.l2 }] });
+  const held = heldMinutes({ what: f.what, items: f.items, m2: parseInt(f.m2, 10) || 0, boxes: parseInt(f.boxes, 10) || 0, fix: f.fix, movers: hourly ? hourly.movers : null, floors: [{ floor: floorNr(f.f1), lift: f.l1 }, { floor: floorNr(f.f2), lift: f.l2 }] });
   const busyDay = busyTimes(area, f.date);
   const canStart = (min: number) => !area || isFree(busyDay, min, held, CREWS[area]);
   // A time chosen earlier no longer counts if the day or the size of the job has changed so that it does not fit.
@@ -121,7 +121,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
 
   const floorText = (n: string, lift: string) => `${t('kerros', 'floor')} ${n || '0'}${lift === 'y' ? t(', hissi', ', lift') : lift === 'n' ? t(', ei hissiä', ', no lift') : ''}`;
   // Size and boxes are asked only for homes and businesses, so never show or send them for a single item.
-  const extraText = [f.what !== 1 && f.amount !== 'normal' && (f.amount === 'little' ? t('vähän tavaraa', 'few things') : t('paljon tavaraa', 'a lot of things')), f.what !== 1 && f.m2 && `${f.m2} m²`, f.what !== 1 && f.boxes && `${f.boxes} ${t('laatikkoa', 'boxes')}`, f.fix && t('purku/kokoaminen', 'dismantling/assembly')].filter(Boolean).join(', ');
+  const extraText = [f.what !== 1 && f.m2 && `${f.m2} m²`, f.what !== 1 && f.boxes && `${f.boxes} ${t('laatikkoa', 'boxes')}`, f.fix && t('purku/kokoaminen', 'dismantling/assembly')].filter(Boolean).join(', ');
   const confirmPlace = (id: 'from' | 'to', p: Address) => {
     const key = `${p.street ?? p.name}|${p.city}`, old = floorFor.current[id];
     floorFor.current[id] = key;
@@ -290,10 +290,6 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
           {floorRow(t('Uusi osoite', 'New address'), f.to, 'f2', 'l2')}
           <div className="mx-f"><label htmlFor="sb-items">{t('Isot tavarat', 'Large items')}</label><textarea id="sb-items" rows={2} value={f.items} onChange={(e) => set('items', e.target.value)} placeholder={t('esim. kulmasohva 250 cm, sänky 160x200, pesukone', 'e.g. corner sofa 250 cm, bed 160x200, washing machine')} maxLength={1500} /></div>
           <label className="mx-consent"><input type="checkbox" id="sb-fix" checked={f.fix} onChange={(e) => set('fix', e.target.checked)} /><span>{t('Huonekaluja pitää purkaa tai koota', 'Some furniture needs taking apart or assembling')}</span></label>
-          {f.what !== 1 && <div className="sb-amount" role="group" aria-labelledby="sb-am-l">
-            <div className="sb-tl" id="sb-am-l">{t('Paljonko tavaraa on?', 'How much is there to move?')}</div>
-            <div className="mx-seg">{([['little', t('Vähän', 'A little')], ['normal', t('Normaalisti', 'Normal')], ['lots', t('Paljon', 'A lot')]] as const).map(([k, n]) => <button type="button" key={k} aria-pressed={f.amount === k} className={f.amount === k ? 'on' : ''} onClick={() => set('amount', k)}>{n}</button>)}</div>
-          </div>}
           {f.what !== 1 && <div className="sb-g2">
             <div className="mx-f"><label htmlFor="sb-m2">{t('Koko, m² (jos tiedät)', 'Size, m² (if known)')}</label><input id="sb-m2" inputMode="numeric" value={f.m2} onChange={(e) => set('m2', e.target.value)} placeholder="45" maxLength={4} /></div>
             <div className="mx-f"><label htmlFor="sb-boxes">{t('Laatikoita (arvio)', 'Boxes (a guess)')}</label><input id="sb-boxes" inputMode="numeric" value={f.boxes} onChange={(e) => set('boxes', e.target.value)} placeholder="15" maxLength={3} /></div>

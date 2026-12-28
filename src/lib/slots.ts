@@ -1,7 +1,6 @@
 // How long a job keeps a crew busy, and which start times are still free in each area.
 // The customer never sees the estimate. It only decides which times can be chosen.
-export type Amount = 'little' | 'normal' | 'lots';
-export interface Job { what: number; items: string; amount: Amount; m2: number; boxes: number; fix: boolean; movers: number | null; floors: { floor: number; lift: string }[] }
+export interface Job { what: number; items: string; m2: number; boxes: number; fix: boolean; movers: number | null; floors: { floor: number; lift: string }[] }
 export type Busy = [number, number][]; // minutes from midnight
 export type Area = 'tampere' | 'capital';
 
@@ -47,12 +46,8 @@ export function itemMinutes(text: string, boxes: number) {
 
 /** Working time in minutes, rounded up to the next half hour. */
 export function workMinutes(j: Job) {
-  // What is moved decides. The size of the home only fills in what the customer has not listed.
-  const listed = itemMinutes(j.items, j.boxes), home = j.m2 > 0 ? sizeMinutes(j.m2) : 0;
-  let min = j.what === 1 ? listed || 60
-    : j.amount === 'little' ? listed || Math.min(home || 90, 90)
-      : j.amount === 'lots' ? Math.max(listed, home * 1.25) || 210
-        : Math.max(listed, home) || 150;
+  // The listed items and boxes decide. The size of the home is used only if nothing in the list is recognised.
+  let min = itemMinutes(j.items, j.boxes) || (j.what === 1 ? 60 : j.m2 > 0 ? sizeMinutes(j.m2) : 150);
   min = Math.max(min, 45);
   for (const { floor, lift } of j.floors) if (lift === 'n' && floor > 1) min += Math.min(45, (floor - 1) * 15);
   if (j.fix) min += 30;
