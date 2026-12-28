@@ -56,7 +56,8 @@ export function workMinutes(j: Job) {
 /** Working time plus the gap before the next customer. */
 export const heldMinutes = (j: Job) => workMinutes(j) + GAP;
 
-export const START_TIMES = Array.from({ length: 21 }, (_, n) => 480 + n * 30); // 8:00–18:00
+export const START_TIMES = Array.from({ length: 29 }, (_, n) => 420 + n * 30); // 7:00–21:00
+export const DAY_END = 23 * 60; // work should be finished by 23:00
 export const clock = (min: number) => `${String(Math.floor(min / 60)).padStart(2, '0')}:${String(min % 60).padStart(2, '0')}`;
 
 /** True if one more job of this length fits in the area from this start time. */

@@ -16,6 +16,7 @@ export default function DateField({ id, value, min, en, onChange }: { id: string
   const [view, setView] = useState<[number, number]>([2027, 0]);
   const root = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
+  const pressed = useRef(false);
   const [y, m] = view;
 
   useEffect(() => {
@@ -39,7 +40,10 @@ export default function DateField({ id, value, min, en, onChange }: { id: string
 
   return (
     <div className="sb-date" ref={root} onKeyDown={(e) => { if (e.key === 'Escape' && open) { setOpen(false); button.current?.focus(); } }}>
-      <button type="button" id={id} ref={button} className="sb-date-b" aria-labelledby={`${id}-l ${id}`} aria-expanded={open} onClick={toggle}>
+      <button type="button" id={id} ref={button} className="sb-date-b" aria-labelledby={`${id}-l ${id}`} aria-expanded={open}
+        // With a mouse, open on press: leaving the address field can move this button before the click is finished.
+        onPointerDown={(e) => { pressed.current = e.pointerType === 'mouse' && e.button === 0; if (pressed.current) toggle(); }}
+        onClick={(e) => { if (pressed.current && e.detail > 0) pressed.current = false; else toggle(); }}>
         <span className={value ? '' : 'none'}>{value ? show(value) : en ? 'Choose' : 'Valitse'}</span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M3 10h18M8 3v4M16 3v4" /></svg>
       </button>

@@ -183,7 +183,7 @@
 
 /* Start times */
 .sb-times{margin-bottom:14px}.sb-times .sb-tl{margin-bottom:6px}
-.sb-slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.sb-slots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 .sb-slots button{min-height:44px;padding:0;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
 .sb-slots .sb-any{grid-column:1/-1}
 .sb-slots button.on{background:#c94f0a;border-color:#c94f0a;color:#fff;font-weight:700}
