@@ -2,6 +2,7 @@ import { Fragment, useEffect, useRef, useState, type FormEvent } from 'react';
 import { PRIVACY, TERMS, legalPath } from '@/i18n/legal';
 import { isPaymentConfirmed } from '@/lib/payment';
 import PlaceInput from '@/components/PlaceInput';
+import DateField from '@/components/DateField';
 import { exactAddress, loadAddresses, needsNumber, type Address } from '@/lib/addresses';
 import type { Place } from '@/lib/places';
 import { WHATSAPP_NUMBER } from '@/i18n/translations';
@@ -258,8 +259,8 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
         {step === 1 && <>
           <div className="mx-seg" role="group" aria-label={t('Mitä muutetaan', 'What are we moving')}>{WHAT.map((w, n) => <button type="button" key={w[1]} aria-pressed={n === f.what} className={n === f.what ? 'on' : ''} onClick={() => set('what', n)}>{w[i]}</button>)}</div>
           {addressField('from', t('Mistä', 'From'))}{addressField('to', t('Minne', 'To'))}
-          <div className="sb-g2">
-            <div className="mx-f"><label htmlFor="sb-date">{t('Päivä', 'Date')}</label><input id="sb-date" type="date" min={minDay} value={f.date} onChange={(e) => set('date', e.target.value)} /></div>
+          <div className="sb-g2 sb-when">
+            <div className="mx-f"><label htmlFor="sb-date" id="sb-date-l">{t('Päivä', 'Date')}</label><DateField id="sb-date" value={f.date} min={minDay} en={lang === 'en'} onChange={(v) => { set('date', v); setErr(''); }} /></div>
             <div className="mx-f"><label htmlFor="sb-time">{t('Aika', 'Time')}</label><select id="sb-time" value={f.time} onChange={(e) => set('time', Number(e.target.value))}>{TIMES.map((x, n) => <option key={x.n[1]} value={n}>{x.n[i]}</option>)}</select></div>
           </div>
           <p className="sb-hint" role="status">{isFullDate(f.date) ? fullDateText(lang === 'fi') : !cFrom || !cTo ? t('Ala kirjoittaa katua ja valitse osoite listalta.', 'Start typing the street and choose the address from the list.') : local ? t('Paikallinen muutto: valitse tuntihinta tai kiinteä hinta.', 'Local move: choose an hourly rate or a fixed price.') : t('Muutto toiseen kaupunkiin: lähetämme sinulle kiinteän hinnan.', 'Moving to another city: we send you a fixed price.')}</p>

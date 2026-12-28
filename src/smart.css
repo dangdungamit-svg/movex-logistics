@@ -166,3 +166,17 @@
 .sb-hours{display:grid;grid-template-columns:minmax(0,1fr) 48px 84px 48px;gap:8px;align-items:center;padding:4px 12px;font-size:15px;font-weight:600}
 .sb-hours button{height:48px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font-size:24px;line-height:1;cursor:pointer}.sb-hours button:disabled{opacity:.35;cursor:default}
 .sb-hours button:focus-visible{outline:3px solid #ffb27d;outline-offset:1px}.sb-hours output{text-align:center;font-weight:700}
+
+/* Calendar in the booking form */
+.sb-when{position:relative}
+.sb-date-b{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:50px;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:16px;text-align:left;cursor:pointer}
+.sb-date-b .none{color:var(--mut)}
+.sb-date-b:focus-visible,.sb-cal button:focus-visible{outline:3px solid #ffb27d;outline-offset:1px}
+.sb-cal{scroll-margin:80px 0;position:absolute;left:0;right:0;top:calc(100% - 6px);z-index:20;padding:12px;background:#fff;border:1.5px solid var(--line);border-radius:14px;box-shadow:0 16px 36px rgba(15,31,58,.22)}
+.sb-cal button{border:0;background:none;color:var(--ink);font:inherit;min-height:44px;border-radius:10px;cursor:pointer;padding:0}
+.sb-cal-h{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;text-align:center;margin-bottom:4px}.sb-cal-h button{font-size:26px;line-height:1}
+.sb-cal-g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center}.sb-cal-g small{font-size:13px;color:var(--mut);padding:4px 0}
+.sb-cal-g button:not(:disabled):hover{background:#fff1e8}
+.sb-cal button:disabled{color:#a3acba;cursor:not-allowed}
+.sb-cal-g button.full{background:#eef0f4;text-decoration:line-through}
+.sb-cal-g button.on{background:#c94f0a;color:#fff;font-weight:700}
