@@ -154,7 +154,42 @@ async function recentHolds(): Promise<Hold[]> {
   return await res.json();
 }
 
+// Times when every partner of an area is busy (partner app). If this cannot be read, the form works as without it.
+export interface PartnerBusy { area: Area; partner_id: number; day: string | null; start_min: number | null; end_min: number | null }
+export function addPartnerBusy(out: AreaBusy, rows: PartnerBusy[]): AreaBusy {
+  for (const area of ['tampere', 'capital'] as const) {
+    const mine = rows.filter((r) => r.area === area), partners = new Set(mine.map((r) => r.partner_id));
+    const taken = new Map<string, Set<number>>(); // "day quarter" → partners
+    for (const r of mine) {
+      if (!r.day || r.start_min === null || r.end_min === null) continue;
+      for (let q = Math.floor(r.start_min / 15); q * 15 < r.end_min; q++) {
+        const key = `${r.day} ${q}`;
+        taken.set(key, (taken.get(key) ?? new Set()).add(r.partner_id));
+      }
+    }
+    const full = [...taken].filter(([, who]) => who.size === partners.size).map(([key]) => key.split(' ')).map(([day, q]): [string, number] => [day, Number(q)])
+      .sort((a, b) => a[0].localeCompare(b[0]) || a[1] - b[1]);
+    for (let n = 0; n < full.length; n++) {
+      const [day, first] = full[n];
+      while (full[n + 1]?.[0] === day && full[n + 1][1] === full[n][1] + 1) n++;
+      add(out[area], day, first * 15, (full[n][1] + 1) * 15);
+    }
+  }
+  return out;
+}
+
+async function partnerBusy(): Promise<PartnerBusy[]> {
+  try {
+    const url = env('SUPABASE_URL'), key = env('SUPABASE_SERVICE_ROLE_KEY');
+    if (!url || !key) return [];
+    const res = await fetch(`${url}/rest/v1/rpc/partner_busy_times`, {
+      method: 'POST', headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' }, body: '{}', signal: AbortSignal.timeout(2_500),
+    });
+    return res.ok ? await res.json() : [];
+  } catch { return []; }
+}
+
 export async function getAreaBusy(): Promise<AreaBusy> {
-  const [ics, recent] = await Promise.all([calendarText(), recentHolds()]);
-  return areaBusyFrom(ics, recent);
+  const [ics, recent, partners] = await Promise.all([calendarText(), recentHolds(), partnerBusy()]);
+  return addPartnerBusy(areaBusyFrom(ics, recent), partners);
 }

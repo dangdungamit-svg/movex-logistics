@@ -1,0 +1,34 @@
+name: Deploy partner-app Edge Function
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "supabase/functions/partner-app/**"
+      - "supabase/functions/_shared/**"
+      - ".github/workflows/deploy-partner-app.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-partner-app
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_PROJECT_ID: engxpijppqnlzlxxztjc
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      # The function checks every call itself: a login, a one-time link or the timer's key.
+      - name: Deploy partner-app
+        run: supabase functions deploy partner-app --no-verify-jwt --project-ref "$SUPABASE_PROJECT_ID" --yes

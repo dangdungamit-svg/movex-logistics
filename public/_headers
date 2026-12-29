@@ -9,3 +9,7 @@
 /addr/*
   Cache-Control: public, max-age=86400
   X-Robots-Tag: noindex
+
+/partner/*
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex, nofollow
