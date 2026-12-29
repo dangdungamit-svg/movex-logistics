@@ -74,7 +74,9 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const floorFor = useRef<{ from: string; to: string }>({ from: '', to: '' });
   // How the customer wants to go on in the last step: pay later, pay some hours now, or get a price first.
   const [pay, setPay] = useState<'after' | 'now' | 'quote'>('after');
-  const [hours, setHours] = useState(1);
+  const [wanted, setHours] = useState(1);
+  // What the customer is typing in the hours field right now.
+  const [typed, setTyped] = useState<string | null>(null);
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
   const [confirmed, setConfirmed] = useState(false);
@@ -118,6 +120,11 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const time = f.time === 'flex' || START_TIMES.some((x) => clock(x) === f.time && canStart(x)) ? f.time : '';
   const at = time === 'flex' ? t('joustava aika', 'flexible time') : time && t(`klo ${time.replace(/^0/, '').replace(':', '.')}`, time);
   const when = `${showDate(f.date)}${at ? `, ${at}` : ''}`;
+  // The customer decides how many hours to pay. The only ceiling is the 10 000 € that one online payment can be.
+  const maxHours = Math.floor((10000 / (hourly?.price ?? 50)) * 2) / 2;
+  const clampHours = (n: number) => Math.min(maxHours, Math.max(1, Math.round(n * 2) / 2));
+  const hours = clampHours(wanted);
+  const pickHours = (n: number) => { setTyped(null); setHours(clampHours(n)); };
   const advance = pay === 'now' ? hours : 0;
   // 112.5 → "112,50 €" in Finnish and "€112.50" in English
   const euro = (n: number) => { const x = Number.isInteger(n) ? String(n) : n.toFixed(2); return i ? `€${x}` : `${x.replace('.', ',')} €`; };
@@ -332,9 +339,9 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
             ] as const).filter(([k]) => k !== 'now' || canPrepay(places.from)).map(([k, h, d, e]) => <Fragment key={k}><label className={pay === k ? 'on' : ''}><input type="radio" name="sb-how" checked={pay === k} onChange={() => { setPay(k); setErr(''); }} /><span><b>{h}</b><small>{d}</small></span><em>{e}</em></label>
             {k === 'now' && pay === 'now' && <div className="sb-hours">
               <span id="sb-hl">{t('Maksettavat tunnit', 'Hours to pay')}</span>
-              <button type="button" aria-label={t('Puoli tuntia vähemmän', 'Half an hour less')} disabled={hours <= 1} onClick={() => setHours((h) => Math.max(1, h - 0.5))}>−</button>
-              <output aria-live="polite" aria-labelledby="sb-hl">{hourText(hours)}</output>
-              <button type="button" aria-label={t('Puoli tuntia enemmän', 'Half an hour more')} disabled={hours >= 6} onClick={() => setHours((h) => Math.min(6, h + 0.5))}>+</button>
+              <button type="button" aria-label={t('Puoli tuntia vähemmän', 'Half an hour less')} disabled={hours <= 1} onClick={() => pickHours(hours - 0.5)}>−</button>
+              <input aria-labelledby="sb-hl" inputMode="decimal" maxLength={5} value={typed ?? String(hours).replace('.', i ? '.' : ',')} onFocus={(e) => e.target.select()} onChange={(e) => { const n = parseFloat(e.target.value.replace(',', '.')); if (n >= 1) setHours(clampHours(n)); setTyped(e.target.value); }} onBlur={() => setTyped(null)} />
+              <button type="button" aria-label={t('Puoli tuntia enemmän', 'Half an hour more')} disabled={hours >= maxHours} onClick={() => pickHours(hours + 0.5)}>+</button>
             </div>}</Fragment>)}
           </div>}
           <label className="mx-consent"><input type="checkbox" checked={f.consent} onChange={(e) => set('consent', e.target.checked)} /><span>{t('Olen lukenut ', 'I have read the ')}<a href={legalPath(PRIVACY, lang)} target="_blank" rel="noopener">{t('tietosuojaselosteen', 'privacy notice')}</a>{t(' ja hyväksyn ', ' and accept the ')}<a href={legalPath(TERMS, lang)} target="_blank" rel="noopener">{t('palveluehdot', 'terms of service')}</a>.</span></label>

@@ -34,7 +34,7 @@ interface SubmitQuoteBody extends Partial<QuoteRequest> {
   return_path?: unknown;
 }
 
-// Price of one hour, VAT included. The online booking advance is 1 to 6 hours in half-hour steps.
+// Price of one hour, VAT included. The customer chooses how many hours to pay online, in half-hour steps from 1 hour.
 const advanceCentsByMovers = new Map<number, number>([
   [0, 5000],
   [1, 7500],
@@ -103,16 +103,22 @@ const paymentLinks: string[][] = [
   ['8x228tgq34gD6iZf2ReZ203', '5kQ8wR3DhcN936Ng6VeZ20z', 'bJe3cxa1F8wT5eV07XeZ207', '28E7sN8XB8wT6iZ1c1eZ20A', '4gM3cx8XBfZl7n33k9eZ20B', '28EaEZflZaF1ePv8EteZ20C', '3cI00lgq35kH6iZdYNeZ20D', '28E00l8XB00ndLr2g5eZ20E', '7sYaEZa1FdRd22J6wleZ20F', '4gM6oJ1v914rcHnf2ReZ20G', '28E5kFa1FdRdazf5sheZ20H'],
 ];
 const linkIndex = (hours: number) => (hours - 1) * 2;
-const validHours = (h: unknown): h is number => typeof h === 'number' && h >= 1 && h <= 6 && Number.isInteger(h * 2);
+// Over 6 hours: one link per package where the amount is filled in from the address (prefilled_amount, in cents).
+// The customer can still edit that amount on Stripe's page; the webhook records what was really paid.
+const openAmountLinks: string[] = ['9B6aEZ1v900n4aR9IxeZ21H', '28E3cx2zd3cz4aR9IxeZ21I', '28E6oJflZ14rdLr2g5eZ21J', 'cNi6oJ2zd00nbDj4odeZ21K'];
+const MAX_ADVANCE_CENTS = 1_000_000; // Largest single payment that Stripe and the database accept.
+const validHours = (h: unknown): h is number => typeof h === 'number' && h >= 1 && Number.isInteger(h * 2);
 
 function paymentLinkUrl(options: { quoteId: string; movers: number; hours: number; email: string; lang: 'fi' | 'en' }): string | null {
-  const code = paymentLinks[options.movers]?.[linkIndex(options.hours)];
+  const fixed = paymentLinks[options.movers]?.[linkIndex(options.hours)];
+  const code = fixed || openAmountLinks[options.movers];
   if (!code) return null;
   const params = new URLSearchParams({
     client_reference_id: options.quoteId,
     prefilled_email: options.email,
     locale: options.lang,
   });
+  if (!fixed) params.set('prefilled_amount', String(advanceCentsByMovers.get(options.movers)! * options.hours));
   return `https://buy.stripe.com/${code}?${params.toString()}`;
 }
 
@@ -251,7 +257,7 @@ runtime?.serve(async (request) => {
     stairs !== null && stairs !== undefined && typeof stairs !== 'boolean' ||
     body.consent !== true ||
     (payOnline && !validHours(advanceHours)) ||
-    (payOnline && (numberOfMovers === null || !advanceCentsByMovers.has(numberOfMovers)))
+    (payOnline && (numberOfMovers === null || !advanceCentsByMovers.has(numberOfMovers) || advanceCentsByMovers.get(numberOfMovers)! * (advanceHours as number) > MAX_ADVANCE_CENTS))
   ) {
     return jsonResponse({ success: false }, 400);
   }

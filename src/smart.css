@@ -165,7 +165,7 @@
 /* How many hours to pay in advance */
 .sb-hours{display:grid;grid-template-columns:minmax(0,1fr) 48px 84px 48px;gap:8px;align-items:center;padding:4px 12px;font-size:15px;font-weight:600}
 .sb-hours button{height:48px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font-size:24px;line-height:1;cursor:pointer}.sb-hours button:disabled{opacity:.35;cursor:default}
-.sb-hours button:focus-visible{outline:3px solid #ffb27d;outline-offset:1px}.sb-hours output{text-align:center;font-weight:700}
+.sb-hours button:focus-visible{outline:3px solid #ffb27d;outline-offset:1px}.sb .sb-hours input{width:100%;min-width:0;height:48px;min-height:48px;padding:0 4px;border:1.5px solid var(--line);border-radius:12px;background:#fff;text-align:center;font-weight:700;font-size:16px}
 
 /* Calendar in the booking form */
 .sb-when{position:relative}
