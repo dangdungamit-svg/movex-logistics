@@ -34,14 +34,18 @@ const secret = async (key: string) => (await db.from('partner_private').select('
 async function email(to: string, subject: string, body: string) {
   const key = env('RESEND_API_KEY');
   if (!key) return console.error('Email not sent: RESEND_API_KEY is not set.');
-  const from = to === OWNER_EMAIL ? env('RESEND_FROM_EMAIL') || 'MoveX partner app <onboarding@resend.dev>' : 'MoveX Logistics <info@movexlogistics.fi>';
-  try {
-    const r = await fetch('https://api.resend.com/emails', {
-      method: 'POST', headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ from, to: [to], subject: subject.replace(/[\r\n]+/g, ' '), text: body }), signal: AbortSignal.timeout(8_000),
-    });
-    if (!r.ok) console.error('Email failed.', r.status);
-  } catch { console.error('Email failed.'); }
+  // The company address first. The sender that Resend always allows works only for the owner's own address.
+  const senders = ['MoveX Logistics <info@movexlogistics.fi>', ...(to === OWNER_EMAIL ? [env('RESEND_FROM_EMAIL') || 'MoveX partner app <onboarding@resend.dev>'] : [])];
+  for (const from of senders) {
+    try {
+      const r = await fetch('https://api.resend.com/emails', {
+        method: 'POST', headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ from, to: [to], subject: subject.replace(/[\r\n]+/g, ' '), text: body }), signal: AbortSignal.timeout(8_000),
+      });
+      if (r.ok) return;
+      console.error('Email failed.', r.status);
+    } catch { console.error('Email failed.'); }
+  }
 }
 
 const PUSH_HOSTS = /^(fcm\.googleapis\.com|[a-z0-9.-]+\.push\.services\.mozilla\.com|[a-z0-9.-]*push\.apple\.com|[a-z0-9.-]+\.notify\.windows\.com)$/;
@@ -202,6 +206,7 @@ async function linkOwner(token: unknown) {
 }
 
 const open: Record<string, (b: Row) => Promise<unknown>> = {
+  async pushkey() { return { key: (await vapid()).publicKey }; }, // a public key
   async link(b) { const o = await linkOwner(b.token); return { email: o.email, name: o.name }; },
   async password(b) {
     const o = await linkOwner(b.token);
@@ -223,7 +228,7 @@ const open: Record<string, (b: Row) => Promise<unknown>> = {
   async forgot() {
     const a = ok(await db.from('admin_users').select('user_id').limit(1)) as Row[];
     const recent = ok(await db.from('partner_links').select('token_hash').not('admin_id', 'is', null).gt('created_at', new Date(Date.now() - 10 * 60_000).toISOString())) as Row[];
-    if (a.length && !recent.length) await email(OWNER_EMAIL, 'Choose a new password – MoveX office', `Open this link to choose a new password. It works once, for 1 hour. It also changes the password of movexlogistics.fi/admin.\n\n${await newLink({ admin_id: a[0].user_id }, 1)}\n\nIf you did not ask for this, do nothing.`);
+    if (a.length && !recent.length) await email(OWNER_EMAIL, 'Choose a new password – MoveX office', `Open this link to choose a new password. It works once, for 24 hours. It also changes the password of movexlogistics.fi/admin.\n\n${await newLink({ admin_id: a[0].user_id }, 24)}\n\nIf you did not ask for this, do nothing.`);
     return {};
   },
 };
