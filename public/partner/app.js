@@ -237,6 +237,8 @@ ${inp('customer_name', 'Customer', j.customer_name, 'maxlength="120"')}${inp('cu
   document.addEventListener('submit', (e) => { e.preventDefault(); const f = e.target, v = Object.fromEntries(new FormData(f)); run(() => forms[f.dataset.f](v), f); });
 
   // ---- Start ----
+  // A login link pressed while the app is already open only changes the part after #.
+  addEventListener('hashchange', () => { if (/^#k=/.test(location.hash)) location.reload(); });
   const k = location.hash.match(/^#k=([0-9a-f]{64})$/)?.[1];
   if (k) {
     history.replaceState(null, '', location.pathname); link = { token: k };
