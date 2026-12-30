@@ -194,7 +194,7 @@ async function readShifts() {
     if (!url.startsWith('https://calendar.google.com/calendar/ical/')) return;
     const r = await fetch(url, { signal: AbortSignal.timeout(10_000) });
     if (!r.ok) throw new Error(String(r.status));
-    const busy = busyFromIcs(await r.text(), Date.now(), (e) => /deputy\.com|\bryde\b/i.test(`${e.summary ?? ''} ${e.description ?? ''}`));
+    const busy = busyFromIcs(await r.text(), Date.now(), (e) => !/movex/i.test(e.summary ?? '') && /deputy\.com/i.test(e.description ?? ''));
     const list = Object.entries(busy).flatMap(([day, x]) => x.map(([a, b]) => ({ day, name: 'Ryde shift', start_min: a, end_min: b })));
     await db.from('partner_private').upsert({ key: 'shifts', value: JSON.stringify({ at: Date.now(), list }) });
   } catch { console.error('Shifts could not be read.'); } // the last list stays
