@@ -10,6 +10,9 @@ const env = (n: string) => Deno.env.get(n)?.trim() ?? '';
 const db = createClient(env('SUPABASE_URL'), env('SUPABASE_SERVICE_ROLE_KEY'), { auth: { persistSession: false, autoRefreshToken: false } });
 const OWNER_EMAIL = 'dangdung.amit@gmail.com';
 const APP = 'https://movexlogistics.fi/partner/';
+// Raise this when TERMS in public/partner/app.js changes: every partner is then asked to accept again.
+const TERMS_VERSION = 1;
+const termsAt = (p: Row): string | null => (p.terms_version === TERMS_VERSION ? p.terms_at : null);
 const headers = {
   'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'authorization, apikey, content-type',
   'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Content-Type': 'application/json', 'Cache-Control': 'no-store',
@@ -185,24 +188,8 @@ async function readCalendar(p: Row) {
   } catch { console.error('Partner calendar could not be read.'); await mark(false); return false; }
 }
 
-/** The owner's Ryde shifts from Google Calendar, only to warn the office when a job is at the same time. */
-async function readShifts() {
-  const old = JSON.parse((await secret('shifts')) ?? 'null');
-  if (old && Date.now() - old.at < 9 * 60_000) return;
-  try {
-    const url = env('CALENDAR_ICS_URL');
-    if (!url.startsWith('https://calendar.google.com/calendar/ical/')) return;
-    const r = await fetch(url, { signal: AbortSignal.timeout(10_000) });
-    if (!r.ok) throw new Error(String(r.status));
-    const busy = busyFromIcs(await r.text(), Date.now(), (e) => !/movex/i.test(e.summary ?? '') && /deputy\.com/i.test(e.description ?? ''));
-    const list = Object.entries(busy).flatMap(([day, x]) => x.map(([a, b]) => ({ day, name: 'Ryde shift', start_min: a, end_min: b })));
-    await db.from('partner_private').upsert({ key: 'shifts', value: JSON.stringify({ at: Date.now(), list }) });
-  } catch { console.error('Shifts could not be read.'); } // the last list stays
-}
-
 async function tick() {
   await importBookings();
-  await readShifts();
   const late = ok(await db.from('partner_jobs').select('*, partners(name)').eq('status', 'new').is('late_alert_at', null).lt('sent_at', new Date(Date.now() - 2 * 3_600_000).toISOString())) as Row[];
   for (const j of late) {
     const mine = ok(await db.from('partner_jobs').update({ late_alert_at: new Date().toISOString() }).eq('id', j.id).eq('status', 'new').is('late_alert_at', null).select('id')) as Row[];
@@ -285,18 +272,18 @@ export function forPartner(j: Row) {
 async function state(me: Me) {
   const base = { now: new Date().toISOString(), today: today(), pushKey: (await vapid()).publicKey };
   if (me.admin) {
-    const [jobs, partners, events, shifts] = await Promise.all([
+    const [jobs, partners, events] = await Promise.all([
       db.from('partner_jobs').select().gte('day', since()).order('day').order('start_min'), db.from('partners').select().order('id'),
-      db.from('partner_events').select('at, what').order('id', { ascending: false }).limit(20), secret('shifts'),
+      db.from('partner_events').select('at, what').order('id', { ascending: false }).limit(20),
     ]);
-    return { ...base, role: 'office', jobs: ok(jobs), events: ok(events), shifts: JSON.parse(shifts ?? 'null')?.list ?? [], partners: (ok(partners) as Row[]).map(({ ics_url, user_id, ...p }) => ({ ...p, me: p.owner, calendar: !!ics_url, active: !!user_id || p.owner })) };
+    return { ...base, role: 'office', jobs: ok(jobs), events: ok(events), partners: (ok(partners) as Row[]).map(({ ics_url, user_id, ...p }) => ({ ...p, terms_at: termsAt(p), me: p.owner, calendar: !!ics_url, active: !!user_id || p.owner })) };
   }
   const p = me.partner!;
   const [jobs, busy] = await Promise.all([
     db.from('partner_jobs').select().eq('partner_id', p.id).in('status', ['new', 'accepted', 'way', 'working', 'done']).gte('day', since()).order('day').order('start_min'),
     db.from('partner_busy').select('day, start_min, end_min, source').eq('partner_id', p.id).gte('day', base.today).order('day').limit(2000),
   ]);
-  return { ...base, role: 'partner', name: p.name, paused: p.paused, calendar: !!p.ics_url, calendar_ok: p.ics_ok, jobs: (ok(jobs) as Row[]).map(forPartner), busy: ok(busy) };
+  return { ...base, role: 'partner', name: p.name, business_id: p.business_id, traficom_ok: p.traficom_ok, insurance_ok: p.insurance_ok, terms_at: termsAt(p), paused: p.paused, calendar: !!p.ics_url, calendar_ok: p.ics_ok, jobs: (ok(jobs) as Row[]).map(forPartner), busy: ok(busy) };
 }
 
 async function step(me: Me, b: Row, from: string[], values: Row) {
@@ -306,7 +293,18 @@ async function step(me: Me, b: Row, from: string[], values: Row) {
   return rows[0];
 }
 const partnerActions: Record<string, (me: Me, b: Row) => Promise<unknown>> = {
-  async accept(me, b) { const j = await step(me, b, ['new'], { status: 'accepted', answered_at: new Date().toISOString() }); await tellOffice(`Job ${j.id} accepted by ${me.partner!.name}`, `${short(j)}, ${when(j)}`, j); },
+  async terms(me) {
+    const p = me.partner!;
+    if (termsAt(p)) return;
+    ok(await db.from('partners').update({ terms_at: new Date().toISOString(), terms_version: TERMS_VERSION }).eq('id', p.id).select('id'));
+    me.partner = await partnerOf(p.id);
+    await tellOffice(`${p.name} accepted the partner terms`, `Version ${TERMS_VERSION} of the terms.`);
+  },
+  async accept(me, b) {
+    if (!termsAt(me.partner!)) throw new Refused('Close the app and open it again. Then accept the partner terms first.');
+    const j = await step(me, b, ['new'], { status: 'accepted', answered_at: new Date().toISOString() });
+    await tellOffice(`Job ${j.id} accepted by ${me.partner!.name}`, `${short(j)}, ${when(j)}`, j);
+  },
   async decline(me, b) { const j = await step(me, b, ['new'], { status: 'declined', answered_at: new Date().toISOString() }); await tellOffice(`Job ${j.id} declined by ${me.partner!.name}`, `${short(j)}, ${when(j)}\nSend it to someone else.`, j); },
   async way(me, b) { const j = await step(me, b, ['accepted'], { status: 'way' }); await tellOffice(`Job ${j.id}: ${me.partner!.name} is on the way`, short(j), j, false); },
   async start(me, b) { const j = await step(me, b, ['accepted', 'way'], { status: 'working', work_start: new Date().toISOString() }); await tellOffice(`Job ${j.id}: work started`, short(j), j, false); },
@@ -402,6 +400,12 @@ const officeActions: Record<string, (me: Me, b: Row) => Promise<unknown>> = {
     if (name.length < 2 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) throw new Refused('Check the name and email.');
     const values: Row = { name, area: ['tampere', 'capital', 'oulu', 'jyvaskyla', 'turku'].includes(x.area) ? x.area : 'capital', auto_send: x.auto_send === true };
     for (const k of ['rate_0', 'rate_1', 'rate_2', 'rate_2_weekend', 'rate_3']) values[k] = money(x[k]);
+    for (const k of ['traficom_ok', 'insurance_ok']) if (typeof x[k] === 'boolean') values[k] = x[k];
+    if (typeof x.business_id === 'string') {
+      const y = text(x.business_id, 20);
+      if (y && !/^\d{7}-\d$/.test(y)) throw new Refused('Check the business ID. It looks like 1234567-8.');
+      values.business_id = y || null;
+    }
     if (id) {
       const old = await partnerOf(id);
       if (!old.user_id) values.email = mail; // after the login exists, its email stays
