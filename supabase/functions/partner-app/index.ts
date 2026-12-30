@@ -87,6 +87,11 @@ const short = (j: Row) => `${town(j.from_address)} to ${town(j.to_address)}`;
 // Before a job is accepted, the flat number is left out: "Street 4 24, 00250 Helsinki" → "Street 4, 00250 Helsinki".
 export const noFlat = (a: string) => a.replace(/^(\D*\d+(?:\s?[a-z](?![a-zåäö0-9]))?)[^,]*/i, '$1');
 
+function rateOf(p: Row, movers: number, day: string): number | null {
+  const weekend = [0, 6].includes(new Date(day + 'T12:00:00Z').getUTCDay());
+  const r = movers === 2 && weekend ? p.rate_2_weekend ?? p.rate_2 : p[`rate_${movers}`];
+  return r === null || r === undefined ? null : Number(r);
+}
 // "Street 4, 00250 Helsinki (floor 5, lift)" → address and access.
 function place(x: string) {
   const m = x.match(/^(.*?)\s*\(([^)]*)\)\s*$/), a = m?.[2] ?? '';
@@ -143,10 +148,11 @@ async function importBookings() {
       if (!partner || /^test\b/i.test(q.name) || /^dangdung/i.test(q.email)) continue;
       if (q.payment_status === 'pending' && Date.now() - Date.parse(q.created_at) < 30 * 60_000) continue; // the customer may still be paying
       const values: Row = { ...fromQuote(q), partner_id: partner.id };
-      const hourly = q.number_of_movers !== null; // a fixed price is agreed by the office first
+      const rate = q.number_of_movers === null ? null : rateOf(partner, q.number_of_movers, q.preferred_date);
+      if (rate) { values.pay_type = 'hour'; values.pay = rate; }
       const added = ok(await db.from('partner_jobs').upsert(values, { onConflict: 'quote_id', ignoreDuplicates: true }).select()) as Row[];
       if (!added.length) continue;
-      if (hourly && partner.auto_send && !partner.paused && partner.user_id && q.payment_status !== 'pending') await send(added[0], partner);
+      if (rate && partner.auto_send && !partner.paused && partner.user_id && q.payment_status !== 'pending') await send(added[0], partner);
       else await tellOffice(`Job ${added[0].id} is waiting for you`, `${short(added[0])}, ${when(added[0])}\nCheck it and send it to a partner.`, added[0], false);
     } catch (e) { console.error('Booking could not be imported.', e instanceof Error ? e.message : ''); }
   }
@@ -253,7 +259,7 @@ async function state(me: Me) {
       db.from('partner_jobs').select().gte('day', since()).order('day').order('start_min'), db.from('partners').select().order('id'),
       db.from('partner_events').select('at, what').order('id', { ascending: false }).limit(20),
     ]);
-    return { ...base, role: 'office', jobs: (ok(jobs) as Row[]).map(({ pay: _p, pay_type: _t, ...j }) => j), events: ok(events), partners: (ok(partners) as Row[]).map(({ ics_url, user_id, rate_0: _0, rate_1: _1, rate_2: _2, rate_2_weekend: _w, rate_3: _3, ...p }) => ({ ...p, calendar: !!ics_url, active: !!user_id })) };
+    return { ...base, role: 'office', jobs: ok(jobs), events: ok(events), partners: (ok(partners) as Row[]).map(({ ics_url, user_id, ...p }) => ({ ...p, calendar: !!ics_url, active: !!user_id })) };
   }
   const p = me.partner!;
   const [jobs, busy] = await Promise.all([
@@ -302,16 +308,18 @@ async function jobById(b: Row): Promise<Row> {
   if (!j) throw new Refused('The job was not found.');
   return j;
 }
+const money = (v: unknown) => (typeof v === 'number' && v > 0 && v < 100_000 ? Math.round(v * 100) / 100 : null);
 const officeActions: Record<string, (me: Me, b: Row) => Promise<unknown>> = {
   async save(_me, b) {
     const x = (b.job ?? {}) as Row;
     if (!isDay(x.day)) throw new Refused('Check the date.');
     const values: Row = {
       day: x.day, start_min: int(x.start_min, 0, 1439), work_min: int(x.work_min, 30, 1440) ?? 120, movers: int(x.movers, 0, 3) ?? 2,
-      partner_id: int(x.partner_id, 1, 1e9),
+      pay_type: x.pay_type === 'fixed' ? 'fixed' : 'hour', pay: money(x.pay), partner_id: int(x.partner_id, 1, 1e9),
       from_address: text(x.from_address, 300), from_access: text(x.from_access, 80), to_address: text(x.to_address, 300), to_access: text(x.to_access, 80),
       items: text(x.items, 2000), note: text(x.note, 1000), office_note: text(x.office_note, 2000), customer_name: text(x.customer_name, 120), customer_phone: text(x.customer_phone, 40),
     };
+    if (values.pay === null) values.pay_type = null;
     if (!values.from_address || !values.to_address) throw new Refused('Fill in both addresses.');
     if (!x.id) return { id: (ok(await db.from('partner_jobs').insert(values).select('id').single()) as Row).id };
     const old = await jobById(x);
@@ -342,6 +350,7 @@ const officeActions: Record<string, (me: Me, b: Row) => Promise<unknown>> = {
     const x = (b.partner ?? {}) as Row, id = int(x.id, 1, 1e9), mail = text(x.email, 254).toLowerCase(), name = text(x.name, 80);
     if (name.length < 2 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) throw new Refused('Check the name and email.');
     const values: Row = { name, area: x.area === 'tampere' ? 'tampere' : 'capital', auto_send: x.auto_send === true };
+    for (const k of ['rate_0', 'rate_1', 'rate_2', 'rate_2_weekend', 'rate_3']) values[k] = money(x[k]);
     if (id) {
       const old = await partnerOf(id);
       if (!old.user_id) values.email = mail; // after the login exists, its email stays
