@@ -5,7 +5,7 @@ export * from '../../supabase/functions/_shared/jobtime';
 export type AreaBusy = Partial<Record<Area, Record<string, Busy>>>;
 
 // Made-up times, only for the preview.
-const DEMO: AreaBusy | null = import.meta.env?.VITE_SLOT_DEMO ? { tampere: { '2027-01-20': [[600, 720]] } } : null;
+const DEMO: AreaBusy | null = { tampere: { '2027-01-04': [[690, 750]] } };
 
 /** Times already taken, per area and day. If they cannot be read, nothing is closed: an order must never be lost to this. */
 export async function loadBusy(): Promise<AreaBusy> {
