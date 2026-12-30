@@ -9,7 +9,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;min-he
 #app{max-width:560px;height:100dvh;margin:auto;background:var(--bg);display:flex;flex-direction:column}
 .wait{margin:auto;color:var(--mut)}
 .hd{background:var(--blue);color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) 16px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
-.hd b{font:700 18px Sora,sans-serif}.hd small{display:block;font-size:13px}
+.hd b{font:700 clamp(15px,4.6vw,17px) Sora,sans-serif}.hd small{display:block;font-size:13px}
 .hd button{border-radius:22px;background:#fff;color:#1d4ed8;font-weight:700;font-size:14px;padding:0 16px;white-space:nowrap}.hd button.off{background:#1e3a8a;color:#fff}
 main{flex:1;overflow-y:auto;padding:16px 16px 28px}
 .nav{display:flex;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -48,5 +48,9 @@ h3.sec{font-size:20px;margin-top:24px}
 .card.own{border:2px solid var(--blue)}
 .days button i{display:block;font-style:normal;font-size:13px;font-weight:700;line-height:18px;height:18px;width:22px;margin:2px auto 0}.days .cnt{border-radius:9px;background:var(--blue);color:#fff}.days .on .cnt{background:#fff;color:#1d4ed8}
 .line{display:flex;gap:12px;width:100%;text-align:left;padding:5px 0;align-items:stretch}.line>i{font-style:normal;width:48px;color:var(--mut);font-size:15px;padding-top:11px}.line span{flex:1;border-radius:14px;padding:10px 14px;background:var(--soft)}.line b{display:block;font-weight:700}.line small{font-size:14px}
-.line.me span{background:var(--blue);color:#fff}.line.open span{background:var(--badbg);color:var(--bad)}.line.shift span{background:none;border:1px dashed var(--mut);color:var(--mut)}
+.line.me span{background:var(--blue);color:#fff}.line.open span{background:var(--badbg);color:var(--bad)}
 h2+.chips{margin-top:10px}
+.hd b{white-space:nowrap}.hd .acts{display:flex;gap:8px;flex:none}.hd .acts button{padding:0 12px}.hd .acts .pic{width:44px;padding:0;display:grid;place-items:center}
+.login h1{font-size:clamp(26px,8.4vw,36px)}
+.terms{margin:8px 0 0;padding-left:20px}.terms li{margin-top:6px}
+details{margin-top:20px}summary{min-height:44px;font-weight:700;color:var(--link);cursor:pointer}
