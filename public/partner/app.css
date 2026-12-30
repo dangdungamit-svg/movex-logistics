@@ -43,3 +43,10 @@ input,select,textarea{display:block;width:100%;font:inherit;font-weight:400;font
 .err{background:var(--badbg);color:var(--bad);border-radius:12px;padding:10px 12px;margin-top:12px;font-weight:600}
 .log{list-style:none;margin:0;padding:0;font-size:15px}.log li{padding:7px 0;border-top:1px solid var(--line)}.log li:first-child{border:0}
 h3.sec{font-size:20px;margin-top:24px}
+
+.chips{display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:2px 16px 4px;scrollbar-width:none}.chips button{flex:none;border-radius:22px;padding:0 16px;font-weight:600;font-size:15px;background:var(--soft);color:var(--link)}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.card.own{border:2px solid var(--blue)}
+.days button i{display:block;font-style:normal;font-size:13px;font-weight:700;line-height:18px;height:18px;width:22px;margin:2px auto 0}.days .cnt{border-radius:9px;background:var(--blue);color:#fff}.days .on .cnt{background:#fff;color:#1d4ed8}
+.line{display:flex;gap:12px;width:100%;text-align:left;padding:5px 0;align-items:stretch}.line>i{font-style:normal;width:48px;color:var(--mut);font-size:15px;padding-top:11px}.line span{flex:1;border-radius:14px;padding:10px 14px;background:var(--soft)}.line b{display:block;font-weight:700}.line small{font-size:14px}
+.line.me span{background:var(--blue);color:#fff}.line.open span{background:var(--badbg);color:var(--bad)}.line.shift span{background:none;border:1px dashed var(--mut);color:var(--mut)}
+h2+.chips{margin-top:10px}

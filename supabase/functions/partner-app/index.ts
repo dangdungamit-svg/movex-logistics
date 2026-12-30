@@ -78,6 +78,7 @@ async function tellOffice(subject: string, body: string, job?: Row, mail = true)
   await Promise.all([...admins.map((a) => push(a.user_id, subject, body)), mail ? email(OWNER_EMAIL, subject, `${body}\n\n${APP}`) : null]);
 }
 async function tellPartner(p: Row, subject: string, body: string) {
+  if (p.owner) return; // the office's own job
   await Promise.all([push(p.user_id, subject, body), email(p.email, subject, `${body}\n\nOpen the app: ${APP}`)]);
 }
 
@@ -122,17 +123,26 @@ async function partnerOf(id: number | null): Promise<Row> {
   if (!p) throw new Refused('Choose a partner first.');
   return p;
 }
+/** The office itself, for the jobs the owner does. It has no login of its own, so it never affects the booking form. */
+async function owner(): Promise<Row> {
+  const p = (await db.from('partners').select().eq('owner', true).maybeSingle()).data;
+  if (!p) throw new Refused('Your own profile was not found.');
+  return p;
+}
 async function send(job: Row, partner: Row) {
+  if (partner.owner) throw new Refused('Choose a partner, or press "I\'ll do it".');
   if (!partner.user_id) throw new Refused(`${partner.name} has not opened the app yet. Send the login link first.`);
   if (job.day < today()) throw new Refused('The date has already passed.');
-  const sent = ok(await db.from('partner_jobs').update({ status: 'new', partner_id: partner.id, sent_at: new Date().toISOString(), answered_at: null, late_alert_at: null })
+  // The hourly pay follows the partner who gets the job.
+  const rate = job.pay_type !== 'fixed' && (!job.pay || job.partner_id !== partner.id) ? rateOf(partner, job.movers, job.day) : null;
+  const sent = ok(await db.from('partner_jobs').update({ status: 'new', partner_id: partner.id, ...(rate ? { pay_type: 'hour', pay: rate } : {}), sent_at: new Date().toISOString(), answered_at: null, late_alert_at: null })
     .eq('id', job.id).in('status', ['review', 'declined', 'new']).select()) as Row[];
   if (!sent.length) throw new Refused('This job has already changed. Look at it again.');
   await db.from('partner_events').insert({ job_id: job.id, what: `Job ${job.id} sent to ${partner.name}` });
   await tellPartner(partner, `New MoveX job: ${short(job)}`, `${when(job)}\n${fixedPrice(job) ? `Fixed price €${fixedPrice(job)}\n` : ''}Please accept or decline.`);
 }
 
-/** New website bookings whose pickup is in a partner's area. Runs on a timer, so the booking form does not depend on it. */
+/** New website bookings. Those inside a partner's area can go straight to them, all others wait for the office. Runs on a timer, so the booking form does not depend on it. */
 async function importBookings() {
   const since = await secret('import_since');
   if (!since) return;
@@ -146,17 +156,17 @@ async function importBookings() {
     try {
       const a = areaOf(place(q.pickup_location ?? '').address), b = areaOf(place(q.destination ?? '').address);
       // Long moves are priced and driven by the office. Partners get moves inside their own area.
-      const partner = a && a === b ? partners.find((p) => p.area === a) : null;
+      const partner = a && a === b ? partners.find((p) => p.area === a && !p.owner) ?? null : null;
       if (q.number_of_movers === null) continue; // a price request is not a booking: the office adds it after the customer has accepted
-      if (!partner || /^test\b/i.test(q.name) || /^dangdung/i.test(q.email)) continue;
+      if (/^test\b/i.test(q.name) || /^dangdung/i.test(q.email)) continue;
       if (q.payment_status === 'pending' && Date.now() - Date.parse(q.created_at) < 30 * 60_000) continue; // the customer may still be paying
-      const values: Row = { ...fromQuote(q), partner_id: partner.id };
-      const rate = q.number_of_movers === null ? null : rateOf(partner, q.number_of_movers, q.preferred_date);
+      const values: Row = { ...fromQuote(q), partner_id: partner?.id ?? null, customer_rate: [50, 75, 100, 125][q.number_of_movers] ?? null };
+      const rate = !partner ? null : rateOf(partner, q.number_of_movers, q.preferred_date);
       if (rate) { values.pay_type = 'hour'; values.pay = rate; }
       const added = ok(await db.from('partner_jobs').upsert(values, { onConflict: 'quote_id', ignoreDuplicates: true }).select()) as Row[];
       if (!added.length) continue;
-      if (rate && partner.auto_send && !partner.paused && partner.user_id && q.payment_status !== 'pending') await send(added[0], partner);
-      else await tellOffice(`Job ${added[0].id} is waiting for you`, `${short(added[0])}, ${when(added[0])}\nCheck it and send it to a partner.`, added[0], false);
+      if (rate && partner && partner.auto_send && !partner.paused && partner.user_id && q.payment_status !== 'pending') await send(added[0], partner);
+      else await tellOffice(`Job ${added[0].id} is waiting for you`, `${short(added[0])}, ${when(added[0])}\nDo it yourself or send it to a partner.`, added[0], false);
     } catch (e) { console.error('Booking could not be imported.', e instanceof Error ? e.message : ''); }
   }
 }
@@ -175,8 +185,24 @@ async function readCalendar(p: Row) {
   } catch { console.error('Partner calendar could not be read.'); await mark(false); return false; }
 }
 
+/** The owner's Ryde shifts from Google Calendar, only to warn the office when a job is at the same time. */
+async function readShifts() {
+  const old = JSON.parse((await secret('shifts')) ?? 'null');
+  if (old && Date.now() - old.at < 9 * 60_000) return;
+  try {
+    const url = env('CALENDAR_ICS_URL');
+    if (!url.startsWith('https://calendar.google.com/calendar/ical/')) return;
+    const r = await fetch(url, { signal: AbortSignal.timeout(10_000) });
+    if (!r.ok) throw new Error(String(r.status));
+    const busy = busyFromIcs(await r.text(), Date.now(), (e) => /deputy\.com|\bryde\b/i.test(`${e.summary ?? ''} ${e.description ?? ''}`));
+    const list = Object.entries(busy).flatMap(([day, x]) => x.map(([a, b]) => ({ day, name: 'Ryde shift', start_min: a, end_min: b })));
+    await db.from('partner_private').upsert({ key: 'shifts', value: JSON.stringify({ at: Date.now(), list }) });
+  } catch { console.error('Shifts could not be read.'); } // the last list stays
+}
+
 async function tick() {
   await importBookings();
+  await readShifts();
   const late = ok(await db.from('partner_jobs').select('*, partners(name)').eq('status', 'new').is('late_alert_at', null).lt('sent_at', new Date(Date.now() - 2 * 3_600_000).toISOString())) as Row[];
   for (const j of late) {
     const mine = ok(await db.from('partner_jobs').update({ late_alert_at: new Date().toISOString() }).eq('id', j.id).eq('status', 'new').is('late_alert_at', null).select('id')) as Row[];
@@ -259,11 +285,11 @@ export function forPartner(j: Row) {
 async function state(me: Me) {
   const base = { now: new Date().toISOString(), today: today(), pushKey: (await vapid()).publicKey };
   if (me.admin) {
-    const [jobs, partners, events] = await Promise.all([
+    const [jobs, partners, events, shifts] = await Promise.all([
       db.from('partner_jobs').select().gte('day', since()).order('day').order('start_min'), db.from('partners').select().order('id'),
-      db.from('partner_events').select('at, what').order('id', { ascending: false }).limit(20),
+      db.from('partner_events').select('at, what').order('id', { ascending: false }).limit(20), secret('shifts'),
     ]);
-    return { ...base, role: 'office', jobs: ok(jobs), events: ok(events), partners: (ok(partners) as Row[]).map(({ ics_url, user_id, ...p }) => ({ ...p, calendar: !!ics_url, active: !!user_id })) };
+    return { ...base, role: 'office', jobs: ok(jobs), events: ok(events), shifts: JSON.parse(shifts ?? 'null')?.list ?? [], partners: (ok(partners) as Row[]).map(({ ics_url, user_id, ...p }) => ({ ...p, me: p.owner, calendar: !!ics_url, active: !!user_id || p.owner })) };
   }
   const p = me.partner!;
   const [jobs, busy] = await Promise.all([
@@ -312,6 +338,13 @@ async function jobById(b: Row): Promise<Row> {
   if (!j) throw new Refused('The job was not found.');
   return j;
 }
+/** One step of a job the owner does. */
+async function own(b: Row, from: string[], values: Row, what: string) {
+  const me = await owner(), id = int(b.id, 1, 1e9) ?? 0;
+  const rows = ok(await db.from('partner_jobs').update(values).eq('id', id).eq('partner_id', me.id).in('status', from).select('id')) as Row[];
+  if (!rows.length) throw new Refused('This job has changed. The list is now up to date.', 409);
+  await db.from('partner_events').insert({ job_id: id, what: `Job ${id}: ${what}` });
+}
 const money = (v: unknown) => (typeof v === 'number' && v > 0 && v < 100_000 ? Math.round(v * 100) / 100 : null);
 const officeActions: Record<string, (me: Me, b: Row) => Promise<unknown>> = {
   async save(_me, b) {
@@ -319,7 +352,7 @@ const officeActions: Record<string, (me: Me, b: Row) => Promise<unknown>> = {
     if (!isDay(x.day)) throw new Refused('Check the date.');
     const values: Row = {
       day: x.day, start_min: int(x.start_min, 0, 1439), work_min: int(x.work_min, 30, 1440) ?? 120, movers: int(x.movers, 0, 3) ?? 2,
-      pay_type: x.pay_type === 'fixed' ? 'fixed' : 'hour', pay: money(x.pay), partner_id: int(x.partner_id, 1, 1e9),
+      pay_type: x.pay_type === 'fixed' ? 'fixed' : 'hour', pay: money(x.pay), customer_rate: money(x.customer_rate), partner_id: int(x.partner_id, 1, 1e9),
       from_address: text(x.from_address, 300), from_access: text(x.from_access, 80), to_address: text(x.to_address, 300), to_access: text(x.to_access, 80),
       items: text(x.items, 2000), note: text(x.note, 1000), office_note: text(x.office_note, 2000), customer_name: text(x.customer_name, 120), customer_phone: text(x.customer_phone, 40),
     };
@@ -338,7 +371,21 @@ const officeActions: Record<string, (me: Me, b: Row) => Promise<unknown>> = {
       await tellPartner(await partnerOf(old.partner_id), `MoveX job ${old.id} has changed`, `${short(values)}\n${when(values)}\nPlease check the job in the app.`);
     return { id: old.id };
   },
-  async send(_me, b) { const j = await jobById(b); await send(j, await partnerOf(j.partner_id)); },
+  async send(_me, b) { const j = await jobById(b); await send(j, await partnerOf(int(b.to, 1, 1e9) ?? j.partner_id)); },
+  async take(_me, b) {
+    const me = await owner(), id = int(b.id, 1, 1e9) ?? 0, j = await jobById(b);
+    const rows = ok(await db.from('partner_jobs').update({ status: 'accepted', partner_id: me.id, sent_at: null, answered_at: new Date().toISOString(), ...(j.pay_type === 'hour' ? { pay_type: null, pay: null } : {}) })
+      .eq('id', id).in('status', ['review', 'declined']).select('id')) as Row[];
+    if (!rows.length) throw new Refused('This job has changed. The list is now up to date.', 409);
+    await db.from('partner_events').insert({ job_id: id, what: `Job ${id}: you took it` });
+  },
+  async release(_me, b) { await own(b, ['accepted', 'way'], { status: 'review', partner_id: null, answered_at: null }, 'waiting for a partner'); },
+  async way(_me, b) { await own(b, ['accepted'], { status: 'way' }, 'you are on the way'); },
+  async start(_me, b) { await own(b, ['accepted', 'way'], { status: 'working', work_start: new Date().toISOString() }, 'you started work'); },
+  async finish(_me, b) {
+    const j = await jobById(b), min = Math.min(6000, Math.max(0, Math.round((Date.now() - Date.parse(j.work_start ?? new Date().toISOString())) / 60_000)));
+    await own(b, ['working'], { status: 'done', work_end: new Date().toISOString(), worked_min: min, km: int(b.km, 1, 2_000_000) }, `finished, working time ${Math.floor(min / 60)} h ${min % 60} min`);
+  },
   async recall(_me, b) {
     const j = await jobById(b);
     const r = ok(await db.from('partner_jobs').update({ status: 'review', sent_at: null, answered_at: null }).eq('id', j.id).in('status', ['new', 'accepted', 'way']).select('id')) as Row[];
@@ -353,7 +400,7 @@ const officeActions: Record<string, (me: Me, b: Row) => Promise<unknown>> = {
   async partner(_me, b) {
     const x = (b.partner ?? {}) as Row, id = int(x.id, 1, 1e9), mail = text(x.email, 254).toLowerCase(), name = text(x.name, 80);
     if (name.length < 2 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) throw new Refused('Check the name and email.');
-    const values: Row = { name, area: x.area === 'tampere' ? 'tampere' : 'capital', auto_send: x.auto_send === true };
+    const values: Row = { name, area: ['tampere', 'capital', 'oulu', 'jyvaskyla', 'turku'].includes(x.area) ? x.area : 'capital', auto_send: x.auto_send === true };
     for (const k of ['rate_0', 'rate_1', 'rate_2', 'rate_2_weekend', 'rate_3']) values[k] = money(x[k]);
     if (id) {
       const old = await partnerOf(id);
