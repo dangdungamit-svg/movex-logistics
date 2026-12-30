@@ -147,6 +147,7 @@ async function importBookings() {
       const a = areaOf(place(q.pickup_location ?? '').address), b = areaOf(place(q.destination ?? '').address);
       // Long moves are priced and driven by the office. Partners get moves inside their own area.
       const partner = a && a === b ? partners.find((p) => p.area === a) : null;
+      if (q.number_of_movers === null) continue; // a price request is not a booking: the office adds it after the customer has accepted
       if (!partner || /^test\b/i.test(q.name) || /^dangdung/i.test(q.email)) continue;
       if (q.payment_status === 'pending' && Date.now() - Date.parse(q.created_at) < 30 * 60_000) continue; // the customer may still be paying
       const values: Row = { ...fromQuote(q), partner_id: partner.id };
