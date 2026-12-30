@@ -1,6 +1,6 @@
 // Server of the partner app (movexlogistics.fi/partner/).
 // Deploy with --no-verify-jwt: every action is checked here (login, one-time link or the timer's own key).
-// A partner never gets the customer's price, their own pay (it is settled later with the office), the office note, or the customer's name and phone before accepting.
+// A partner sees the price of a fixed-price job. A partner never gets the hourly rates (settled later with the office), the office note, or the customer's name and phone before accepting.
 import { createClient } from 'npm:@supabase/supabase-js@2.57.4';
 import webpush from 'npm:web-push@3.6.7';
 import { busyFromIcs, helsinki, jobOf } from '../_shared/availability.ts';
@@ -83,6 +83,8 @@ async function tellPartner(p: Row, subject: string, body: string) {
 
 // ---- Jobs ----
 const town = (a: string) => a.split(',').pop()!.replace(/\d{5}/, '').trim();
+// Fixed: the price agreed with the customer, which the partner sees. Hour: what the partner is paid, only for the office.
+const fixedPrice = (j: Row) => (j.pay_type === 'fixed' && j.pay ? Number(j.pay) : null);
 const short = (j: Row) => `${town(j.from_address)} to ${town(j.to_address)}`;
 // Before a job is accepted, the flat number is left out: "Street 4 24, 00250 Helsinki" → "Street 4, 00250 Helsinki".
 export const noFlat = (a: string) => a.replace(/^(\D*\d+(?:\s?[a-z](?![a-zåäö0-9]))?)[^,]*/i, '$1');
@@ -127,7 +129,7 @@ async function send(job: Row, partner: Row) {
     .eq('id', job.id).in('status', ['review', 'declined', 'new']).select()) as Row[];
   if (!sent.length) throw new Refused('This job has already changed. Look at it again.');
   await db.from('partner_events').insert({ job_id: job.id, what: `Job ${job.id} sent to ${partner.name}` });
-  await tellPartner(partner, `New MoveX job: ${short(job)}`, `${when(job)}\nPlease accept or decline.`);
+  await tellPartner(partner, `New MoveX job: ${short(job)}`, `${when(job)}\n${fixedPrice(job) ? `Fixed price €${fixedPrice(job)}\n` : ''}Please accept or decline.`);
 }
 
 /** New website bookings whose pickup is in a partner's area. Runs on a timer, so the booking form does not depend on it. */
@@ -247,6 +249,7 @@ export function forPartner(j: Row) {
   const mine = ['accepted', 'way', 'working', 'done'].includes(j.status);
   return {
     id: j.id, status: j.status, day: j.day, start_min: j.start_min, work_min: j.work_min, movers: j.movers,
+    ...(fixedPrice(j) ? { pay_type: 'fixed', pay: fixedPrice(j) } : {}),
     from_address: mine ? j.from_address : noFlat(j.from_address), from_access: j.from_access, to_address: mine ? j.to_address : noFlat(j.to_address), to_access: j.to_access,
     items: j.items, note: j.note, work_start: j.work_start, worked_min: j.worked_min, sent_at: j.sent_at,
     ...(mine ? { customer_name: j.customer_name, customer_phone: j.customer_phone } : {}),
@@ -330,7 +333,7 @@ const officeActions: Record<string, (me: Me, b: Row) => Promise<unknown>> = {
     if (!['review', 'declined'].includes(old.status) && values.partner_id !== old.partner_id) throw new Refused('Take the job back first, then change the partner.');
     ok(await db.from('partner_jobs').update(values).eq('id', old.id).eq('status', old.status).select('id'));
     const seen = ['day', 'start_min', 'movers', 'from_address', 'from_access', 'to_address', 'to_access', 'items', 'note'];
-    if (['new', 'accepted', 'way', 'working'].includes(old.status) && seen.some((k) => values[k] !== old[k]))
+    if (['new', 'accepted', 'way', 'working'].includes(old.status) && (seen.some((k) => values[k] !== old[k]) || fixedPrice(values) !== fixedPrice(old)))
       await tellPartner(await partnerOf(old.partner_id), `MoveX job ${old.id} has changed`, `${short(values)}\n${when(values)}\nPlease check the job in the app.`);
     return { id: old.id };
   },
