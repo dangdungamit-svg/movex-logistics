@@ -45,10 +45,7 @@
   const away = (d) => { const n = Math.round((Date.parse(d) - Date.parse(S.today)) / 864e5); return n === 0 ? 'today' : n === 1 ? 'tomorrow' : n > 0 ? `in ${n} days` : `${-n} days ago`; };
   const hours = (m) => `${+(m / 60).toFixed(1)} h`;
   const crew = (n) => ['Van + driver', 'Van + driver + 1 helper', 'Van + 2 movers', 'Van + 3 movers'][n];
-  const pay = (j) => (j.pay === null || !j.pay_type ? 'No pay set' : j.pay_type === 'hour' ? `€${+j.pay}/h` : `€${+j.pay} fixed`);
   const town = (a) => a.split(',').pop().replace(/\d{5}/, '').trim();
-  const bill = (m) => (m <= 60 ? 1 : Math.ceil(m / 30) / 2);
-  const earned = (j) => (j.pay_type === 'fixed' ? +j.pay : +(bill(j.worked_min ?? 0) * j.pay).toFixed(2));
   const late = (j) => j.status === 'new' && Date.now() + skew - Date.parse(j.sent_at) > 72e5;
   const ST = { review: ['Check and send', 'bad'], new: ['Waiting for answer', ''], accepted: ['Accepted', 'ok'], way: ['On the way', 'ok'], working: ['Work started', 'ok'], done: ['Finished', 'ok'], declined: ['Declined', 'bad'], cancelled: ['Cancelled', ''] };
   const pill = (j) => (late(j) && S.role === 'office' ? '<span class="pill bad">No answer</span>' : `<span class="pill ${ST[j.status][1]}">${ST[j.status][0]}</span>`);
@@ -90,7 +87,7 @@
   // ---- Partner ----
   const jobCard = (j) => `<button class="card" data-a="open" data-id="${j.id}"><span class="row"><span><span class="date">${shortDay(j.day)}, ${time(j)}</span><br><span class="mut">${away(j.day)} · about ${hours(j.work_min)}</span></span></span>${route(j)}<span class="row" style="margin-top:12px;align-items:center"><span class="mut">${crew(j.movers)}</span>${j.status === 'new' ? '' : pill(j)}</span></button>`;
   const details = (j) => `<div class="box"><h3>${crew(j.movers)}</h3><p class="pre">${esc(j.items) || 'No item list.'}</p>${j.note ? `<p class="pre" style="margin-top:8px"><b>Note:</b> ${esc(j.note)}</p>` : ''}</div>`;
-  const doneBox = (j) => `<div class="box"><h3>Job finished</h3><p>Working time ${min(j.worked_min ?? 0)}${j.pay && j.pay_type === 'hour' ? `, billed as ${bill(j.worked_min ?? 0)} h` : ''}</p>${j.pay ? `<p class="pay" style="margin-top:4px">€${earned(j)}</p>` : ''}</div>`;
+  const doneBox = (j) => `<div class="box"><h3>Job finished</h3><p>Working time ${min(j.worked_min ?? 0)}</p></div>`;
   function partnerJob(j) {
     const mine = j.status !== 'new';
     let act = '';
@@ -128,13 +125,13 @@ ${details(j)}<div class="box"><h3>Customer</h3>${mine ? `<p>${esc(j.customer_nam
 
   // ---- Office ----
   const who = (id) => S.partners.find((p) => p.id === id);
-  const officeCard = (j) => `<button class="card" data-a="open" data-id="${j.id}"><span class="row"><span><span class="date">${shortDay(j.day)}, ${time(j)}</span><br><span class="mut">Job ${j.id}${j.customer_name ? ` · ${esc(j.customer_name)}` : ''}</span></span>${pill(j)}</span>${route(j)}<span class="row" style="margin-top:12px"><span class="mut">${crew(j.movers)}</span><span class="mut">${esc(who(j.partner_id)?.name ?? 'No partner')} · ${pay(j)}</span></span></button>`;
+  const officeCard = (j) => `<button class="card" data-a="open" data-id="${j.id}"><span class="row"><span><span class="date">${shortDay(j.day)}, ${time(j)}</span><br><span class="mut">Job ${j.id}${j.customer_name ? ` · ${esc(j.customer_name)}` : ''}</span></span>${pill(j)}</span>${route(j)}<span class="row" style="margin-top:12px"><span class="mut">${crew(j.movers)}</span><span class="mut">${esc(who(j.partner_id)?.name ?? 'No partner')}</span></span></button>`;
   function officeJob(j) {
     const p = who(j.partner_id), live = ['new', 'accepted', 'way'].includes(j.status);
     let act = '';
     if (['review', 'declined'].includes(j.status)) act = !p ? '<p class="err">Choose a partner in "Edit job" first.</p>' : !p.active ? `<p class="err">${esc(p.name)} has not opened the app yet. Send the login link from Partners.</p>` : btn('ask', `Send to ${esc(p.name)}`, '', j.id + ':send');
     return `<button class="back" data-a="back">Back to jobs</button><div class="row"><div><h2>${long(j.day)}</h2><p class="mut">${time(j)} · ${away(j.day)} · about ${hours(j.work_min)} · job ${j.id}</p></div>${pill(j)}</div>${j.status === 'done' ? doneBox(j) : ''}${route(j, true)}${maplink('See route in Google Maps', j.from_address, j.to_address)}${details(j)}
-<div class="box"><h3>Partner</h3><p>${esc(p?.name ?? 'Not chosen')} · ${pay(j)}</p></div><div class="box"><h3>Customer</h3><p>${esc(j.customer_name) || 'No name'}</p>${phone(j.customer_phone || '')}</div>${j.office_note ? `<div class="box"><h3>Only for you</h3><p class="pre">${esc(j.office_note)}</p></div>` : ''}
+<div class="box"><h3>Partner</h3><p>${esc(p?.name ?? 'Not chosen')}</p></div><div class="box"><h3>Customer</h3><p>${esc(j.customer_name) || 'No name'}</p>${phone(j.customer_phone || '')}</div>${j.office_note ? `<div class="box"><h3>Only for you</h3><p class="pre">${esc(j.office_note)}</p></div>` : ''}
 ${act}${j.status === 'cancelled' ? '' : btn('edit', 'Edit job', 'alt', j.id)}${live ? btn('ask', 'Take back from partner', 'alt', j.id + ':recall') : ''}${['done', 'cancelled'].includes(j.status) ? '' : btn('ask', 'Cancel job', 'no', j.id + ':cancel')}`;
   }
   const inp = (n, l, v, x = '') => `<label>${l}<input name="${n}" value="${esc(v)}" ${x}></label>`, area = (n, l, v) => `<label>${l}<textarea name="${n}">${esc(v)}</textarea></label>`;
@@ -146,13 +143,10 @@ ${act}${j.status === 'cancelled' ? '' : btn('edit', 'Edit job', 'alt', j.id)}${l
 <div class="half">${inp('hours', 'Estimated hours', +((j.work_min ?? 120) / 60).toFixed(2), 'type="number" step="0.5" min="0.5" max="24" required')}<label>Crew<select name="movers">${[0, 1, 2, 3].map((n) => opt(n, crew(n), n === j.movers)).join('')}</select></label></div>
 ${inp('from_address', 'Pickup address', j.from_address, 'required maxlength="300"')}${inp('from_access', 'Pickup floor and lift', j.from_access, 'maxlength="80" placeholder="floor 3, lift"')}${inp('to_address', 'Delivery address', j.to_address, 'required maxlength="300"')}${inp('to_access', 'Delivery floor and lift', j.to_access, 'maxlength="80" placeholder="floor 2, no lift"')}
 ${area('items', 'Items', j.items)}${area('note', 'Note for the partner', j.note)}<label>Partner<select name="partner_id">${opt('', 'Not chosen', !j.partner_id)}${S.partners.map((p) => opt(p.id, p.name, p.id === j.partner_id)).join('')}</select></label>
-<div class="half"><label>Partner's pay (only for you)<select name="pay_type">${opt('hour', 'Per hour', j.pay_type !== 'fixed')}${opt('fixed', 'Fixed', j.pay_type === 'fixed')}</select></label>${inp('pay', 'Euros', j.pay == null ? '' : +j.pay, 'type="number" step="0.01" min="0"')}</div>
 ${inp('customer_name', 'Customer', j.customer_name, 'maxlength="120"')}${inp('customer_phone', 'Customer phone', j.customer_phone, 'type="tel" maxlength="40"')}${area('office_note', 'Only for you (the partner never sees this)', j.office_note)}${problem()}<button class="btn"${busy ? ' disabled' : ''}>Save</button></form>`;
   }
   function partnerForm(p) {
-    const r = (k, l) => inp(k, l, p[k] == null ? '' : +p[k], 'type="number" step="0.01" min="0"');
     return `<button class="back" data-a="back">Go back</button><h2>${p.id ? esc(p.name) : 'New partner'}</h2><form data-f="partner">${inp('name', 'Name', p.name, 'required maxlength="80"')}${inp('email', 'Email (their username)', p.email, `type="email" required ${p.active ? 'readonly' : ''}`)}<label>Area<select name="area">${opt('capital', 'Helsinki, Espoo, Vantaa', p.area !== 'tampere')}${opt('tampere', 'Tampere region', p.area === 'tampere')}</select></label>
-<h3 class="sec">Pay per hour, €</h3><p class="mut">Used for hourly website bookings. If one is empty, you decide for each job.</p><div class="half">${r('rate_0', 'Van + driver')}${r('rate_1', '+ 1 helper')}</div><div class="half">${r('rate_2', '2 movers, Mon–Fri')}${r('rate_2_weekend', '2 movers, Sat–Sun')}</div>${r('rate_3', '3 movers')}
 <label class="chk"><input type="checkbox" name="auto_send"${p.auto_send !== false ? ' checked' : ''}>Send hourly website bookings straight to this partner</label>${problem()}<button class="btn"${busy ? ' disabled' : ''}>Save</button></form>`;
   }
   function office() {
@@ -177,7 +171,7 @@ ${inp('customer_name', 'Customer', j.customer_name, 'maxlength="120"')}${inp('cu
     if (dlg.url) return `<div class="dlg" role="dialog" aria-modal="true"><h2>Link for ${esc(dlg.name)}</h2><p>Send it to them yourself, for example on WhatsApp. They choose their own password. It works once, for 3 days.</p><label>Link<input id="lnk" readonly value="${esc(dlg.url)}"></label>${btn('copy', 'Copy link')}${btn('close', 'Close', 'alt')}</div>`;
     const j = job(dlg.id), q = Q[dlg.what]; if (!j) return '';
     const clash = dlg.what === 'accept' && j.start_min !== null && S.jobs.find((x) => x.id !== j.id && ['accepted', 'way', 'working'].includes(x.status) && x.day === j.day && x.start_min !== null && x.start_min < j.start_min + j.work_min + 30 && x.start_min + x.work_min + 30 > j.start_min);
-    return `<div class="dlg" role="dialog" aria-modal="true"><h2>${q[0]}</h2><p><b>${long(j.day)}, ${time(j)}</b> (${away(j.day)})</p><p>${esc(town(j.from_address))} to ${esc(town(j.to_address))}${S.role === 'office' ? `, ${pay(j)}` : ''}</p>${clash ? `<p class="err">You already have job ${clash.id} that day at ${time(clash)}.</p>` : ''}<p class="mut" style="margin-top:8px">${q[3]}</p>${problem()}${btn('do', q[1], q[2])}${btn('close', 'Go back', 'alt')}</div>`;
+    return `<div class="dlg" role="dialog" aria-modal="true"><h2>${q[0]}</h2><p><b>${long(j.day)}, ${time(j)}</b> (${away(j.day)})</p><p>${esc(town(j.from_address))} to ${esc(town(j.to_address))}</p>${clash ? `<p class="err">You already have job ${clash.id} that day at ${time(clash)}.</p>` : ''}<p class="mut" style="margin-top:8px">${q[3]}</p>${problem()}${btn('do', q[1], q[2])}${btn('close', 'Go back', 'alt')}</div>`;
   }
 
   // ---- Drawing ----
@@ -228,11 +222,11 @@ ${inp('customer_name', 'Customer', j.customer_name, 'maxlength="120"')}${inp('cu
     cal: async (f) => { await call('calendar', { url: f.url }); say('Google Calendar connected.'); },
     job: async (f) => {
       const o = form.v, t = f.time ? f.time.split(':').map(Number) : null;
-      const v = o.status === 'done' ? { ...o, pay: num(o.pay), office_note: f.office_note, worked_min: Math.round(Number(f.worked_h) * 60) }
-        : { ...f, id: o.id, start_min: t ? t[0] * 60 + t[1] : null, work_min: Math.round(Number(f.hours) * 60), movers: Number(f.movers), pay: num(f.pay), partner_id: num(f.partner_id) };
+      const v = o.status === 'done' ? { ...o, office_note: f.office_note, worked_min: Math.round(Number(f.worked_h) * 60) }
+        : { ...f, id: o.id, start_min: t ? t[0] * 60 + t[1] : null, work_min: Math.round(Number(f.hours) * 60), movers: Number(f.movers), partner_id: num(f.partner_id) };
       const d = await call('save', { job: v }); form = null; openId = d.id; say('Saved.');
     },
-    partner: async (f) => { const v = { ...f, id: form.v.id, auto_send: f.auto_send === 'on' }; for (const k of ['rate_0', 'rate_1', 'rate_2', 'rate_2_weekend', 'rate_3']) v[k] = num(v[k]); await call('partner', { partner: v }); form = null; say('Saved.'); },
+    partner: async (f) => { const v = { ...f, id: form.v.id, auto_send: f.auto_send === 'on' }; await call('partner', { partner: v }); form = null; say('Saved.'); },
   };
   document.addEventListener('submit', (e) => { e.preventDefault(); const f = e.target, v = Object.fromEntries(new FormData(f)); run(() => forms[f.dataset.f](v), f); });
 
