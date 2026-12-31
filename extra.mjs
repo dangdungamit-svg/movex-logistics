@@ -17,7 +17,7 @@ export const X = {
     title: 'Siivouspalvelu Tampere, Helsinki, Espoo ja Vantaa | MoveX Clean',
     desc: 'Kotisiivous, muuttosiivous ja toimistosiivous kiinteään hintaan asunnon koon mukaan. Muuttosiivous alk. 100 €, kotisiivous alk. 60 €. Tampere, Helsinki, Espoo, Vantaa.',
     from: 'Kotisiivous alkaen <b>35 €/h</b>',
-    svcP: 'Valitse kiinteä hinta koon mukaan tai maksa tunneittain. Kotisiivousten hinnat sisältävät arvonlisäveron, toimistojen hinnat ovat alv 0 %.',
+    svcP: 'Valitse kiinteä hinta koon mukaan tai maksa tunneittain. Kotien siivoushinnat sisältävät arvonlisäveron, toimistojen hinnat ovat alv 0 %.',
     min: { home: 'Kiinteä hinta alk. 60 €', moveout: 'Sis. siivousvälineet', deep: 'Sis. siivousvälineet', office: 'Viikkosiivous, alv 0 %' },
     pl: { home: 'Kiinteä hinta alk. 60 € tai 35 €/h. Sis. alv.', moveout: 'Kiinteä hinta alk. 100 € tai 40 €/h. Sis. alv ja välineet.', deep: 'Kiinteä hinta alk. 100 € tai 40 €/h. Sis. alv ja välineet.', office: 'Viikkosiivous alk. 35 €/käynti, alv 0 %.' }, pr: { home: 'alk. 35 €/h', moveout: 'alk. 100 €', deep: 'alk. 100 €', office: 'alk. 35 €/käynti' },
     f: {
