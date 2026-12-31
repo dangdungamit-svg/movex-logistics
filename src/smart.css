@@ -15,9 +15,7 @@
 .sb-g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
 .sb-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 12px}
 .sb-other{margin-top:8px}
-.sb-hint{margin:0 0 14px;padding:10px 12px;background:#fff1e8;border-radius:10px;font-size:14px;color:#7a3208}
-/* Before anything is typed the hint is plain help text, not a coloured notice. */
-.sb-hint.sb-tip{padding:0;background:none;color:var(--mut)}
+.sb-hint{margin:0 0 14px;padding:10px 12px;background:#e8f0fb;border-radius:10px;font-size:14px;color:#18305a}
 .sb-opts{display:grid;gap:8px;margin-bottom:14px}
 .sb-opts label{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:12px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer}
 .sb-opts label.on{border-color:var(--or);background:#fff7f1}
