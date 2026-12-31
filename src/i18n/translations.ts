@@ -12,8 +12,8 @@ export const COMPANY = {
   phoneEnHref: 'tel:+358413286939',
   email: 'info@movexlogistics.fi',
   hours: {
-    fi: 'Päivittäin 07:00–21:00',
-    en: 'Daily 07:00–21:00',
+    fi: 'Päivittäin 07:00–22:00',
+    en: 'Daily 07:00–22:00',
   },
 };
 
@@ -73,7 +73,7 @@ export const translations = {
       ctaWhatsApp: 'WhatsApp',
       ctaCall: 'Soita',
       callLabel: '+358 41 328 6939',
-      openDaily: 'Palvelemme päivittäin 07:00–21:00',
+      openDaily: 'Palvelemme päivittäin 07:00–22:00',
     },
     pricing: {
       title: 'Selkeät hinnat',
@@ -216,7 +216,7 @@ export const translations = {
     },
     contact: {
       title: 'Ota yhteyttä',
-      subtitle: 'Olemme tavoitettavissa päivittäin 07:00–21:00',
+      subtitle: 'Olemme tavoitettavissa päivittäin 07:00–22:00',
       phone: 'Puhelin',
       phoneFi: 'Soita meille',
       phoneEn: 'Soita meille',
@@ -325,7 +325,7 @@ export const translations = {
     footer: {
       tagline: 'Muutto ja kuljetus Tampereella ja koko Suomessa.',
       contactTitle: 'Yhteystiedot',
-      hours: 'Päivittäin 07:00–21:00',
+      hours: 'Päivittäin 07:00–22:00',
       businessId: 'Y-tunnus: 3615629-3',
       quickLinks: 'Pikalinkit',
       followUs: 'Seuraa meitä',
@@ -370,7 +370,7 @@ export const translations = {
       ctaWhatsApp: 'WhatsApp',
       ctaCall: 'Call',
       callLabel: '+358 41 328 6939',
-      openDaily: 'Open daily 07:00–21:00',
+      openDaily: 'Open daily 07:00–22:00',
     },
     pricing: {
       title: 'Clear Prices',
@@ -513,7 +513,7 @@ export const translations = {
     },
     contact: {
       title: 'Get in Touch',
-      subtitle: 'We are available daily 07:00–21:00',
+      subtitle: 'We are available daily 07:00–22:00',
       phone: 'Phone',
       phoneFi: 'Finnish',
       phoneEn: 'English',
@@ -622,7 +622,7 @@ export const translations = {
     footer: {
       tagline: 'Moving & transport in Tampere and across Finland.',
       contactTitle: 'Contact',
-      hours: 'Daily 07:00–21:00',
+      hours: 'Daily 07:00–22:00',
       businessId: 'Business ID: 3615629-3',
       quickLinks: 'Quick Links',
       followUs: 'Follow Us',

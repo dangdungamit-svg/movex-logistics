@@ -451,7 +451,7 @@ const routes = [
   {
     path: "/muuttofirma-pirkanmaa",
     title: "Muuttofirma Pirkanmaa – edullinen muuttofirma Tampereelta | MoveX",
-    description: "Etsitkö muuttofirmaa Pirkanmaalta? MoveX Logistics: selkeät tuntihinnat 50–125 €/h sis. alv, kiinteät tarjoukset, palvelu joka päivä klo 7–21. Pyydä tarjous.",
+    description: "Etsitkö muuttofirmaa Pirkanmaalta? MoveX Logistics: selkeät tuntihinnat 50–125 €/h sis. alv, kiinteät tarjoukset, palvelu joka päivä klo 7–22. Pyydä tarjous.",
     canonical: `${origin}/muuttofirma-pirkanmaa/`,
   },
   {

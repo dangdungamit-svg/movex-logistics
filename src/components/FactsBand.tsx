@@ -9,13 +9,13 @@ export default function FactsBand() {
     ? [
         { label: 'Tuntihinta alkaen', value: '50 €', note: 'alv 25,5 % sisältyy' },
         { label: 'Laskutusjakso', value: '30 min', note: 'ensimmäisen tunnin jälkeen' },
-        { label: 'Palvelemme', value: '7–21', note: 'joka päivä, myös viikonloppuisin' },
+        { label: 'Palvelemme', value: '7–22', note: 'joka päivä, myös viikonloppuisin' },
         { label: 'Google-arvio', value: '5,0 ★', note: 'asiakkaiden arvosteluista' },
       ]
     : [
         { label: 'Hourly rate from', value: '€50', note: 'VAT 25.5% included' },
         { label: 'Billing step', value: '30 min', note: 'after the first hour' },
-        { label: 'We work', value: '7–21', note: 'every day, weekends too' },
+        { label: 'We work', value: '7–22', note: 'every day, weekends too' },
         { label: 'Google rating', value: '5.0 ★', note: 'from customer reviews' },
       ];
 

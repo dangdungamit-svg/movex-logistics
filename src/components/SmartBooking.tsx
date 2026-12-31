@@ -227,7 +227,18 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
     local ? ['Hinta ja tavarat', 'Price and items'] : ['Mitä muutetaan?', 'What are we moving?'],
     !hourly ? ['Yhteystietosi', 'Your contact details'] : ['Yhteystiedot', 'Your details'],
   ];
-  const wa = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(cFrom && cTo ? `${t('Hei MoveX! Muutto', 'Hi MoveX! Move')}: ${f.from.trim()} → ${f.to.trim()}${f.date ? `, ${showDate(f.date)}` : ''}` : t('Hei MoveX! Haluaisin pyytää tarjouksen muutosta tai kuljetuksesta.', 'Hi MoveX! I would like a quote for a move or transport.'))}`;
+  // Everything the customer has filled in so far goes along to WhatsApp, so nothing has to be typed twice.
+  const waPlace = (address: string, floor: string, lift: string) => `${address.trim()}${floor || lift ? ` (${[floor && `${t('kerros', 'floor')} ${floor}`, lift === 'y' ? t('hissi', 'lift') : lift === 'n' ? t('ei hissiä', 'no lift') : ''].filter(Boolean).join(', ')})` : ''}`;
+  const waRows: [string, string | false | undefined][] = [
+    [t('Mistä', 'From'), waPlace(f.from, f.f1, f.l1)],
+    [t('Minne', 'To'), waPlace(f.to, f.f2, f.l2)],
+    [t('Päivä', 'Date'), f.date && when],
+    [t('Mitä', 'What'), WHAT[f.what][i]],
+    [t('Kantaminen', 'Carrying'), carry && CARRY.find((c) => c.k === carry)?.n[i]],
+    [t('Tavarat', 'Items'), [f.items.trim(), extraText].filter(Boolean).join(' · ')],
+    [t('Hinta', 'Price'), step > 1 && (pk ? `${pk.price} €/h, ${pk.n[i]}` : chosen === FIXED || pay === 'quote' ? t('Kiinteä tarjous', 'Fixed quote') : '')],
+  ];
+  const wa = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(cFrom && cTo ? [t('Hei MoveX! Pyydän tarjousta.', 'Hi MoveX! I would like a quote.'), ...waRows.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`)].join('\n') : t('Hei MoveX! Haluaisin pyytää tarjouksen muutosta tai kuljetuksesta.', 'Hi MoveX! I would like a quote for a move or transport.'))}`;
 
   const addressField = (id: 'from' | 'to', label: string) => (
     <PlaceInput id={`sb-${id}`} label={label} value={f[id]} place={places[id]} bad={bad === id}

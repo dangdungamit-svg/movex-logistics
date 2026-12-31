@@ -12,7 +12,7 @@ export default function AskBeforeYouBook() {
         { tag: 'Laskutus', q: 'Maksanko turhasta ajasta?', a: 'Minimi 1 h, sen jälkeen 30 min jaksoissa.' },
         { tag: 'Kokonaishinta', q: 'Saanko kiinteän hinnan?', a: 'Kyllä. Hinta vahvistetaan ennen työn alkua.' },
         { tag: 'Suojaus', q: 'Sisältyykö suojaus hintaan?', a: 'Muuttopeitteet ja kuorman kiinnitys sisältyvät.' },
-        { tag: 'Aikataulu', q: 'Onnistuuko ilta tai viikonloppu?', a: 'Palvelemme joka päivä klo 7–21.' },
+        { tag: 'Aikataulu', q: 'Onnistuuko ilta tai viikonloppu?', a: 'Palvelemme joka päivä klo 7–22.' },
       ]
     : [
         { tag: 'Price', q: 'Is the price shown up front?', a: 'Yes. From €50/h, VAT 25.5% included.' },

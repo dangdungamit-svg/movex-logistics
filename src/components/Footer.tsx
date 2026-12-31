@@ -47,7 +47,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-4 text-sm leading-relaxed">{t.footer.tagline}</p>
-            <p className="mt-3 text-xs text-slate-500">{t.footer.businessId}</p>
+            <p className="mt-3 text-xs text-slate-500">{t.footer.businessId}<br />Tampere</p>
           </div>
 
           {/* Contact */}

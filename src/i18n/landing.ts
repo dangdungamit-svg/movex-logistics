@@ -722,13 +722,13 @@ export const landingPages: LandingPage[] = [
       fi: [
         { q: 'Mikä on edullisin vaihtoehto opiskelijamuuttoon?', a: 'Jos jaksat kantaa itse tai sinulla on kavereita apuna, pakettiauto + kuljettaja 50 €/h on edullisin vaihtoehto.' },
         { q: 'Mahtuuko yksiön tavarat yhdellä kertaa?', a: 'Yleensä kyllä. Valitsemme auton tavaramäärän mukaan, joten kerro pyynnössä isot huonekalut ja laatikoiden määrä.' },
-        { q: 'Voinko muuttaa viikonloppuna?', a: 'Palvelemme joka päivä klo 7–21. Varaa aika etukäteen, varsinkin kuun lopussa.' },
+        { q: 'Voinko muuttaa viikonloppuna?', a: 'Palvelemme joka päivä klo 7–22. Varaa aika etukäteen, varsinkin kuun lopussa.' },
         { q: 'Paljonko opiskelijamuutto maksaa?', a: 'Pakettiauto + kuljettaja 50 €/h ja 1 muuttomies + auto 75 €/h (sis. alv 25,5 %). Vähimmäisvaraus on yksi tunti.' },
       ],
       en: [
         { q: 'What is the most affordable option for a student move?', a: 'If you can carry yourself or have friends helping, van + driver at €50/hour is the most affordable option.' },
         { q: 'Will a studio’s belongings fit in one trip?', a: 'Usually yes. We choose the vehicle according to the amount of goods, so tell us the large furniture and number of boxes in your request.' },
-        { q: 'Can I move at the weekend?', a: 'We serve every day from 7:00 to 21:00. Book in advance, especially at the end of the month.' },
+        { q: 'Can I move at the weekend?', a: 'We serve every day from 7:00 to 22:00. Book in advance, especially at the end of the month.' },
         { q: 'How much does a student move cost?', a: 'Van + driver €50/hour and 1 mover + van €75/hour (Finnish VAT 25.5% included). The minimum booking is one hour.' },
       ],
     },
@@ -849,13 +849,13 @@ export const landingPages: LandingPage[] = [
         { q: 'Mikä on halvin tapa muuttaa Tampereella?', a: 'Usein pakettiauto ja kuljettaja 50 €/h, kun kantoapu on omasta takaa. Jos tarvitset kantoapua, muuttomies + auto maksaa 75 €/h (sis. alv 25,5 %).' },
         { q: 'Paljonko yksiön muutto maksaa?', a: 'Hinta riippuu matkasta, kerroksista ja tavaroiden määrästä. Pyydä kiinteä tarjous, niin tiedät hinnan etukäteen.' },
         { q: 'Onko hinnoissa piilokuluja?', a: 'Tuntihinnat sisältävät alv:n. Kerromme mahdolliset lisäkulut, kuten jäteaseman maksut tai pidemmät ajomatkat, ennen työn aloittamista.' },
-        { q: 'Saako edullisen muuton myös viikonloppuna?', a: 'Kyllä. Palvelemme joka päivä klo 7–21 samoilla tuntihinnoilla.' },
+        { q: 'Saako edullisen muuton myös viikonloppuna?', a: 'Kyllä. Palvelemme joka päivä klo 7–22 samoilla tuntihinnoilla.' },
       ],
       en: [
         { q: 'What is the cheapest way to move in Tampere?', a: 'Often a van and driver for €50/h when you have your own helpers to carry. If you need carrying help, a mover + van costs €75/h (Finnish VAT 25.5% included).' },
         { q: 'How much does a studio move cost?', a: 'The price depends on distance, floors and the amount of belongings. Ask for a fixed quote to know the price in advance.' },
         { q: 'Are there hidden costs?', a: 'Hourly prices include VAT. We tell you about any extra costs, such as waste station fees or longer drives, before the job starts.' },
-        { q: 'Can I get an affordable move at the weekend?', a: 'Yes. We work every day from 7:00 to 21:00 at the same hourly prices.' },
+        { q: 'Can I get an affordable move at the weekend?', a: 'Yes. We work every day from 7:00 to 22:00 at the same hourly prices.' },
       ],
     },
   },
@@ -872,8 +872,8 @@ export const landingPages: LandingPage[] = [
     },
     h1: { fi: 'Edullinen kuljetuspalvelu Tampereella', en: 'Cheap transport service in Tampere' },
     intro: {
-      fi: 'Tarvitsetko halvan kuljetuksen sohvalle, pesukoneelle tai Tori.fi-löydölle? MoveX Logistics hakee ja toimittaa tavarat Tampereella ja lähikunnissa pakettiautolla. Hinta on selvillä etukäteen, ja palvelemme joka päivä klo 7–21, myös iltaisin ja viikonloppuisin.',
-      en: 'Need a cheap delivery for a sofa, washing machine or a Tori.fi find? MoveX Logistics collects and delivers in Tampere and nearby towns by van. The price is clear in advance, and we work every day from 7:00 to 21:00, including evenings and weekends.',
+      fi: 'Tarvitsetko halvan kuljetuksen sohvalle, pesukoneelle tai Tori.fi-löydölle? MoveX Logistics hakee ja toimittaa tavarat Tampereella ja lähikunnissa pakettiautolla. Hinta on selvillä etukäteen, ja palvelemme joka päivä klo 7–22, myös iltaisin ja viikonloppuisin.',
+      en: 'Need a cheap delivery for a sofa, washing machine or a Tori.fi find? MoveX Logistics collects and delivers in Tampere and nearby towns by van. The price is clear in advance, and we work every day from 7:00 to 22:00, including evenings and weekends.',
     },
     sections: {
       fi: [
@@ -901,12 +901,12 @@ export const landingPages: LandingPage[] = [
       fi: [
         { q: 'Paljonko halpa kuljetus maksaa Tampereella?', a: 'Pakettiauto + kuljettaja 50 €/h ja muuttomies + auto 75 €/h (sis. alv 25,5 %). Vähimmäisveloitus on yksi tunti.' },
         { q: 'Voinko saada kiinteän hinnan?', a: 'Kyllä. Kerro nouto- ja toimitusosoite, tavarat, kerrokset ja hissi, niin lähetämme hinnan ennen kuljetusta.' },
-        { q: 'Milloin kuljetus onnistuu?', a: 'Palvelemme joka päivä klo 7–21. Kerro toivottu päivä, niin kerromme vapaat ajat.' },
+        { q: 'Milloin kuljetus onnistuu?', a: 'Palvelemme joka päivä klo 7–22. Kerro toivottu päivä, niin kerromme vapaat ajat.' },
       ],
       en: [
         { q: 'How much does cheap transport cost in Tampere?', a: 'Van + driver €50/h and mover + van €75/h (Finnish VAT 25.5% included). The minimum charge is one hour.' },
         { q: 'Can I get a fixed price?', a: 'Yes. Tell us the pickup and delivery addresses, the items, floors and lift, and we send the price before the job.' },
-        { q: 'When can you do it?', a: 'We work every day from 7:00 to 21:00. Tell us your preferred day and we tell you the free times.' },
+        { q: 'When can you do it?', a: 'We work every day from 7:00 to 22:00. Tell us your preferred day and we tell you the free times.' },
       ],
     },
   },
@@ -1213,7 +1213,7 @@ export const landingPages: LandingPage[] = [
       ],
     },
     faq: {
-      fi: [{"q": "Mihin Pirkanmaan kuntiin teette muuttoja?", "a": "Koko Pirkanmaalle. Tampereella ja lähikunnissa (Nokia, Ylöjärvi, Pirkkala, Lempäälä, Kangasala) tuntihinnalla, muualle Pirkanmaalle kiinteällä tarjouksella."}, {"q": "Paljonko muutto Pirkanmaalla maksaa?", "a": "Lähialueella pakettiauto + kuljettaja 50 €/h ja 1–3 muuttomiestä + auto 75–125 €/h (sis. alv 25,5 %). Pidemmät matkat hinnoitellaan kiinteänä hintana reitin ja työn mukaan."}, {"q": "Voiko muuton varata viikonlopuksi?", "a": "Kyllä, palvelemme joka päivä klo 7–21. Kuun vaihde täyttyy nopeasti, joten varaa ajoissa."}],
+      fi: [{"q": "Mihin Pirkanmaan kuntiin teette muuttoja?", "a": "Koko Pirkanmaalle. Tampereella ja lähikunnissa (Nokia, Ylöjärvi, Pirkkala, Lempäälä, Kangasala) tuntihinnalla, muualle Pirkanmaalle kiinteällä tarjouksella."}, {"q": "Paljonko muutto Pirkanmaalla maksaa?", "a": "Lähialueella pakettiauto + kuljettaja 50 €/h ja 1–3 muuttomiestä + auto 75–125 €/h (sis. alv 25,5 %). Pidemmät matkat hinnoitellaan kiinteänä hintana reitin ja työn mukaan."}, {"q": "Voiko muuton varata viikonlopuksi?", "a": "Kyllä, palvelemme joka päivä klo 7–22. Kuun vaihde täyttyy nopeasti, joten varaa ajoissa."}],
       en: [{"q": "Which Pirkanmaa municipalities do you serve?", "a": "All of Pirkanmaa. Tampere and nearby municipalities (Nokia, Ylöjärvi, Pirkkala, Lempäälä, Kangasala) at hourly rates, the rest of Pirkanmaa with a fixed quote."}, {"q": "How much does a move in Pirkanmaa cost?", "a": "Locally, van + driver €50/h and 1–3 movers + van €75–125/h (Finnish VAT 25.5% included). Longer distances are priced as a fixed price based on the route and the job."}, {"q": "Can I book a move for the weekend?", "a": "Yes, we work every day 7am–9pm. The turn of the month fills up quickly, so book early."}],
     },
   },
@@ -1222,7 +1222,7 @@ export const landingPages: LandingPage[] = [
     area: true,
     navLabel: {"fi": "Muuttofirma Pirkanmaa", "en": "Moving company Pirkanmaa"},
     title: {"fi": "Muuttofirma Pirkanmaa – edullinen muuttofirma Tampereelta | MoveX", "en": "Moving Company in Pirkanmaa | MoveX Logistics"},
-    description: {"fi": "Etsitkö muuttofirmaa Pirkanmaalta? MoveX Logistics: selkeät tuntihinnat 50–125 €/h sis. alv, kiinteät tarjoukset, palvelu joka päivä klo 7–21. Pyydä tarjous.", "en": "Looking for a moving company in Pirkanmaa? MoveX Logistics: clear hourly rates €50–125/h incl. VAT, fixed quotes, open every day 7am–9pm."},
+    description: {"fi": "Etsitkö muuttofirmaa Pirkanmaalta? MoveX Logistics: selkeät tuntihinnat 50–125 €/h sis. alv, kiinteät tarjoukset, palvelu joka päivä klo 7–22. Pyydä tarjous.", "en": "Looking for a moving company in Pirkanmaa? MoveX Logistics: clear hourly rates €50–125/h incl. VAT, fixed quotes, open every day 7am–9pm."},
     h1: {"fi": "Muuttofirma Pirkanmaa", "en": "Moving company in Pirkanmaa"},
     intro: {"fi": "Kun vertailet muuttofirmoja Pirkanmaalla, katso ainakin kolmea asiaa: onko hinta selvä etukäteen, sisältääkö se arvonlisäveron ja vastaako firma nopeasti. MoveX Logisticsilla tuntihinnat on kerrottu suoraan verkkosivuilla (alv 25,5 % sisältyy), ja kiinteän tarjouksen saat yleensä samana päivänä.", "en": "When you compare moving companies in Pirkanmaa, check at least three things: is the price clear in advance, does it include VAT, and does the company reply quickly. At MoveX Logistics the hourly rates are listed openly on the website (VAT 25.5% included), and you usually get a fixed quote the same day."},
     sections: {
@@ -1394,7 +1394,7 @@ export const landingPages: LandingPage[] = [
     title: { fi: 'Muuttopalvelu Helsinki – muuttofirma ja kuljetukset | MoveX', en: 'Moving Service Helsinki – Movers & Van with Driver | MoveX' },
     description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Helsingissä. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups in Helsinki. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.' },
     h1: { fi: 'Muuttopalvelu Helsinki', en: 'Moving service in Helsinki' },
-    intro: { fi: 'Muutto ja kuljetus Helsingissä: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, pienyritysmuutot, huonekalu- ja kodinkonekuljetukset sekä IKEA- ja Tori.fi-noudot. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Helsinki: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home, student and small business moves, furniture and appliance transport, and IKEA and Tori.fi pickups. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    intro: { fi: 'Muutto ja kuljetus Helsingissä: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, pienyritysmuutot, huonekalu- ja kodinkonekuljetukset sekä IKEA- ja Tori.fi-noudot. Palvelemme joka päivä klo 7–22. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Helsinki: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home, student and small business moves, furniture and appliance transport, and IKEA and Tori.fi pickups. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
     sections: {
       fi: [
         { heading: 'Palvelut Helsingissä', paragraphs: [
@@ -1447,7 +1447,7 @@ export const landingPages: LandingPage[] = [
     title: { fi: 'Muuttopalvelu Espoo – muuttofirma ja kuljetukset Espoossa | MoveX', en: 'Moving Service Espoo – Movers & Van with Driver | MoveX Logistics' },
     description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Espoossa. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups in Espoo. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.' },
     h1: { fi: 'Muuttopalvelu Espoo', en: 'Moving service in Espoo' },
-    intro: { fi: 'Muutto ja kuljetus Espoossa: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, pienyritysmuutot, huonekalu- ja kodinkonekuljetukset sekä IKEA- ja Tori.fi-noudot. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Espoo: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home, student and small business moves, furniture and appliance transport, and IKEA and Tori.fi pickups. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    intro: { fi: 'Muutto ja kuljetus Espoossa: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, pienyritysmuutot, huonekalu- ja kodinkonekuljetukset sekä IKEA- ja Tori.fi-noudot. Palvelemme joka päivä klo 7–22. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Espoo: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home, student and small business moves, furniture and appliance transport, and IKEA and Tori.fi pickups. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
     sections: {
       fi: [
         { heading: 'Palvelut Espoossa', paragraphs: [
@@ -1500,7 +1500,7 @@ export const landingPages: LandingPage[] = [
     title: { fi: 'Muuttopalvelu Vantaa – muuttofirma ja kuljetukset | MoveX', en: 'Moving Service Vantaa – Movers & Van with Driver | MoveX' },
     description: { fi: 'Muutot, huonekalukuljetukset, IKEA- ja Tori.fi-noudot Vantaalla. Pakettiauto + kuljettaja 50 €/h, muuttomies + auto 75 €/h sis. alv. Nopeat ajat – pyydä tarjous.', en: 'Moves, furniture transport, IKEA and Tori.fi pickups in Vantaa. Van + driver €50/h, mover + van €75/h incl. VAT. Fast availability – request a quote.' },
     h1: { fi: 'Muuttopalvelu Vantaa', en: 'Moving service in Vantaa' },
-    intro: { fi: 'Muutto ja kuljetus Vantaalla: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, pienyritysmuutot, huonekalu- ja kodinkonekuljetukset sekä IKEA- ja Tori.fi-noudot. Palvelemme joka päivä klo 7–21. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Vantaa: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home, student and small business moves, furniture and appliance transport, and IKEA and Tori.fi pickups. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
+    intro: { fi: 'Muutto ja kuljetus Vantaalla: pakettiauto ja kuljettaja 50 €/h, muuttomies ja auto alkaen 75 €/h (sis. alv 25,5 %). Hoidamme kotimuutot, opiskelijamuutot, pienyritysmuutot, huonekalu- ja kodinkonekuljetukset sekä IKEA- ja Tori.fi-noudot. Palvelemme joka päivä klo 7–22. Haluatko tietää hinnan etukäteen? Pyydä kiinteä tarjous.', en: 'Moving and transport in Vantaa: van + driver €50/h, mover + van from €75/h (Finnish VAT 25.5% included). We handle home, student and small business moves, furniture and appliance transport, and IKEA and Tori.fi pickups. We work every day 7am–9pm. Want to know the price in advance? Ask for a fixed quote.' },
     sections: {
       fi: [
         { heading: 'Palvelut Vantaalla', paragraphs: [
@@ -1560,7 +1560,7 @@ export const landingPages: LandingPage[] = [
           'Selkeät tuntihinnat Helsingissä, Espoossa, Vantaalla ja lähikunnissa, myös näiden välillä – laskutus alkaa, kun työ alkaa osoitteessasi. Pidemmille reiteille saat kiinteän hinnan.',
           'Nopeatkin muutot onnistuvat usein samana tai seuraavana päivänä.',
           'Tavarat suojataan muuttopeitoilla ja kuorma sidotaan huolellisesti.',
-          'Palvelemme suomeksi ja englanniksi joka päivä klo 7–21.',
+          'Palvelemme suomeksi ja englanniksi joka päivä klo 7–22.',
         ] },
         { heading: 'Hinnat', paragraphs: [...prices.fi, priceNote.fi] },
         { heading: 'Toiminta-alue', paragraphs: [areaHki.fi] },
@@ -1570,7 +1570,7 @@ export const landingPages: LandingPage[] = [
           'Clear hourly prices in Helsinki, Espoo, Vantaa and the nearby towns, also between them – billing starts when the work starts at your address. For longer routes you get a fixed price.',
           'Even urgent moves are often possible the same or next day.',
           'Goods are protected with moving blankets and the load is strapped carefully.',
-          'We serve in Finnish and English every day from 7:00 to 21:00.',
+          'We serve in Finnish and English every day from 7:00 to 22:00.',
         ] },
         { heading: 'Prices', paragraphs: [...prices.en, priceNote.en] },
         { heading: 'Service area', paragraphs: [areaHki.en] },
