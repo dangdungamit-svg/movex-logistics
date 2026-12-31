@@ -7,7 +7,7 @@ export type Area = 'tampere' | 'capital';
 
 // Jobs that can run at the same time in one area.
 export const CREWS: Record<Area, number> = { tampere: 1, capital: 1 };
-const GAP = 30; // to reach the next customer. If a job runs late, the customer gets a message.
+const GAP = 30; // closed before and after every booked job
 // Home size in m² → minutes for two movers, driving inside the city included.
 const SIZE: [number, number][] = [[15, 60], [20, 90], [30, 120], [45, 150], [60, 195], [80, 255], [100, 330], [130, 420]];
 const CREW_SPEED: Record<number, number> = { 0: 1.2, 1: 1.4, 2: 1, 3: 0.8 };
@@ -59,10 +59,13 @@ export function workMinutes(j: Job) {
 export const START_TIMES = Array.from({ length: 31 }, (_, n) => 420 + n * 30); // 7:00–22:00
 export const clock = (min: number) => `${String(Math.floor(min / 60)).padStart(2, '0')}:${String(min % 60).padStart(2, '0')}`;
 
-/** True if one more job of this length fits in the area from this start time, with the gap kept before and after it. */
-export function isFree(busy: Busy, start: number, work: number, crews: number) {
-  const end = start + work + GAP, hits = busy.map(([a, b]): [number, number] => [a, b + GAP]).filter(([a, b]) => a < end && b > start);
-  return [start, ...hits.map(([a]) => a).filter((a) => a > start)].every((x) => hits.filter(([a, b]) => a <= x && b > x).length < crews);
+/**
+ * True if a job can start at this time: closed from the gap before a booked job until the gap after it.
+ * The length of the new job does not count (owner's rule, 30 Dec 2026): a day must not look full, and if two jobs
+ * end up close to each other, the office agrees the time with the customer. The email about the booking tells of it.
+ */
+export function isFree(busy: Busy, start: number, crews: number) {
+  return busy.filter(([a, b]) => start >= a - GAP && start < b + GAP).length < crews;
 }
 
 const CAPITAL = /helsinki|helsingfors|espoo|esbo|vantaa|vanda|kauniainen|kerava|tuusula|järvenpää|sipoo|kirkkonummi|nurmijärvi/i;
