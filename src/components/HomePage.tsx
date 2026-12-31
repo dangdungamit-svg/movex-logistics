@@ -132,7 +132,7 @@ export default function HomePage() {
         <div className="sb-revh"><div><div className="mx-stars" aria-hidden="true">★★★★★</div><h2>{t('20 viiden tähden arvostelua Googlessa', '20 five-star reviews on Google')}</h2></div>
           <a className="mx-btn" href={REVIEWS_URL} target="_blank" rel="noopener noreferrer">{t('Lue kaikki arvostelut', 'Read all reviews')}</a></div>
         <div className="sb-revs">{REVIEWS.map(([q, who]) => <blockquote key={who}>“{q}”<cite>{who}</cite></blockquote>)}</div>
-        <p className="sb-revn">{t('Arvostelut ovat Googlesta. Emme itse tarkista niiden aitoutta.', 'Reviews are from Google. We do not check their authenticity ourselves.')}</p>
+        <p className="sb-revn">{t('Arvostelut on poimittu Google-profiilistamme. Emme erikseen varmista, että kirjoittajat ovat asiakkaitamme.', 'These reviews are from our Google profile. We do not separately verify that the writers are our customers.')}</p>
       </div></section>
 
       <section className="mx-band" id="faq"><div className="mx-wrap sb-faq">

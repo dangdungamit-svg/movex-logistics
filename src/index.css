@@ -61,7 +61,7 @@
   gap: 1.25rem;
   background: #0f1f3a;
   pointer-events: none;
-  animation: movex-intro-out 0.7s cubic-bezier(0.7, 0, 0.3, 1) 1.15s forwards;
+  animation: movex-intro-out 0.45s cubic-bezier(0.7, 0, 0.3, 1) 0.65s forwards;
 }
 .movex-intro-word {
   font-family: Sora, 'Plus Jakarta Sans', system-ui, sans-serif;
@@ -70,7 +70,7 @@
   color: #fff;
   letter-spacing: 0.35em;
   margin-right: -0.35em;
-  animation: movex-intro-word 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation: movex-intro-word 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 .movex-intro-line {
   display: block;
@@ -78,7 +78,7 @@
   width: min(14rem, 50vw);
   background: #f26a1b;
   transform-origin: left;
-  animation: movex-intro-line 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s both;
+  animation: movex-intro-line 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) 0.1s both;
 }
 @keyframes movex-intro-word {
   from { opacity: 0; letter-spacing: 0.8em; filter: blur(8px); }

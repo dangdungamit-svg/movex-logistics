@@ -285,7 +285,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
           <div className="sb-when">
             <div className="mx-f"><label htmlFor="sb-date" id="sb-date-l">{t('Päivä', 'Date')}</label><DateField id="sb-date" value={f.date} min={minDay} en={lang === 'en'} onChange={(v) => { set('date', v); setErr(''); }} /></div>
           </div>
-          <p className="sb-hint" role="status">{isFullDate(f.date) ? fullDateText(lang === 'fi') : !cFrom || !cTo ? t('Ala kirjoittaa katua ja valitse osoite listalta.', 'Start typing the street and choose the address from the list.') : local ? t('Paikallinen muutto: valitse tuntihinta tai kiinteä hinta.', 'Local move: choose an hourly rate or a fixed price.') : t('Muutto toiseen kaupunkiin: lähetämme sinulle kiinteän hinnan.', 'Moving to another city: we send you a fixed price.')}</p>
+          <p className={`sb-hint${!isFullDate(f.date) && (!cFrom || !cTo) ? ' sb-tip' : ''}`} role="status">{isFullDate(f.date) ? fullDateText(lang === 'fi') : !cFrom || !cTo ? t('Ala kirjoittaa katua ja valitse osoite listalta.', 'Start typing the street and choose the address from the list.') : local ? t('Paikallinen muutto: valitse tuntihinta tai kiinteä hinta.', 'Local move: choose an hourly rate or a fixed price.') : t('Muutto toiseen kaupunkiin: lähetämme sinulle kiinteän hinnan.', 'Moving to another city: we send you a fixed price.')}</p>
         </>}
 
         {step === 2 && <>

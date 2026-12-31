@@ -127,7 +127,7 @@ export default function LandingPage({ page }: { page: LandingPageData }) {
             ))}
           </div>
           <p className="mt-4 text-sm text-slate-600">
-            {lang === 'fi' ? 'Arvostelut ovat Googlesta. Emme itse tarkista niiden aitoutta. ' : 'Reviews are from Google. We do not check their authenticity ourselves. '}
+            {lang === 'fi' ? 'Arvostelut on poimittu Google-profiilistamme. Emme erikseen varmista, että kirjoittajat ovat asiakkaitamme. ' : 'These reviews are from our Google profile. We do not separately verify that the writers are our customers. '}
             <a href={REVIEWS_URL} target="_blank" rel="noopener noreferrer" className={textLinkClass}>{lang === 'fi' ? 'Lue kaikki arvostelut' : 'Read all reviews'}</a>
           </p>
         </section>

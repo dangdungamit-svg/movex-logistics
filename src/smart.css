@@ -16,6 +16,8 @@
 .sb-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 12px}
 .sb-other{margin-top:8px}
 .sb-hint{margin:0 0 14px;padding:10px 12px;background:#fff1e8;border-radius:10px;font-size:14px;color:#7a3208}
+/* Before anything is typed the hint is plain help text, not a coloured notice. */
+.sb-hint.sb-tip{padding:0;background:none;color:var(--mut)}
 .sb-opts{display:grid;gap:8px;margin-bottom:14px}
 .sb-opts label{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:12px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer}
 .sb-opts label.on{border-color:var(--or);background:#fff7f1}
@@ -189,3 +191,6 @@
 .sb-slots button.on{background:#c94f0a;border-color:#c94f0a;color:#fff;font-weight:700}
 .sb-slots button:disabled{background:#eef0f4;border-color:#eef0f4;color:#a3acba;text-decoration:line-through;cursor:not-allowed}
 .sb-slots button:focus-visible{outline:3px solid #ffb27d;outline-offset:1px}
+
+/* Phones: footer links tall enough to tap with a thumb */
+@media(max-width:860px){footer li>a{display:inline-flex;align-items:center;min-height:40px}footer ul.mt-4{margin-top:8px}footer ul.mt-4>li{margin-top:0!important}}
