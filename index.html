@@ -133,7 +133,22 @@
     </script>
   </head>
   <body>
-    <!-- Trigger a production rebuild. -->
+    <script>
+      // Decide before the homepage is painted, including after a language redirect.
+      (function () {
+        if (!/^\/(en\/?)?$/.test(location.pathname)) return;
+        var skip = !!location.hash || new URLSearchParams(location.search).has('payment');
+        try {
+          var key = 'movex.introSeen';
+          skip = skip || sessionStorage.getItem(key) === '1';
+          sessionStorage.setItem(key, '1');
+        } catch (_) {
+          // A blocked storage API must never delay the booking form.
+          skip = true;
+        }
+        if (skip) document.documentElement.setAttribute('data-skip-intro', '');
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
