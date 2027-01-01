@@ -128,8 +128,10 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const hourText = (h: number) => t(`${String(h).replace('.', ',')} ${h === 1 ? 'tunti' : 'tuntia'}`, `${h} ${h === 1 ? 'hour' : 'hours'}`);
 
   const floorText = (n: string, lift: string) => `${t('kerros', 'floor')} ${n || '0'}${lift === 'y' ? t(', hissi', ', lift') : lift === 'n' ? t(', ei hissiä', ', no lift') : ''}`;
+  // Van + driver means the customer does the work, so taking furniture apart is offered only with movers.
+  const canFix = !!carry && carry !== 'self';
   // Size and boxes are asked only for homes and businesses, so never show or send them for a single item.
-  const extraText = [f.what !== 1 && f.m2 && `${f.m2} m²`, f.what !== 1 && f.boxes && `${f.boxes} ${t('laatikkoa', 'boxes')}`, f.fix && t('purku/kokoaminen', 'dismantling/assembly')].filter(Boolean).join(', ');
+  const extraText = [f.what !== 1 && f.m2 && `${f.m2} m²`, f.what !== 1 && f.boxes && `${f.boxes} ${t('laatikkoa', 'boxes')}`, canFix && f.fix && t('purku/kokoaminen', 'dismantling/assembly')].filter(Boolean).join(', ');
   const confirmPlace = (id: 'from' | 'to', p: Address) => {
     const key = `${p.street ?? p.name}|${p.city}`, old = floorFor.current[id];
     floorFor.current[id] = key;
@@ -315,7 +317,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
           {floorRow(t('Lähtö', 'Pickup'), f.from, 'f1', 'l1')}
           {floorRow(t('Uusi osoite', 'New address'), f.to, 'f2', 'l2')}
           <div className="mx-f"><label htmlFor="sb-items">{t('Isot tavarat', 'Large items')}</label><textarea id="sb-items" rows={2} value={f.items} onChange={(e) => set('items', e.target.value)} placeholder={t('esim. kulmasohva 250 cm, sänky 160x200, pesukone', 'e.g. corner sofa 250 cm, bed 160x200, washing machine')} maxLength={1500} /></div>
-          <label className="mx-consent"><input type="checkbox" id="sb-fix" checked={f.fix} onChange={(e) => set('fix', e.target.checked)} /><span>{t('Huonekaluja pitää purkaa tai koota', 'Some furniture needs taking apart or assembling')}</span></label>
+          {canFix && <label className="mx-consent"><input type="checkbox" id="sb-fix" checked={f.fix} onChange={(e) => set('fix', e.target.checked)} /><span>{t('Huonekaluja pitää purkaa tai koota', 'Some furniture needs taking apart or assembling')}</span></label>}
           {f.what !== 1 && <div className="sb-g2">
             <div className="mx-f"><label htmlFor="sb-m2">{t('Koko, m² (jos tiedät)', 'Size, m² (if known)')}</label><input id="sb-m2" inputMode="numeric" value={f.m2} onChange={(e) => set('m2', e.target.value)} placeholder="45" maxLength={4} /></div>
             <div className="mx-f"><label htmlFor="sb-boxes">{t('Laatikoita (arvio)', 'Boxes (a guess)')}</label><input id="sb-boxes" inputMode="numeric" value={f.boxes} onChange={(e) => set('boxes', e.target.value)} placeholder="15" maxLength={3} /></div>
