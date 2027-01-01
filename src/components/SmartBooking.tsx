@@ -128,8 +128,8 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const hourText = (h: number) => t(`${String(h).replace('.', ',')} ${h === 1 ? 'tunti' : 'tuntia'}`, `${h} ${h === 1 ? 'hour' : 'hours'}`);
 
   const floorText = (n: string, lift: string) => `${t('kerros', 'floor')} ${n || '0'}${lift === 'y' ? t(', hissi', ', lift') : lift === 'n' ? t(', ei hissiä', ', no lift') : ''}`;
-  // Van + driver means the customer does the work, so taking furniture apart is offered only with movers.
-  const canFix = !!carry && carry !== 'self';
+  // In the 50 €/h van + driver service the customer does the work, so taking furniture apart is not offered there.
+  const canFix = chosen !== PACKS[0].value;
   // Size and boxes are asked only for homes and businesses, so never show or send them for a single item.
   const extraText = [f.what !== 1 && f.m2 && `${f.m2} m²`, f.what !== 1 && f.boxes && `${f.boxes} ${t('laatikkoa', 'boxes')}`, canFix && f.fix && t('purku/kokoaminen', 'dismantling/assembly')].filter(Boolean).join(', ');
   const confirmPlace = (id: 'from' | 'to', p: Address) => {
