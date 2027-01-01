@@ -154,7 +154,8 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-4 flex flex-col items-center justify-between gap-3 text-xs text-slate-500 sm:flex-row">
           <p>
-            © {new Date().getFullYear()} MoveX Logistics. {t.footer.rights}
+            {/* Only the year can differ when a cached page crosses New Year. */}
+            © <span suppressHydrationWarning>{new Date().getFullYear()}</span> MoveX Logistics. {t.footer.rights}
           </p>
         </div>
       </div>

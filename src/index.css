@@ -49,7 +49,8 @@
   }
 }
 
-/* Homepage intro (IntroSplash) */
+/* Show the homepage intro only on the first direct visit in this tab. */
+html[data-skip-intro] .movex-intro { display: none; }
 .movex-intro {
   position: fixed;
   inset: 0;
@@ -61,16 +62,17 @@
   gap: 1.25rem;
   background: #0f1f3a;
   pointer-events: none;
-  animation: movex-intro-out 0.7s cubic-bezier(0.7, 0, 0.3, 1) 1.15s forwards;
+  animation: movex-intro-out 0.32s cubic-bezier(0.7, 0, 0.3, 1) 0.60s forwards;
 }
 .movex-intro-word {
-  font-family: Sora, 'Plus Jakarta Sans', system-ui, sans-serif;
+  /* Do not swap web fonts while the word is moving. */
+  font-family: system-ui, sans-serif;
   font-weight: 600;
   font-size: clamp(2.5rem, 8vw, 5.5rem);
   color: #fff;
   letter-spacing: 0.35em;
   margin-right: -0.35em;
-  animation: movex-intro-word 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation: movex-intro-word 0.40s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 .movex-intro-line {
   display: block;
@@ -78,7 +80,7 @@
   width: min(14rem, 50vw);
   background: #f26a1b;
   transform-origin: left;
-  animation: movex-intro-line 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s both;
+  animation: movex-intro-line 0.36s cubic-bezier(0.2, 0.7, 0.2, 1) 0.10s both;
 }
 @keyframes movex-intro-word {
   from { opacity: 0; letter-spacing: 0.8em; filter: blur(8px); }

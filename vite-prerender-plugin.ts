@@ -457,7 +457,7 @@ const routes = [
   {
     path: "/en/moving-company-pirkanmaa",
     title: "Moving Company in Pirkanmaa | MoveX Logistics",
-    description: "Looking for a moving company in Pirkanmaa? MoveX Logistics: clear hourly rates €50–125/h incl. VAT, fixed quotes, open every day 7am–9pm.",
+    description: "Looking for a moving company in Pirkanmaa? MoveX Logistics: clear hourly rates €50–125/h incl. VAT, fixed quotes, open every day 07:00–22:00.",
     canonical: `${origin}/en/moving-company-pirkanmaa/`,
   },
   {
