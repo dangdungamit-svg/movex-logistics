@@ -46,7 +46,10 @@ const CARRY: { k: Exclude<Carry, ''>; n: P; note: P }[] = [
   { k: 'unsure', n: ['En ole varma', 'I’m not sure'], note: ['Ei ole varma kantoavusta', 'Not sure about carrying help'] },
 ];
 
-const WHAT: P[] = [['Koti', 'Home'], ['Yksittäinen tavara', 'Single item'], ['Yritys', 'Business']];
+const WHAT: P[] = [['Muutto', 'Home move'], ['Huonekalut ja tavarat', 'Furniture & items']];
+// What is saved with the request. The calendar (jobOf in availability.ts) looks for "Yksittäinen tavara" / "Single item"
+// at the start of the message, so these must keep beginning that way.
+const WHAT_SENT: P[] = [['Muutto', 'Home move'], ['Yksittäinen tavara tai useampi', 'Single item or several']];
 
 export interface Preset { pack?: string; n: number }
 
@@ -54,7 +57,7 @@ const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(
 const showDate = (s: string) => s.split('-').reverse().map(Number).join('.');
 
 const empty = {
-  what: 0, from: '', to: '', date: '', time: '',
+  what: 0, from: '', from2: '', to: '', date: '', time: '',
   f1: '', l1: '', f2: '', l2: '', m2: '', boxes: '', items: '', fix: false,
   name: '', phone: '', email: '', website: '', consent: false,
 };
@@ -131,7 +134,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   // In the 50 €/h van + driver service the customer does the work, so taking furniture apart is not offered there.
   const canFix = chosen !== PACKS[0].value;
   // Size and boxes are asked only for homes and businesses, so never show or send them for a single item.
-  const extraText = [f.what !== 1 && f.m2 && `${f.m2} m²`, f.what !== 1 && f.boxes && `${f.boxes} ${t('laatikkoa', 'boxes')}`, canFix && f.fix && t('purku/kokoaminen', 'dismantling/assembly')].filter(Boolean).join(', ');
+  const extraText = [f.what === 1 && f.from2.trim() && `${t('2. nouto-osoite', '2nd pickup')}: ${f.from2.trim()}`, f.what !== 1 && f.m2 && `${f.m2} m²`, f.what !== 1 && f.boxes && `${f.boxes} ${t('laatikkoa', 'boxes')}`, canFix && f.fix && t('purku/kokoaminen', 'dismantling/assembly')].filter(Boolean).join(', ');
   const confirmPlace = (id: 'from' | 'to', p: Address) => {
     const key = `${p.street ?? p.name}|${p.city}`, old = floorFor.current[id];
     floorFor.current[id] = key;
@@ -208,7 +211,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
         pickup_location: pickup.slice(0, 300), destination: dest.slice(0, 300),
         preferred_date: f.date, preferred_time: time === 'flex' ? null : time, number_of_movers: pk ? pk.movers : null,
         number_of_rooms: null,
-        large_items: f.items.trim(), message: [WHAT[f.what][i], carry && CARRY.find((c) => c.k === carry)?.note[i], extraText].filter(Boolean).join(' · '),
+        large_items: f.items.trim(), message: [WHAT_SENT[f.what][i], carry && CARRY.find((c) => c.k === carry)?.note[i], extraText].filter(Boolean).join(' · '),
         elevator_available: null, stairs: null, parking_info: null,
         consent: true, website: f.website, pay_online: kind === 'pay', advance_hours: kind === 'pay' ? advance : null, lang, return_path: window.location.pathname,
       }, kind);
@@ -291,7 +294,9 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
 
         {step === 1 && <>
           <div className="mx-seg" role="group" aria-label={t('Mitä muutetaan', 'What are we moving')}>{WHAT.map((w, n) => <button type="button" key={w[1]} aria-pressed={n === f.what} className={n === f.what ? 'on' : ''} onClick={() => set('what', n)}>{w[i]}</button>)}</div>
-          {addressField('from', t('Mistä', 'From'))}{addressField('to', t('Minne', 'To'))}
+          {addressField('from', t('Mistä', 'From'))}
+          {f.what === 1 && <div className="mx-f"><label htmlFor="sb-from2">{t('Toinen nouto-osoite (jos on)', 'Second pickup address (if any)')}</label><input id="sb-from2" value={f.from2} onChange={(e) => set('from2', e.target.value)} placeholder={t('Katu, numero ja kaupunki', 'Street, number and town')} maxLength={150} autoComplete="off" /></div>}
+          {addressField('to', t('Minne', 'To'))}
           <div className="sb-when">
             <div className="mx-f"><label htmlFor="sb-date" id="sb-date-l">{t('Päivä', 'Date')}</label><DateField id="sb-date" value={f.date} min={minDay} en={lang === 'en'} onChange={(v) => { set('date', v); setErr(''); }} /></div>
           </div>

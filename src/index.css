@@ -218,7 +218,7 @@ html[data-skip-intro] .movex-intro { display: none; }
 .mx .mx-consent input{width:20px;min-height:20px;height:20px;flex:none;margin-top:2px}
 .mx-seg{display:flex;flex-wrap:wrap;gap:8px}
 .mx-seg button{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;font-size:14px;font-weight:500;cursor:pointer;min-height:40px}
-.mx-seg button.on{border-color:var(--or);background:#fff1e8;color:var(--or2)}
+.mx-seg button.on{border-color:var(--or);background:#eaf1fe;color:var(--or2)}
 .mx-err{color:#c0392b;font-size:14px;margin:0 0 10px}
 .mx-ok{text-align:center;padding:12px 4px 20px}
 .mx-ok .c{width:64px;height:64px;border-radius:50%;background:#e6f7ee;color:var(--wa);font-size:34px;line-height:64px;margin:0 auto 12px}
