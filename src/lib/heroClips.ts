@@ -1,12 +1,12 @@
 // Homepage background videos (public/hero). The clip follows holidays, then snowfall, then the season,
 // and changes every two days. Footage: Pexels licence.
 const SEASONS: Record<'winter' | 'spring' | 'summer' | 'autumn', string[]> = {
-  winter: ['snow-aerial', 'loading', 'snow-road', 'snow-van'],
+  winter: ['snow-aerial', 'loading', 'snow-road', 'movers'],
   spring: ['road', 'movers', 'lake', 'loading'],
   summer: ['lake', 'movers', 'road', 'loading'],
   autumn: ['autumn-city', 'movers', 'autumn-road', 'loading'],
 };
-const SNOW = ['snow-van', 'snow-road', 'snow-aerial'];
+const SNOW = ['snow-road', 'snow-aerial'];
 
 /** Month, day and a running day number in Finnish time. */
 export function finnishDay(now: Date) {
