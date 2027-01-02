@@ -81,6 +81,9 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   // What the customer is typing in the hours field right now.
   const [typed, setTyped] = useState<string | null>(null);
   const [err, setErr] = useState('');
+  // Which question the message is about, so that only those fields turn red, and only until they are filled in.
+  const [miss, setMiss] = useState('');
+  const red = (about: string, wrong: boolean) => (!!err && miss === about && wrong) || undefined;
   const [busy, setBusy] = useState(false);
   const [confirmed, setConfirmed] = useState(false);
   const [done, setDone] = useState<null | 'booking' | 'quote' | 'pay' | 'paid'>(null);
@@ -158,6 +161,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
 
   async function next(e: FormEvent) {
     e.preventDefault();
+    setMiss('');
     if (step === 1) {
       try { await Promise.all([loadAddresses(f.from), loadAddresses(f.to)]); } catch { /* A town after the street is enough without the list. */ }
       const found = { from: places.from ? { place: places.from, text: f.from } : exactAddress(f.from), to: places.to ? { place: places.to, text: f.to } : exactAddress(f.to) };
@@ -173,7 +177,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
       }
       setBad(null);
       confirmPlace('from', found.from!.place); confirmPlace('to', found.to!.place);
-      if (!f.date || f.date < today()) return setErr(t('Valitse muuttopäivä.', 'Please choose the moving date.'));
+      if (!f.date || f.date < today()) { setMiss('date'); return setErr(t('Valitse muuttopäivä.', 'Please choose the moving date.')); }
       if (isFullDate(f.date)) { setErr(''); document.getElementById('sb-date')?.focus(); return; }
       void loadBusy().then(setTaken);
       count('step2');
@@ -182,9 +186,9 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
     if (step === 2) {
       if (!carry) return setErr(t('Kerro, kuka kantaa tavarat.', 'Please tell us who will carry.'));
       if (local && !pack) return setErr(t('Valitse hinta tai pyydä kiinteä hinta.', 'Please choose a price or ask for a fixed price.'));
-      if (!/\d/.test(f.f1) || !/\d/.test(f.f2)) return setErr(t('Lisää kerros molempiin osoitteisiin.', 'Please add the floor for both addresses.'));
+      if (!/\d/.test(f.f1) || !/\d/.test(f.f2)) { setMiss('floor'); return setErr(t('Lisää kerros molempiin osoitteisiin.', 'Please add the floor for both addresses.')); }
       if ((parseInt(f.f1.replace(/^\D+/, ''), 10) > 1 && !f.l1) || (parseInt(f.f2.replace(/^\D+/, ''), 10) > 1 && !f.l2)) return setErr(t('Kerro, onko talossa hissi.', 'Please tell us if there is a lift.'));
-      if (!f.items.trim()) return setErr(t('Kerro lyhyesti, mitä muutetaan.', 'Please tell us briefly what we are moving.'));
+      if (!f.items.trim()) { setMiss('items'); return setErr(t('Kerro lyhyesti, mitä muutetaan.', 'Please tell us briefly what we are moving.')); }
       if (!time) return setErr(t('Valitse aloitusaika.', 'Please choose a start time.'));
       count('step3');
       return go(3);
@@ -193,7 +197,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   }
 
   async function send(kind: 'booking' | 'quote' | 'pay') {
-    if (f.name.trim().length < 2 || !f.phone.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.trim())) return setErr(t('Lisää nimi, puhelin ja toimiva sähköposti.', 'Please add your name, phone and a valid email.'));
+    if (f.name.trim().length < 2 || !f.phone.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.trim())) { setMiss('contact'); return setErr(t('Lisää nimi, puhelin ja toimiva sähköposti.', 'Please add your name, phone and a valid email.')); }
     if (!f.consent) return setErr(t('Rastita ruutu, niin voit lähettää pyynnön.', 'Please tick the box to send your request.'));
     setErr(''); setBusy(true);
     if (time !== 'flex' && area) {
@@ -250,7 +254,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
   const floorRow = (h: string, address: string, fl: 'f1' | 'f2', li: 'l1' | 'l2') => (
     <div className="sb-place" role="group" aria-label={`${h}: ${address}`}>
       <p className="sb-addr"><b>{h}</b>{address}</p>
-      <div className="mx-f"><label htmlFor={`sb-${fl}`}>{t('Kerros', 'Floor')}</label><input id={`sb-${fl}`} inputMode="numeric" value={f[fl]} onChange={(e) => set(fl, e.target.value)} placeholder="1" maxLength={3} /></div>
+      <div className="mx-f"><label htmlFor={`sb-${fl}`}>{t('Kerros', 'Floor')}</label><input id={`sb-${fl}`} aria-invalid={red('floor', !/\d/.test(f[fl]))} inputMode="numeric" value={f[fl]} onChange={(e) => set(fl, e.target.value)} placeholder="1" maxLength={3} /></div>
       <div className="mx-f" role="group" aria-label={`${t('Hissi', 'Lift')}: ${h}`}>
         <div className="sb-tl">{t('Hissi', 'Lift')}</div>
         <div className="sb-yn">{([['y', t('On', 'Yes')], ['n', t('Ei', 'No')]] as const).map(([k, x]) => <button type="button" key={k} id={`sb-${li}${k}`} aria-pressed={f[li] === k} className={f[li] === k ? 'on' : ''} onClick={() => { set(li, k); setErr(''); }}>{x}</button>)}</div>
@@ -297,7 +301,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
           {addressField('from', t('Mistä', 'From'))}
           {addressField('to', t('Minne', 'To'))}
           <div className="sb-when">
-            <div className="mx-f"><label htmlFor="sb-date" id="sb-date-l">{t('Päivä', 'Date')}</label><DateField id="sb-date" value={f.date} min={minDay} en={lang === 'en'} onChange={(v) => { set('date', v); setErr(''); }} /></div>
+            <div className="mx-f"><label htmlFor="sb-date" id="sb-date-l">{t('Päivä', 'Date')}</label><DateField id="sb-date" bad={red('date', !f.date || f.date < today())} value={f.date} min={minDay} en={lang === 'en'} onChange={(v) => { set('date', v); setErr(''); }} /></div>
           </div>
           <p className="sb-hint" role="status">{isFullDate(f.date) ? fullDateText(lang === 'fi') : !cFrom || !cTo ? t('Ala kirjoittaa katua ja valitse osoite listalta.', 'Start typing the street and choose the address from the list.') : local ? t('Paikallinen muutto: valitse tuntihinta tai kiinteä hinta.', 'Local move: choose an hourly rate or a fixed price.') : t('Muutto toiseen kaupunkiin: lähetämme sinulle kiinteän hinnan.', 'Moving to another city: we send you a fixed price.')}</p>
         </>}
@@ -320,7 +324,7 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
         </div>}
           {floorRow(t('Lähtö', 'Pickup'), f.from, 'f1', 'l1')}
           {floorRow(t('Uusi osoite', 'New address'), f.to, 'f2', 'l2')}
-          <div className="mx-f"><label htmlFor="sb-items">{t('Isot tavarat', 'Large items')}</label><textarea id="sb-items" rows={2} value={f.items} onChange={(e) => set('items', e.target.value)} placeholder={t('esim. kulmasohva 250 cm, sänky 160x200, pesukone', 'e.g. corner sofa 250 cm, bed 160x200, washing machine')} maxLength={1500} /></div>
+          <div className="mx-f"><label htmlFor="sb-items">{t('Isot tavarat', 'Large items')}</label><textarea id="sb-items" aria-invalid={red('items', !f.items.trim())} rows={2} value={f.items} onChange={(e) => set('items', e.target.value)} placeholder={t('esim. kulmasohva 250 cm, sänky 160x200, pesukone', 'e.g. corner sofa 250 cm, bed 160x200, washing machine')} maxLength={1500} /></div>
           {canFix && <label className="mx-consent"><input type="checkbox" id="sb-fix" checked={f.fix} onChange={(e) => set('fix', e.target.checked)} /><span>{t('Huonekaluja pitää purkaa tai koota', 'Some furniture needs taking apart or assembling')}</span></label>}
           {f.what !== 1 && <div className="sb-g2">
             <div className="mx-f"><label htmlFor="sb-m2">{t('Koko, m² (jos tiedät)', 'Size, m² (if known)')}</label><input id="sb-m2" inputMode="numeric" value={f.m2} onChange={(e) => set('m2', e.target.value)} placeholder="45" maxLength={4} /></div>
@@ -336,10 +340,10 @@ export default function SmartBooking({ lang, preset, what = 0, onSubmit, onMode 
         </>}
 
         {step === 3 && <>
-          <div className="mx-f"><label htmlFor="sb-name">{t('Nimi', 'Name')}</label><input id="sb-name" value={f.name} onChange={(e) => set('name', e.target.value)} autoComplete="name" maxLength={120} /></div>
+          <div className="mx-f"><label htmlFor="sb-name">{t('Nimi', 'Name')}</label><input id="sb-name" aria-invalid={red('contact', f.name.trim().length < 2)} value={f.name} onChange={(e) => set('name', e.target.value)} autoComplete="name" maxLength={120} /></div>
           <div className="sb-g2">
-            <div className="mx-f"><label htmlFor="sb-phone">{t('Puhelin', 'Phone')}</label><input id="sb-phone" type="tel" value={f.phone} onChange={(e) => set('phone', e.target.value)} autoComplete="tel" maxLength={40} /></div>
-            <div className="mx-f"><label htmlFor="sb-email">{t('Sähköposti', 'Email')}</label><input id="sb-email" type="email" value={f.email} onChange={(e) => set('email', e.target.value)} autoComplete="email" maxLength={254} /></div>
+            <div className="mx-f"><label htmlFor="sb-phone">{t('Puhelin', 'Phone')}</label><input id="sb-phone" aria-invalid={red('contact', !f.phone.trim())} type="tel" value={f.phone} onChange={(e) => set('phone', e.target.value)} autoComplete="tel" maxLength={40} /></div>
+            <div className="mx-f"><label htmlFor="sb-email">{t('Sähköposti', 'Email')}</label><input id="sb-email" aria-invalid={red('contact', !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.trim()))} type="email" value={f.email} onChange={(e) => set('email', e.target.value)} autoComplete="email" maxLength={254} /></div>
           </div>
           <label className="sb-hp" aria-hidden="true">Website<input tabIndex={-1} autoComplete="off" value={f.website} onChange={(e) => set('website', e.target.value)} /></label>
           <dl className="sb-sum"><dt>{t('Aika', 'Time')}</dt><dd>{when}</dd><dt>{t('Mistä', 'From')}</dt><dd>{f.from}<br /><small>{floorText(f.f1, f.l1)}</small></dd><dt>{t('Minne', 'To')}</dt><dd>{f.to}<br /><small>{floorText(f.f2, f.l2)}</small></dd>

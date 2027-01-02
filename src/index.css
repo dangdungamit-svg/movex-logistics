@@ -129,7 +129,10 @@ html[data-skip-intro] .movex-intro { display: none; }
 .mx h1,.mx h2,.mx h3{font-family:Sora,'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance;font-weight:700}
 .mx-wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
 .mx-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;font-size:16px;border:0;cursor:pointer;text-decoration:none;white-space:nowrap}
-.mx-btn:focus-visible,.mx input:focus-visible,.mx select:focus-visible,.mx textarea:focus-visible,.mx button:focus-visible{outline:3px solid #ffb27d;outline-offset:2px}
+.mx-btn:focus-visible,.mx input:focus-visible,.mx select:focus-visible,.mx textarea:focus-visible,.mx button:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+/* Typing in a field is not a mistake: only a thin dark line. Red is kept for real mistakes. */
+.mx input:not([type=checkbox]):not([type=radio]):focus-visible,.mx select:focus-visible,.mx textarea:focus-visible{outline:none;border-color:var(--ink)}
+.mx input[aria-invalid=true],.mx textarea[aria-invalid=true],.mx .sb-date-b.bad{border-color:#c0392b!important;box-shadow:0 0 0 1px #c0392b}
 .mx-or{background:var(--or);color:#fff}.mx-or:hover{background:var(--or2)}
 .mx-wa{background:var(--wa);color:#fff}
 .mx-note{font-size:13px;color:var(--mut)}

@@ -10,7 +10,7 @@ const iso = (y: number, m: number, d: number) => `${y}-${String(m + 1).padStart(
 const show = (s: string) => s.split('-').reverse().map(Number).join('.');
 
 /** The date button and its calendar. Past days and days marked full are grey and cannot be chosen. */
-export default function DateField({ id, value, min, en, onChange }: { id: string; value: string; min?: string; en: boolean; onChange: (v: string) => void }) {
+export default function DateField({ id, value, min, en, bad, onChange }: { bad?: boolean; id: string; value: string; min?: string; en: boolean; onChange: (v: string) => void }) {
   const i = en ? 1 : 0;
   const [open, setOpen] = useState(false);
   const [view, setView] = useState<[number, number]>([2027, 0]);
@@ -40,7 +40,7 @@ export default function DateField({ id, value, min, en, onChange }: { id: string
 
   return (
     <div className="sb-date" ref={root} onKeyDown={(e) => { if (e.key === 'Escape' && open) { setOpen(false); button.current?.focus(); } }}>
-      <button type="button" id={id} ref={button} className="sb-date-b" aria-labelledby={`${id}-l ${id}`} aria-expanded={open}
+      <button type="button" id={id} ref={button} className={`sb-date-b${bad ? ' bad' : ''}`} aria-labelledby={`${id}-l ${id}`} aria-expanded={open}
         // With a mouse, open on press: leaving the address field can move this button before the click is finished.
         onPointerDown={(e) => { pressed.current = e.pointerType === 'mouse' && e.button === 0; if (pressed.current) toggle(); }}
         onClick={(e) => { if (pressed.current && e.detail > 0) pressed.current = false; else toggle(); }}>
