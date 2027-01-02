@@ -31,7 +31,8 @@
 .sb-place{display:grid;grid-template-columns:minmax(0,1fr) 68px auto;gap:0 10px;align-items:end}.sb-place .mx-ck{margin-bottom:12px;font-size:15px}
 .sb-sum{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:0 0 14px;padding:12px;background:var(--bg);border-radius:10px;font-size:15px;text-align:left}.sb-sum dt{color:var(--mut)}.sb-sum dd{margin:0}.sb-sum small{color:var(--mut);font-size:13px}
 .sb-act{display:flex;gap:10px;margin-top:auto}.sb-act .mx-or{flex:1;white-space:normal;padding:8px 16px;line-height:1.25}
-.mx .mx-or{background:#2563eb}.mx .mx-or:hover{background:#1d4ed8}.mx .mx-wa{background:#13793f}
+/* Orange for the "Get a quote" buttons, blue inside the booking form */
+.mx .mx-or{background:#c94f0a}.mx .mx-or:hover{background:#ab4207}.mx .sb .mx-or{background:#2563eb}.mx .sb .mx-or:hover{background:#1d4ed8}.mx .mx-wa{background:#13793f}
 .sb-pay{border:0;background:none;color:#1d4ed8;font:inherit;font-weight:600;font-size:15px;min-height:44px;margin-top:6px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .sb-wa{margin:12px 0 0;text-align:center;font-size:14px;color:var(--mut)}.sb-wa a{color:#13793f;font-weight:600;padding:12px 4px}
 .sb-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
