@@ -33,7 +33,7 @@ export default function Footer() {
   const { t, lang } = useLanguage();
 
   return (
-    <footer className="bg-slate-950 text-slate-400">
+    <footer className="bg-[#0f1f3a] text-slate-400">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
@@ -43,11 +43,11 @@ export default function Footer() {
                 <Truck className="h-5 w-5 text-brand-400" />
               </div>
               <span className="font-display text-lg font-bold">
-                MoveX<span className="text-brand-400"> Logistics</span>
+                Move<span className="text-brand-400">X</span> Logistics
               </span>
             </div>
             <p className="mt-4 text-sm leading-relaxed">{t.footer.tagline}</p>
-            <p className="mt-3 text-xs text-slate-500">{t.footer.businessId}<br />Tampere</p>
+            <p className="mt-3 text-xs text-slate-400">{t.footer.businessId}<br />Tampere</p>
           </div>
 
           {/* Contact */}
@@ -148,11 +148,11 @@ export default function Footer() {
           <p className="mb-3 flex flex-wrap gap-x-6 gap-y-2 text-sm">
             {[PRIVACY, TERMS].map((page) => <a key={page.path} href={legalPath(page, lang)} className="py-1 underline transition-colors hover:text-white">{page.h1[lang]}</a>)}
           </p>
-          {t.footer.legalNote && <p className="text-xs text-slate-500">{t.footer.legalNote}</p>}
+          {t.footer.legalNote && <p className="text-xs text-slate-400">{t.footer.legalNote}</p>}
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-4 flex flex-col items-center justify-between gap-3 text-xs text-slate-500 sm:flex-row">
+        <div className="mt-4 flex flex-col items-center justify-between gap-3 text-xs text-slate-400 sm:flex-row">
           <p>
             {/* Only the year can differ when a cached page crosses New Year. */}
             © <span suppressHydrationWarning>{new Date().getFullYear()}</span> MoveX Logistics. {t.footer.rights}
